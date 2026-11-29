@@ -87,11 +87,6 @@ Clagett, M., editor (1968).
   Motions}.
 \newblock University of Wisconsin Press.
 
-\bibitem[Coleman and Weinberg, 1973]{coleman1973radiative}
-Coleman, S. and Weinberg, E. (1973).
-\newblock Radiative corrections as the origin of spontaneous symmetry breaking.
-\newblock {\em Physical Review D}, 7:1888--1910.
-
 \bibitem[Denavit and Hartenberg, 1955]{denavit1955kinematic}
 Denavit, J. and Hartenberg, R.~S. (1955).
 \newblock A kinematic notation for lower-pair mechanisms based on matrices.
@@ -322,13 +317,6 @@ Schutz, B.~F. (1980).
 \newblock {\em Geometrical methods of mathematical physics}.
 \newblock Cambridge university press.
 
-\bibitem[Sommer, 1994]{sommer1994scale}
-Sommer, R. (1994).
-\newblock A new way to set the energy scale in lattice gauge theories and its
-  application to the static force and $\alpha_s$ in {SU(2)} {Yang-Mills}
-  theory.
-\newblock {\em Nuclear Physics B}, 411:839--854.
-
 \bibitem[Spivak, 2008]{spivak2008calculus}
 Spivak, M. (2008).
 \newblock {\em Calculus}.
@@ -403,10 +391,5 @@ Wien, W. (1893).
   hauptsatz der w{\"a}rmetheorie.
 \newblock {\em Sitzungsberichte der K{\"o}niglich Preu{\ss}ischen Akademie der
   Wissenschaften zu Berlin}, pages 55--62.
-
-\bibitem[Yang and Mills, 1954]{yang1954conservation}
-Yang, C.~N. and Mills, R.~L. (1954).
-\newblock Conservation of isotopic spin and isotopic gauge invariance.
-\newblock {\em Physical Review}, 96:191--195.
 
 \end{thebibliography}
