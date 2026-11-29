@@ -27,4 +27,5 @@
 \contentsline {figure}{\numberline {2.24}{\ignorespaces Sumas de Riemann de $f(x)=x^2$ en $[0,1]$ con $n=4$ y $n=12$ rectángulos. A medida que $n$ crece la suma se acerca al área bajo la curva.}}{53}{figure.caption.26}%
 \contentsline {figure}{\numberline {2.25}{\ignorespaces El área acumulada $A(x)$ crece, al pasar de $x$ a $x+h$, en una franja delgada de área $\Delta A\approx f(x)\,h$. Dividiendo entre $h$ y haciendo $h\to 0$ se obtiene $A'(x)=f(x)$.}}{56}{figure.caption.27}%
 \contentsline {figure}{\numberline {2.26}{\ignorespaces El trabajo para estirar un resorte desde $0$ hasta $x_0$ es el área bajo la recta $F=kx$.}}{58}{figure.caption.28}%
+\addvspace {10\p@ }
 \contentsfinish 

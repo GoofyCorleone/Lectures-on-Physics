@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex out/main"] 1795961184.82199 "out/main.aux" "out/main.bbl" "out/main" 1795961186.5366 0
-  "./referencias.bib" 1795958014.358 6325 1377922903a9faffc8bd69c7f2081c1a ""
+["bibtex out/main"] 1795962585.1935 "out/main.aux" "out/main.bbl" "out/main" 1795962587.18567 0
+  "./referencias.bib" 1795962523.67099 15204 baaabe9ab77b91ecbe9751f7fbe9780e ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1795961186.28476 27462 c2eeeba06ca3eb8866d896b631a61df2 "pdflatex"
+  "out/main.aux" 1795962586.90394 34483 21f6fd5ec3b43dbcf54959a950e7def2 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1795961184.9013 "main.tex" "out/main.pdf" "main" 1795961186.53673 0
+["pdflatex"] 1795962585.28874 "main.tex" "out/main.pdf" "main" 1795962587.1858 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -313,14 +313,15 @@
   "Capitulo 2/Figuras/TrabajoResorte.pdf" 1795959372.58887 8764 60e156472b1c21a00dd3902776562af6 ""
   "Capitulo 2/Figuras/TransfBasicas.pdf" 1795959366.20528 48035 57498ec0de2586d80007258fce0d1446 ""
   "Capitulo 2/cap2.tex" 1795961175.17513 128863 e93b9d6e2f8059371d071184f4d43b6f ""
+  "Capitulo 3/cap3.tex" 1795962578.97266 55515 1d33ae48e96b3a9d8a910574ef266ecf ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
-  "main.tex" 1795959648.99295 4744 2716ba8101f5c7c9c24b75d2d45e4281 ""
-  "out/main.aux" 1795961186.28476 27462 c2eeeba06ca3eb8866d896b631a61df2 "pdflatex"
-  "out/main.bbl" 1795961184.89443 6153 136da3aad6ad2a740769fa9d583c8d8c "bibtex out/main"
-  "out/main.lof" 1795961186.28714 7215 fdf6dbd711b1e43773871de083b665f0 "pdflatex"
-  "out/main.out" 1795961186.28697 7166 d3bc849106be96fa9f23ca41f6102352 "pdflatex"
-  "out/main.toc" 1795961186.28712 3850 d2d4c012af12145da78ae40dddf2fbba "pdflatex"
+  "main.tex" 1795961871.76237 5325 cbddf845d9f064dcd163c5715d63e407 ""
+  "out/main.aux" 1795962586.90394 34483 21f6fd5ec3b43dbcf54959a950e7def2 "pdflatex"
+  "out/main.bbl" 1795962585.28135 14682 9d3074e231d4197b8aa7ad1f3f5d6790 "bibtex out/main"
+  "out/main.lof" 1795962586.90713 7235 14253ddbdb1196ac33e9394fad4938b8 "pdflatex"
+  "out/main.out" 1795962586.90672 9675 e79a0a9b3e232941f39baad59aaaecb9 "pdflatex"
+  "out/main.toc" 1795962586.90709 5126 6e9e52d66cdb9bb7f4203b9be3c42584 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"

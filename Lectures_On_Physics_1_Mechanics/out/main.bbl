@@ -1,15 +1,38 @@
 \begin{thebibliography}{}
 
+\bibitem[Amp{\`e}re, 1834]{ampere1834essai}
+Amp{\`e}re, A.-M. (1834).
+\newblock {\em Essai sur la philosophie des sciences, ou exposition analytique
+  d'une classification naturelle de toutes les connaissances humaines}.
+\newblock Bachelier.
+
 \bibitem[Apostol, 1967]{apostol1967calculus}
 Apostol, T.~M. (1967).
 \newblock {\em Calculus, Volume 1: One-Variable Calculus, with an Introduction
   to Linear Algebra}.
 \newblock John Wiley \& Sons, 2 edition.
 
+\bibitem[Arnold, 1989]{arnold1989mathematical}
+Arnold, V.~I. (1989).
+\newblock {\em Mathematical Methods of Classical Mechanics}.
+\newblock Springer, 2 edition.
+
 \bibitem[Axler, 2015]{axler2015linear}
 Axler, S. (2015).
 \newblock {\em Linear Algebra Done Right}.
 \newblock Springer, 3 edition.
+
+\bibitem[Babbage, 1864]{babbage1864passages}
+Babbage, C. (1864).
+\newblock {\em Passages from the Life of a Philosopher}.
+\newblock Longman, Green, Longman, Roberts, and Green.
+
+\bibitem[Boltzmann, 1884]{boltzmann1884ableitung}
+Boltzmann, L. (1884).
+\newblock Ableitung des {S}tefan'schen gesetzes, betreffend die
+  abh{\"a}ngigkeit der w{\"a}rmestrahlung von der temperatur aus der
+  electromagnetischen lichttheorie.
+\newblock {\em Annalen der Physik}, 258(6):291--294.
 
 \bibitem[Born and Jordan, 1925]{born1925quantenmechanik}
 Born, M. and Jordan, P. (1925).
@@ -20,6 +43,22 @@ Born, M. and Jordan, P. (1925).
 Boyer, C.~B. (1959).
 \newblock {\em The History of the Calculus and Its Conceptual Development}.
 \newblock Dover Publications.
+
+\bibitem[Bridgman, 1922]{bridgman1922dimensional}
+Bridgman, P.~W. (1922).
+\newblock {\em Dimensional Analysis}.
+\newblock Yale University Press.
+
+\bibitem[Buckingham, 1914]{buckingham1914physically}
+Buckingham, E. (1914).
+\newblock On physically similar systems; illustrations of the use of
+  dimensional equations.
+\newblock {\em Physical Review}, 4:345--376.
+
+\bibitem[{Bureau International des Poids et Mesures}, 2019]{bipm2019si}
+{Bureau International des Poids et Mesures} (2019).
+\newblock {\em The International System of Units (SI)}.
+\newblock BIPM, 9 edition.
 
 \bibitem[Cauchy, 1821]{cauchy1821cours}
 Cauchy, A.-L. (1821).
@@ -32,10 +71,83 @@ Cayley, A. (1858).
 \newblock {\em Philosophical transactions of the Royal society of London},
   (148):17--37.
 
+\bibitem[Chandrasekhar, 1995]{chandrasekhar1995newton}
+Chandrasekhar, S. (1995).
+\newblock {\em Newton's Principia for the Common Reader}.
+\newblock Oxford University Press.
+
+\bibitem[Clagett, 1959]{clagett1959science}
+Clagett, M. (1959).
+\newblock {\em The Science of Mechanics in the Middle Ages}.
+\newblock University of Wisconsin Press.
+
+\bibitem[Clagett, 1968]{clagett1968oresme}
+Clagett, M., editor (1968).
+\newblock {\em Nicole Oresme and the Medieval Geometry of Qualities and
+  Motions}.
+\newblock University of Wisconsin Press.
+
+\bibitem[Coleman and Weinberg, 1973]{coleman1973radiative}
+Coleman, S. and Weinberg, E. (1973).
+\newblock Radiative corrections as the origin of spontaneous symmetry breaking.
+\newblock {\em Physical Review D}, 7:1888--1910.
+
+\bibitem[Denavit and Hartenberg, 1955]{denavit1955kinematic}
+Denavit, J. and Hartenberg, R.~S. (1955).
+\newblock A kinematic notation for lower-pair mechanisms based on matrices.
+\newblock {\em Journal of Applied Mechanics}, 22(2):215--221.
+
+\bibitem[Descartes, 1637]{descartes1637geometrie}
+Descartes, R. (1637).
+\newblock {\em La G{\'e}om{\'e}trie, en Discours de la m{\'e}thode}.
+\newblock Jan Maire.
+
+\bibitem[Duff et~al., 2002]{duff2002trialogue}
+Duff, M.~J., Okun, L.~B., and Veneziano, G. (2002).
+\newblock Trialogue on the number of fundamental constants.
+\newblock {\em Journal of High Energy Physics}, 2002(03):023.
+
+\bibitem[Dugas, 1988]{dugas1988history}
+Dugas, R. (1988).
+\newblock {\em A History of Mechanics}.
+\newblock Dover Publications.
+
+\bibitem[Einstein, 1905]{einstein1905elektrodynamik}
+Einstein, A. (1905).
+\newblock Zur elektrodynamik bewegter k{\"o}rper.
+\newblock {\em Annalen der Physik}, 322(10):891--921.
+
+\bibitem[Euler, 1736]{euler1736mechanica}
+Euler, L. (1736).
+\newblock {\em Mechanica sive motus scientia analytice exposita}.
+\newblock Academia Scientiarum Imperialis Petropolitan{\ae}.
+
 \bibitem[Euler, 1748]{euler1748introductio}
 Euler, L. (1748).
 \newblock {\em Introductio in analysin infinitorum}.
 \newblock Marcum-Michaelem Bousquet.
+
+\bibitem[Euler, 1752]{euler1752decouverte}
+Euler, L. (1752).
+\newblock D{\'e}couverte d'un nouveau principe de m{\'e}canique.
+\newblock {\em M{\'e}moires de l'Acad{\'e}mie des sciences de Berlin},
+  6:185--217.
+
+\bibitem[Fourier, 1822]{fourier1822theorie}
+Fourier, J. (1822).
+\newblock {\em Th{\'e}orie analytique de la chaleur}.
+\newblock Firmin Didot.
+
+\bibitem[Galilei, 1623]{galilei1623saggiatore}
+Galilei, G. (1623).
+\newblock {\em Il Saggiatore}.
+\newblock Giacomo Mascardi.
+
+\bibitem[Galilei, 1638]{galilei1638discorsi}
+Galilei, G. (1638).
+\newblock {\em Discorsi e dimostrazioni matematiche intorno a due nuove
+  scienze}.
+\newblock Elzevir.
 
 \bibitem[Gibbs, 1884]{gibbs1884elements}
 Gibbs, J.~W. (1884).
@@ -56,6 +168,18 @@ Grassmann, H. (1844).
   Krystallonomie erl{\"a}utert}, volume~1.
 \newblock O. Wigand.
 
+\bibitem[Guicciardini, 1999]{guicciardini1999reading}
+Guicciardini, N. (1999).
+\newblock {\em Reading the Principia: The Debate on Newton's Mathematical
+  Methods for Natural Philosophy from 1687 to 1736}.
+\newblock Cambridge University Press.
+
+\bibitem[Hamilton, 1834]{hamilton1834general}
+Hamilton, W.~R. (1834).
+\newblock On a general method in dynamics.
+\newblock {\em Philosophical Transactions of the Royal Society of London},
+  124:247--308.
+
 \bibitem[Hamilton, 1853]{hamilton1853lectures}
 Hamilton, W.~R. (1853).
 \newblock {\em Lectures on Quaternions: Containing a Systematic Statement of a
@@ -65,6 +189,13 @@ Hamilton, W.~R. (1853).
   Trinity College, Dublin: with Numerous Illustrative Diagrams, and with Some
   Geometrical and Physical Applications}.
 \newblock Hodges and Smith.
+
+\bibitem[Hartree, 1928]{hartree1928atomic}
+Hartree, D.~R. (1928).
+\newblock The wave mechanics of an atom with a non-coulomb central field. part
+  i. theory and methods.
+\newblock {\em Mathematical Proceedings of the Cambridge Philosophical
+  Society}, 24:89--110.
 
 \bibitem[Heath, 1897]{heath1897archimedes}
 Heath, T.~L. (1897).
@@ -82,10 +213,26 @@ Hoffman, K. and Kunze, R. (1971).
 \newblock {\em Linear Algebra}.
 \newblock Prentice-Hall, 2 edition.
 
+\bibitem[Huygens, 1673]{huygens1673horologium}
+Huygens, C. (1673).
+\newblock {\em Horologium oscillatorium sive de motu pendulorum ad horologia
+  aptato demonstrationes geometric{\ae}}.
+\newblock F. Muguet.
+
+\bibitem[Kepler, 1609]{kepler1609astronomia}
+Kepler, J. (1609).
+\newblock {\em Astronomia nova}.
+\newblock Voegelin.
+
 \bibitem[Kleppner and Kolenkow, 2013]{kleppner2013introduction}
 Kleppner, D. and Kolenkow, R.~J. (2013).
 \newblock {\em An Introduction to Mechanics}.
 \newblock Cambridge University Press, 2 edition.
+
+\bibitem[Lagrange, 1788]{lagrange1788mecanique}
+Lagrange, J.-L. (1788).
+\newblock {\em M{\'e}canique analytique}.
+\newblock Veuve Desaint.
 
 \bibitem[Landau and Lifshitz, 1976]{landau1976mechanics}
 Landau, L.~D. and Lifshitz, E.~M. (1976).
@@ -104,6 +251,17 @@ Leibniz, G.~W. (1684).
   calculi genus.
 \newblock {\em Acta Eruditorum}, pages 467--473.
 
+\bibitem[{NASA}, 1999]{nasa1999mco}
+{NASA} (1999).
+\newblock Mars climate orbiter mishap investigation board phase i report.
+\newblock Technical report, National Aeronautics and Space Administration.
+
+\bibitem[Newell et~al., 2018]{newell2018codata}
+Newell, D.~B. et~al. (2018).
+\newblock The {CODATA} 2017 values of $h$, $e$, $k$, and $n_a$ for the revision
+  of the {SI}.
+\newblock {\em Metrologia}, 55(1):L13--L16.
+
 \bibitem[Newton, 1687]{newton1687principia}
 Newton, I. (1687).
 \newblock {\em Philosophi{\ae} Naturalis Principia Mathematica}.
@@ -115,10 +273,42 @@ Peano, G. (1888).
   preceduto dalle operazioni della logica deduttiva}.
 \newblock Fratelli Bocca.
 
+\bibitem[Planck, 1899]{planck1899irreversible}
+Planck, M. (1899).
+\newblock {\"U}ber irreversible strahlungsvorg{\"a}nge.
+\newblock {\em Sitzungsberichte der K{\"o}niglich Preu{\ss}ischen Akademie der
+  Wissenschaften zu Berlin}, pages 440--480.
+
+\bibitem[Planck, 1901]{planck1901gesetz}
+Planck, M. (1901).
+\newblock {\"U}ber das gesetz der energieverteilung im normalspectrum.
+\newblock {\em Annalen der Physik}, 309(3):553--563.
+
+\bibitem[Poinsot, 1834]{poinsot1834theorie}
+Poinsot, L. (1834).
+\newblock {\em Th{\'e}orie nouvelle de la rotation des corps}.
+\newblock Bachelier.
+
 \bibitem[Poole, 2011]{poole2011algebra}
 Poole, D. (2011).
 \newblock {\em {\'A}lgebra lineal}.
 \newblock Cengage Learning.
+
+\bibitem[Rayleigh, 1900]{rayleigh1900remarks}
+Rayleigh, L. (1900).
+\newblock Remarks upon the law of complete radiation.
+\newblock {\em Philosophical Magazine}, 49:539--540.
+
+\bibitem[Rayleigh, 1915]{rayleigh1915similitude}
+Rayleigh, L. (1915).
+\newblock The principle of similitude.
+\newblock {\em Nature}, 95:66--68.
+
+\bibitem[Reuleaux, 1875]{reuleaux1875theoretische}
+Reuleaux, F. (1875).
+\newblock {\em Theoretische Kinematik: Grundz{\"u}ge einer Theorie des
+  Maschinenwesens}.
+\newblock Friedrich Vieweg und Sohn.
 
 \bibitem[Riemann, 1867]{riemann1867darstellbarkeit}
 Riemann, B. (1867).
@@ -132,10 +322,24 @@ Schutz, B.~F. (1980).
 \newblock {\em Geometrical methods of mathematical physics}.
 \newblock Cambridge university press.
 
+\bibitem[Sommer, 1994]{sommer1994scale}
+Sommer, R. (1994).
+\newblock A new way to set the energy scale in lattice gauge theories and its
+  application to the static force and $\alpha_s$ in {SU(2)} {Yang-Mills}
+  theory.
+\newblock {\em Nuclear Physics B}, 411:839--854.
+
 \bibitem[Spivak, 2008]{spivak2008calculus}
 Spivak, M. (2008).
 \newblock {\em Calculus}.
 \newblock Publish or Perish, 4 edition.
+
+\bibitem[Stefan, 1879]{stefan1879warmestrahlung}
+Stefan, J. (1879).
+\newblock {\"U}ber die beziehung zwischen der w{\"a}rmestrahlung und der
+  temperatur.
+\newblock {\em Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in
+  Wien}, 79:391--428.
 
 \bibitem[Stevin, 1586]{stevin1973beghinselen}
 Stevin, S. (1586).
@@ -147,6 +351,11 @@ Stevin, S. (1586).
 Stewart, J. (2015).
 \newblock {\em Calculus: Early Transcendentals}.
 \newblock Cengage Learning, 8 edition.
+
+\bibitem[Stoney, 1881]{stoney1881units}
+Stoney, G.~J. (1881).
+\newblock On the physical units of nature.
+\newblock {\em Philosophical Magazine}, 11:381--390.
 
 \bibitem[Strang, 2016]{strang2016introduction}
 Strang, G. (2016).
@@ -165,9 +374,39 @@ Taylor, B. (1715).
 \newblock {\em Methodus incrementorum directa et inversa}.
 \newblock Typis Pearsonianis prostant apud Gul. Innys.
 
+\bibitem[Taylor, 1950]{taylor1950blast}
+Taylor, G.~I. (1950).
+\newblock The formation of a blast wave by a very intense explosion. {I}.
+  theoretical discussion.
+\newblock {\em Proceedings of the Royal Society of London. Series A},
+  201:159--174.
+
+\bibitem[Tiesinga et~al., 2021]{tiesinga2021codata}
+Tiesinga, E., Mohr, P.~J., Newell, D.~B., and Taylor, B.~N. (2021).
+\newblock {CODATA} recommended values of the fundamental physical constants:
+  2018.
+\newblock {\em Reviews of Modern Physics}, 93:025010.
+
+\bibitem[Truesdell, 1968]{truesdell1968essays}
+Truesdell, C. (1968).
+\newblock {\em Essays in the History of Mechanics}.
+\newblock Springer.
+
 \bibitem[von Neumann, 1932]{vonneumann1932mathematische}
 von Neumann, J. (1932).
 \newblock {\em Mathematische Grundlagen der Quantenmechanik}.
 \newblock Springer.
+
+\bibitem[Wien, 1893]{wien1893verschiebung}
+Wien, W. (1893).
+\newblock Eine neue beziehung der strahlung schwarzer k{\"o}rper zum zweiten
+  hauptsatz der w{\"a}rmetheorie.
+\newblock {\em Sitzungsberichte der K{\"o}niglich Preu{\ss}ischen Akademie der
+  Wissenschaften zu Berlin}, pages 55--62.
+
+\bibitem[Yang and Mills, 1954]{yang1954conservation}
+Yang, C.~N. and Mills, R.~L. (1954).
+\newblock Conservation of isotopic spin and isotopic gauge invariance.
+\newblock {\em Physical Review}, 96:191--195.
 
 \end{thebibliography}

@@ -38,4 +38,17 @@
 \contentsline {subsection}{\numberline {2.3.2}La antiderivada}{54}{subsection.2.3.2}%
 \contentsline {subsection}{\numberline {2.3.3}El teorema fundamental del cálculo}{55}{subsection.2.3.3}%
 \contentsline {subsection}{\numberline {2.3.4}Ejercicios propuestos}{59}{subsection.2.3.4}%
+\contentsline {chapter}{\numberline {3}Cinemática}{61}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Breve historia de la cinemática}{62}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Nociones básicas}{65}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Notación científica}{65}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Sistemas de unidades}{67}{subsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.1}Los sistemas tradicionales}{67}{subsubsection.3.2.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2.2}Unidades naturales y otras rarezas}{69}{subsubsection.3.2.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.3}El Sistema Internacional de Unidades}{70}{subsubsection.3.2.2.3}%
+\contentsline {subsection}{\numberline {3.2.3}Análisis dimensional}{72}{subsection.3.2.3}%
+\contentsline {subsubsection}{\numberline {3.2.3.1}Qué es y por qué funciona}{72}{subsubsection.3.2.3.1}%
+\contentsline {subsubsection}{\numberline {3.2.3.2}El tiempo de caída de Galileo}{73}{subsubsection.3.2.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.3.3}La radiación de cuerpo negro}{74}{subsubsection.3.2.3.3}%
+\contentsline {subsubsection}{\numberline {3.2.3.4}Cuándo falla}{76}{subsubsection.3.2.3.4}%
 \contentsfinish 

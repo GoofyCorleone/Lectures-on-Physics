@@ -1,0 +1,326 @@
+\section{Breve historia de la cinemática}
+	
+	La cinemática es la parte de la mecánica que describe el movimiento sin preguntarse por qué ocurre. Nos dice dónde está un cuerpo en cada instante, qué tan rápido va y cómo cambia esa rapidez, y deja para la dinámica la pregunta por las fuerzas que lo provocan. Es una rama pequeña, y por eso su historia cabe en pocas páginas, pero esconde una discusión de fondo que vale la pena conocer antes de escribir la primera ecuación del capítulo, puesto que explica la manera en la que están escritos estos apuntes.
+	
+	Una aclaración antes de seguir. Estos apuntes se van a apoyar sobre todo en el análisis matemático, es decir, en el cálculo, y de manera recurrente en la geometría, que como ya vimos en el capítulo anterior nos sirve para ver lo que dicen las ecuaciones. Esa mezcla no es neutral. Detrás de ella hay una pelea de varios siglos entre dos maneras de hacer física, y vamos a contarla, porque de otro modo no se entiende por qué un curso moderno se ve como se ve ni por qué, durante mucho tiempo, la física no se veía así.
+	
+	Los griegos no tuvieron una cinemática en el sentido que le damos hoy. Aristóteles (384-322 a.C.), en su \textit{Física}, habla de \textit{kínesis}, palabra que significa cambio en general, y el movimiento de un cuerpo de un lugar a otro es apenas una de sus variedades, junto con el crecimiento o la alteración. A él le interesaba clasificar los movimientos en naturales y violentos y explicar por qué las cosas se mueven, más que medir cuánto se mueven. De esa misma raíz, \textit{kínema}, movimiento, sale la palabra cinemática. Eso sí, había una pregunta incómoda flotando desde antes, la paradoja de la flecha de Zenón de Elea (siglo V a.C.): si en cada instante la flecha ocupa un lugar y no se mueve, ¿cuándo se mueve? Tardaríamos más de dos mil años en tener una respuesta satisfactoria, y es la que hoy damos con una derivada.
+	
+	Curiosamente fue en la Edad Media cuando la cinemática empezó a existir como tema propio. En el Merton College de Oxford, hacia 1330, un grupo de filósofos naturales entre los que estaban Thomas Bradwardine, William Heytesbury y Richard Swineshead se propuso describir el movimiento sin discutir sus causas, y para ello definieron con cuidado la velocidad y la aceleración uniforme. Demostraron, con palabras y sin ninguna fórmula, lo que hoy se conoce como el teorema de la velocidad media: un cuerpo que parte del reposo con aceleración uniforme recorre la misma distancia que otro que se mueve con velocidad constante igual a la mitad de la velocidad final. Pocas décadas después, en París, Nicole Oresme (c. 1320-1382) lo dibujó. Puso el tiempo sobre una línea horizontal y la velocidad como una altura levantada sobre cada instante, de modo que el movimiento uniformemente acelerado se volvía un triángulo, el uniforme un rectángulo, y la distancia recorrida el área. Que un triángulo y el rectángulo de la mitad de su altura tienen la misma área es el teorema de Merton visto de un solo golpe \citep{clagett1959science,clagett1968oresme}. Es una de las primeras gráficas de velocidad contra tiempo que se conocen, y es esencialmente la que dibujaríamos hoy.
+	
+	Galileo Galilei (1564-1642) recogió esa herencia y la puso a prueba con experimentos. En la tercera jornada de sus \textit{Discursos y demostraciones matemáticas en torno a dos nuevas ciencias} \citep{galilei1638discorsi}, publicados en 1638, define el movimiento uniformemente acelerado como aquel en el que la velocidad crece lo mismo en tiempos iguales, y con bolas rodando por planos inclinados encuentra que las distancias recorridas son proporcionales a los cuadrados de los tiempos o, lo que es equivalente, que en intervalos iguales sucesivos el cuerpo recorre distancias que están en la proporción de los números impares, $1:3:5:7$. En la jornada siguiente muestra que un proyectil describe una parábola, puesto que compone un movimiento horizontal uniforme con uno vertical acelerado, sin que el uno estorbe al otro. Hay un detalle que suele pasarse por alto: Galileo nunca escribió $s=\tfrac12gt^2$ tal como la escribimos hoy. Sus resultados son proporciones y teoremas acompañados de figuras, redactados en el lenguaje de la geometría de Euclides, y hasta el teorema de la velocidad media lo demuestra con un triángulo. Él mismo lo había dicho quince años antes en \textit{El ensayador}: el libro de la naturaleza está escrito en lengua matemática, y sus caracteres son triángulos, círculos y otras figuras geométricas \citep{galilei1623saggiatore}. Para Galileo, como para casi todos en su época, entender un fenómeno era poder describirlo con geometría.
+	
+	Esa era la física que merecía el nombre de física. Johannes Kepler (1571-1630) había descrito el cielo con elipses y áreas \citep{kepler1609astronomia}, una cinemática pura de los planetas que todavía no hablaba de fuerzas. Christiaan Huygens (1629-1695) estudió el péndulo, la cicloide y la fuerza centrífuga en su \textit{Horologium oscillatorium} de 1673 \citep{huygens1673horologium} con un rigor euclidiano tan estricto que el propio Newton lo admiraba. René Descartes (1596-1650) y Pierre de Fermat habían inventado por esos años la geometría analítica \citep{descartes1637geometrie}, que permite escribir una curva como una ecuación y dibujar una ecuación como una curva, y en cierto sentido esa fue la semilla de todo lo que vino después. Pero el siglo XVII le tenía un respeto casi religioso a la geometría: un razonamiento con figuras era una demostración, y uno con símbolos algebraicos era, a lo sumo, un método para encontrar resultados que luego había que demostrar de verdad.
+	
+	Con esa actitud escribió Isaac Newton (1642-1727) los \textit{Philosophiæ Naturalis Principia Mathematica} \citep{newton1687principia}, y vale la pena decirlo con claridad porque se suele imaginar lo contrario: los \textit{Principia} son un libro completamente geométrico. Con contadísimas excepciones, todo se demuestra con triángulos, círculos, secciones cónicas y proporciones, y la segunda ley no aparece como la ecuación diferencial $m\ddot{x}=F$ que hoy escribimos sino enunciada con palabras. Newton había desarrollado su método de fluxiones desde mediados de la década de 1660, de modo que el cálculo lo tenía, pero en el libro se apoya en lo que llama el método de las primeras y últimas razones, que es su manera de hacer límites con figuras. La Proposición I del primer libro, que contiene la ley de las áreas de Kepler, es un buen ejemplo. Newton divide el tiempo en partes iguales, supone que en cada una el cuerpo avanza en línea recta y que al final de cada una recibe un golpe de fuerza hacia el centro, y así la trayectoria es un polígono cuyos triángulos tienen todos la misma área. Luego aumenta el número de triángulos hasta el infinito, y la sucesión de golpes se vuelve una fuerza continua. Todo con figuras, sin una sola derivada. Por qué eligió ese camino es un tema que los historiadores todavía discuten \citep{guicciardini1999reading}, y lo que se suele decir es que la geometría era entonces el patrón de rigor, y que un libro que pretendía cambiar la imagen del universo no podía apoyarse en un cálculo cuyos infinitésimos aún no tenían fundamentos claros. Tres siglos más tarde, el astrofísico Subrahmanyan Chandrasekhar, Premio Nobel, dedicó años a estudiar los \textit{Principia} y a explicarlos para el lector de hoy \citep{chandrasekhar1995newton}, y eso dice algo de lo difícil que resulta leerlos.
+	
+	Mientras tanto, al otro lado del Canal, Gottfried Wilhelm Leibniz (1646-1716) había publicado en 1684 su cálculo diferencial \citep{leibniz1684nova}, con una notación que se podía manipular casi sin pensar, $dx$, $dy$, $\int$. Los hermanos Jakob y Johann Bernoulli la adoptaron y la volvieron herramienta de trabajo, y en 1696 el marqués de l'Hôpital publicó el primer libro de texto de cálculo diferencial. Hacia 1700 Pierre Varignon (1654-1722) fue de los primeros en escribir con ella lo que Galileo y Newton habían dicho con triángulos, la velocidad y la aceleración instantáneas de un punto que recorre una curva cualquiera, como cocientes de diferenciales \citep{dugas1988history}. Esa es, por fin, la cinemática que nosotros conocemos. Leibniz, dicho sea de paso, fue quien le puso nombre a la \textit{dinámica}.
+	
+	El que de verdad convirtió la mecánica en análisis fue Leonhard Euler (1707-1783). Su \textit{Mechanica sive motus scientia analytice exposita} \citep{euler1736mechanica}, de 1736, es decir, la mecánica o ciencia del movimiento expuesta analíticamente, reescribe con ecuaciones lo que Newton había hecho con figuras. En el prólogo explica que los tratados geométricos dejaban convencido al lector pero no enseñado, puesto que cada problema pedía una idea nueva y, si el enunciado cambiaba un poco, había que empezar de cero \citep{truesdell1968essays}. Con el cálculo, en cambio, había un procedimiento. En 1750 escribió la segunda ley en la forma que hoy usamos, con la fuerza igual a la masa por la aceleración y la aceleración como segunda derivada de la posición \citep{euler1752decouverte}, y hacia 1775 demostró que cualquier desplazamiento de un cuerpo rígido con un punto fijo es una rotación alrededor de un eje, que es cinemática en estado puro. La culminación vino con Joseph-Louis Lagrange (1736-1813). El prefacio de su \textit{Mécanique analytique} \citep{lagrange1788mecanique}, de 1788, trae una frase que se volvió bandera: ``No se encontrarán figuras en esta obra. Los métodos que expongo no requieren construcciones ni razonamientos geométricos o mecánicos, sino solamente operaciones algebraicas, sujetas a una marcha regular y uniforme'' (traducción mía). Y el libro cumple, no tiene un solo dibujo. Lo importante no es la vanidad sino lo que permitía: con coordenadas generalizadas, cualquier sistema, desde un péndulo hasta un montón de bolas unidas con resortes, se reduce a un mismo procedimiento, algo que ninguna figura puede hacer cuando hay más de tres dimensiones.
+	
+	En Inglaterra la historia fue otra. La disputa de prioridad entre Newton y Leibniz había envenenado el ambiente, y la Universidad de Cambridge se quedó fiel a la geometría de los \textit{Principia} y a la notación de puntos de Newton, $\dot{x}$ y $\ddot{x}$, durante más de un siglo, mientras en el continente se resolvían con análisis problemas que esa geometría no alcanzaba, como la vibración de una cuerda o las perturbaciones de los planetas. El resultado más vistoso llegó en 1846, cuando Urbain Le Verrier predijo con cálculo la posición de Neptuno, un planeta que nadie había visto, y allí estaba. A comienzos del siglo XIX un grupo de jóvenes de Cambridge, entre ellos Charles Babbage, John Herschel y George Peacock, fundó en 1812 la Sociedad Analítica para reformar la enseñanza, y Babbage resumió la campaña con un juego de palabras, el ``d-ismo'' frente a la \textit{Dot-age} de la universidad, que además de ``edad de los puntos'' suena a \textit{dotage}, chochera \citep{babbage1864passages}. Ganaron los d.
+	
+	Podemos decir entonces que en la física han convivido siempre dos énfasis, el geométrico, que busca ver, y el analítico, que busca calcular, y que el segundo terminó siendo el dominante. Las razones de fondo no tienen que ver con que la geometría estuviera equivocada, Newton no se equivocó. El cálculo es un método y la geometría, en manos de Newton, era un arte: cada demostración de los \textit{Principia} necesita una construcción ingeniosa que no sirve para el problema siguiente, mientras que con el análisis se plantea la ecuación y se resuelve con reglas que cualquiera puede aprender. Una ecuación diferencial, además, no sabe cuántos cuerpos hay en juego, y una figura sí, porque se acaba el papel. Y la física posterior nació analítica: Hamilton reformuló la mecánica en 1834 \citep{hamilton1834general}, y de ahí salen la mecánica cuántica y las teorías de campos. Hoy, dentro del propio terreno analítico, se enseñan en paralelo dos formulaciones de la mecánica, la newtoniana, centrada en fuerzas y vectores, y la lagrangiana y hamiltoniana, centrada en energías y coordenadas generalizadas, y las dos descienden de este episodio.
+	
+	La geometría, eso sí, no murió, y de vez en cuando volvió por la puerta de atrás. En 1834, el mismo año en que Hamilton publicó su método, Louis Poinsot describió la rotación de un cuerpo con un elipsoide que rueda sobre un plano, y defendió abiertamente ese estilo porque prefería ver el movimiento antes que calcularlo \citep{poinsot1834theorie}. Ese mismo año André-Marie Ampère propuso en su \textit{Essai sur la philosophie des sciences} el nombre de \textit{cinématique} para la ciencia que estudia los movimientos en sí mismos, sin considerar las fuerzas que los producen, tomándolo del griego \textit{kínema} \citep{ampere1834essai}. Es decir, la palabra tiene menos de doscientos años, aunque la materia es tan vieja como Merton. Franz Reuleaux la llevó a las máquinas en su \textit{Theoretische Kinematik} de 1875 \citep{reuleaux1875theoretische}, y Einstein tituló ``parte cinemática'' a la primera mitad de su artículo de 1905 sobre la relatividad \citep{einstein1905elektrodynamik}, en el que cambió lo que significa medir un tiempo y una longitud. La geometría de los espacios curvos acabó siendo el lenguaje de la relatividad general, y todavía hay quien enseña la mecánica analítica como geometría \citep{arnold1989mathematical}. En el otro extremo, la cinemática de un brazo robótico se escribe hoy con productos de matrices, la notación de Denavit y Hartenberg de 1955 \citep{denavit1955kinematic}, que son las mismas matrices que vimos en el capítulo anterior.
+	
+	Con todo esto en mente se entiende cómo vamos a trabajar. El cálculo será nuestra herramienta de trabajo, porque nos da un procedimiento para cualquier movimiento, y dibujaremos cada vez que un dibujo ayude a entender lo que una derivada o una integral están diciendo, que es casi siempre. No se trata de elegir un bando sino de saber qué hace cada uno bien, y, para empezar, de describir el movimiento más sencillo que existe, el de un punto que se desplaza sobre una recta.
+	
+\section[Nociones básicas]{Nociones básicas: notación científica, sistemas de unidades y análisis dimensional}
+	
+	Antes de describir un movimiento hay que ponerse de acuerdo en tres cosas muy poco glamorosas: cómo se escriben los números que aparecen en la física, con qué se miden las cantidades y qué se puede decir de una ley con solo mirar de qué está hecha cada una de sus partes. Esta sección está dedicada a eso. Parece un trámite, y de hecho hay quien lo pasa por alto, pero un resultado sin unidades no es un resultado, y la historia tiene suficientes naufragios por no haber prestado atención a este tema como para tomarlo en serio.
+	
+	\subsection{Notación científica}
+		
+		Los números de la física son un problema de escala. La luz del Sol tarda $499$ segundos en llegar a la Tierra, un electrón tiene una masa de $0.000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,911$ kilogramos, y una galaxia como la nuestra contiene del orden de doscientos mil millones de estrellas. Escribir estas cantidades con todos sus ceros es incómodo, propenso a errores y, lo que es peor, esconde lo único que importa de ellas, que es qué tan grandes o pequeñas son. La notación científica resuelve esto escribiendo cualquier número como
+		\begin{equation}
+			x=a\times10^{n},\qquad 1\leq|a|<10,\quad n\in\mathbb{Z},
+		\end{equation}
+		donde $a$ se llama \textit{mantisa} o coeficiente y $n$ es el \textit{exponente}. Con esto la masa del electrón es $9.109\times10^{-31}\,[\mathrm{kg}]$, y no hace falta contar ceros, porque el exponente dice de qué tamaño es la cantidad y la mantisa dice cuánto vale dentro de ese tamaño. Cuando se le pide al exponente que sea múltiplo de tres se habla de notación de ingeniería, que es la que usan las calculadoras y la que se corresponde con los prefijos del sistema métrico, y a la potencia de diez más cercana a un número se le llama su \textit{orden de magnitud}. Decir que una galaxia tiene $10^{11}$ estrellas y que el radio del Sol es dos órdenes de magnitud mayor que el de la Tierra, unas cien veces, es hablar de órdenes de magnitud, y una buena parte de la física consiste en saber hacer estimaciones de este tipo antes de hacer un cálculo exacto.
+		
+		La notación tiene la ventaja de que las operaciones se reducen a operar los exponentes. Para multiplicar y dividir
+		\begin{equation}
+			(a\times10^{n})(b\times10^{m})=ab\times10^{n+m},\qquad
+			\frac{a\times10^{n}}{b\times10^{m}}=\frac{a}{b}\times10^{n-m},\qquad
+			\left(a\times10^{n}\right)^{p}=a^{p}\times10^{np},
+		\end{equation}
+		que son las propiedades de las potencias que ya conocemos del cálculo con exponenciales, y para sumar y restar hay que igualar primero los exponentes, por ejemplo $3.2\times10^{4}+5\times10^{3}=3.2\times10^{4}+0.5\times10^{4}=3.7\times10^{4}$. Si el resultado cae fuera del intervalo $1\leq|a|<10$ se reacomoda, $37\times10^{3}=3.7\times10^{4}$.
+		
+		Hay un asunto más sutil que es el de las \textit{cifras significativas}. Un número medido no es exacto, y las cifras que escribimos son una declaración de cuánto sabemos de él: decir que una longitud es de $2.50\,[\mathrm{m}]$ y no de $2.5\,[\mathrm{m}]$ dice que sabemos el valor hasta las centésimas. La regla práctica es que, al multiplicar o dividir, el resultado se da con tantas cifras significativas como el factor menos preciso, y al sumar o restar, con tantos decimales como el sumando menos preciso. Los ceros a la izquierda no cuentan ($0.0042$ tiene dos cifras significativas) y la notación científica es la manera limpia de dejar claro cuántos se quieren, porque $4.20\times10^{3}$ y $4.2\times10^{3}$ no dicen lo mismo. No hay que redondear a mitad de un cálculo, solamente al final.
+		
+		Para que los exponentes grandes y pequeños no sean un estorbo, el sistema métrico les ha dado nombre. Un prefijo es simplemente una potencia de diez escrita antes de la unidad, de modo que un kilómetro son $10^{3}$ metros y un nanosegundo son $10^{-9}$ segundos. La tabla \ref{tab:Prefijos} recoge los que más se usan. En 2022 se añadieron cuatro más para poder hablar de cantidades como la masa de la Tierra, que son ronna ($10^{27}$) y quetta ($10^{30}$), y ronto ($10^{-27}$) y quecto ($10^{-30}$) \citep{bipm2019si}.
+		
+		\begin{table}[h]
+			\centering
+			\renewcommand{\arraystretch}{1.3}
+			\begin{tabular}{c|ccccccccc}
+				Prefijo & pico & nano & micro & mili & kilo & mega & giga & tera & peta\\
+				\hline
+				Símbolo & p & n & $\mu$ & m & k & M & G & T & P\\
+				Factor & $10^{-12}$ & $10^{-9}$ & $10^{-6}$ & $10^{-3}$ & $10^{3}$ & $10^{6}$ & $10^{9}$ & $10^{12}$ & $10^{15}$
+			\end{tabular}
+			\caption{Algunos prefijos del Sistema Internacional.}
+			\label{tab:Prefijos}
+		\end{table}
+		
+		\begin{ejemplo}{Cuánto tarda la luz del Sol}
+			La distancia media entre la Tierra y el Sol es $d=1.496\times10^{11}\,[\mathrm{m}]$ y la rapidez de la luz en el vacío es $c=2.998\times10^{8}\,[\mathrm{m/s}]$. El tiempo que tarda la luz en recorrer esa distancia es
+			\begin{equation}
+				t=\frac{d}{c}=\frac{1.496\times10^{11}\,[\mathrm{m}]}{2.998\times10^{8}\,[\mathrm{m/s}]}=\frac{1.496}{2.998}\times10^{11-8}\,[\mathrm{s}]=0.499\times10^{3}\,[\mathrm{s}]=4.99\times10^{2}\,[\mathrm{s}],
+			\end{equation}
+			donde se dividieron las mantisas y se restaron los exponentes, y se reacomodó el resultado para que la mantisa quedara entre $1$ y $10$. Son unos $499\,[\mathrm{s}]$, o sea poco más de $8$ minutos. Los dos datos tienen cuatro cifras significativas y por eso el resultado también se da con tres o cuatro. Si quisiéramos saber cuánto tarda en llegar la luz a Plutón, $5.9\times10^{12}\,[\mathrm{m}]$ de distancia media, el mismo cálculo da $t\approx1.97\times10^{4}\,[\mathrm{s}]$, unas $5.5$ horas.
+		\end{ejemplo}
+		
+	\subsection{Sistemas de unidades}
+		
+		Medir es comparar. Cuando decimos que una mesa mide $1.2$ metros lo que estamos diciendo es que cabe $1.2$ veces el patrón al que llamamos metro, de modo que toda cantidad física es un número multiplicado por una unidad. Si se cambia la unidad, el número cambia de manera inversa y la cantidad sigue siendo la misma, $1.2\,[\mathrm{m}]=120\,[\mathrm{cm}]$. De esa observación sale algo que usaremos todo el tiempo en estos apuntes: las unidades se manipulan algebraicamente igual que los números, se multiplican, se dividen y se simplifican, y por eso las vamos a escribir siempre entre corchetes, para que se distingan del símbolo de una variable.
+		
+		No todas las unidades son independientes. La rapidez se mide en metros por segundo y el área en metros cuadrados, y no hay necesidad de inventar un patrón nuevo para ellas, basta con combinar los que ya tenemos. Por eso un sistema de unidades se construye escogiendo unas pocas \textit{unidades fundamentales} (o base) y definiendo todas las demás, las \textit{derivadas}, como productos de potencias de las primeras. Cuántas hacen falta y cuáles son es una decisión de convenio, no de la naturaleza, y por eso ha habido y hay muchos sistemas. Hay que distinguir entre \textit{unidad} y \textit{dimensión}. La dimensión es la naturaleza de la cantidad, la longitud es una dimensión y el metro, el pie y el año luz son tres unidades de esa dimensión. Escribiremos $\dim q$ para la dimensión de $q$, y en mecánica con tres dimensiones basta: longitud $\mathrm{L}$, masa $\mathrm{M}$ y tiempo $\mathrm{T}$, de modo que $\dim v=\mathrm{L}\,\mathrm{T}^{-1}$ y $\dim F=\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$.
+		
+		\subsubsection{Los sistemas tradicionales}
+		
+		Antes de la Revolución Francesa cada ciudad tenía sus propias medidas, y cada oficio también, y el resultado era una confusión que costaba dinero. La Asamblea francesa encargó a la Academia de Ciencias un sistema universal, y en 1791 definió el metro como la diezmillonésima parte del cuarto de meridiano terrestre, que Delambre y Méchain se pusieron a medir entre Dunkerque y Barcelona durante la década siguiente, y el kilogramo como la masa de un decímetro cúbico de agua. En 1875 diecisiete países firmaron la Convención del Metro, y en 1889 se fabricaron barras y cilindros de platino iridio que pasaron a ser los patrones oficiales de la longitud y de la masa \citep{bipm2019si}.
+		
+		A partir de allí hubo varias familias de sistemas, y hay que conocerlas porque se siguen encontrando en libros, en máquinas y en la literatura de algunas áreas.
+		
+		Carl Friedrich Gauss propuso en 1832 un sistema \textit{absoluto} para el magnetismo terrestre con el milímetro, el miligramo y el segundo, y de esa idea nació, en la década de 1870, el sistema \textit{CGS}, con el centímetro, el gramo y el segundo. En él la unidad de fuerza es la dina, $1\,[\mathrm{dyn}]=1\,[\mathrm{g\,cm/s^2}]=10^{-5}\,[\mathrm{N}]$, y la de energía es el ergio, $1\,[\mathrm{erg}]=10^{-7}\,[\mathrm{J}]$. Domina la física del siglo XIX y buena parte de la del XX, y se conserva en astrofísica y en electrodinámica teórica, donde la versión gaussiana tiene la ventaja de que la ley de Coulomb se escribe sin $4\pi\varepsilon_0$.
+		
+		El sistema \textit{MKS} cambia el centímetro y el gramo por el metro y el kilogramo, que son más cómodos para la ingeniería, y es el que propuso Giovanni Giorgi hacia 1901 al añadirle una unidad eléctrica. De allí sale, a mediados del siglo XX, el Sistema Internacional, que se adoptó en 1960. El \textit{sistema técnico} (o gravitacional), usado en ingeniería, toma la fuerza como unidad fundamental y deja la masa como derivada, con el kilogramo fuerza, $1\,[\mathrm{kgf}]=9.806\,65\,[\mathrm{N}]$, que es el peso de un kilogramo de masa bajo la gravedad estándar, y que todavía aparece en balanzas y manómetros. Y los \textit{sistemas anglosajones} (imperial y estadounidense) usan el pie, la libra y el segundo. Aquí hay una trampa clásica, porque la libra se usa tanto para la masa (libra masa, $[\mathrm{lb_m}]$) como para la fuerza (libra fuerza, $[\mathrm{lb_f}]$), con $1\,[\mathrm{lb_f}]\approx4.448\,[\mathrm{N}]$, y la unidad de masa coherente con el pie y la libra fuerza es el \textit{slug}, $1\,[\mathrm{slug}]\approx14.59\,[\mathrm{kg}]$. Desde 1959 la yarda y la libra están definidas a partir de las métricas, $1\,[\mathrm{yd}]=0.9144\,[\mathrm{m}]$ y $1\,[\mathrm{lb}]=0.453\,592\,37\,[\mathrm{kg}]$, es decir, todos estos sistemas viven hoy dentro del sistema métrico.
+		
+		Y sí importa. El 23 de septiembre de 1999 la sonda \textit{Mars Climate Orbiter} se perdió al entrar en la atmósfera de Marte, a una altura mucho menor que la prevista, porque un programa de tierra entregaba el impulso de los propulsores en libras fuerza por segundo y el programa de navegación lo leía como newton por segundo, un error de un factor $4.45$ que se fue acumulando durante meses de viaje \citep{nasa1999mco}. Cientos de millones de dólares por un factor de conversión.
+		
+		\begin{ejemplo}{Conversiones de unidades}
+			Para pasar $60\,[\mathrm{mi/h}]$ a $[\mathrm{m/s}]$ se multiplica por factores iguales a uno, que es lo mismo que sustituir cada unidad por su equivalente y simplificar,
+			\begin{equation}
+				60\,\frac{[\mathrm{mi}]}{[\mathrm{h}]}=60\,\frac{1609.344\,[\mathrm{m}]}{3600\,[\mathrm{s}]}=\frac{96\,560.64}{3600}\,[\mathrm{m/s}]=26.8\,[\mathrm{m/s}],
+			\end{equation}
+			donde se usó que $1\,[\mathrm{mi}]=1609.344\,[\mathrm{m}]$ exactamente y que una hora son $3600$ segundos. Para una fuerza de $250\,[\mathrm{dyn}]$,
+			\begin{equation}
+				250\,[\mathrm{dyn}]=250\times10^{-5}\,[\mathrm{N}]=2.5\times10^{-3}\,[\mathrm{N}].
+			\end{equation}
+			Una comprobación útil es que las unidades que quedan al final sean las de la cantidad que se buscaba, y que el resultado sea razonable en tamaño: $26.8\,[\mathrm{m/s}]$ para una velocidad de autopista tiene sentido, y $2.5$ milinewtons para una fuerza de cientos de dinas también.
+		\end{ejemplo}
+		
+		\subsubsection{Unidades naturales y otras rarezas}
+		
+		Hay una manera completamente distinta de pensar en las unidades: que no las decida una comisión sino la naturaleza. Si en las ecuaciones de la física aparecen constantes universales como la rapidez de la luz $c$, la constante de Planck reducida $\hbar$ o la constante de gravitación $G$, uno puede escoger las unidades de longitud, masa y tiempo de tal modo que esas constantes valgan exactamente $1$. A eso se le llama un sistema de unidades \textit{naturales}, y el ahorro es considerable, porque las constantes desaparecen de las ecuaciones.
+		
+		El primero en intentarlo fue George Johnstone Stoney, que en 1874 propuso construir unidades con $c$, $G$ y la carga del electrón \citep{stoney1881units}. En 1899 Max Planck lo hizo con $c$, $\hbar$ y $G$, junto con la constante de Boltzmann, y obtuvo las que hoy llamamos \textit{unidades de Planck} \citep{planck1899irreversible}: una longitud $\ell_P=\sqrt{\hbar G/c^{3}}\approx1.6\times10^{-35}\,[\mathrm{m}]$, un tiempo $t_P=\ell_P/c\approx5.4\times10^{-44}\,[\mathrm{s}]$ y una masa $m_P=\sqrt{\hbar c/G}\approx2.2\times10^{-8}\,[\mathrm{kg}]$. Son las escalas donde se espera que la gravedad y la mecánica cuántica importen por igual, y por eso el interés que tienen. En la física atómica se usan las \textit{unidades atómicas} de Hartree \citep{hartree1928atomic}, con $\hbar=m_e=e=4\pi\varepsilon_0=1$, en las que la longitud es el radio de Bohr, $a_0\approx5.29\times10^{-11}\,[\mathrm{m}]$, y la energía es el hartree, unos $27.2\,[\mathrm{eV}]$. Y en física de partículas se suele poner $\hbar=c=1$, de modo que la masa, la energía y el momento tienen la misma dimensión y se miden en electronvoltios, y la longitud y el tiempo se miden en inversos de energía, con la equivalencia $\hbar c\approx197.3\,[\mathrm{MeV\,fm}]$.
+		
+		\begin{ejemplo}{La longitud de onda de Compton del protón}
+			La masa del protón es $m_pc^{2}\approx938.3\,[\mathrm{MeV}]$. En unidades naturales su longitud de onda de Compton reducida es simplemente $1/m_p$, y para expresarla en femtómetros se multiplica por $\hbar c$,
+			\begin{equation}
+				\lambda=\frac{\hbar}{m_pc}=\frac{\hbar c}{m_pc^{2}}=\frac{197.3\,[\mathrm{MeV\,fm}]}{938.3\,[\mathrm{MeV}]}\approx0.210\,[\mathrm{fm}],
+			\end{equation}
+			que es del orden del tamaño del protón. Con $\hbar=c=1$ el cálculo se reduce a escribir $1/(938.3\,[\mathrm{MeV}])$ y recordar al final que $1\,[\mathrm{MeV}^{-1}]\approx197.3\,[\mathrm{fm}]$.
+		\end{ejemplo}
+		
+		Existe una variante todavía más extraña de este asunto, que es la de las unidades que una teoría genera para sí misma. La teoría de Yang y Mills \citep{yang1954conservation}, que es la base de la cromodinámica cuántica y por tanto de la descripción de las interacciones nucleares fuertes, tiene la particularidad de que, a nivel clásico, no tiene ninguna escala: en cuatro dimensiones sus ecuaciones son invariantes ante cambios de escala y su constante de acoplamiento es adimensional. Pero al cuantizarla aparece algo que ya no se puede evitar, y es que el acoplamiento depende de la energía a la que se mide, y la constante adimensional es sustituida por una escala dimensional $\Lambda$. Este fenómeno, que se llama \textit{transmutación dimensional} \citep{coleman1973radiative}, tiene una consecuencia práctica fascinante: en la teoría pura todas las masas de las partículas solo se pueden dar como múltiplos de esa escala. Cuando se simula la teoría en una retícula de espaciado $a$ los resultados salen en unidades de ese espaciado, y para traducirlos a metros hay que fijar la escala con algo que el propio sistema produzca, como la tensión de la cuerda que une dos quarks pesados, $\sqrt{\sigma}\approx440\,[\mathrm{MeV}]$ en el caso de la cromodinámica, o la distancia $r_0\approx0.5\,[\mathrm{fm}]$ definida por Sommer a partir de la fuerza entre ellos \citep{sommer1994scale}. Es decir, la teoría trae su propia unidad, y las demás se miden con ella.
+		
+		Que ningún sistema de unidades sea intrínsecamente mejor que otro lleva a una discusión de fondo: cuáles de las constantes son realmente fundamentales. Hay quien sostiene que constantes como $c$ y $\hbar$ son meros factores de conversión entre unidades, y que lo único con significado físico son los números adimensionales, como la constante de estructura fina $\alpha\approx1/137$ \citep{duff2002trialogue}. Las unidades naturales son, en el fondo, la manera de hacer esa idea explícita.
+		
+		\subsubsection{El Sistema Internacional de Unidades}
+		
+		En estos apuntes vamos a usar el \textbf{Sistema Internacional de Unidades}, el SI, que es el sistema oficial de casi todos los países y el de la comunidad científica. Tiene siete unidades fundamentales, que se presentan en la tabla \ref{tab:UnidadesSI}, y todas las demás se derivan de ellas: el newton, $1\,[\mathrm{N}]=1\,[\mathrm{kg\,m/s^2}]$, para la fuerza, el joule, $1\,[\mathrm{J}]=1\,[\mathrm{N\,m}]$, para la energía y el trabajo, el watt, $1\,[\mathrm{W}]=1\,[\mathrm{J/s}]$, para la potencia, y el hertz, $1\,[\mathrm{Hz}]=1\,[\mathrm{s^{-1}}]$, para la frecuencia. En mecánica solo vamos a necesitar las tres primeras de la tabla, el metro, el kilogramo y el segundo.
+		
+		\begin{table}[h]
+			\centering
+			\renewcommand{\arraystretch}{1.3}
+			\begin{tabular}{llcl}
+				Magnitud & Unidad & Símbolo & Constante que la define\\
+				\hline
+				Tiempo & segundo & $[\mathrm{s}]$ & $\Delta\nu_{\mathrm{Cs}}$, transición hiperfina del cesio 133\\
+				Longitud & metro & $[\mathrm{m}]$ & $c$, rapidez de la luz en el vacío\\
+				Masa & kilogramo & $[\mathrm{kg}]$ & $h$, constante de Planck\\
+				Corriente eléctrica & amperio & $[\mathrm{A}]$ & $e$, carga elemental\\
+				Temperatura & kelvin & $[\mathrm{K}]$ & $k$, constante de Boltzmann\\
+				Cantidad de sustancia & mol & $[\mathrm{mol}]$ & $N_A$, constante de Avogadro\\
+				Intensidad luminosa & candela & $[\mathrm{cd}]$ & $K_{\mathrm{cd}}$, eficacia luminosa
+			\end{tabular}
+			\caption{Las siete unidades fundamentales del Sistema Internacional y la constante que fija cada una desde 2019.}
+			\label{tab:UnidadesSI}
+		\end{table}
+		
+		La manera en que se definen estas unidades cambió de raíz el 20 de mayo de 2019. Hasta entonces cada una se definía con un objeto o un experimento particular, y el kilogramo era un cilindro de platino iridio guardado en una caja fuerte de las afueras de París, con el inconveniente de que si el cilindro cambiaba de masa, aunque fuera unos microgramos, cambiaba el kilogramo. Desde 2019 el principio es el contrario, y es que se fija el valor numérico de siete constantes de la naturaleza y las unidades salen de allí \citep{bipm2019si,newell2018codata}. Veamos una por una a qué se refiere físicamente cada unidad.
+		
+		El \textbf{segundo} se definió durante siglos como la fracción $1/86\,400$ del día solar medio, y esa definición se abandonó porque la Tierra no rota con regularidad: se frena por las mareas y tiene irregularidades. Desde 1967 se define con un átomo, el de cesio 133. Si no se perturba, el estado fundamental de este átomo tiene dos niveles muy cercanos (la estructura hiperfina) que producen una radiación de microondas de frecuencia muy estable, y se fija
+		\begin{equation}
+			\Delta\nu_{\mathrm{Cs}}=9\,192\,631\,770\,[\mathrm{Hz}],
+		\end{equation}
+		de modo que un segundo es la duración de $9\,192\,631\,770$ periodos de esa radiación. La referencia física es un reloj atómico, y los mejores relojes de laboratorio actuales, que usan transiciones en el rango óptico, se atrasarían menos de un segundo en toda la edad del universo.
+		
+		El \textbf{metro} tuvo una vida agitada, desde la fracción del meridiano de 1791 y la barra de platino iridio de 1889, pasando por una longitud de onda de la luz emitida por el criptón 86 en 1960. Desde 1983 no se define con una longitud sino con el tiempo y con la luz, fijando la rapidez de la luz en el vacío en
+		\begin{equation}
+			c=299\,792\,458\,[\mathrm{m/s}],
+		\end{equation}
+		y entonces un metro es la distancia que recorre la luz en el vacío en $1/299\,792\,458$ de segundo. La referencia física es la luz y el reloj. Esto es consistente con lo que sabemos desde la relatividad, que $c$ es una constante de la naturaleza, y el efecto práctico es que la longitud se mide hoy con cronómetros.
+		
+		El \textbf{kilogramo} fue durante 130 años el cilindro de París. Hoy se define fijando la constante de Planck,
+		\begin{equation}
+			h=6.626\,070\,15\times10^{-34}\,[\mathrm{J\,s}]=6.626\,070\,15\times10^{-34}\,[\mathrm{kg\,m^2/s}],
+		\end{equation}
+		y como el metro y el segundo ya están definidos, esto fija el kilogramo. Se realiza con una \textit{balanza de Kibble}, un dispositivo en el que se equilibra el peso de una masa con una fuerza electromagnética medida en términos de efectos cuánticos eléctricos, o contando los átomos de una esfera casi perfecta de silicio. Es la unidad más extraña de la lista, porque su definición conecta la masa, un concepto de la mecánica, con la cuántica.
+		
+		El \textbf{amperio} se fija con la carga del electrón,
+		\begin{equation}
+			e=1.602\,176\,634\times10^{-19}\,[\mathrm{C}],\qquad 1\,[\mathrm{C}]=1\,[\mathrm{A\,s}],
+		\end{equation}
+		así que un amperio es el flujo de $1/(1.602\,176\,634\times10^{-19})$ cargas elementales por segundo. La definición anterior hablaba de la fuerza entre dos hilos paralelos infinitos, algo que nadie ha podido construir. Hoy se realiza con el efecto Josephson y el efecto Hall cuántico, que producen tensión y resistencia en función de $h$ y $e$.
+		
+		El \textbf{kelvin} se fija con la constante de Boltzmann,
+		\begin{equation}
+			k=1.380\,649\times10^{-23}\,[\mathrm{J/K}],
+		\end{equation}
+		que conecta temperatura y energía, de modo que $kT$ es la energía térmica típica de una partícula. Antes se definía con el punto triple del agua, la temperatura única a la que coexisten hielo, agua líquida y vapor, que se había fijado en $273.16\,[\mathrm{K}]$. El \textbf{mol} se fija con la constante de Avogadro,
+		\begin{equation}
+			N_A=6.022\,140\,76\times10^{23}\,[\mathrm{mol^{-1}}],
+		\end{equation}
+		y un mol es la cantidad de sustancia que contiene exactamente ese número de entidades elementales (átomos, moléculas, iones, lo que se especifique). Y la \textbf{candela} mide la luz tal como la percibe el ojo humano, y se fija diciendo que una radiación monocromática de frecuencia $540\times10^{12}\,[\mathrm{Hz}]$, en la zona verde del espectro donde el ojo es más sensible, tiene una eficacia luminosa $K_{\mathrm{cd}}=683\,[\mathrm{lm/W}]$.
+		
+		Hay un detalle curioso que no hay que pasar por alto: el kilogramo es la única unidad fundamental que lleva un prefijo en su nombre, y por razones históricas los prefijos se aplican al gramo, de modo que un miligramo es $10^{-3}\,[\mathrm{g}]$ y no un microkilogramo.
+		
+	\subsection{Análisis dimensional}
+		
+		\subsubsection{Qué es y por qué funciona}
+		
+		Si estamos de acuerdo en que toda cantidad física tiene una dimensión, hay una consecuencia inmediata: no se pueden sumar manzanas con segundos. Una ecuación como $x=v+t$ no es falsa, es absurda, porque sus dos lados no tienen la misma dimensión, y lo mismo ocurre con un logaritmo o un seno, cuyo argumento tiene que ser adimensional, ya que no tiene sentido tomar el seno de un metro. A este requisito se le llama \textit{homogeneidad dimensional}, y toda ley física lo cumple. Nada de esto es sorprendente. Lo que sí lo es, es que se pueda ir bastante más lejos, y deducir la forma de una ley a partir únicamente de las dimensiones de las cantidades que intervienen. Eso es el \textit{análisis dimensional}, una técnica que usaron Fourier, que en 1822 fue el primero en insistir en la homogeneidad de las ecuaciones físicas \citep{fourier1822theorie}, y Lord Rayleigh, que la usó para estudiar la similitud de fenómenos \citep{rayleigh1915similitude}, y que quedó formalizada por Edgar Buckingham en 1914 \citep{buckingham1914physically} y por Percy Bridgman \citep{bridgman1922dimensional}.
+		
+		El argumento por el que funciona es sencillo. Una ley física tiene que ser la misma sin importar en qué unidades se mida, puesto que la naturaleza no sabe de metros ni de kilogramos. Supongamos que cambiamos las unidades de longitud, masa y tiempo, multiplicando cada una por un factor arbitrario. Las cantidades cambian de valor numérico, pero la relación entre ellas no puede cambiar, y la única manera de que una relación sea invariante frente a cualquier reescalamiento es que dependa solamente de combinaciones de las variables en las que los factores de escala se cancelan, o sea de combinaciones adimensionales. Esa es la idea del teorema de Buckingham, o teorema $\Pi$.
+		
+		\begin{myteo}[Buckingham]\label{teo:Buckingham}
+			Si una ley física relaciona $n$ cantidades, cuyas dimensiones se construyen con $k$ dimensiones fundamentales independientes, entonces se puede reescribir como una relación entre $n-k$ grupos adimensionales $\Pi_1,\dots,\Pi_{n-k}$,
+			\begin{equation}
+				\Pi_1=f(\Pi_2,\dots,\Pi_{n-k}).
+			\end{equation}
+		\end{myteo}
+		
+		No vamos a demostrarlo, pero sí podemos ver de dónde sale el número $n-k$, y la respuesta es el álgebra lineal del capítulo anterior. Cada cantidad $q_i$ tiene dimensión $\dim q_i=\mathrm{L}^{\alpha_i}\mathrm{M}^{\beta_i}\mathrm{T}^{\gamma_i}$, y un producto $\Pi=q_1^{p_1}q_2^{p_2}\cdots q_n^{p_n}$ es adimensional si y solo si los exponentes de cada dimensión se anulan,
+		\begin{equation}
+			\begin{bmatrix}
+				\alpha_1 & \alpha_2 & \cdots & \alpha_n\\
+				\beta_1 & \beta_2 & \cdots & \beta_n\\
+				\gamma_1 & \gamma_2 & \cdots & \gamma_n
+			\end{bmatrix}
+			\begin{bmatrix}
+				p_1\\
+				p_2\\
+				\vdots\\
+				p_n
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				0\\
+				0\\
+				0
+			\end{bmatrix}.
+		\end{equation}
+		Es decir, los grupos adimensionales corresponden a los vectores del núcleo de la \textit{matriz dimensional}, y por el teorema del rango y la nulidad su número es $n-k$ cuando el rango de la matriz es $k$. El análisis dimensional es, en el fondo, resolver un sistema lineal homogéneo.
+		
+		\begin{ejemplo}{El periodo de un péndulo}
+			Queremos saber de qué depende el periodo $\tau$ de un péndulo de longitud $\ell$ y masa $m$ en un campo gravitatorio $g$. Las dimensiones son $\dim\tau=\mathrm{T}$, $\dim\ell=\mathrm{L}$, $\dim m=\mathrm{M}$ y $\dim g=\mathrm{L}\,\mathrm{T}^{-2}$, con $n=4$ cantidades y $k=3$ dimensiones, de modo que habrá un único grupo adimensional. Buscamos $\Pi=\tau^{a}\ell^{b}m^{c}g^{d}$ con
+			\begin{equation}
+				\mathrm{T}^{a}\,\mathrm{L}^{b}\,\mathrm{M}^{c}\,\left(\mathrm{L}\,\mathrm{T}^{-2}\right)^{d}=\mathrm{M}^{c}\,\mathrm{L}^{b+d}\,\mathrm{T}^{a-2d}=1\quad\Longrightarrow\quad c=0,\quad b+d=0,\quad a-2d=0.
+			\end{equation}
+			Una solución es $d=1$, $b=-1$, $a=2$, o sea $\Pi=\tau^{2}g/\ell$, y como el teorema dice que $\Pi$ es una constante adimensional $C$,
+			\begin{equation}
+				\tau=\sqrt{C}\,\sqrt{\frac{\ell}{g}}.
+			\end{equation}
+			Con solo las dimensiones sabemos que el periodo no depende de la masa (porque $c=0$), que es proporcional a $\sqrt{\ell}$ y a $1/\sqrt{g}$, y que si se cuadruplica la longitud el periodo se duplica. Lo que no sabemos es el valor de la constante, $\sqrt{C}=2\pi$, que sale de resolver la ecuación del movimiento.
+		\end{ejemplo}
+		
+		\subsubsection{El tiempo de caída de Galileo}
+		
+		Un ejemplo con historia es el de la caída libre. Galileo mostró, mediante el razonamiento y los experimentos con planos inclinados que mencionamos arriba, que el tiempo que tarda un cuerpo en caer desde una altura $h$ depende de la altura de una manera muy concreta, el tiempo al cuadrado es proporcional a la altura, y no depende de la masa del cuerpo. Él no tenía análisis dimensional, que aún no existía, pero esa conclusión se recupera sin ningún experimento, usando solamente las dimensiones.
+		
+		Lo primero es decidir de qué puede depender el tiempo $t$ de caída desde el reposo. Es razonable que dependa de la altura $h$, de la aceleración de la gravedad $g$ y quizás de la masa $m$ del cuerpo, con dimensiones $\dim t=\mathrm{T}$, $\dim h=\mathrm{L}$, $\dim g=\mathrm{L}\,\mathrm{T}^{-2}$ y $\dim m=\mathrm{M}$. Proponemos una dependencia en forma de producto de potencias, $t=C\,h^{a}g^{b}m^{c}$, con $C$ un número sin dimensiones, y exigimos que las dimensiones de los dos lados coincidan,
+		\begin{equation}
+			\mathrm{T}=\mathrm{L}^{a}\left(\mathrm{L}\,\mathrm{T}^{-2}\right)^{b}\mathrm{M}^{c}=\mathrm{L}^{a+b}\,\mathrm{T}^{-2b}\,\mathrm{M}^{c}.
+		\end{equation}
+		Igualando los exponentes de cada dimensión queda un sistema de tres ecuaciones,
+		\begin{equation}
+			\mathrm{T}:\ 1=-2b,\qquad \mathrm{L}:\ 0=a+b,\qquad \mathrm{M}:\ 0=c,
+		\end{equation}
+		con solución $b=-\tfrac12$, $a=\tfrac12$ y $c=0$. Por lo tanto
+		\begin{equation}
+			t=C\sqrt{\frac{h}{g}}\quad\Longrightarrow\quad t^{2}=C^{2}\,\frac{h}{g}.
+		\end{equation}
+		Aquí está todo lo que dijo Galileo. El cuadrado del tiempo es proporcional a la altura, y la masa no interviene en absoluto, puesto que el único exponente posible para $m$ es cero: no hay ninguna otra cantidad con dimensión de masa con la cual cancelarla, así que si apareciera, el lado derecho tendría dimensión de masa y el izquierdo no. Lo que el análisis dimensional no entrega es el valor de $C$. Para eso hay que hacer la física: con $h=\tfrac12gt^{2}$, que sale de integrar la aceleración constante como en el capítulo anterior, resulta $C=\sqrt{2}$.
+		
+		\subsubsection{La radiación de cuerpo negro}
+		
+		Un ejemplo mucho más ambicioso es el de la radiación de un cuerpo negro, un objeto ideal que absorbe toda la radiación que le llega y emite una cuyo espectro solo depende de su temperatura. A finales del siglo XIX este espectro era uno de los grandes problemas abiertos, y su solución dio lugar a la física cuántica. Sea $u_\nu(T)$ la densidad de energía por unidad de volumen y por unidad de frecuencia que hay en una cavidad a temperatura $T$, de modo que $u_\nu\,d\nu$ es la energía por unidad de volumen entre las frecuencias $\nu$ y $\nu+d\nu$. Su dimensión es energía entre volumen y entre frecuencia,
+		\begin{equation}
+			\dim u_\nu=\frac{\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}}{\mathrm{L}^{3}\,\mathrm{T}^{-1}}=\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}.
+		\end{equation}
+		¿De qué puede depender? Desde el punto de vista de la física clásica, de la frecuencia $\nu$, de la rapidez de la luz $c$ y de la temperatura, que entra a través de la energía térmica $kT$, con $k$ la constante de Boltzmann. Tenemos $n=4$ cantidades, $u_\nu$, $\nu$, $c$ y $kT$, y $k=3$ dimensiones, y por el teorema de Buckingham habrá un solo grupo adimensional. Buscamos $\Pi=u_\nu^{a}\,\nu^{b}\,c^{d}\,(kT)^{e}$, con $\dim\nu=\mathrm{T}^{-1}$, $\dim c=\mathrm{L}\,\mathrm{T}^{-1}$ y $\dim kT=\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$,
+		\begin{equation}
+			\left(\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}\right)^{a}\left(\mathrm{T}^{-1}\right)^{b}\left(\mathrm{L}\,\mathrm{T}^{-1}\right)^{d}\left(\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}\right)^{e}=\mathrm{M}^{a+e}\,\mathrm{L}^{-a+d+2e}\,\mathrm{T}^{-a-b-d-2e}=1,
+		\end{equation}
+		que equivale al sistema $a+e=0$, $-a+d+2e=0$ y $a+b+d+2e=0$. Tomando $a=1$ resulta $e=-1$, $d=3$ y $b=-2$, o sea
+		\begin{equation}
+			\Pi=\frac{u_\nu\,c^{3}}{\nu^{2}\,kT}=\text{constante}\quad\Longrightarrow\quad u_\nu=C\,\frac{\nu^{2}\,kT}{c^{3}}.
+		\end{equation}
+		Esta es la ley de Rayleigh y Jeans \citep{rayleigh1900remarks}, que se obtiene, salvo el valor de $C$, con solo las dimensiones. Con la física, contando los modos de la radiación y aplicando la equipartición, resulta $C=8\pi$. Y tiene un problema grave. Si la energía total es $\int_0^\infty u_\nu\,d\nu$, la fórmula hace que esa integral diverja, porque crece como $\nu^{3}$: un cuerpo caliente emitiría una cantidad infinita de energía en el ultravioleta, la llamada catástrofe ultravioleta, y eso es obviamente falso.
+		
+		El análisis dimensional nos dice cuál es el origen del fracaso: no hay una frecuencia o una escala de energía natural en las variables que escogimos, de modo que la ley no tiene ningún motivo para dejar de crecer. Para arreglarlo hace falta una constante nueva, y Planck la introdujo en 1900 \citep{planck1901gesetz}: la constante $h$, con $\dim h=\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$. Ahora hay $n=5$ cantidades y los mismos $k=3$ dimensiones, de modo que hay $n-k=2$ grupos adimensionales, el que ya teníamos y uno nuevo, $\Pi_2=h\nu/kT$. El teorema de Buckingham entonces dice que
+		\begin{equation}\label{eq:FormaPlanck}
+			u_\nu=\frac{\nu^{2}\,kT}{c^{3}}\;f\!\left(\frac{h\nu}{kT}\right),
+		\end{equation}
+		con $f$ una función desconocida de una sola variable. Esto, que sigue siendo solo análisis dimensional, ya contiene dos leyes famosas.
+		
+		La primera es la de Wien. Sea $x=h\nu/kT$. Como $\nu=(kT/h)\,x$, a temperatura fija la función $u_\nu$ es proporcional a $x^{2}f(x)$, que solo depende de $x$, y por lo tanto su máximo siempre estará en el mismo valor $x^*$, lo que significa que la frecuencia del máximo es
+		\begin{equation}
+			\nu_{\max}=x^*\,\frac{k}{h}\,T,
+		\end{equation}
+		proporcional a la temperatura, que es la ley de desplazamiento de Wien \citep{wien1893verschiebung}. Un cuerpo más caliente emite en frecuencias más altas, que es lo que se ve cuando un metal pasa del rojo al blanco. La segunda es la de Stefan y Boltzmann. La energía total por unidad de volumen se obtiene integrando sobre la frecuencia, y usando $\nu=kTx/h$, $d\nu=(kT/h)\,dx$,
+		\begin{equation}
+			u=\int_0^\infty u_\nu\,d\nu=\int_0^\infty\frac{(kT/h)^{2}x^{2}\,kT}{c^{3}}\,f(x)\,\frac{kT}{h}\,dx=\frac{(kT)^{4}}{h^{3}c^{3}}\int_0^\infty x^{2}f(x)\,dx,
+		\end{equation}
+		y la integral es un número puro, de modo que $u\propto T^{4}$, que es el resultado de Stefan, medido en 1879, y de Boltzmann, deducido en 1884 \citep{stefan1879warmestrahlung,boltzmann1884ableitung}. El flujo de energía que emite una superficie es proporcional a $u$, así que escribimos $\sigma T^{4}$, y el análisis dimensional también nos dice cómo es la constante, $\sigma\propto k^{4}/(h^{3}c^{2})$, que tiene las dimensiones correctas, $\mathrm{M}\,\mathrm{T}^{-3}\,\Theta^{-4}$ (potencia por área por temperatura a la cuarta), con $\Theta$ la dimensión de la temperatura.
+		
+		Lo que el análisis dimensional no puede dar es la función $f$. Esa tiene que salir de la física, y la encontró Planck: $f(x)=8\pi x/(e^{x}-1)$, de modo que $u_\nu=(8\pi h\nu^{3}/c^{3})/(e^{h\nu/kT}-1)$, que para $x\to0$ se reduce a $8\pi$, la ley de Rayleigh y Jeans, y para $x$ grande decae exponencialmente, lo cual cura la catástrofe. Con ella aparecen los números que el análisis no podía dar, $x^*\approx2.82$ y $\sigma=2\pi^{5}k^{4}/(15h^{3}c^{2})\approx5.67\times10^{-8}\,[\mathrm{W\,m^{-2}\,K^{-4}}]$ \citep{tiesinga2021codata}.
+		
+		\begin{ejemplo}{Las unidades de Planck por análisis dimensional}
+			Las unidades de Planck se pueden obtener sin pensar en gravedad cuántica, buscando una longitud construida con $G$, $\hbar$ y $c$. Con $\dim G=\mathrm{M}^{-1}\mathrm{L}^{3}\mathrm{T}^{-2}$, $\dim\hbar=\mathrm{M}\,\mathrm{L}^{2}\mathrm{T}^{-1}$ y $\dim c=\mathrm{L}\,\mathrm{T}^{-1}$, se propone $\ell=G^{a}\hbar^{b}c^{d}$ con
+			\begin{equation}
+				\mathrm{M}^{-a+b}\,\mathrm{L}^{3a+2b+d}\,\mathrm{T}^{-2a-b-d}=\mathrm{L}\quad\Longrightarrow\quad -a+b=0,\quad 3a+2b+d=1,\quad -2a-b-d=0.
+			\end{equation}
+			De la primera, $b=a$; de la tercera, $d=-3a$; y reemplazando en la segunda, $3a+2a-3a=2a=1$, de donde $a=\tfrac12$, $b=\tfrac12$ y $d=-\tfrac32$. Es decir, $\ell_P=\sqrt{\hbar G/c^{3}}$. Con $\hbar=1.055\times10^{-34}\,[\mathrm{J\,s}]$, $G=6.674\times10^{-11}\,[\mathrm{m^3\,kg^{-1}\,s^{-2}}]$ y $c=2.998\times10^{8}\,[\mathrm{m/s}]$,
+			\begin{equation}
+				\ell_P=\sqrt{\frac{1.055\times10^{-34}\cdot6.674\times10^{-11}}{\left(2.998\times10^{8}\right)^{3}}}\,[\mathrm{m}]=\sqrt{2.61\times10^{-70}}\,[\mathrm{m}]\approx1.6\times10^{-35}\,[\mathrm{m}].
+			\end{equation}
+			Tres constantes y tres dimensiones determinan una única longitud, y por eso las unidades de Planck están bien definidas.
+		\end{ejemplo}
+		
+		
+		\begin{ejemplo}{La energía de la primera bomba atómica}
+			Hay un ejemplo famoso. En 1947 se publicaron las fotografías de la prueba Trinity, realizada en 1945, en las que se ve el radio $R$ de la bola de fuego en función del tiempo $t$ desde la explosión. Geoffrey Ingram Taylor razonó que, durante la etapa intensa, el radio solo puede depender de la energía liberada $E$, del tiempo $t$ y de la densidad del aire $\rho$ \citep{taylor1950blast}. Con $\dim E=\mathrm{M}\,\mathrm{L}^{2}\mathrm{T}^{-2}$ y $\dim\rho=\mathrm{M}\,\mathrm{L}^{-3}$ se busca $R=C\,E^{a}t^{b}\rho^{c}$ y se exige que
+			\begin{equation}
+				\mathrm{L}=\mathrm{M}^{a+c}\,\mathrm{L}^{2a-3c}\,\mathrm{T}^{-2a+b}\quad\Longrightarrow\quad a+c=0,\quad 2a-3c=1,\quad -2a+b=0.
+			\end{equation}
+			De la primera $c=-a$, y reemplazando en la segunda, $2a+3a=5a=1$, de donde $a=\tfrac15$, $c=-\tfrac15$ y $b=\tfrac25$. Es decir,
+			\begin{equation}
+				R=C\left(\frac{E\,t^{2}}{\rho}\right)^{1/5}\quad\Longrightarrow\quad E=\frac{\rho R^{5}}{C^{5}\,t^{2}}.
+			\end{equation}
+			En las fotografías, $R\approx140\,[\mathrm{m}]$ cuando $t=0.025\,[\mathrm{s}]$, y con $\rho\approx1.2\,[\mathrm{kg/m^3}]$ y $C\approx1$,
+			\begin{equation}
+				E\approx\frac{1.2\,[\mathrm{kg/m^3}]\,(140\,[\mathrm{m}])^{5}}{(0.025\,[\mathrm{s}])^{2}}\approx1\times10^{14}\,[\mathrm{J}],
+			\end{equation}
+			que son unos $25$ kilotones de TNT, con $1\,[\mathrm{kt}]=4.184\times10^{12}\,[\mathrm{J}]$. El valor aceptado ronda los $20$ kilotones, de modo que con una fotografía y un poco de álgebra se acertó el orden de magnitud de un secreto militar. Nótese también que, como $E\propto R^{5}$, un error del 10\% en el radio se convierte en uno del 60\% en la energía.
+		\end{ejemplo}
+		
+		\subsubsection{Cuándo falla}
+		
+		Con estos ejemplos podría pensarse que el análisis dimensional es una máquina de deducir leyes, y no lo es. Falla, o mejor dicho no alcanza, de varias maneras.
+		
+		La primera es que depende por completo de la lista de variables que uno decide poner. El teorema trabaja con lo que se le entrega, de modo que si se omite una cantidad relevante el resultado es falso, y si se incluye una que no lo es, se obtiene una respuesta menos informativa. En el cuerpo negro, la lista clásica produjo la ley de Rayleigh y Jeans, perfectamente consistente en sus dimensiones y perfectamente equivocada, y hubo que saber, por la física y por los datos, que faltaba una constante. Hay incluso algo de trampa en cómo lo contamos: escribimos la forma \eqref{eq:FormaPlanck} conociendo ya la respuesta, y Planck no tenía esa guía, tuvo que descubrir $h$ a partir de un espectro medido.
+		
+		La segunda es que, cuando hay más de un grupo adimensional, el teorema dice que la ley es una función de ellos y nada más. En la ecuación \eqref{eq:FormaPlanck} quedó una función $f$ desconocida. Lo mismo ocurre en mecánica. El periodo de un péndulo con una amplitud $\theta_0$ grande es
+		\begin{equation}
+			\tau=2\pi\sqrt{\frac{\ell}{g}}\;F(\theta_0),\qquad F(\theta_0)=1+\frac{\theta_0^{2}}{16}+\cdots,
+		\end{equation}
+		puesto que el ángulo es adimensional y puede entrar a través de cualquier función, y el análisis dimensional no tiene manera de decir cuál. Algo parecido pasa con el alcance de un proyectil lanzado con rapidez $v_0$ desde una altura $h$: las dimensiones solo dan $R=(v_0^{2}/g)\,F(gh/v_0^{2},\theta)$, y para saber $F$ hay que resolver el movimiento. Tampoco entrega los números puros, el $2\pi$, el $\tfrac12$ o el $8\pi$, que a veces son justamente lo que se quiere saber.
+		
+		La tercera es que las dimensiones no distinguen significados. El torque y la energía tienen las mismas dimensiones, $[\mathrm{N\,m}]$ y $[\mathrm{J}]$, y son cantidades muy distintas, y un ángulo no tiene dimensiones pero no es un número cualquiera. Una fórmula puede ser dimensionalmente perfecta y físicamente absurda, y una fórmula físicamente correcta puede revisarse dimensionalmente y pasar la prueba, lo cual nos dice que es posible, pero no que sea cierta.
+		
+		Por todo esto el análisis dimensional no va a ser una herramienta de uso en estos apuntes. Lo presentamos porque es una de las ideas más bonitas de la física, porque obliga a entender qué son las unidades y las cantidades, y porque es la clase de razonamiento con el que se hace un cálculo de orden de magnitud sobre una servilleta, pero cada resultado de aquí en adelante lo vamos a obtener con cálculo, que no depende de adivinar las variables. Lo que sí vamos a hacer, simplemente por buena práctica, es escribir las unidades entre corchetes en cada paso de un cálculo y comprobar al final que las del resultado son las que se esperaban, lo cual no requiere ninguna teoría.
