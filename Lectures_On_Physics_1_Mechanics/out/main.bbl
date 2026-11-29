@@ -1,16 +1,52 @@
 \begin{thebibliography}{}
 
+\bibitem[Apostol, 1967]{apostol1967calculus}
+Apostol, T.~M. (1967).
+\newblock {\em Calculus, Volume 1: One-Variable Calculus, with an Introduction
+  to Linear Algebra}.
+\newblock John Wiley \& Sons, 2 edition.
+
+\bibitem[Axler, 2015]{axler2015linear}
+Axler, S. (2015).
+\newblock {\em Linear Algebra Done Right}.
+\newblock Springer, 3 edition.
+
+\bibitem[Born and Jordan, 1925]{born1925quantenmechanik}
+Born, M. and Jordan, P. (1925).
+\newblock Zur quantenmechanik.
+\newblock {\em Zeitschrift f{\"u}r Physik}, 34:858--888.
+
+\bibitem[Boyer, 1959]{boyer1959history}
+Boyer, C.~B. (1959).
+\newblock {\em The History of the Calculus and Its Conceptual Development}.
+\newblock Dover Publications.
+
+\bibitem[Cauchy, 1821]{cauchy1821cours}
+Cauchy, A.-L. (1821).
+\newblock {\em Cours d'analyse de l'{\'E}cole Royale Polytechnique}.
+\newblock Debure fr{\`e}res.
+
 \bibitem[Cayley, 1858]{cayley1858ii}
 Cayley, A. (1858).
 \newblock Ii. a memoir on the theory of matrices.
 \newblock {\em Philosophical transactions of the Royal society of London},
   (148):17--37.
 
+\bibitem[Euler, 1748]{euler1748introductio}
+Euler, L. (1748).
+\newblock {\em Introductio in analysin infinitorum}.
+\newblock Marcum-Michaelem Bousquet.
+
 \bibitem[Gibbs, 1884]{gibbs1884elements}
 Gibbs, J.~W. (1884).
 \newblock {\em Elements of vector analysis: arranged for the use of students in
   physics}.
 \newblock Tuttle, Morehouse \& Taylor.
+
+\bibitem[Goldstein et~al., 2002]{goldstein2002classical}
+Goldstein, H., Poole, C.~P., and Safko, J.~L. (2002).
+\newblock {\em Classical Mechanics}.
+\newblock Addison-Wesley, 3 edition.
 
 \bibitem[Grassmann, 1844]{grassmann1844lineale}
 Grassmann, H. (1844).
@@ -30,24 +66,108 @@ Hamilton, W.~R. (1853).
   Geometrical and Physical Applications}.
 \newblock Hodges and Smith.
 
-\bibitem[Jones, nd]{joneslinear}
-Jones, B. (n.d.).
-\newblock Linear algebras and matrices.
+\bibitem[Heath, 1897]{heath1897archimedes}
+Heath, T.~L. (1897).
+\newblock {\em The Works of Archimedes}.
+\newblock Cambridge University Press.
+
+\bibitem[Heisenberg, 1925]{heisenberg1925umdeutung}
+Heisenberg, W. (1925).
+\newblock {\"U}ber quantentheoretische umdeutung kinematischer und mechanischer
+  beziehungen.
+\newblock {\em Zeitschrift f{\"u}r Physik}, 33:879--893.
+
+\bibitem[Hoffman and Kunze, 1971]{hoffman1971linear}
+Hoffman, K. and Kunze, R. (1971).
+\newblock {\em Linear Algebra}.
+\newblock Prentice-Hall, 2 edition.
+
+\bibitem[Kleppner and Kolenkow, 2013]{kleppner2013introduction}
+Kleppner, D. and Kolenkow, R.~J. (2013).
+\newblock {\em An Introduction to Mechanics}.
+\newblock Cambridge University Press, 2 edition.
+
+\bibitem[Landau and Lifshitz, 1976]{landau1976mechanics}
+Landau, L.~D. and Lifshitz, E.~M. (1976).
+\newblock {\em Mechanics}.
+\newblock Butterworth-Heinemann, 3 edition.
+
+\bibitem[Lay, 2012]{lay2012linear}
+Lay, D.~C. (2012).
+\newblock {\em Linear Algebra and Its Applications}.
+\newblock Addison-Wesley, 4 edition.
+
+\bibitem[Leibniz, 1684]{leibniz1684nova}
+Leibniz, G.~W. (1684).
+\newblock Nova methodus pro maximis et minimis, itemque tangentibus, qu{\ae}
+  nec fractas nec irrationales quantitates moratur, et singulare pro illis
+  calculi genus.
+\newblock {\em Acta Eruditorum}, pages 467--473.
+
+\bibitem[Newton, 1687]{newton1687principia}
+Newton, I. (1687).
+\newblock {\em Philosophi{\ae} Naturalis Principia Mathematica}.
+\newblock Jussu Societatis Regi{\ae} ac typis Josephi Streater.
+
+\bibitem[Peano, 1888]{peano1888calcolo}
+Peano, G. (1888).
+\newblock {\em Calcolo geometrico secondo l'Ausdehnungslehre di H. Grassmann,
+  preceduto dalle operazioni della logica deduttiva}.
+\newblock Fratelli Bocca.
 
 \bibitem[Poole, 2011]{poole2011algebra}
 Poole, D. (2011).
 \newblock {\em {\'A}lgebra lineal}.
 \newblock Cengage Learning.
 
+\bibitem[Riemann, 1867]{riemann1867darstellbarkeit}
+Riemann, B. (1867).
+\newblock {\"U}ber die darstellbarkeit einer function durch eine
+  trigonometrische reihe.
+\newblock {\em Abhandlungen der K{\"o}niglichen Gesellschaft der Wissenschaften
+  zu G{\"o}ttingen}, 13:87--132.
+
 \bibitem[Schutz, 1980]{schutz1980geometrical}
 Schutz, B.~F. (1980).
 \newblock {\em Geometrical methods of mathematical physics}.
 \newblock Cambridge university press.
 
-\bibitem[Stevin, 1973]{stevin1973beghinselen}
-Stevin, S. (1973).
+\bibitem[Spivak, 2008]{spivak2008calculus}
+Spivak, M. (2008).
+\newblock {\em Calculus}.
+\newblock Publish or Perish, 4 edition.
+
+\bibitem[Stevin, 1586]{stevin1973beghinselen}
+Stevin, S. (1586).
 \newblock {\em De beghinselen der weeghconst}.
 \newblock Inde druckerye van Christoffel Plantijn, by Fran{\c{c}}oys van
   Raphelinghen.
+
+\bibitem[Stewart, 2015]{stewart2015calculus}
+Stewart, J. (2015).
+\newblock {\em Calculus: Early Transcendentals}.
+\newblock Cengage Learning, 8 edition.
+
+\bibitem[Strang, 2016]{strang2016introduction}
+Strang, G. (2016).
+\newblock {\em Introduction to Linear Algebra}.
+\newblock Wellesley-Cambridge Press, 5 edition.
+
+\bibitem[Sylvester, 1850]{sylvester1850additions}
+Sylvester, J.~J. (1850).
+\newblock Additions to the articles in the september number of this journal,
+  ``on a new class of theorems'', and on pascal's theorem.
+\newblock {\em The London, Edinburgh, and Dublin Philosophical Magazine and
+  Journal of Science}, 37(251):363--370.
+
+\bibitem[Taylor, 1715]{taylor1715methodus}
+Taylor, B. (1715).
+\newblock {\em Methodus incrementorum directa et inversa}.
+\newblock Typis Pearsonianis prostant apud Gul. Innys.
+
+\bibitem[von Neumann, 1932]{vonneumann1932mathematische}
+von Neumann, J. (1932).
+\newblock {\em Mathematische Grundlagen der Quantenmechanik}.
+\newblock Springer.
 
 \end{thebibliography}

@@ -28,7 +28,7 @@
 \usepackage{lineno}
 \usepackage{etoolbox}
 \usepackage{epigraph}
-\usepackage[colorlinks=true,urlcolor=black,linkcolor=black]{hyperref}
+\usepackage[colorlinks=true,urlcolor=black,linkcolor=black,citecolor=black,filecolor=black,anchorcolor=black]{hyperref}
 \usepackage{natbib}
 \usepackage{braket}
 % Paquete de fecha
@@ -74,6 +74,26 @@
 \newtheorem{myDef}{Definición}
 \newtheorem{proof}{Demostración}
 \newtheorem{Assumption}{Supuesto}
+
+% Recuadros de color para ejemplos y ejercicios
+\usepackage[most]{tcolorbox}
+\usepackage{needspace}
+\definecolor{ejemploAzul}{HTML}{00519E}
+\definecolor{ejercicioTurquesa}{HTML}{005364}
+\newtcolorbox[auto counter,number within=chapter]{ejemplo}[1]{
+	enhanced,breakable,
+	colback=ejemploAzul!5,colframe=ejemploAzul,
+	coltitle=white,fonttitle=\bfseries,
+	title={Ejemplo~\thetcbcounter.\ #1},
+	left=8pt,right=8pt,top=6pt,bottom=6pt,
+	before skip=12pt,after skip=12pt
+}
+\newtcolorbox{ejercicios}{
+	enhanced,unbreakable,
+	colback=ejercicioTurquesa!4,colframe=ejercicioTurquesa,
+	left=8pt,right=8pt,top=6pt,bottom=6pt,
+	before skip=10pt,after skip=10pt
+}
 
 \begin{document}
 	

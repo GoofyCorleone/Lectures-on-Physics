@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  29 NOV 2026 07:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  29 NOV 2026 09:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -626,9 +626,395 @@ Package: chapterbib 2010/09/18  v 1.17
 \c@proof=\count366
 \c@Assumption=\count367
 
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
+x
+\pgfutil@everybye=\toks38
+\pgfutil@tempdima=\dimen197
+\pgfutil@tempdimb=\dimen198
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box60
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks39
+\pgfkeys@temptoks=\toks40
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
+tered.code.tex
+\pgfkeys@tmptoks=\toks41
+))
+\pgf@x=\dimen199
+\pgf@y=\dimen256
+\pgf@xa=\dimen257
+\pgf@ya=\dimen258
+\pgf@xb=\dimen259
+\pgf@yb=\dimen260
+\pgf@xc=\dimen261
+\pgf@yc=\dimen262
+\pgf@xd=\dimen263
+\pgf@yd=\dimen264
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count368
+\c@pgf@countb=\count369
+\c@pgf@countc=\count370
+\c@pgf@countd=\count371
+\t@pgf@toka=\toks42
+\t@pgf@tokb=\toks43
+\t@pgf@tokc=\toks44
+\pgf@sys@id@count=\count372
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.d
+ef
+File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-p
+df.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
+code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count373
+\pgfsyssoftpath@bigbuffer@items=\count374
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
+code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen265
+\pgfmath@count=\count375
+\pgfmath@box=\box61
+\pgfmath@toks=\toks45
+\pgfmath@stack@operand=\toks46
+\pgfmath@stack@operation=\toks47
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigo
+nometric.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rando
+m.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.compa
+rison.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integ
+erarithmetics.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count376
+)) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
+de.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen266
+\pgf@picmaxx=\dimen267
+\pgf@picminy=\dimen268
+\pgf@picmaxy=\dimen269
+\pgf@pathminx=\dimen270
+\pgf@pathmaxx=\dimen271
+\pgf@pathminy=\dimen272
+\pgf@pathmaxy=\dimen273
+\pgf@xx=\dimen274
+\pgf@xy=\dimen275
+\pgf@yx=\dimen276
+\pgf@yy=\dimen277
+\pgf@zx=\dimen278
+\pgf@zy=\dimen279
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
+ruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen280
+\pgf@path@lasty=\dimen281
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
+.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen282
+\pgf@shorten@start@additional=\dimen283
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
+de.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box62
+\pgf@hbox=\box63
+\pgf@layerbox@main=\box64
+\pgf@picture@serial@count=\count377
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
+ate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen284
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
+ations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen285
+\pgf@pt@y=\dimen286
+\pgf@pt@temp=\dimen287
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
+e.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.c
+ode.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproce
+ssing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
+de.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen288
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
+e.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen289
+\pgf@sys@shading@range@num=\count378
+\pgf@shadingcount=\count379
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
+e.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.
+code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box65
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.co
+de.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspare
+ncy.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.
+code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.
+tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.cod
+e.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box66
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.
+tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen290
+\pgf@nodesepend=\dimen291
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen292
+\pgffor@skip=\dimen293
+\pgffor@stack=\toks48
+\pgffor@toks=\toks49
+))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
+e.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
+dlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count380
+\pgfplotmarksize=\dimen294
+)
+\tikz@lastx=\dimen295
+\tikz@lasty=\dimen296
+\tikz@lastxsaved=\dimen297
+\tikz@lastysaved=\dimen298
+\tikz@lastmovetox=\dimen299
+\tikz@lastmovetoy=\dimen300
+\tikzleveldistance=\dimen301
+\tikzsiblingdistance=\dimen302
+\tikz@figbox=\box67
+\tikz@figbox@bg=\box68
+\tikz@tempbox=\box69
+\tikz@tempbox@bg=\box70
+\tikztreelevel=\count381
+\tikznumberofchildren=\count382
+\tikznumberofcurrentchild=\count383
+\tikz@fig@count=\count384
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
+e.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count385
+\pgfmatrixcurrentcolumn=\count386
+\pgf@matrix@numberofcolumns=\count387
+)
+\tikz@expandcount=\count388
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks50
+\verbatim@line=\toks51
+\verbatim@in@stream=\read4
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box71
+\tcb@upperbox=\box72
+\tcb@lowerbox=\box73
+\tcb@phantombox=\box74
+\c@tcbbreakpart=\count389
+\c@tcblayer=\count390
+\c@tcolorbox@number=\count391
+\l__tcobox_tmpa_box=\box75
+\l__tcobox_tmpa_dim=\dimen303
+\tcb@temp=\box76
+\tcb@temp=\box77
+\tcb@temp=\box78
+\tcb@temp=\box79
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbraster.code.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '6.9.0'
+\c@tcbrastercolumn=\count392
+\c@tcbrasterrow=\count393
+\c@tcbrasternum=\count394
+\c@tcbraster=\count395
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
+Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill-common.sty
+Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.co
+de.tex
+File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
+\l__tikzfill_img_box=\box80
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.9.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfcol/pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+)
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box81
+\tcb@totalupperbox=\box82
+\tcb@totallowerbox=\box83
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbhooks.code.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.9.0'
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbtheorems.code.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.9.0'
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbfitting.code.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.9.0'
+\tcbfitdim=\dimen304
+\tcb@lowerfitdim=\dimen305
+\tcb@upperfitdim=\dimen306
+\tcb@cur@hbadness=\count396
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcblistingsutf8.code.te
+x
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.9.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcblistings.code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.9.0'
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcblistingscore.code.te
+x
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.9.0'
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.9.0'
+)
+\c@tcblisting=\count397
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/listingsutf8/listingsutf8.sty
+Package: listingsutf8 2019-12-10 v1.5 Allow UTF-8 in listings input (HO)
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbexternal.code.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.9.0'
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbmagazine.code.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.9.0'
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbvignette.code.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.9.0'
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibraryfadings.code.tex
+File: tikzlibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryfadings
+.code.tex
+File: pgflibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbposter.code.tex
+Library (tcolorbox): 'tcbposter.code.tex' version '6.9.0'
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty
+Package: needspace 2025/03/13 v1.3e reserve vertical space
+)
+\c@tcb@cnt@ejemplo=\count398
+
 (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count368
+\l__color_backend_stack_int=\count399
 )
 (out/main.aux
 LaTeX Info: Redefining \. on input line 13.
@@ -638,26 +1024,26 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Info: Redefining \. on input line 78.
-LaTeX Info: Redefining \% on input line 78.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 98.
+LaTeX Font Info:    ... okay on input line 98.
+LaTeX Info: Redefining \. on input line 98.
+LaTeX Info: Redefining \% on input line 98.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -695,32 +1081,32 @@ LaTeX Info: Redefining \% on input line 78.
 
 (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count369
-\scratchdimen=\dimen197
-\scratchbox=\box60
-\nofMPsegments=\count370
-\nofMParguments=\count371
-\everyMPshowfont=\toks38
-\MPscratchCnt=\count372
-\MPscratchDim=\dimen198
-\MPnumerator=\count373
-\makeMPintoPDFobject=\count374
-\everyMPtoPDFconversion=\toks39
+\scratchcounter=\count400
+\scratchdimen=\dimen307
+\scratchbox=\box84
+\nofMPsegments=\count401
+\nofMParguments=\count402
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count403
+\MPscratchDim=\dimen308
+\MPnumerator=\count404
+\makeMPintoPDFobject=\count405
+\everyMPtoPDFconversion=\toks53
 )
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Info: Redefining \microtypecontext on input line 78.
-Package microtype Info: Applying patch `item' on input line 78.
+LaTeX Info: Redefining \microtypecontext on input line 98.
+Package microtype Info: Applying patch `item' on input line 98.
 
 
-Package microtype Warning: Unable to apply patch `toc' on input line 78.
+Package microtype Warning: Unable to apply patch `toc' on input line 98.
 
-Package microtype Info: Applying patch `eqnum' on input line 78.
-Package microtype Info: Applying patch `footnote' on input line 78.
-Package microtype Info: Applying patch `verbatim' on input line 78.
-LaTeX Info: Redefining \microtypesetup on input line 78.
+Package microtype Info: Applying patch `eqnum' on input line 98.
+Package microtype Info: Applying patch `footnote' on input line 98.
+Package microtype Info: Applying patch `verbatim' on input line 98.
+LaTeX Info: Redefining \microtypesetup on input line 98.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -735,12 +1121,12 @@ Package microtype Info: No adjustment of character kerning.
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
-\c@lstlisting=\count375
-Package hyperref Info: Link coloring ON on input line 78.
+\c@lstlisting=\count406
+Package hyperref Info: Link coloring ON on input line 98.
 
 (out/main.out) (out/main.out)
-\@outlinefile=\write3
-\openout3 = `main.out'.
+\@outlinefile=\write4
+\openout4 = `main.out'.
 
  [1
 
@@ -749,13 +1135,13 @@ Package hyperref Info: Link coloring ON on input line 78.
 al/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] [2
 
 ]
-<Figures/LoGOTS.png, id=90, 668.4975pt x 376.40625pt>
+<Figures/LoGOTS.png, id=213, 668.4975pt x 376.40625pt>
 File: Figures/LoGOTS.png Graphic file (type png)
 <use Figures/LoGOTS.png>
-Package pdftex.def Info: Figures/LoGOTS.png  used on input line 98.
+Package pdftex.def Info: Figures/LoGOTS.png  used on input line 118.
 (pdftex.def)             Requested size: 187.89912pt x 105.80081pt.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 99.
-
+LaTeX Font Info:    Trying to load font information for U+msa on input line 119
+.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -763,8 +1149,8 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 99.
-
+LaTeX Font Info:    Trying to load font information for U+msb on input line 119
+.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
@@ -772,23 +1158,23 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 99
-.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 11
+9.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-<Figures/logouis.png, id=92, 1196.47pt x 596.2275pt>
+<Figures/logouis.png, id=215, 1196.47pt x 596.2275pt>
 File: Figures/logouis.png Graphic file (type png)
 <use Figures/logouis.png>
-Package pdftex.def Info: Figures/logouis.png  used on input line 102.
+Package pdftex.def Info: Figures/logouis.png  used on input line 122.
 (pdftex.def)             Requested size: 187.89912pt x 93.63339pt.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.128 	\end{titlepage}
+l.148 	\end{titlepage}
                        [1
 
  <./Figures/LoGOTS.png> <./Figures/logouis.png>]
@@ -796,46 +1182,43 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.130 	\frontmatter
+l.150 	\frontmatter
                     [2
 
 ] (out/main.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
-)
-\tf@toc=\write4
-\openout4 = `main.toc'.
-
  [1
 
-]
-LaTeX Info: Redefining \. on input line 132.
-LaTeX Info: Redefining \% on input line 132.
-Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 132.
- [2
+])
+\tf@toc=\write5
+\openout5 = `main.toc'.
 
-] (out/main.lof
+LaTeX Info: Redefining \. on input line 152.
+LaTeX Info: Redefining \% on input line 152.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 152.
+ [2] (out/main.lof
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
-)
-\tf@lof=\write5
-\openout5 = `main.lof'.
+ [3
 
- [3]
-LaTeX Info: Redefining \. on input line 134.
-LaTeX Info: Redefining \% on input line 134.
- [4
+])
+\tf@lof=\write6
+\openout6 = `main.lof'.
 
-]
+LaTeX Info: Redefining \. on input line 154.
+LaTeX Info: Redefining \% on input line 154.
+ [4]
 Cap\'{\i }tulo 1.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.143 	\clearpage
+l.163 	\clearpage
                   [1
+
 
 ] (./Capitulo 1/cap1.tex
 LaTeX Info: Redefining \. on input line 14.
@@ -849,97 +1232,451 @@ l.14
        [2
 
 ]) [3]
-LaTeX Info: Redefining \. on input line 147.
-LaTeX Info: Redefining \% on input line 147.
+LaTeX Info: Redefining \. on input line 167.
+LaTeX Info: Redefining \% on input line 167.
  [4
 
 ]
 Cap\'{\i }tulo 2.
 [5] (./Capitulo 2/cap2.tex
-LaTeX Info: Redefining \. on input line 32.
-LaTeX Info: Redefining \% on input line 32.
+LaTeX Info: Redefining \. on input line 26.
+LaTeX Info: Redefining \% on input line 26.
  [6
 
 ]
-<Capitulo 2/Figuras/RectaNum.pdf, id=210, 470.42673pt x 96.62032pt>
+<Capitulo 2/Figuras/RectaNum.pdf, id=425, 470.42673pt x 96.62032pt>
 File: Capitulo 2/Figuras/RectaNum.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/RectaNum.pdf>
-Package pdftex.def Info: Capitulo 2/Figuras/RectaNum.pdf  used on input line 85
+Package pdftex.def Info: Capitulo 2/Figuras/RectaNum.pdf  used on input line 78
 .
 (pdftex.def)             Requested size: 469.75499pt x 96.4859pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-<Capitulo 2/Figuras/CartesianoVec.pdf, id=211, 470.42673pt x 470.42679pt>
+<Capitulo 2/Figuras/CartesianoVec.pdf, id=426, 470.42673pt x 470.42679pt>
 File: Capitulo 2/Figuras/CartesianoVec.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/CartesianoVec.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/CartesianoVec.pdf  used on input li
-ne 95.
+ne 88.
 (pdftex.def)             Requested size: 328.82706pt x 328.8371pt.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-LaTeX Info: Redefining \. on input line 115.
-LaTeX Info: Redefining \% on input line 115.
+LaTeX Info: Redefining \. on input line 96.
+LaTeX Info: Redefining \% on input line 96.
 [7]
-LaTeX Info: Redefining \. on input line 146.
-LaTeX Info: Redefining \% on input line 146.
+LaTeX Info: Redefining \. on input line 140.
+LaTeX Info: Redefining \% on input line 140.
  [8 <./Capitulo 2/Figuras/RectaNum.pdf>]
-LaTeX Info: Redefining \. on input line 174.
-LaTeX Info: Redefining \% on input line 174.
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 159.
+LaTeX Info: Redefining \% on input line 159.
  [9 <./Capitulo 2/Figuras/CartesianoVec.pdf>]
-<Capitulo 2/Figuras/SumaVec.pdf, id=254, 470.42673pt x 470.42673pt>
+<Capitulo 2/Figuras/SumaVec.pdf, id=472, 470.42673pt x 470.42673pt>
 File: Capitulo 2/Figuras/SumaVec.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/SumaVec.pdf>
-Package pdftex.def Info: Capitulo 2/Figuras/SumaVec.pdf  used on input line 190
+Package pdftex.def Info: Capitulo 2/Figuras/SumaVec.pdf  used on input line 199
 .
 (pdftex.def)             Requested size: 211.3883pt x 211.38858pt.
-<Capitulo 2/Figuras/RestaVec.pdf, id=255, 470.42673pt x 470.42673pt>
+<Capitulo 2/Figuras/RestaVec.pdf, id=473, 470.42673pt x 470.42673pt>
 File: Capitulo 2/Figuras/RestaVec.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/RestaVec.pdf>
-Package pdftex.def Info: Capitulo 2/Figuras/RestaVec.pdf  used on input line 19
-7.
+Package pdftex.def Info: Capitulo 2/Figuras/RestaVec.pdf  used on input line 20
+6.
 (pdftex.def)             Requested size: 211.3883pt x 211.38858pt.
 
-Underfull \hbox (badness 3323) in paragraph at lines 198--198
-[]\T1/cmr/m/n/10 (+20) (b) |Re-pre-sen-ta-ción grá-fi-ca de la res-ta de
+Underfull \hbox (badness 2600) in paragraph at lines 207--207
+\T1/cmr/m/n/10 (+20) vec-to-res. Co-mo la res-ta es una ope-ra-ción
  []
 
-LaTeX Info: Redefining \. on input line 208.
-LaTeX Info: Redefining \% on input line 208.
-[10 <./Capitulo 2/Figuras/SumaVec.pdf> <./Capitulo 2/Figuras/RestaVec.pdf
+
+Underfull \hbox (badness 3323) in paragraph at lines 207--207
+\T1/cmr/m/n/10 (+20) an-ti-con-mu-ta-ti-va, la di-rec-ción del re-sul-ta-do
+ []
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 217.
+LaTeX Info: Redefining \% on input line 217.
+[10]
+LaTeX Info: Redefining \. on input line 276.
+LaTeX Info: Redefining \% on input line 276.
+ [11 <./Capitulo 2/Figuras/SumaVec.pdf> <./Capitulo 2/Figuras/RestaVec.pdf
 
 pdfTeX warning: pdflatex (file ./Capitulo 2/Figuras/RestaVec.pdf): PDF inclusio
 n: multiple pdfs with page group included in a single page
 >]
-LaTeX Info: Redefining \. on input line 294.
-LaTeX Info: Redefining \% on input line 294.
- [11]
-<Capitulo 2/Figuras/DotProd.pdf, id=280, 470.42673pt x 470.42673pt>
+LaTeX Info: Redefining \. on input line 304.
+LaTeX Info: Redefining \% on input line 304.
+ [12]
+<Capitulo 2/Figuras/DotProd.pdf, id=510, 470.42673pt x 470.42673pt>
 File: Capitulo 2/Figuras/DotProd.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/DotProd.pdf>
-Package pdftex.def Info: Capitulo 2/Figuras/DotProd.pdf  used on input line 302
+Package pdftex.def Info: Capitulo 2/Figuras/DotProd.pdf  used on input line 319
 .
 (pdftex.def)             Requested size: 328.82706pt x 328.83705pt.
-LaTeX Info: Redefining \. on input line 314.
-LaTeX Info: Redefining \% on input line 314.
- [12 <./Capitulo 2/Figuras/DotProd.pdf>]
-LaTeX Info: Redefining \. on input line 353.
-LaTeX Info: Redefining \% on input line 353.
- [13]) (out/main.bbl
-LaTeX Info: Redefining \. on input line 1.
-LaTeX Info: Redefining \% on input line 1.
+LaTeX Info: Redefining \. on input line 326.
+LaTeX Info: Redefining \% on input line 326.
+ [13 <./Capitulo 2/Figuras/DotProd.pdf>]
+LaTeX Info: Redefining \. on input line 370.
+LaTeX Info: Redefining \% on input line 370.
  [14]
-LaTeX Info: Redefining \. on input line 1.
-LaTeX Info: Redefining \% on input line 1.
+<Capitulo 2/Figuras/ProdCruz.pdf, id=543, 406.51875pt x 353.82187pt>
+File: Capitulo 2/Figuras/ProdCruz.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/ProdCruz.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/ProdCruz.pdf  used on input line 40
+8.
+(pdftex.def)             Requested size: 281.85585pt x 245.3251pt.
 
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 419.
+LaTeX Info: Redefining \% on input line 419.
 [15]
+LaTeX Info: Redefining \. on input line 433.
+LaTeX Info: Redefining \% on input line 433.
+ [16 <./Capitulo 2/Figuras/ProdCruz.pdf>]
+LaTeX Info: Redefining \. on input line 501.
+LaTeX Info: Redefining \% on input line 501.
+ [17]
+LaTeX Info: Redefining \. on input line 528.
+LaTeX Info: Redefining \% on input line 528.
+ [18]
+<Capitulo 2/Figuras/MatrizColumnas.pdf, id=611, 587.19376pt x 353.82187pt>
+File: Capitulo 2/Figuras/MatrizColumnas.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/MatrizColumnas.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/MatrizColumnas.pdf  used on input l
+ine 565.
+(pdftex.def)             Requested size: 469.75499pt x 283.05788pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<Capitulo 2/Figuras/ProdMatVec.pdf, id=615, 406.51875pt x 323.70938pt>
+File: Capitulo 2/Figuras/ProdMatVec.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/ProdMatVec.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/ProdMatVec.pdf  used on input line 
+620.
+(pdftex.def)             Requested size: 352.31624pt x 280.55797pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 639.
+LaTeX Info: Redefining \% on input line 639.
+[19]
+LaTeX Info: Redefining \. on input line 644.
+LaTeX Info: Redefining \% on input line 644.
+ [20 <./Capitulo 2/Figuras/MatrizColumnas.pdf>]
+LaTeX Info: Redefining \. on input line 661.
+LaTeX Info: Redefining \% on input line 661.
+ [21 <./Capitulo 2/Figuras/ProdMatVec.pdf>]
+<Capitulo 2/Figuras/ComposicionMat.pdf, id=653, 677.53125pt x 391.4625pt>
+File: Capitulo 2/Figuras/ComposicionMat.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/ComposicionMat.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/ComposicionMat.pdf  used on input l
+ine 709.
+(pdftex.def)             Requested size: 469.75499pt x 271.42352pt.
+LaTeX Info: Redefining \. on input line 717.
+LaTeX Info: Redefining \% on input line 717.
+ [22 <./Capitulo 2/Figuras/ComposicionMat.pdf>]
+LaTeX Info: Redefining \. on input line 778.
+LaTeX Info: Redefining \% on input line 778.
+ [23]
+<Capitulo 2/Figuras/TransfBasicas.pdf, id=680, 632.3625pt x 444.15938pt>
+File: Capitulo 2/Figuras/TransfBasicas.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/TransfBasicas.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/TransfBasicas.pdf  used on input li
+ne 800.
+(pdftex.def)             Requested size: 469.75499pt x 329.95369pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 845.
+LaTeX Info: Redefining \% on input line 845.
+[24]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 845.
+LaTeX Info: Redefining \% on input line 845.
+ [25 <./Capitulo 2/Figuras/TransfBasicas.pdf>]
+<Capitulo 2/Figuras/Rotacion.pdf, id=719, 421.575pt x 361.35pt>
+File: Capitulo 2/Figuras/Rotacion.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/Rotacion.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/Rotacion.pdf  used on input line 92
+4.
+(pdftex.def)             Requested size: 328.82706pt x 281.85738pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 958.
+LaTeX Info: Redefining \% on input line 958.
+[26]
+LaTeX Info: Redefining \. on input line 958.
+LaTeX Info: Redefining \% on input line 958.
+ [27 <./Capitulo 2/Figuras/Rotacion.pdf>]
+<Capitulo 2/Figuras/Determinante.pdf, id=744, 587.19376pt x 240.9pt>
+File: Capitulo 2/Figuras/Determinante.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/Determinante.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/Determinante.pdf  used on input lin
+e 977.
+(pdftex.def)             Requested size: 469.75499pt x 192.72025pt.
+LaTeX Info: Redefining \. on input line 983.
+LaTeX Info: Redefining \% on input line 983.
+ [28 <./Capitulo 2/Figuras/Determinante.pdf>]
+<Capitulo 2/Figuras/Paralelepipedo.pdf, id=762, 421.575pt x 353.82187pt>
+File: Capitulo 2/Figuras/Paralelepipedo.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/Paralelepipedo.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/Paralelepipedo.pdf  used on input l
+ine 999.
+(pdftex.def)             Requested size: 258.36667pt x 216.84601pt.
+LaTeX Info: Redefining \. on input line 1016.
+LaTeX Info: Redefining \% on input line 1016.
+ [29 <./Capitulo 2/Figuras/Paralelepipedo.pdf>]
+<Capitulo 2/Figuras/SistemaLineal.pdf, id=776, 677.53125pt x 248.42813pt>
+File: Capitulo 2/Figuras/SistemaLineal.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/SistemaLineal.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/SistemaLineal.pdf  used on input li
+ne 1071.
+(pdftex.def)             Requested size: 469.75499pt x 172.24954pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 1155.
+LaTeX Info: Redefining \% on input line 1155.
+[30]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 1160.
+LaTeX Info: Redefining \% on input line 1160.
+ [31 <./Capitulo 2/Figuras/SistemaLineal.pdf>]
+<Capitulo 2/Figuras/ResorteAnisotropo.pdf, id=826, 376.40625pt x 301.125pt>
+File: Capitulo 2/Figuras/ResorteAnisotropo.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/ResorteAnisotropo.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/ResorteAnisotropo.pdf  used on inpu
+t line 1181.
+(pdftex.def)             Requested size: 281.85585pt x 225.49857pt.
+LaTeX Info: Redefining \. on input line 1209.
+LaTeX Info: Redefining \% on input line 1209.
+ [32 <./Capitulo 2/Figuras/ResorteAnisotropo.pdf>]
+LaTeX Info: Redefining \. on input line 1236.
+LaTeX Info: Redefining \% on input line 1236.
+ [33]
+<Capitulo 2/Figuras/NucleoImagen.pdf, id=849, 632.3625pt x 331.2375pt>
+File: Capitulo 2/Figuras/NucleoImagen.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/NucleoImagen.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/NucleoImagen.pdf  used on input lin
+e 1277.
+(pdftex.def)             Requested size: 469.75499pt x 246.06715pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 1285.
+LaTeX Info: Redefining \% on input line 1285.
+[34]
+LaTeX Info: Redefining \. on input line 1296.
+LaTeX Info: Redefining \% on input line 1296.
+ [35 <./Capitulo 2/Figuras/NucleoImagen.pdf>]
+LaTeX Info: Redefining \. on input line 1339.
+LaTeX Info: Redefining \% on input line 1339.
+ [36]
+<Capitulo 2/Figuras/AutoVectores.pdf, id=894, 602.25pt x 286.06876pt>
+File: Capitulo 2/Figuras/AutoVectores.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/AutoVectores.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/AutoVectores.pdf  used on input lin
+e 1368.
+(pdftex.def)             Requested size: 469.75499pt x 223.14145pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 1388.
+LaTeX Info: Redefining \% on input line 1388.
+[37]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 1418.
+LaTeX Info: Redefining \% on input line 1418.
+ [38 <./Capitulo 2/Figuras/AutoVectores.pdf>]
+LaTeX Info: Redefining \. on input line 1441.
+LaTeX Info: Redefining \% on input line 1441.
+ [39]
+<Capitulo 2/Figuras/FuncionMapa.pdf, id=951, 481.8pt x 248.42813pt>
+File: Capitulo 2/Figuras/FuncionMapa.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/FuncionMapa.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/FuncionMapa.pdf  used on input line
+ 1461.
+(pdftex.def)             Requested size: 375.80542pt x 193.78073pt.
+LaTeX Info: Redefining \. on input line 1467.
+LaTeX Info: Redefining \% on input line 1467.
+ [40 <./Capitulo 2/Figuras/FuncionMapa.pdf>]
+<Capitulo 2/Figuras/ExpLn.pdf, id=967, 376.40625pt x 338.76563pt>
+File: Capitulo 2/Figuras/ExpLn.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/ExpLn.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/ExpLn.pdf  used on input line 1472.
+
+(pdftex.def)             Requested size: 305.33788pt x 274.82251pt.
+LaTeX Info: Redefining \. on input line 1480.
+LaTeX Info: Redefining \% on input line 1480.
+ [41 <./Capitulo 2/Figuras/ExpLn.pdf>]
+<Capitulo 2/Figuras/LimiteEpsDelta.pdf, id=985, 406.51875pt x 331.2375pt>
+File: Capitulo 2/Figuras/LimiteEpsDelta.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/LimiteEpsDelta.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/LimiteEpsDelta.pdf  used on input l
+ine 1497.
+(pdftex.def)             Requested size: 328.82706pt x 267.94205pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 1525.
+LaTeX Info: Redefining \% on input line 1525.
+[42]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 1530.
+LaTeX Info: Redefining \% on input line 1530.
+ [43 <./Capitulo 2/Figuras/LimiteEpsDelta.pdf>]
+<Capitulo 2/Figuras/SecanteTangente.pdf, id=1013, 534.49687pt x 353.82187pt>
+File: Capitulo 2/Figuras/SecanteTangente.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/SecanteTangente.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/SecanteTangente.pdf  used on input 
+line 1539.
+(pdftex.def)             Requested size: 375.80542pt x 248.78038pt.
+LaTeX Info: Redefining \. on input line 1548.
+LaTeX Info: Redefining \% on input line 1548.
+ [44 <./Capitulo 2/Figuras/SecanteTangente.pdf>]
+LaTeX Info: Redefining \. on input line 1584.
+LaTeX Info: Redefining \% on input line 1584.
+ [45]
+LaTeX Info: Redefining \. on input line 1612.
+LaTeX Info: Redefining \% on input line 1612.
+ [46]
+<Capitulo 2/Figuras/PosVelAcc.pdf, id=1064, 331.2375pt x 466.74374pt>
+File: Capitulo 2/Figuras/PosVelAcc.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/PosVelAcc.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/PosVelAcc.pdf  used on input line 1
+629.
+(pdftex.def)             Requested size: 258.36667pt x 364.08002pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 1646.
+LaTeX Info: Redefining \% on input line 1646.
+[47]
+LaTeX Info: Redefining \. on input line 1653.
+LaTeX Info: Redefining \% on input line 1653.
+ [48 <./Capitulo 2/Figuras/PosVelAcc.pdf>]
+<Capitulo 2/Figuras/Extremos.pdf, id=1083, 421.575pt x 338.76563pt>
+File: Capitulo 2/Figuras/Extremos.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/Extremos.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/Extremos.pdf  used on input line 16
+56.
+(pdftex.def)             Requested size: 328.82706pt x 264.24129pt.
+LaTeX Info: Redefining \. on input line 1673.
+LaTeX Info: Redefining \% on input line 1673.
+ [49 <./Capitulo 2/Figuras/Extremos.pdf>]
+<Capitulo 2/Figuras/Linealizacion.pdf, id=1099, 436.63126pt x 323.70938pt>
+File: Capitulo 2/Figuras/Linealizacion.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/Linealizacion.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/Linealizacion.pdf  used on input li
+ne 1697.
+(pdftex.def)             Requested size: 328.82706pt x 243.78413pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 1711.
+LaTeX Info: Redefining \% on input line 1711.
+[50]
+LaTeX Info: Redefining \. on input line 1713.
+LaTeX Info: Redefining \% on input line 1713.
+ [51 <./Capitulo 2/Figuras/Linealizacion.pdf>]
+LaTeX Info: Redefining \. on input line 1742.
+LaTeX Info: Redefining \% on input line 1742.
+ [52]
+<Capitulo 2/Figuras/SumasRiemann.pdf, id=1139, 617.30624pt x 286.06876pt>
+File: Capitulo 2/Figuras/SumasRiemann.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/SumasRiemann.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/SumasRiemann.pdf  used on input lin
+e 1754.
+(pdftex.def)             Requested size: 469.75499pt x 217.69824pt.
+LaTeX Info: Redefining \. on input line 1766.
+LaTeX Info: Redefining \% on input line 1766.
+ [53 <./Capitulo 2/Figuras/SumasRiemann.pdf>]
+LaTeX Info: Redefining \. on input line 1803.
+LaTeX Info: Redefining \% on input line 1803.
+ [54]
+LaTeX Info: Redefining \. on input line 1840.
+LaTeX Info: Redefining \% on input line 1840.
+ [55]
+<Capitulo 2/Figuras/TeoremaFundamental.pdf, id=1177, 481.8pt x 301.125pt>
+File: Capitulo 2/Figuras/TeoremaFundamental.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/TeoremaFundamental.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/TeoremaFundamental.pdf  used on inp
+ut line 1855.
+(pdftex.def)             Requested size: 375.80542pt x 234.88573pt.
+LaTeX Info: Redefining \. on input line 1865.
+LaTeX Info: Redefining \% on input line 1865.
+ [56 <./Capitulo 2/Figuras/TeoremaFundamental.pdf>]
+<Capitulo 2/Figuras/TrabajoResorte.pdf, id=1190, 391.4625pt x 286.06876pt>
+File: Capitulo 2/Figuras/TrabajoResorte.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/TrabajoResorte.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/TrabajoResorte.pdf  used on input l
+ine 1894.
+(pdftex.def)             Requested size: 281.85585pt x 205.98244pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 1905.
+LaTeX Info: Redefining \% on input line 1905.
+ [57]
+LaTeX Info: Redefining \. on input line 1915.
+LaTeX Info: Redefining \% on input line 1915.
+
+[58 <./Capitulo 2/Figuras/TrabajoResorte.pdf>]) (out/main.bbl
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
- [16
+ [59]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [60
 
-]) [17] (out/main.aux
+]
+[61])
+LaTeX Info: Redefining \. on input line 182.
+LaTeX Info: Redefining \% on input line 182.
+ [62] (out/main.aux
 LaTeX Info: Redefining \. on input line 13.
 LaTeX Info: Redefining \% on input line 13.
 )
@@ -948,42 +1685,47 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: A6088E2E9C62A08A73EECCA1D58469CF;2986.
+(rerunfilecheck)             Checksum: D3BC849106BE96FA9F23CA41F6102352;7166.
  ) 
 Here is how much of TeX's memory you used:
- 20430 strings out of 467525
- 325051 string characters out of 5418982
- 817444 words of memory out of 5000000
- 48701 multiletter control sequences out of 15000+600000
- 661082 words of font info for 224 fonts, out of 8000000 for 9000
+ 36476 strings out of 467525
+ 714151 string characters out of 5418982
+ 1204809 words of memory out of 5000000
+ 64066 multiletter control sequences out of 15000+600000
+ 667474 words of font info for 280 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,15n,79p,1102b,846s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 98i,24n,108p,1193b,1053s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 ></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb>
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><
-/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></u
-sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr
-/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/lo
-cal/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local
-/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/
-texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/te
-xlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/loca
-l/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb></usr/local/
-texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/local/te
-xlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></usr/local/texl
-ive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb></usr/local/texliv
-e/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1095.pfb></usr/local/texlive/
-2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/20
-26/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texlive/2026
-/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/local/texlive/2026/t
-exmf-dist/fonts/type1/public/cm-super/sfti1095.pfb></usr/local/texlive/2026/tex
-mf-dist/fonts/type1/public/cm-super/sfti1200.pfb></usr/local/texlive/2026/texmf
--dist/fonts/type1/public/cm-super/sfti2488.pfb></usr/local/texlive/2026/texmf-d
-ist/fonts/type1/public/cm-super/sfxc1095.pfb>
-Output written on out/main.pdf (25 pages, 527279 bytes).
+/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></u
+sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr
+/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/l
+ocal/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/loca
+l/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/t
+exlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/te
+xlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texl
+ive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texliv
+e/2026/texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb></usr/local/t
+exlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/loc
+al/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr
+/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbi1095.pfb></usr/l
+ocal/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb></usr/loc
+al/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/local
+/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></usr/local/t
+exlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb></usr/local/tex
+live/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1095.pfb></usr/local/texli
+ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texlive/2
+026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/local/texlive/202
+6/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb></usr/local/texlive/2026/
+texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb></usr/local/texlive/2026/te
+xmf-dist/fonts/type1/public/cm-super/sfti2488.pfb></usr/local/texlive/2026/texm
+f-dist/fonts/type1/public/cm-super/sfxc1095.pfb>
+Output written on out/main.pdf (70 pages, 1098916 bytes).
 PDF statistics:
- 453 PDF objects out of 1000 (max. 8388607)
- 368 compressed objects within 4 object streams
- 99 named destinations out of 1000 (max. 500000)
- 57524 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 1431 PDF objects out of 1440 (max. 8388607)
+ 1202 compressed objects within 13 object streams
+ 381 named destinations out of 1000 (max. 500000)
+ 64102 words of extra memory for PDF output out of 74296 (max. 10000000)
 
