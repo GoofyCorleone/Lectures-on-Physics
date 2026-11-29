@@ -1,0 +1,217 @@
+\documentclass[english,11pt,twoside,openright]{book}
+\pdfsuppresswarningpagegroup=1 % benign: several Inkscape-exported figures share a transparency page group
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[none]{hyphenat}
+\usepackage[patch={item,eqnum,footnote,verbatim}]{microtype} % `toc' patch disabled: titletoc (below) already owns the ToC macros
+\usepackage{geometry}
+\usepackage{bm} % to use bold on greek words
+\geometry{letterpaper,textheight=8.0in,textwidth=6.5in,headheight=20pt}
+
+% Espaciado por defecto entre párrafos (reemplaza el uso manual de \\ al final de cada párrafo)
+\setlength{\parskip}{0.5em plus 0.2em minus 0.2em}
+
+% \flushbottom estira el \parskip elástico para que cada página termine exactamente
+% en el margen inferior, lo cual infla el hueco alrededor de ecuaciones de forma
+% impredecible; con \raggedbottom cada página usa el espacio natural, sin estirar.
+\raggedbottom
+
+% Paquetes matemáticos y gráficos
+\usepackage{amsmath,amsfonts,amssymb,mathrsfs}
+\usepackage{xcolor}
+\usepackage{cancel}
+\renewcommand{\CancelColor}{\color{red}} % terms that cancel are struck out in red
+\usepackage{graphicx,epstopdf,subcaption}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily,
+	showstringspaces=false,
+	commentstyle=\color{red},
+	keywordstyle=\color{blue}
+}
+
+% Estética y formato
+\usepackage{titlesec,titletoc}
+\usepackage{fancyhdr}
+\usepackage{lineno}
+\usepackage{etoolbox}
+\usepackage{epigraph}
+\usepackage[colorlinks=true, citecolor=black,urlcolor=black,linkcolor=black]{hyperref}
+\usepackage{natbib}
+\usepackage{braket}
+% Paquete de fecha
+\usepackage{datetime}
+
+% Configuración de fecha automática en español
+\newdateformat{mispanishdate}{\THEDAY\ de \monthname[\THEMONTH] \THEYEAR}
+\mispanishdate
+
+% Eliminar cualquier otra configuración de fecha
+
+% Configuración de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\bfseries\thepage}
+\fancyhead[RE]{\bfseries\nouppercase{\leftmark}}
+\fancyhead[LO]{\bfseries\nouppercase{\rightmark}}
+\fancyfoot[C]{\it Author: Jafert Serrano \quad UIS}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+
+% Configuración de capítulos con página completa
+\titleformat{\chapter}[display]
+{\normalfont\Huge\itshape\centering}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{0pt}{0pt}
+
+% Numerar también las subsubsecciones (y que aparezcan enumeradas en el índice)
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+
+% Estilo para epígrafes de capítulos
+\setlength{\epigraphrule}{0pt}
+\renewcommand{\epigraphsize}{\large}
+\renewcommand{\textflush}{flushright}
+\setlength{\epigraphwidth}{0.8\textwidth}
+
+% Configuración de bibliografía
+\usepackage{chapterbib}
+
+% Comandos personalizados
+\newtheorem{myteo}{Theorem}
+\newtheorem{myDef}{Definition}
+\newtheorem{myPrinciple}{Principle}
+\newtheorem{myAxiom}{Axiom}
+\newtheorem{Assumption}{Assumption}
+
+\newenvironment{proof}[1][\textit{Proof.}]{\par\medskip\noindent\textbf{#1}\ }{\hfill$\blacksquare$\par\medskip}
+
+\begin{document}
+
+	\frontmatter
+	\hypersetup{pageanchor=false} % the two cover pages below are unnumbered and never linked to; skip named destinations for them
+
+	% Portada título minimalista
+	\begin{titlepage}
+		\vspace*{5cm}
+		\begin{center}
+			{\itshape\Huge Lectures on General Relativity\par}
+			\vfill
+			{\large\itshape ``To understand the universe we must understand how space and time bend''\par}
+			\vspace{1cm}
+			{\large\today\par}
+		\end{center}
+	\end{titlepage}
+
+	% Portada institucional
+	\cleardoublepage
+	\begin{titlepage}
+		\centering
+		\begin{minipage}{.4\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]{Figures/LoGOTS.png}
+		\end{minipage}%
+		\begin{minipage}{.4\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]{Figures/logouis.png}
+		\end{minipage}
+
+		\vspace{2cm}
+		\rule{\textwidth}{2pt}
+		\vspace{1cm}
+
+		{\Huge\textbf{LECTURES ON GENERAL RELATIVITY}\par}
+
+		\vspace{2.5cm}
+
+		{\Large\textbf{Miguel Jafert Serrano Mantilla}}
+
+		\vspace{1cm}
+
+		\textit{Professor: Fabio Duván Lora Clavijo}
+
+		\vspace{1.5cm}
+
+		\textit{Universidad Industrial de Santander}\\
+		\textit{Sciences faculty}\\
+		\textit{Physics school}\\
+		\textit{Group of optics and signals treatment}\par
+
+		\vfill
+		{\large\today\par}
+	\end{titlepage}
+
+	\hypersetup{pageanchor=true}
+
+	\tableofcontents
+	\listoffigures
+
+	\mainmatter
+
+	\input{Abstract/abstract.tex}
+
+	\input{Abstract/acknowledgements.tex}
+
+	\chapter{The History of General Relativity}\label{chap:History}
+	\thispagestyle{empty}
+	\vspace*{2cm}
+	\begin{center}
+		{\itshape\Huge Every revolution in physics begins as a quiet correction to the certainties of the age before it. \par}
+		\vspace{1cm}
+		\epigraph{``If I have seen further it is by standing on the shoulders of Giants.''}{-- Isaac Newton}
+	\end{center}
+	\clearpage
+
+	\input{Chapter 1/chap1.tex}
+
+	\chapter{Differential Geometry}\label{chap:DiffGeo}
+	\thispagestyle{empty}
+	\vspace*{2cm}
+	\begin{center}
+		{\itshape\Huge Before space-time could bend, mathematics first had to learn how a surface curves upon itself. \par}
+		\vspace{1cm}
+		\epigraph{``Geometry is not true, it is advantageous.''}{-- Henri Poincaré}
+	\end{center}
+	\clearpage
+
+	\input{Chapter 2/chap2.tex}
+
+	\chapter{The Theory of General Relativity}\label{chap:Theory}
+	\thispagestyle{empty}
+	\vspace*{2cm}
+	\begin{center}
+		{\itshape\Huge Gravity is not a force reaching across space, it is the shape of space itself. \par}
+		\vspace{1cm}
+		\epigraph{``Spacetime tells matter how to move; matter tells spacetime how to curve.''}{-- John Archibald Wheeler}
+	\end{center}
+	\clearpage
+
+	\input{Chapter 3/chap3.tex}
+
+	\chapter{Exact Solutions to Einstein's Equations: Black Holes}\label{chap:BlackHoles}
+	\thispagestyle{empty}
+	\vspace*{2cm}
+	\begin{center}
+		{\itshape\Huge Solve the equations exactly enough, and space-time itself draws the horizon beyond which nothing returns. \par}
+		\vspace{1cm}
+		\epigraph{``The black holes of nature are the most perfect macroscopic objects there are in the universe.''}{-- Subrahmanyan Chandrasekhar}
+	\end{center}
+	\clearpage
+
+	\input{Chapter 4/chap4.tex}
+
+	\chapter{Gravitational Waves}\label{chap:GravWaves}
+	\thispagestyle{empty}
+	\vspace*{2cm}
+	\begin{center}
+		{\itshape\Huge A century after Einstein first wrote them down, the ripples of space-time finally reached our instruments. \par}
+		\vspace{1cm}
+		\epigraph{``Ladies and gentlemen, we have detected gravitational waves. We did it.''}{-- David Reitze}
+	\end{center}
+	\clearpage
+
+	\input{Chapter 5/chap5.tex}
+
+    \bibliographystyle{apalike}
+	\bibliography{bibliografia}
+
+\end{document}
