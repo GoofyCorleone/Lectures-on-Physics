@@ -4,11 +4,17 @@
 \usepackage[spanish]{babel}
 \usepackage[none]{hyphenat}
 \usepackage{geometry}
-\geometry{letterpaper,textheight=8.0in,textwidth=6.5in,headheight=20pt}
+\geometry{letterpaper,textheight=8.0in,textwidth=6.5in,headheight=23pt}
 
 % Paquetes matemáticos y gráficos
 \usepackage{amsmath,amsfonts,amssymb,mathrsfs}
+\usepackage{bm}
+\usepackage{xcolor}
+\usepackage{cancel}
+\renewcommand{\CancelColor}{\color{red}}
 \usepackage{graphicx,epstopdf,subcaption}
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
 \usepackage{listings}
 \lstset{basicstyle=\ttfamily,
 	showstringspaces=false,
@@ -40,9 +46,13 @@
 \fancyhead[LE,RO]{\bfseries\thepage}
 \fancyhead[RE]{\bfseries\nouppercase{\leftmark}}
 \fancyhead[LO]{\bfseries\nouppercase{\rightmark}}
-\fancyfoot[C]{\it Jafert Serrano \quad UIS}
+\fancyfoot[C]{\it Autor: Jafert Serrano\quad UIS}
 \renewcommand{\headrulewidth}{0.5pt}
 \renewcommand{\footrulewidth}{0.5pt}
+
+% Profundidad del índice y de la numeración: incluir subsubsecciones
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}
 
 % Configuración de capítulos con página completa
 \titleformat{\chapter}[display]
@@ -62,6 +72,8 @@
 % Comandos personalizados
 \newtheorem{myteo}{Teorema}
 \newtheorem{myDef}{Definición}
+\newtheorem{proof}{Demostración}
+\newtheorem{Assumption}{Supuesto}
 
 \begin{document}
 	
@@ -69,7 +81,7 @@
 	\begin{titlepage}
 		\vspace*{5cm}
 		\begin{center}
-			{\itshape\Huge Lectures on physics \par}
+			{\itshape\Huge Física 1: Mecánica\par}
 			\vfill
 			{\large\itshape ``La belleza de lo simple, la elegancia de lo fundamental''\par}
 			\vspace{1cm}
@@ -130,7 +142,7 @@
 	\end{center}
 	\clearpage
 	
-	\input{Introduction/introduction.tex}
+	\input{Capitulo 1/cap1.tex}
 	
 	\chapter{Fundamentos matemáticos }
 	\thispagestyle{empty}
@@ -142,7 +154,7 @@
 	\end{center}
 	\clearpage
 	
-	\input{Repaso/Repaso.tex}
+	\input{Capitulo 2/cap2.tex}
 	
 	
 	\bibliography{referencias}
