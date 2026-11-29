@@ -1,0 +1,48 @@
+This is BibTeX, Version 0.99e (TeX Live 2026)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+The style file: apalike.bst
+Database file #1: referencias.bib
+Warning--empty journal in zettili2009quantum
+You've used 143 entries,
+            1935 wiz_defined-function locations,
+            1280 strings with 23326 characters,
+and the built_in function-call counts, 50586 in all, are:
+= -- 5132
+> -- 1261
+< -- 138
++ -- 438
+- -- 378
+* -- 4066
+:= -- 8758
+add.period$ -- 430
+call.type$ -- 143
+change.case$ -- 873
+chr.to.int$ -- 135
+cite$ -- 144
+duplicate$ -- 2042
+empty$ -- 4010
+format.name$ -- 559
+if$ -- 9907
+int.to.chr$ -- 9
+int.to.str$ -- 0
+missing$ -- 177
+newline$ -- 718
+num.names$ -- 429
+pop$ -- 670
+preamble$ -- 1
+purify$ -- 904
+quote$ -- 0
+skip$ -- 1575
+stack$ -- 0
+substring$ -- 4380
+swap$ -- 185
+text.length$ -- 6
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 788
+warning$ -- 1
+while$ -- 494
+width$ -- 0
+write$ -- 1835
+(There was 1 warning)
