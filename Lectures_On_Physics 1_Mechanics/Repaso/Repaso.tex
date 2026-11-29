@@ -1,0 +1,415 @@
+\section{Fundamentos de álgebra lineal}
+	
+	Los temas que se tratarán a continuación tienen como objetivo introducirlos a conceptos fundamentales en la física y aún más en la física básica. Con esto en mente vamos a partir del álgebra lineal para construir los conceptos de vectores, matrices y las transformaciones lineales. En este curso se usará en su totalidad la noción de vector y las operaciones entre estos, el concepto de matriz se usará de manera ocasional mientras que las transformaciones lineales estarán implícitas a lo largo de este curso más no haremos un tratamiento ortodoxo de estas debido a la naturaleza introductoria de este curso.
+	
+	
+	\subsection{Vectores}
+		
+		Todo comenzó con la necesidad de cuantificar lo direccional. En el siglo XVII, mientras Newton formulaba sus leyes, sabios como Gottfried Leibniz ya soñaban con una "geometría del posición". Pero fue Simon Stevin (1548-1620), el ingeniero flamenco, quien en su obra De Beghinselen der Weeghconst \cite{stevin1973beghinselen} (Los principios del equilibrio, 1586) usó flechas para representar fuerzas. Al estudiar poleas, escribió: \textit{La fuerza total es la suma de las fuerzas componentes, no en línea recta, sino según la dirección de cada una}.
+		
+		Sin embargo, el gran salto conceptual llegó con William Rowan Hamilton (1805-1865). Buscando extender los números complejos al espacio tridimensional, en 1843 tuvo una revelación mientras paseaba por el Puente Brougham en Dublín. Talló en la piedra su ecuación fundacional de los cuaterniones, una extensión de los números complejos tales que satisfacían la siguiente ecuación
+		
+		\begin{equation}
+			i^2=j^2=k^2=ijk=-1.
+		\end{equation}
+		Estas entidades (números con parte escalar y vectorial) fueron el primer sistema algebraico para manipular direcciones. Hamilton proclamó: \textit{El cuaternión es a la ciencia del espacio lo que el número es a la ciencia del tiempo} \cite{hamilton1853lectures}.
+		
+		Los cuaterniones eran poderosos pero engorrosos. Dos físicos —Josiah Willard Gibbs (1839-1903) y Oliver Heaviside (1850-1925)— los desmontaron para extraer su núcleo geométrico. Gibbs, en sus Vector Analysis (1881-1884) \cite{gibbs1884elements}, definió vectores como entidades independientes con dos operaciones clave el producto punto y el producto cruz, operaciones que definiremos más adelante.
+		
+		Una vez dicho todo el breve contexto histórico, vamos a empezar con las nociones básicas. Primero vale la pena preguntarnos \textbf{¿qué es un vector?}. La pregunta, cuando se revisa textos académicos es fácil de responder, sin embargo, hay definiciones que no se pueden tomar a la par puesto que no son compatibles, a continuación una pequeña lista de definiciones que se pueden encontrar sobre el qué es un vector
+		
+		\begin{enumerate}
+			\item  Un vector es un arreglo de números, es decir, es una lista de la forma $(a,b,c,d,...)$.
+			
+			\item Un vector es un elemento de un espacio vectorial.
+			
+			\item Un vector es algo que transforma como un vector.
+			
+			\item Un vector es algo que tiene magnitud y dirección.
+			
+			\item Un vector es una función lineal que toma elementos de su espacio dual y los lleva a los reales.
+			
+			\item etc...
+		\end{enumerate}
+		
+		Todas las nociones anteriores son válidas en sus respesctivos contextos, sin embargo, la noción de vectores que contiene a todas las anteriores definiciones tiene su utilidad en el análisis funcional y en la mecánica clásica. Como nuestro objetivo es construir unas nociones básicas primero vamos a construir el concepto de $\mathbb{R}, \mathbb{R}^n$ como espacios vectoriales y entender a los vectores como elementos, en general, de $\mathbb{R}^n$. 
+		
+		Un \textbf{espacio vectorial} sobre un campo $\mathbb{K}$ (donde $\mathbb{K}$ es típicamente $\mathbb{R}$ o $\mathbb{C}$) es un conjunto $V$ de objetos llamados \textit{vectores}, junto con dos operaciones \cite{poole2011algebra}:
+		
+		\begin{itemize}
+			\item \textbf{Suma vectorial:} $+: V \times V \to V$
+			\item \textbf{Multiplicación por escalar:} $\cdot: \mathbb{K} \times V \to V$
+		\end{itemize}
+		
+		que satisfacen los siguientes 10 axiomas para todo $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ y todo $a, b \in \mathbb{K}$:
+		
+		\begin{enumerate}
+			\item \textbf{Cerradura bajo la suma:} 
+			$\mathbf{u} + \mathbf{v} \in V$
+			
+			\item \textbf{Conmutatividad:} 
+			$\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}$
+			
+			\item \textbf{Asociatividad:} 
+			$(\mathbf{u} + \mathbf{v}) + \mathbf{w} = \mathbf{u} + (\mathbf{v} + \mathbf{w})$
+			
+			\item \textbf{Existencia del vector cero:} 
+			$\exists  \mathbf{0} \in V \quad | \quad \mathbf{v} + \mathbf{0} = \mathbf{v}$
+			
+			\item \textbf{Existencia del inverso aditivo:} 
+			$\forall \mathbf{v} \in V,  \exists (-\mathbf{v}) \in V \quad | \quad \mathbf{v} + (-\mathbf{v}) = \mathbf{0}$
+		\end{enumerate}
+		
+		\begin{enumerate}
+			\setcounter{enumi}{5}
+			\item \textbf{Cerradura bajo multiplicación escalar:} 
+			$a \cdot \mathbf{v} \in V$
+			
+			\item \textbf{Distributividad respecto a suma vectorial:} 
+			$a \cdot (\mathbf{u} + \mathbf{v}) = a \cdot \mathbf{u} + a \cdot \mathbf{v}$
+			
+			\item \textbf{Distributividad respecto a suma escalar:} 
+			$(a + b) \cdot \mathbf{v} = a \cdot \mathbf{v} + b \cdot \mathbf{v}$
+			
+			\item \textbf{Compatibilidad multiplicativa:} 
+			$a \cdot (b \cdot \mathbf{v}) = (a \cdot b) \cdot \mathbf{v}$
+			
+			\item \textbf{Identidad multiplicativa:} 
+			$1 \cdot \mathbf{v} = \mathbf{v}$ \quad (donde $1$ es la identidad en $\mathbb{K}$)
+		\end{enumerate}
+		
+		En este orden de ideas, si tomamos al conjunto $V=\mathbb{R}$ con el cuerpo $\mathbb{K}=\mathbb{R}$ tenemos al espacio vectorial de todos los escalares reales, es decir, ¡cada número sobre la recta numérica es ahora un vector! y la recta numéerica en toda su extensión hacia $\pm \infty$ es el espacio vectorial, esto se puede visualizar como en la figura \ref{fig:rectanum}.
+		
+		\begin{figure}[h]
+			\centering
+			\includegraphics[width=\linewidth]{Repaso/Figuras/RectaNum}
+			\caption{La recta numérica como un espacio vectorial. Todo punto, por ejemplo $-a,b$ son dos vectores pertenecientes a este espacio vectorial, es decir, todo número, ya sea positivo o negativo ahora es un vector. Típicamente, en el lenguaje coloquial, se dice que el $0$ divide a la recta numérica, sin embargo, esto no es, geométricamente hablando cierto, puedo que $\mathbb{R}$ como recta es infinita, entonces todo punto puede ser su centro, sin embargo, desde una perspectiva aritmética, el $0$ puede decirse que divide la recta en dos, puesto que es un punto límite de los conjuntos $\mathbb{z}^+,\mathbb{Z}^-$, los número enteros positivos y negativos, respecctivamente.}
+			\label{fig:rectanum}
+		\end{figure}
+		
+		
+		Ahora, vamos a tomar como conjunto a $V = \mathbb{R}^2 = \mathbb{R}\times \mathbb{R}$ el cual representa a todos los pares ordenados de números reales, este conjunto junto al cuerpo de los reales forma al espacio vectorial conocido comunmente como \textit{el espacio de todos los vectores de dimensión dos} sin embargo, esto no es del todo cierto, puesto que hay más espacios vectoriales de dimensión dos diferentes a $\mathbb{R}^2$. 
+		
+		\begin{figure}[h]
+			\centering
+			\includegraphics[width=0.7\linewidth]{Repaso/Figuras/CartesianoVec}
+			\caption{Se muestran sobre el plano cartesiano tres vectores mostrados como flechas que inician en el origen y terminan en el punto con las coordenadas del vector.}
+			\label{fig:vectorcartesiano}
+		\end{figure}
+		
+		
+		Este espacio vectorial se puede representar tradicionalmente sobre el plano cartesiano, en donde los vectores se representan como flechas orientadas respecto al origen, como se muestra en la figura \ref{fig:vectorcartesiano}. En general, un vector en $\mathbb{R}^2$ lo podemos representar de las siguientes maneras
+		
+		\begin{align}
+			& \vec{v} = 
+			\begin{bmatrix}
+				a\\
+				b
+			\end{bmatrix} =
+			\begin{pmatrix}
+				a\\
+				b
+			\end{pmatrix},\\
+			& \vec{v} =
+			\left[a , b\right] = \left(a , b\right).
+		\end{align}
+		En donde, la primera componente $a$ corresponde a cuántas unidades nos movemos en el eje horizontal y la componente $b$ corresponde a cuántas unidades nos movemos en el eje vertical. Usar $[]$ o $()$ es irrelevante para nuestro fines, en algún libros el estandar son las llaves mientras que en otros lo son los paréntesis, a lo largo de estos apuntes vamos a adoptar la notación $[]$. Cuando el vector se represnta de manera vertical nos referimos a este como un, valga la redundancia, \textbf{vector} o \textbf{vector columna}, mientras que cuando este se representa de manera horizontal se le denomina \textbf{covector} o \textbf{vector renglón}. A nivel fundamental, un vector y el covector son dos entes matemáticos diferentes\cite{schutz1980geometrical} que incluso no se pueden sumar, pero, como este es un curso introductorio \textbf{no vamos a hacer distinción alguna entre los vectores columna y los vectores renglón} pero adoptaremos la notación de que a los vectores se les representará como un vector columna.
+		
+		Los vectores, así representados como en la figura \ref{fig:vectorcartesiano} se pueden expresar de la siguiente manera
+		
+		\begin{equation}
+			\vec{v} =
+			\begin{bmatrix}
+				a\\
+				b
+			\end{bmatrix}
+			=a
+			\begin{bmatrix}
+				1\\
+				0
+			\end{bmatrix}
+			+b
+			\begin{bmatrix}
+				0\\
+				1
+			\end{bmatrix}
+			=
+			a\hat{i} + b\hat{j},
+		\end{equation}
+		en donde $\begin{bmatrix}
+			1\\
+			0
+		\end{bmatrix}$, $\begin{bmatrix}
+		0\\
+		1
+		\end{bmatrix}$ se les conoce como la base cartesiana o base trivial de $\mathbb{R}^2$, usualmente se escriben como $\hat{i},\hat{j}$ respectivamente. Se les denomina base de $\mathbb{R}^2$ debido a que todo vector $\vec{v}\in\mathbb{R}^2$ se puede escribir como la superposición de estos dos vectores y es por esto que se dice que $\mathbb{R}^2$ es un espacio vectorial de dimensión $2$. Entenderemos a la dimensión de todo espacio vectorial como la cantidad mínima de elementos base necesarios para generar todo el espacio.
+		
+		Para todo espacio vectorial, en general, las bases no son únicas, es decir, para un mismo espacio vectorial se pueden tener una hasta infinitas bases, en $\mathbb{R}^2$ decimos que un conjunto de vectores $\left\{\vec{v}_1,\vec{v}_2\right\}$ es una base de $\mathbb{R}^2$ si estos son linealmente independientes, es decir, la ecuación
+		\begin{equation}\label{eq:LIR2}
+			C_1\vec{v}_1 + C_2\vec{v}_2 = 0, \quad C_1,C_2 \in \mathbb{R},
+		\end{equation}
+		se satisface sí y solamente sí $C_1=C_2=0$. Con estas nociones básicas en mente ya podemos definir las operaciones permitidas en $\mathbb{R}^2$ como espacio vectorial. 
+		
+		\begin{itemize}
+			\item \textbf{Suma y resta de vectores}. Supongamos que tenemos dos vectores $\vec{v}_1, \vec{v}_2$ que, en la base trivial se escriben como
+			\begin{equation}
+				\vec{v}_1 = 
+				\begin{bmatrix}
+					a\\
+					b
+				\end{bmatrix},\quad
+				\vec{v}_2 = 
+				\begin{bmatrix}
+					c\\
+					d
+				\end{bmatrix}
+			\end{equation},
+			entonces la suma de estos dos vectores está dada por
+			\begin{equation}
+				\vec{v}_1+\vec{v}_2 =
+				\begin{bmatrix}
+					a+c\\
+					b+d
+				\end{bmatrix},
+			\end{equation}
+			mientras que la diferencia está dada por
+			\begin{equation}
+				\vec{v}_1-\vec{v}_2 =
+				\begin{bmatrix}
+					a-c\\
+					b-d
+				\end{bmatrix}.
+			\end{equation}
+			
+			Estas operaciones se pueden representar geométricamente en $\mathbb{R}^2$ si tomamos la representación de los vectores como flechas. La suma de vectores $\vec{v}_1,\vec{v}_2,...,\vec{v}_n$ corresponde a tomar la cola del vector $\vec{v}_2$ y ponerla sobre la punta del vector $\vec{v}_1$, luego se pone la cola del vector $\vec{v}_3$ sobre la punta del vector $\vec{v}_2$, y así sucesivamente hasta llegar con el vector $\vec{v}_n$ el cual tendrá su cola en la punta del vector $\vec{v}_{n-1}$. El resultado final será un vector que inicia en el origen y termina en la misma punta que el vector $\vec{v}_n$, esto se puede ver gráficamente en la figura \ref{fiSumaVec}. La resta se puede ver también de manera gráfica, la diferencia de dos vectores $\vec{v}_1$ y $\vec{v}_2$ corresponderá al vector cuya dirección va desde $\vec{v}_2$ hasta $\vec{v}_1$ como se muestra en la figura \ref{fig:RestaVec}.
+			
+			\begin{figure}[h]
+				\centering
+				\begin{subfigure}[b]{0.45\textwidth}
+					\centering
+					\includegraphics[width=\textwidth]{Repaso/Figuras/SumaVec}
+					\caption{Representación gráfica de la suma de $5$ vectores como flechas.}
+					\label{fig:SumaVec}
+				\end{subfigure}
+				\hfill
+				\begin{subfigure}[b]{0.45\textwidth}
+					\centering
+					\includegraphics[width=\textwidth]{Repaso/Figuras/RestaVec}
+					\caption{Representación gráfica de la resta de dos vectores, como la resta es una operación anti-conmutativa la dirección del resto dependerá de la forma de la resta.}
+					\label{fig:RestaVec}
+				\end{subfigure}
+				\caption{Suma y resta de vectores en $\mathbb{R}^2$.}
+				\label{fig:SumResVec}
+			\end{figure}
+			
+			\item \textbf{Producto y división por un escalar.}
+				
+				A diferencia de la suma y resta de vectores, la cual funciona como una generalización de la suma de escalares el producto y la división entre vectores no funciona como uno se imagina. Para hablar de productos o divisiones de vectores primero vamos a tomar dos escalares $\alpha,\beta \in \mathbb{R}$, entonces se define la multiplicación y divisón por un escalar como:
+				
+				\begin{align}
+					& \alpha\vec{v} = \alpha
+					\begin{bmatrix}
+						a\\
+						b
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						\alpha a\\
+						\alpha b
+					\end{bmatrix},\\
+					& \frac{\vec{v}}{\alpha} = \frac{1}{\alpha}
+					\begin{bmatrix}
+						a\\
+						b
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						\frac{a}{\alpha}\\
+						\frac{b}{\alpha}
+					\end{bmatrix}
+				\end{align}.
+				
+				A nivel geométrico estas operaciones se ven de manera muy simple. Multiplicar a cualquier vector $\vec{v}$ por un escalar real $\alpha \in \mathbb{R}$ equivale a un reescalamiento del vector, es decir, si $|\alpha| > 1$ el tamaño de la flecha se hará más grande, mientras que si $|\alpha|<1$ el tamaño de la flecha se hará más pequeño. Si $\alpha$ es un escalar negativo, además de ser un reescalamiento como ya se mencionó también funciona como uan reflexión, es decir, los vectores $\alpha\vec{v}$ y $-\alpha\vec{v}$ son antiparalelos.
+				
+				Como tal, a nivel del álgebra lineal, el producto y división de vectores definio por 
+				
+				\begin{align}
+					& \vec{v}_1 * \vec{v}_2 = 
+					\begin{bmatrix}
+						a\\
+						b
+					\end{bmatrix}
+					*
+					\begin{bmatrix}
+						c\\
+						d
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						a*c\\
+						b*d
+					\end{bmatrix},\\
+					& \frac{\vec{v}_1}{\vec{v}_2} = 
+					\begin{bmatrix}
+						a\\
+						b
+					\end{bmatrix}
+					/
+					\begin{bmatrix}
+						c\\
+						d
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						a/c\\
+						b/d
+					\end{bmatrix},
+				\end{align}
+				son operaciones que no están bien definidas, sin embargo, son de enorme utilidad a nivel computacional, puesto que lenguajes de programación como $C,FORTRAN,PYTHON,$ entre otros tienen como operaciones básicas entre vectores a estas dos.
+				
+			\item \textbf{Norma de un vector.}
+				
+				Dado cualquier vector $\vec{v} \in \mathbb{R}^2$ se tiene que la magnitud $||\vec{v}||$ está dada por el teorema de Pitágoras tomando como catetos a las componentes del vector. Es decir, si $\vec{v}=[a,b]^T$, entonces la norma o magnitud del vector es $||\vec{v}|| = \sqrt{a^2 + b^2}$.
+				
+			\item \textbf{Producto punto.}
+				
+				El producto punto es una aplicación bilineal denotada por $\mathbf{\cdot}$ tal que dados dos vectores $\vec{v}_1,\vec{v}_2 \in \mathbb{R}^2$ sí o sí pertenecientes al mismo espacio vectorial, da un número real, es decir
+				
+				\begin{equation}
+					\begin{matrix}
+						\cdot: V \times V \rightarrow \mathbb{R}\\
+						\quad \quad (\vec{v}_1,\vec{v}_2) \mapsto \vec{v}_1\cdot\vec{v}_2 = ac+bd
+					\end{matrix}.
+				\end{equation}
+				
+				Este producto punto satisface las siguientes propiedades (heredades de la noción de producto interno \cite{joneslinear}). Sean $\vec{v}_1,\vec{v}_2,\vec{v}_3 \in \mathbb{R}^2$ y sean $\alpha,\beta \in \mathbb{R}$ entonces se cumple que
+				
+				\begin{enumerate}
+					\item $(\vec{v}_1 + \vec{v}_2) \cdot \vec{v}_3 = \vec{v}_1\cdot\vec{v}_3+\vec{v}_2\cdot\vec{v}_3 $.
+					
+					\item $\vec{v}_1 \cdot ( \vec{v}_2 + \vec{v}_3 )$ = $\vec{v}_1\cdot \vec{v}_2 + \vec{v}_1 \cdot \vec{v}_3$.
+					
+					\item $(\alpha\vec{v}_1) \cdot \vec{v}_2 = \alpha (\vec{v}_1 \cdot \vec{v}_2)$.
+					
+					\item $ \vec{v}_1 \cdot (\beta \vec{v}_2)  = \beta (\vec{v}_1 \cdot \vec{v}_2)$.
+					
+				\end{enumerate}
+				
+				Es fácil ver que $ || \vec{v}||^2 = \vec{v}\cdot\vec{v} $. Cabe mencionar que en la literatura se puede encontrar expresado este mismo producto punto de diferentes maneras, es decir $\vec{v}_1 \cdot \vec{v}_2 = \left(\vec{v}_1, \vec{v}_2\right) = \braket{\vec{v}_1, \vec{v}_2} = \braket{\vec{v}_1|\vec{v}_2} $ pero todas significan lo mismo en nuestro contexto. Este producto punto es una operación muy rica en información para descubrir esto, vamos a encontrar su representación geométrica, para ello nos vamos a apoyar de la figura \ref{fig:dotprod}.
+			
+				\begin{figure}[h]
+					\centering
+					\includegraphics[width=0.7\linewidth]{Repaso/Figuras/DotProd}
+					\caption{Representción gráfica de la proyección del vector $\vec{u}$ sobre $\vec{v}$, y del vector ortogonal a $\vec{u}$.}
+					\label{fig:dotprod}
+				\end{figure}
+				
+				Calculemos la magnitud del vector $\vec{c}$ mediante dos metodologías, primero con el teorema del coseno, el cual nos da
+				
+				\begin{equation}\label{eq:TeoCoseno}
+					|| \vec{c} || ^2 = || \vec{u}||^2 + || \vec{v}||^2 - 2||\vec{u}||\;||\vec{v}||\cos\theta.
+				\end{equation}
+				Ahora, si calculamos la norma usando las propiedades del producto punto, tenemos
+				
+				\begin{align}
+					& || \vec{c} || ^2 = \left(  \vec{v}- \vec{u} \right) \cdot \left( \vec{v} - \vec{u} \right) = \vec{v}\cdot\vec{v} - \vec{v}\cdot\vec{u} - \vec{u}\cdot\vec{v} + \vec{u}\cdot\vec{u},\\
+					& || \vec{c} || ^2 = || \vec{u} ||^2 + || \vec{v} ||^2 - 2\vec{u}\cdot\vec{v}.
+				\end{align}
+				
+				Si comparamos este resultado con el teorema del coseno \ref{eq:TeoCoseno} podemos ver que, dados dos vectores $\vec{u},\vec{v} \; \in \mathbb{R}^2$ el producto punto entre estos dos está dado por
+				
+				\begin{equation}
+					\vec{u}\cdot\vec{v} = ||\vec{u}||\;||\vec{v}||\cos\theta,
+				\end{equation}
+				donde $\theta$ es el ángulo entre los dos vectores. Este resultado es realmente interesante y surgen preguntas, una de estas, es sobre ¿qué representación geométrica tiene el producto punto?
+				
+				Para dar respuesta a esta pregunta, vamos a, nuevamente, apoyarnos de la figura \ref{fig:dotprod}. Observemos que, por propiedades trigonométricas, se sabe que
+				\begin{equation}
+					cos\theta = \frac{||\vec{a}||}{||\vec{u}||},
+				\end{equation}
+				pero si tenemos en cuenta nuestro resultado anterior, tenemos
+				\begin{equation}
+					\cos\theta = \frac{\vec{u}\cdot\vec{v}}{||\vec{u}||\;||\vec{v}||},
+				\end{equation}
+				por ende, la magnitud del vector $\vec{a}$, el cual representa la proyección del vector $\vec{u}$ sobre el vector $\vec{v}$ está dado por
+				\begin{equation}
+					||\vec{a}|| = \frac{\vec{u}\cdot\vec{v}}{||\vec{v}||}
+				\end{equation},
+				o, de manera vectorial, si nos fijamos que $\vec{a}=a \hat{v}$ donde $\hat{v}$ es el vector unitario en dirección de $\hat{v}$ dado por $\hat{v}=\vec{v}/||\vec{v}||$, tendremos el siguiente resultado
+				\begin{equation}
+					\vec{a} = \frac{\vec{u}\cdot\vec{v}}{||\vec{v}||^2}\vec{v}.
+				\end{equation}
+				
+				En este orden de ideas, el producto punto es una medida de la proyección entre dos vectores, es decir, \textit{cuán similares son dos vectores}. Es fácil ver que si dos vectores $\vec{u},\vec{v}$ son ortogonles, (es decir $\theta=\pi/2)$) el producto punto será cero, y será máximo o mínimo cuando $\theta=\pm \pi$, respectivamente.
+				
+				Como último dato, vale la pena ver que el vector $\vec{b}$ mostrado en la figura \ref{fig:dotprod} representa a un vector ortogonal a $\vec{v}$ y, calcularlo es tan fácil como 
+				\begin{equation}
+					\vec{b} = \vec{u}-\vec{a} = \vec{u}-\frac{\vec{u}\cdot\vec{v}}{||\vec{v}||^2}\vec{v}.
+				\end{equation} 
+			\item \textbf{Producto cruz.}
+				
+				Esta es otra de las operaciones más importantes que se pueden realizar entre vectores. Mientras que el producto punto nos da un escalar, el producto cruz nos dará un vector. Cabe mencionar que este producto solo se podrá aplicar, en nuestro contexto, para vectores $2D$ y $3D$. Sean dos vectores $\vec{u}=[a,b]^T, \vec{v}=[c,d]^T ; \in \mathbb{R}^2$, entonces el producto cruz $\vec{w} = \vec{u}\times\vec{v}$ está dado por 
+				
+				\begin{equation}
+					\vec{w}=\vec{u}\times\vec{v} = 
+					\left|
+						\begin{matrix}
+							\hat{i} & \hat{j} & \hat{k}\\
+							a & b & 0\\
+							c & d & 0
+						\end{matrix}
+					\right|
+					=
+					\left(ad-bc\right)\hat{k} = \left[0,0,ad-bc\right]^T.
+				\end{equation}
+				
+				Si tomamos a los vectores en $3D$ dados por $\vec{u}=[a,b,c]^T,\vec{v}=[d,e,f]^T\;\in\mathbb{R}^3$ entonces el producto cruz está dado por
+				
+				\begin{align}
+					& \vec{w}=\vec{u}\times\vec{v} = 
+					\left|
+					\begin{matrix}
+						\hat{i} & \hat{j} & \hat{k}\\
+						a & b & c\\
+						d & e & f
+					\end{matrix}
+					\right|
+					= \nonumber\\
+					& \left( bf-ce \right)\hat{i} - \left( af-cd \right)\hat{j} + \left( ae-bd \right)\hat{k} = \left[ bf-ce,cd-af,ae-bd \right]^T.
+				\end{align}
+				
+				Este producto también es muy rico en su naturaleza geométrica, para darle sentido, vamos a apoyarnos de la figura
+			\item \textbf{Producto tensorial.}
+		\end{itemize}
+		
+	\subsection{Matrices}
+		
+		Mientras los vectores conquistaban el espacio, otra revolución ocurría en el reino de las transformaciones. Los orígenes de las matrices se remontan al Jiuzhang Suanshu  Nueve capítulos sobre el arte matemático, siglo II a.C.), donde los matemáticos chinos resolvían sistemas de ecuaciones con tablas numéricas. Pero fue Arthur Cayley (1821-1895) quien en 1857 las elevó a objeto algebraico abstracto. En su Memoir on the Theory of Matrices \cite{cayley1858ii} definió: \textit{Un sistema de elementos dispuestos en filas y columnas es una Matriz}.
+		
+		El paso final lo dio Hermann Grassmann (1809-1877), un genio incomprendido. En su Die lineale Ausdehnungslehre\cite{grassmann1844lineale} (Teoría de la extensión lineal, 1844) definió espacios abstractos de cualquier dimensión: \textit{Un vector no es solo una flecha, sino un elemento de un espacio gobernado por axiomas de combinación lineal} Su obra, ignorada en vida, fue redescubierta por Giuseppe Peano (1858-1932), quien formalizó los espacios vectoriales con reglas precisas.  Esta abstracción encontró su destino en la física cuántica. Werner Heisenberg, al desarrollar la mecánica matricial (1925), usó matrices para representar observables: \textit{El producto de matrices no conmuta, ¡igual que la posición y el momento!} Y John von Neumann demostró que los espacios de Hilbert (espacios vectoriales infinito-dimensionales) eran la estructura natural para los estados cuánticos.
+	
+	\subsection{Tranformaciones lineales}
+	
+	\subsection{Ejemplos resueltos}
+	
+\section{Fundamentos de cálculo diferencial}
+	
+	\subsection{Funciones}
+	
+	\subsection{Derivadas ordinarias}
+	
+	\subsection{Aplicaciones de las derivadas}
+	
+	\subsection{Ejemplos resueltos}
+	
+\section{Fundamentos de cálculo integral}
+	
+	\subsection{La integral}
+	
+	\subsection{La antiderivada}
+	
+	\subsection{El teorema fundamental del cálculo}
+	
+	\subsection{Ejemplos resueltos}
+	
+\section{Ejercicios de la sección}

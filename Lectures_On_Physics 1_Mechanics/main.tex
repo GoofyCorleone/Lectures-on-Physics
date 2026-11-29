@@ -1,0 +1,150 @@
+\documentclass[spanish,11pt,twoside,openright]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[none]{hyphenat}
+\usepackage{geometry}
+\geometry{letterpaper,textheight=8.0in,textwidth=6.5in,headheight=20pt}
+
+% Paquetes matemáticos y gráficos
+\usepackage{amsmath,amsfonts,amssymb,mathrsfs}
+\usepackage{graphicx,epstopdf,subcaption}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily,
+	showstringspaces=false,
+	commentstyle=\color{red},
+	keywordstyle=\color{blue}
+}
+
+% Estética y formato
+\usepackage{titlesec,titletoc}
+\usepackage{fancyhdr}
+\usepackage{lineno}
+\usepackage{etoolbox}
+\usepackage{epigraph}
+\usepackage[colorlinks=true,urlcolor=black,linkcolor=black]{hyperref}
+\usepackage{natbib}
+\usepackage{braket}
+% Paquete de fecha
+\usepackage{datetime}
+
+% Configuración de fecha automática en español
+\newdateformat{mispanishdate}{\THEDAY\ de \monthname[\THEMONTH] \THEYEAR}
+\mispanishdate
+
+% Eliminar cualquier otra configuración de fecha
+
+% Configuración de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\bfseries\thepage}
+\fancyhead[RE]{\bfseries\nouppercase{\leftmark}}
+\fancyhead[LO]{\bfseries\nouppercase{\rightmark}}
+\fancyfoot[C]{\it Jafert Serrano \quad UIS}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+
+% Configuración de capítulos con página completa
+\titleformat{\chapter}[display]
+{\normalfont\Huge\itshape\centering}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{0pt}{0pt}
+
+% Estilo para epígrafes de capítulos
+\setlength{\epigraphrule}{0pt}
+\renewcommand{\epigraphsize}{\large}
+\renewcommand{\textflush}{flushright}
+\setlength{\epigraphwidth}{0.8\textwidth}
+
+% Configuración de bibliografía
+\bibliographystyle{apalike}
+\usepackage{chapterbib}
+
+% Comandos personalizados
+\newtheorem{myteo}{Teorema}
+\newtheorem{myDef}{Definición}
+
+\begin{document}
+	
+	% Portada título minimalista
+	\begin{titlepage}
+		\vspace*{5cm}
+		\begin{center}
+			{\itshape\Huge Lectures on physics \par}
+			\vfill
+			{\large\itshape ``La belleza de lo simple, la elegancia de lo fundamental''\par}
+			\vspace{1cm}
+			{\large\today\par}
+		\end{center}
+	\end{titlepage}
+	
+	% Portada institucional
+	\cleardoublepage
+	\begin{titlepage}
+		\centering
+		\begin{minipage}{.4\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]{Figures/LoGOTS.png}
+		\end{minipage}%
+		\begin{minipage}{.4\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]{Figures/logouis.png}
+		\end{minipage}
+		
+		\vspace{2cm}
+		\rule{\textwidth}{2pt}
+		\vspace{1cm}
+		
+		{\Huge\textbf{Lecturas y apuntes en física mecánica}\par}
+		
+		\vspace{4.5cm}
+		
+		{\Large\textbf{Miguel Jafert Serrano Mantilla}\par}
+		
+		\vspace{1cm}
+		
+		\textit{Estudiante de la maestría en matemática aplicada}
+		
+		\vspace{2cm}
+		
+		\textit{Universidad Industrial de Santander}\\
+		\textit{Facultad de Ciencias}\\
+		\textit{Escuela de Física}\\
+		\textit{Grupo de Óptica y Tratamiento de Señales}\par
+		
+		\vfill
+		{\large\today\par}
+	\end{titlepage}
+	
+	\frontmatter
+	\tableofcontents
+	\listoffigures
+	
+	\mainmatter
+	\chapter{Introducción }
+	\thispagestyle{empty}
+	\vspace*{2cm}
+	\begin{center}
+		{\itshape\Huge \par}
+		\vspace{1cm}
+		\epigraph{``La luz es la sombra de Dios''}{-- San Agustín}
+	\end{center}
+	\clearpage
+	
+	\input{Introduction/introduction.tex}
+	
+	\chapter{Fundamentos matemáticos }
+	\thispagestyle{empty}
+	\vspace*{2cm}
+	\begin{center}
+		{\itshape\Huge \par}
+		\vspace{1cm}
+		\epigraph{``Si he logrado ver más lejos, ha sido porque he subido a hombros de gigantes.''}{-- Isaac Newton}
+	\end{center}
+	\clearpage
+	
+	\input{Repaso/Repaso.tex}
+	
+	
+	\bibliography{referencias}
+	
+\end{document}

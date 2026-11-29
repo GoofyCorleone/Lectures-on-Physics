@@ -1,0 +1,53 @@
+\begin{thebibliography}{}
+
+\bibitem[Cayley, 1858]{cayley1858ii}
+Cayley, A. (1858).
+\newblock Ii. a memoir on the theory of matrices.
+\newblock {\em Philosophical transactions of the Royal society of London},
+  (148):17--37.
+
+\bibitem[Gibbs, 1884]{gibbs1884elements}
+Gibbs, J.~W. (1884).
+\newblock {\em Elements of vector analysis: arranged for the use of students in
+  physics}.
+\newblock Tuttle, Morehouse \& Taylor.
+
+\bibitem[Grassmann, 1844]{grassmann1844lineale}
+Grassmann, H. (1844).
+\newblock {\em Die lineale Ausdehnungslehre ein neuer Zweig der Mathematik:
+  dargestellt und durch Anwendungen auf die {\"u}brigen Zweige der Mathematik,
+  wie auch auf die Statik, Mechanik, die Lehre vom Magnetismus und die
+  Krystallonomie erl{\"a}utert}, volume~1.
+\newblock O. Wigand.
+
+\bibitem[Hamilton, 1853]{hamilton1853lectures}
+Hamilton, W.~R. (1853).
+\newblock {\em Lectures on Quaternions: Containing a Systematic Statement of a
+  New Mathematical Method; of which the Principles Were Communicated in 1843 to
+  the Royal Irish Academy; and which Has Since Formed the Subject of Successive
+  Courses of Lectures, Delivered in 1848 and Subsequent Years, in the Halls of
+  Trinity College, Dublin: with Numerous Illustrative Diagrams, and with Some
+  Geometrical and Physical Applications}.
+\newblock Hodges and Smith.
+
+\bibitem[Jones, ]{joneslinear}
+Jones, B.
+\newblock Linear algebras and matrices.
+
+\bibitem[Poole, 2011]{poole2011algebra}
+Poole, D. (2011).
+\newblock {\em {\'A}lgebra lineal}.
+\newblock Cengage Learning.
+
+\bibitem[Schutz, 1980]{schutz1980geometrical}
+Schutz, B.~F. (1980).
+\newblock {\em Geometrical methods of mathematical physics}.
+\newblock Cambridge university press.
+
+\bibitem[Stevin, 1973]{stevin1973beghinselen}
+Stevin, S. (1973).
+\newblock {\em De beghinselen der weeghconst}.
+\newblock Inde druckerye van Christoffel Plantijn, by Fran{\c{c}}oys van
+  Raphelinghen.
+
+\end{thebibliography}
