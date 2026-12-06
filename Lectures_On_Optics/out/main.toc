@@ -83,13 +83,13 @@
 \contentsline {subsubsection}{\numberline {3.5.6.4}Theorem IV: the general equivalence theorem}{138}{subsubsection.3.5.6.4}%
 \contentsline {subsubsection}{\numberline {3.5.6.5}Theorem V: reversibility}{139}{subsubsection.3.5.6.5}%
 \contentsline {subsubsection}{\numberline {3.5.6.6}What the theorems say together}{140}{subsubsection.3.5.6.6}%
-\contentsline {subsection}{\numberline {3.5.7}Generation of elliptic states: Composition of Waveplates}{140}{subsection.3.5.7}%
+\contentsline {subsection}{\numberline {3.5.7}Generation of elliptic states: Composition of Waveplates}{141}{subsection.3.5.7}%
 \contentsline {subsubsection}{\numberline {3.5.7.1}The linear birrefringents law}{141}{subsubsection.3.5.7.1}%
 \contentsline {subsubsection}{\numberline {3.5.7.2}The full tunable birrefringent}{147}{subsubsection.3.5.7.2}%
-\contentsline {subsubsection}{\numberline {3.5.7.3}The elliptic birrefringents law}{153}{subsubsection.3.5.7.3}%
+\contentsline {subsubsection}{\numberline {3.5.7.3}The elliptic birrefringents law}{154}{subsubsection.3.5.7.3}%
 \contentsline {subsection}{\numberline {3.5.8}Generation of elliptic states: Polarizers as projection operators }{159}{subsection.3.5.8}%
-\contentsline {subsubsection}{\numberline {3.5.8.1}The Malus law}{159}{subsubsection.3.5.8.1}%
-\contentsline {subsubsection}{\numberline {3.5.8.2}The elliptic polariser}{164}{subsubsection.3.5.8.2}%
+\contentsline {subsubsection}{\numberline {3.5.8.1}The Malus law}{160}{subsubsection.3.5.8.1}%
+\contentsline {subsubsection}{\numberline {3.5.8.2}The elliptic polariser}{165}{subsubsection.3.5.8.2}%
 \contentsline {subsubsection}{\numberline {3.5.8.3}The elliptic Malus law}{171}{subsubsection.3.5.8.3}%
 \contentsline {chapter}{\numberline {4}Interference and Interferometers}{177}{chapter.4}%
 \contentsline {section}{\numberline {4.1}A historical context of interference and interferometers}{178}{section.4.1}%
@@ -126,7 +126,7 @@
 \contentsline {subsubsection}{\numberline {5.7.3.3}The normalising constant and the final result}{253}{subsubsection.5.7.3.3}%
 \contentsline {subsubsection}{\numberline {5.7.3.4}Physical meaning of a real order}{254}{subsubsection.5.7.3.4}%
 \contentsline {subsubsection}{\numberline {5.7.3.5}Physical meaning of a complex order}{255}{subsubsection.5.7.3.5}%
-\contentsline {chapter}{\numberline {6}Theory of Coherence}{257}{chapter.6}%
+\contentsline {chapter}{\numberline {6}Statistical Optics}{257}{chapter.6}%
 \contentsline {section}{\numberline {6.1}A historical context of coherence theory}{258}{section.6.1}%
 \contentsline {section}{\numberline {6.2}How is statistical similarity quantified?}{261}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Random variables}{264}{section.6.3}%
@@ -143,4 +143,11 @@
 \contentsline {subsection}{\numberline {6.4.1}Manifestations of coherence: the Wiener-Khinchin theorem}{283}{subsection.6.4.1}%
 \contentsline {subsection}{\numberline {6.4.2}The wave equation of coherence}{290}{subsection.6.4.2}%
 \contentsline {subsection}{\numberline {6.4.3}Propagation of coherence and the direction of time: the van Cittert-Zernike theorem}{292}{subsection.6.4.3}%
+\contentsline {section}{\numberline {6.5}From scalar to vector coherence: the depolarisation of light}{299}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Dynamic states of polarisation and the retarder as a time shift}{301}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}The statistical description: the coherence matrix and the covariance of the Stokes parameters}{303}{subsection.6.5.2}%
+\contentsline {subsection}{\numberline {6.5.3}Probability distributions on the Poincaré sphere}{307}{subsection.6.5.3}%
+\contentsline {subsection}{\numberline {6.5.4}Depolarisation by a retarder of arbitrary eigenstates}{310}{subsection.6.5.4}%
+\contentsline {subsection}{\numberline {6.5.5}The rotating linear retarder}{315}{subsection.6.5.5}%
+\contentsline {subsection}{\numberline {6.5.6}Composite waveplates: the biplate and the echoes of the source}{316}{subsection.6.5.6}%
 \contentsfinish 

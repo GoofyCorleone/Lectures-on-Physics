@@ -1,4 +1,4 @@
-PWD /Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_on_Optics
+PWD /Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Optics
 INPUT /usr/local/texlive/2026/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
@@ -741,6 +741,16 @@ INPUT ./Chapter 6/Figures/FourierGamma.pdf
 INPUT ./Chapter 6/Figures/FourierGamma.pdf
 INPUT ./Chapter 6/Figures/FourierGamma.pdf
 INPUT ./Chapter 6/Figures/FourierGamma.pdf
+INPUT ./Chapter 6/Figures/PolDegreeLinearRetarder.pdf
+INPUT ./Chapter 6/Figures/PolDegreeLinearRetarder.pdf
+INPUT ./Chapter 6/Figures/PolDegreeLinearRetarder.pdf
+INPUT ./Chapter 6/Figures/PolDegreeLinearRetarder.pdf
+INPUT ./Chapter 6/Figures/PolDegreeLinearRetarder.pdf
+INPUT ./Chapter 6/Figures/RotatingRetarderMean.pdf
+INPUT ./Chapter 6/Figures/RotatingRetarderMean.pdf
+INPUT ./Chapter 6/Figures/RotatingRetarderMean.pdf
+INPUT ./Chapter 6/Figures/RotatingRetarderMean.pdf
+INPUT ./Chapter 6/Figures/RotatingRetarderMean.pdf
 INPUT out/main.bbl
 INPUT out/main.bbl
 INPUT out/main.bbl

@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main.aux
 The style file: apalike.bst
 Database file #1: references.bib
-You've used 113 entries,
+You've used 124 entries,
             1935 wiz_defined-function locations,
-            1144 strings with 20424 characters,
-and the built_in function-call counts, 39648 in all, are:
-= -- 3995
-> -- 1023
-< -- 106
-+ -- 356
-- -- 308
-* -- 3182
-:= -- 6901
-add.period$ -- 341
-call.type$ -- 113
-change.case$ -- 687
-chr.to.int$ -- 111
-cite$ -- 113
-duplicate$ -- 1593
-empty$ -- 3142
-format.name$ -- 456
-if$ -- 7739
+            1198 strings with 22143 characters,
+and the built_in function-call counts, 43757 in all, are:
+= -- 4410
+> -- 1155
+< -- 114
++ -- 400
+- -- 350
+* -- 3535
+:= -- 7619
+add.period$ -- 375
+call.type$ -- 124
+change.case$ -- 761
+chr.to.int$ -- 122
+cite$ -- 124
+duplicate$ -- 1744
+empty$ -- 3449
+format.name$ -- 513
+if$ -- 8533
 int.to.chr$ -- 3
 int.to.str$ -- 0
-missing$ -- 146
-newline$ -- 569
-num.names$ -- 339
-pop$ -- 557
+missing$ -- 158
+newline$ -- 625
+num.names$ -- 372
+pop$ -- 612
 preamble$ -- 1
-purify$ -- 718
+purify$ -- 794
 quote$ -- 0
-skip$ -- 1211
+skip$ -- 1326
 stack$ -- 0
-substring$ -- 3377
-swap$ -- 123
+substring$ -- 3723
+swap$ -- 133
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 610
+type$ -- 672
 warning$ -- 0
-while$ -- 380
+while$ -- 418
 width$ -- 0
-write$ -- 1446
+write$ -- 1590

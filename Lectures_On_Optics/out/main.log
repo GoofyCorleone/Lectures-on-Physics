@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  16 OCT 2026 14:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  6 DEC 2026 09:03
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -773,12 +773,12 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 al/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] [2
 
 ]
-<Figures/LoGOTS.png, id=595, 668.4975pt x 376.40625pt>
+<Figures/LoGOTS.png, id=624, 668.4975pt x 376.40625pt>
 File: Figures/LoGOTS.png Graphic file (type png)
 <use Figures/LoGOTS.png>
 Package pdftex.def Info: Figures/LoGOTS.png  used on input line 108.
 (pdftex.def)             Requested size: 187.89912pt x 105.80081pt.
-<Figures/logouis.png, id=597, 1196.47pt x 596.2275pt>
+<Figures/logouis.png, id=626, 1196.47pt x 596.2275pt>
 File: Figures/logouis.png Graphic file (type png)
 <use Figures/logouis.png>
 Package pdftex.def Info: Figures/logouis.png  used on input line 112.
@@ -795,21 +795,21 @@ Overfull \hbox (8.51596pt too wide) in paragraph at lines 57--57
 la-tion: Jones spinors and the po-lar-iza-tion 
  []
 
-[4] [5] [6])
+[4] [5] [6] [7])
 \tf@toc=\write4
 \openout4 = `main.toc'.
 
- [7] [8
+ [8] (out/main.lof [9
 
-] (out/main.lof [9] [10] [11] [12{/usr/local/texlive/2026/texmf-dist/fonts/enc/
-dvips/cm-super/cm-super-ts1.enc}] [13] [14])
+] [10] [11] [12{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-
+super-ts1.enc}] [13] [14])
 \tf@lof=\write5
 \openout5 = `main.lof'.
 
- [15] [16
+ [15] [16]
+(./Abstract/abstract.tex) [1
 
-]
-(./Abstract/abstract.tex) [1] [2
+] [2
 
 ]
 Chapter 1.
@@ -1071,7 +1071,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 38--39
 
  []
 
-<Chapter 2/Figures/Fizeau.pdf, id=1257, 2347.61295pt x 1330.83134pt>
+<Chapter 2/Figures/Fizeau.pdf, id=1310, 2347.61295pt x 1330.83134pt>
 File: Chapter 2/Figures/Fizeau.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Fizeau.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Fizeau.pdf  used on input line 44.
@@ -1097,7 +1097,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 79--81
  []
 
 [19]
-<Chapter 2/Figures/DarkRoom.pdf, id=1301, 2357.66833pt x 1008.77567pt>
+<Chapter 2/Figures/DarkRoom.pdf, id=1354, 2357.66833pt x 1008.77567pt>
 File: Chapter 2/Figures/DarkRoom.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/DarkRoom.pdf>
 Package pdftex.def Info: Chapter 2/Figures/DarkRoom.pdf  used on input line 86.
@@ -1109,7 +1109,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 152--153
  []
 
 [21]
-<Chapter 2/Figures/indicerefracciongeo.pdf, id=1337, 493.29323pt x 292.3054pt>
+<Chapter 2/Figures/indicerefracciongeo.pdf, id=1391, 493.29323pt x 292.3054pt>
 File: Chapter 2/Figures/indicerefracciongeo.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/indicerefracciongeo.pdf>
 Package pdftex.def Info: Chapter 2/Figures/indicerefracciongeo.pdf  used on inp
@@ -1121,7 +1121,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 213--214
  []
 
 [23]
-<Chapter 2/Figures/SnellDescartes.pdf, id=1358, 2119.01894pt x 1421.57564pt>
+<Chapter 2/Figures/SnellDescartes.pdf, id=1412, 2119.01894pt x 1421.57564pt>
 File: Chapter 2/Figures/SnellDescartes.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/SnellDescartes.pdf>
 Package pdftex.def Info: Chapter 2/Figures/SnellDescartes.pdf  used on input li
@@ -1137,12 +1137,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 278--279
 
  []
 
-<Chapter 2/Figures/Mirror.pdf, id=1396, 347.28732pt x 316.06752pt>
+<Chapter 2/Figures/Mirror.pdf, id=1449, 347.28732pt x 316.06752pt>
 File: Chapter 2/Figures/Mirror.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Mirror.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Mirror.pdf  used on input line 284.
 (pdftex.def)             Requested size: 234.87749pt x 213.7656pt.
-<Chapter 2/Figures/NonRefract.pdf, id=1397, 337.82414pt x 198.44939pt>
+<Chapter 2/Figures/NonRefract.pdf, id=1450, 337.82414pt x 198.44939pt>
 File: Chapter 2/Figures/NonRefract.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/NonRefract.pdf>
 Package pdftex.def Info: Chapter 2/Figures/NonRefract.pdf  used on input line 2
@@ -1159,17 +1159,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 299--300
  []
 
 [27 <./Chapter 2/Figures/NonRefract.pdf>]
-<Chapter 2/Figures/n1>n2.pdf, id=1437, 553.24557pt x 401.88844pt>
+<Chapter 2/Figures/n1>n2.pdf, id=1490, 553.24557pt x 401.88844pt>
 File: Chapter 2/Figures/n1>n2.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/n1>n2.pdf>
 Package pdftex.def Info: Chapter 2/Figures/n1>n2.pdf  used on input line 329.
 (pdftex.def)             Requested size: 216.09044pt x 156.975pt.
-<Chapter 2/Figures/n1<n2.pdf, id=1440, 557.70143pt x 401.70021pt>
+<Chapter 2/Figures/n1<n2.pdf, id=1493, 557.70143pt x 401.70021pt>
 File: Chapter 2/Figures/n1<n2.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/n1<n2.pdf>
 Package pdftex.def Info: Chapter 2/Figures/n1<n2.pdf  used on input line 338.
 (pdftex.def)             Requested size: 234.87749pt x 169.17877pt.
-<Chapter 2/Figures/Prism.pdf, id=1441, 3304.40822pt x 1755.74132pt>
+<Chapter 2/Figures/Prism.pdf, id=1494, 3304.40822pt x 1755.74132pt>
 File: Chapter 2/Figures/Prism.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Prism.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Prism.pdf  used on input line 347.
@@ -1184,25 +1184,25 @@ Underfull \hbox (badness 10000) in paragraph at lines 418--419
 
  []
 
-<Chapter 2/Figures/OpticalSystem_1.pdf, id=1474, 642.39154pt x 364.00249pt>
+<Chapter 2/Figures/OpticalSystem_1.pdf, id=1528, 642.39154pt x 364.00249pt>
 File: Chapter 2/Figures/OpticalSystem_1.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/OpticalSystem_1.pdf>
 Package pdftex.def Info: Chapter 2/Figures/OpticalSystem_1.pdf  used on input l
 ine 436.
 (pdftex.def)             Requested size: 211.3883pt x 119.78238pt.
-<Chapter 2/Figures/OpticalSystem_2.pdf, id=1475, 642.3916pt x 364.00249pt>
+<Chapter 2/Figures/OpticalSystem_2.pdf, id=1529, 642.3916pt x 364.00249pt>
 File: Chapter 2/Figures/OpticalSystem_2.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/OpticalSystem_2.pdf>
 Package pdftex.def Info: Chapter 2/Figures/OpticalSystem_2.pdf  used on input l
 ine 438.
 (pdftex.def)             Requested size: 211.3883pt x 119.78238pt.
-<Chapter 2/Figures/OpticalSystem_3.pdf, id=1476, 599.51382pt x 339.70648pt>
+<Chapter 2/Figures/OpticalSystem_3.pdf, id=1530, 599.51382pt x 339.70648pt>
 File: Chapter 2/Figures/OpticalSystem_3.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/OpticalSystem_3.pdf>
 Package pdftex.def Info: Chapter 2/Figures/OpticalSystem_3.pdf  used on input l
 ine 445.
 (pdftex.def)             Requested size: 234.87749pt x 133.09146pt.
-<Chapter 2/Figures/OpticalSystem_4.pdf, id=1477, 1366.51398pt x 386.75014pt>
+<Chapter 2/Figures/OpticalSystem_4.pdf, id=1531, 1366.51398pt x 386.75014pt>
 File: Chapter 2/Figures/OpticalSystem_4.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/OpticalSystem_4.pdf>
 Package pdftex.def Info: Chapter 2/Figures/OpticalSystem_4.pdf  used on input l
@@ -1225,7 +1225,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 461--462
 
 [32 <./Chapter 2/Figures/OpticalSystem_1.pdf> <./Chapter 2/Figures/OpticalSyste
 m_2.pdf> <./Chapter 2/Figures/OpticalSystem_3.pdf>]
-<Chapter 2/Figures/Stigmatism.pdf, id=1583, 743.41724pt x 457.23386pt>
+<Chapter 2/Figures/Stigmatism.pdf, id=1637, 743.41724pt x 457.23386pt>
 File: Chapter 2/Figures/Stigmatism.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Stigmatism.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Stigmatism.pdf  used on input line 4
@@ -1242,7 +1242,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 482--483
  []
 
 [33 <./Chapter 2/Figures/OpticalSystem_4.pdf>]
-<Chapter 2/Figures/AlmostOvoid.pdf, id=1650, 1878.9232pt x 664.22311pt>
+<Chapter 2/Figures/AlmostOvoid.pdf, id=1703, 1878.9232pt x 664.22311pt>
 File: Chapter 2/Figures/AlmostOvoid.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/AlmostOvoid.pdf>
 Package pdftex.def Info: Chapter 2/Figures/AlmostOvoid.pdf  used on input line 
@@ -1278,21 +1278,21 @@ Overfull \hbox (11.77934pt too wide) detected at line 645
  []
 
 [38]
-<Chapter 2/Figures/YoungWeirstrass.pdf, id=1729, 572.28307pt x 379.68492pt>
+<Chapter 2/Figures/YoungWeirstrass.pdf, id=1783, 572.28307pt x 379.68492pt>
 File: Chapter 2/Figures/YoungWeirstrass.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/YoungWeirstrass.pdf>
 Package pdftex.def Info: Chapter 2/Figures/YoungWeirstrass.pdf  used on input l
 ine 685.
 (pdftex.def)             Requested size: 375.80542pt x 249.32983pt.
  [39] [40 <./Chapter 2/Figures/YoungWeirstrass.pdf>]
-<Chapter 2/Figures/Ellipsoid.pdf, id=1756, 343.81865pt x 250.42145pt>
+<Chapter 2/Figures/Ellipsoid.pdf, id=1809, 343.81865pt x 250.42145pt>
 File: Chapter 2/Figures/Ellipsoid.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Ellipsoid.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Ellipsoid.pdf  used on input line 75
 6.
 (pdftex.def)             Requested size: 281.85585pt x 205.29341pt.
  [41]
-<Chapter 2/Figures/Ellipsoid2.pdf, id=1764, 386.51491pt x 286.18974pt>
+<Chapter 2/Figures/Ellipsoid2.pdf, id=1817, 386.51491pt x 286.18974pt>
 File: Chapter 2/Figures/Ellipsoid2.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Ellipsoid2.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Ellipsoid2.pdf  used on input line 7
@@ -1304,21 +1304,21 @@ Underfull \hbox (badness 10000) in paragraph at lines 784--785
  []
 
 [42 <./Chapter 2/Figures/Ellipsoid.pdf>]
-<Chapter 2/Figures/Ellipsoid3.pdf, id=1777, 428.49129pt x 286.5618pt>
+<Chapter 2/Figures/Ellipsoid3.pdf, id=1830, 428.49129pt x 286.5618pt>
 File: Chapter 2/Figures/Ellipsoid3.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Ellipsoid3.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Ellipsoid3.pdf  used on input line 8
 13.
 (pdftex.def)             Requested size: 422.77661pt x 282.75258pt.
  [43 <./Chapter 2/Figures/Ellipsoid2.pdf>]
-<Chapter 2/Figures/Hyperboloid.pdf, id=1799, 275.63766pt x 275.63766pt>
+<Chapter 2/Figures/Hyperboloid.pdf, id=1852, 275.63766pt x 275.63766pt>
 File: Chapter 2/Figures/Hyperboloid.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Hyperboloid.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Hyperboloid.pdf  used on input line 
 840.
 (pdftex.def)             Requested size: 234.87749pt x 234.88614pt.
  [44 <./Chapter 2/Figures/Ellipsoid3.pdf>]
-<Chapter 2/Figures/Hyperboloid2.pdf, id=1817, 387.23828pt x 275.63766pt>
+<Chapter 2/Figures/Hyperboloid2.pdf, id=1871, 387.23828pt x 275.63766pt>
 File: Chapter 2/Figures/Hyperboloid2.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Hyperboloid2.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Hyperboloid2.pdf  used on input line
@@ -1329,7 +1329,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 864--865
 
  []
 
-<Chapter 2/Figures/Hyperboloid3.pdf, id=1819, 400.65042pt x 275.63763pt>
+<Chapter 2/Figures/Hyperboloid3.pdf, id=1873, 400.65042pt x 275.63763pt>
 File: Chapter 2/Figures/Hyperboloid3.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/Hyperboloid3.pdf>
 Package pdftex.def Info: Chapter 2/Figures/Hyperboloid3.pdf  used on input line
@@ -1337,14 +1337,14 @@ Package pdftex.def Info: Chapter 2/Figures/Hyperboloid3.pdf  used on input line
 (pdftex.def)             Requested size: 375.80542pt x 258.55684pt.
 [45 <./Chapter 2/Figures/Hyperboloid.pdf>] [46 <./Chapter 2/Figures/Hyperboloid
 2.pdf>] [47 <./Chapter 2/Figures/Hyperboloid3.pdf>]
-<Chapter 2/Figures/EllipsoidalMirror.pdf, id=1851, 2371.3606pt x 1312.77892pt>
+<Chapter 2/Figures/EllipsoidalMirror.pdf, id=1905, 2371.3606pt x 1312.77892pt>
 File: Chapter 2/Figures/EllipsoidalMirror.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/EllipsoidalMirror.pdf>
 Package pdftex.def Info: Chapter 2/Figures/EllipsoidalMirror.pdf  used on input
  line 918.
 (pdftex.def)             Requested size: 375.80542pt x 208.04578pt.
  [48 <./Chapter 2/Figures/EllipsoidalMirror.pdf>]
-<Chapter 2/Figures/HyperboloidMirror.pdf, id=1867, 3146.48032pt x 2195.26178pt>
+<Chapter 2/Figures/HyperboloidMirror.pdf, id=1920, 3146.48032pt x 2195.26178pt>
 
 File: Chapter 2/Figures/HyperboloidMirror.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/HyperboloidMirror.pdf>
@@ -1352,7 +1352,7 @@ Package pdftex.def Info: Chapter 2/Figures/HyperboloidMirror.pdf  used on input
  line 958.
 (pdftex.def)             Requested size: 375.80542pt x 262.18066pt.
  [49] [50 <./Chapter 2/Figures/HyperboloidMirror.pdf>]
-<Chapter 2/Figures/ParaboloidMirror.pdf, id=1899, 2165.88788pt x 1978.16507pt>
+<Chapter 2/Figures/ParaboloidMirror.pdf, id=1952, 2165.88788pt x 1978.16507pt>
 File: Chapter 2/Figures/ParaboloidMirror.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/ParaboloidMirror.pdf>
 Package pdftex.def Info: Chapter 2/Figures/ParaboloidMirror.pdf  used on input 
@@ -1360,7 +1360,7 @@ line 989.
 (pdftex.def)             Requested size: 375.80542pt x 343.22601pt.
 
 [51] [52 <./Chapter 2/Figures/ParaboloidMirror.pdf>] [53]
-<Chapter 2/Figures/SuperconicGeometry.pdf, id=1942, 1801.45924pt x 967.15883pt>
+<Chapter 2/Figures/SuperconicGeometry.pdf, id=1996, 1801.45924pt x 967.15883pt>
 
 File: Chapter 2/Figures/SuperconicGeometry.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/SuperconicGeometry.pdf>
@@ -1368,13 +1368,13 @@ Package pdftex.def Info: Chapter 2/Figures/SuperconicGeometry.pdf  used on inpu
 t line 1084.
 (pdftex.def)             Requested size: 399.2946pt x 214.36943pt.
  [54] [55 <./Chapter 2/Figures/SuperconicGeometry.pdf>] [56]
-<Chapter 2/Figures/CartesianSurfaces.pdf, id=1973, 794.97pt x 216.81pt>
+<Chapter 2/Figures/CartesianSurfaces.pdf, id=2026, 794.97pt x 216.81pt>
 File: Chapter 2/Figures/CartesianSurfaces.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/CartesianSurfaces.pdf>
 Package pdftex.def Info: Chapter 2/Figures/CartesianSurfaces.pdf  used on input
  line 1151.
 (pdftex.def)             Requested size: 469.75499pt x 128.11859pt.
-<Chapter 2/Figures/OvoidTable.png, id=1977, 1239.63126pt x 707.64375pt>
+<Chapter 2/Figures/OvoidTable.png, id=2030, 1239.63126pt x 707.64375pt>
 File: Chapter 2/Figures/OvoidTable.png Graphic file (type png)
 <use Chapter 2/Figures/OvoidTable.png>
 Package pdftex.def Info: Chapter 2/Figures/OvoidTable.png  used on input line 1
@@ -1383,7 +1383,7 @@ Package pdftex.def Info: Chapter 2/Figures/OvoidTable.png  used on input line 1
  [57 <./Chapter 2/Figures/CartesianSurfaces.pdf>] [58 <./Chapter 2/Figures/Ovoi
 dTable.png (PNG copy)>] [59] [60]
 [61]
-<Chapter 2/Figures/SphericalDiopterFermat.pdf, id=2050, 1862.59094pt x 1519.764
+<Chapter 2/Figures/SphericalDiopterFermat.pdf, id=2104, 1862.59094pt x 1519.764
 25pt>
 File: Chapter 2/Figures/SphericalDiopterFermat.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/SphericalDiopterFermat.pdf>
@@ -1392,7 +1392,7 @@ input line 1279.
 (pdftex.def)             Requested size: 399.2946pt x 325.79216pt.
  [62] [63 <./Chapter 2/Figures/SphericalDiopterFermat.pdf>] [64] [65]
 [66] [67]
-<Chapter 2/Figures/QuarticWavefront.pdf, id=2115, 2799.6624pt x 2397.88132pt>
+<Chapter 2/Figures/QuarticWavefront.pdf, id=2168, 2799.6624pt x 2397.88132pt>
 File: Chapter 2/Figures/QuarticWavefront.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/QuarticWavefront.pdf>
 Package pdftex.def Info: Chapter 2/Figures/QuarticWavefront.pdf  used on input 
@@ -1400,33 +1400,33 @@ line 1439.
 (pdftex.def)             Requested size: 375.80542pt x 321.87057pt.
  [68] [69 <./Chapter 2/Figures/QuarticWavefront.pdf>] [70] [71]
 [72]
-<Chapter 2/Figures/LSA.pdf, id=2178, 3278.41953pt x 1918.13048pt>
+<Chapter 2/Figures/LSA.pdf, id=2232, 3278.41953pt x 1918.13048pt>
 File: Chapter 2/Figures/LSA.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/LSA.pdf>
 Package pdftex.def Info: Chapter 2/Figures/LSA.pdf  used on input line 1553.
 (pdftex.def)             Requested size: 375.80542pt x 219.8633pt.
  [73]
-<Chapter 2/Figures/ObjectDefocus.pdf, id=2192, 3278.41904pt x 1918.13048pt>
+<Chapter 2/Figures/ObjectDefocus.pdf, id=2246, 3278.41904pt x 1918.13048pt>
 File: Chapter 2/Figures/ObjectDefocus.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/ObjectDefocus.pdf>
 Package pdftex.def Info: Chapter 2/Figures/ObjectDefocus.pdf  used on input lin
 e 1584.
 (pdftex.def)             Requested size: 375.80542pt x 219.8633pt.
  [74 <./Chapter 2/Figures/LSA.pdf>]
-<Chapter 2/Figures/MarginalImagingA.pdf, id=2207, 4099.58603pt x 1942.50682pt>
+<Chapter 2/Figures/MarginalImagingA.pdf, id=2260, 4099.58603pt x 1942.50682pt>
 File: Chapter 2/Figures/MarginalImagingA.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/MarginalImagingA.pdf>
 Package pdftex.def Info: Chapter 2/Figures/MarginalImagingA.pdf  used on input 
 line 1597.
 (pdftex.def)             Requested size: 281.85585pt x 133.52922pt.
-<Chapter 2/Figures/MarginalImagingB.pdf, id=2208, 4087.39792pt x 2230.65549pt>
+<Chapter 2/Figures/MarginalImagingB.pdf, id=2261, 4087.39792pt x 2230.65549pt>
 File: Chapter 2/Figures/MarginalImagingB.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/MarginalImagingB.pdf>
 Package pdftex.def Info: Chapter 2/Figures/MarginalImagingB.pdf  used on input 
 line 1598.
 (pdftex.def)             Requested size: 281.85585pt x 153.81328pt.
  [75 <./Chapter 2/Figures/ObjectDefocus.pdf>]
-<Chapter 2/Figures/ThinLensAberrated.pdf, id=2222, 3300.32462pt x 2312.3653pt>
+<Chapter 2/Figures/ThinLensAberrated.pdf, id=2275, 3300.32462pt x 2312.3653pt>
 File: Chapter 2/Figures/ThinLensAberrated.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/ThinLensAberrated.pdf>
 Package pdftex.def Info: Chapter 2/Figures/ThinLensAberrated.pdf  used on input
@@ -1435,7 +1435,7 @@ Package pdftex.def Info: Chapter 2/Figures/ThinLensAberrated.pdf  used on input
  [76 <./Chapter 2/Figures/MarginalImagingA.pdf> <./Chapter 2/Figures/MarginalIm
 agingB.pdf>] [77 <./Chapter 2/Figures/ThinLensAberrated.pdf>]
 [78]
-<Chapter 2/Figures/AplanatismCondition.pdf, id=2306, 2842.57222pt x 1607.85226p
+<Chapter 2/Figures/AplanatismCondition.pdf, id=2360, 2842.57222pt x 1607.85226p
 t>
 File: Chapter 2/Figures/AplanatismCondition.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/AplanatismCondition.pdf>
@@ -1443,7 +1443,7 @@ Package pdftex.def Info: Chapter 2/Figures/AplanatismCondition.pdf  used on inp
 ut line 1672.
 (pdftex.def)             Requested size: 399.2946pt x 225.8338pt.
  [79 <./Chapter 2/Figures/AplanatismCondition.pdf>]
-<Chapter 2/Figures/AbbeSine.pdf, id=2329, 2876.22063pt x 2278.74995pt>
+<Chapter 2/Figures/AbbeSine.pdf, id=2382, 2876.22063pt x 2278.74995pt>
 File: Chapter 2/Figures/AbbeSine.pdf Graphic file (type pdf)
 <use Chapter 2/Figures/AbbeSine.pdf>
 Package pdftex.def Info: Chapter 2/Figures/AbbeSine.pdf  used on input line 170
@@ -1457,20 +1457,20 @@ Chapter 3.
 
 ] [85] [86] [87] [88] [89] [90] [91] [92]
 [93] [94] [95] [96]
-<Chapter 3/Figures/3Dto2D.pdf, id=2544, 2405.64027pt x 1568.6766pt>
+<Chapter 3/Figures/3Dto2D.pdf, id=2598, 2405.64027pt x 1568.6766pt>
 File: Chapter 3/Figures/3Dto2D.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/3Dto2D.pdf>
 Package pdftex.def Info: Chapter 3/Figures/3Dto2D.pdf  used on input line 409.
 (pdftex.def)             Requested size: 375.80542pt x 245.03331pt.
  [97] [98 <./Chapter 3/Figures/3Dto2D.pdf>] [99]
-<Chapter 3/Figures/Phasors.pdf, id=2848, 2393.59479pt x 2151.25581pt>
+<Chapter 3/Figures/Phasors.pdf, id=2903, 2393.59479pt x 2151.25581pt>
 File: Chapter 3/Figures/Phasors.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/Phasors.pdf>
 Package pdftex.def Info: Chapter 3/Figures/Phasors.pdf  used on input line 493.
 
 (pdftex.def)             Requested size: 375.80542pt x 337.74135pt.
  [100]
-<Chapter 3/Figures/PolarisationEllipseGen.pdf, id=2858, 1271.04904pt x 1059.184
+<Chapter 3/Figures/PolarisationEllipseGen.pdf, id=2913, 1271.04904pt x 1059.184
 89pt>
 File: Chapter 3/Figures/PolarisationEllipseGen.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/PolarisationEllipseGen.pdf>
@@ -1479,7 +1479,7 @@ input line 506.
 (pdftex.def)             Requested size: 328.82706pt x 274.00781pt.
 
 [101 <./Chapter 3/Figures/Phasors.pdf>]
-<Chapter 3/Figures/PolarisationEllipseBase.pdf, id=2978, 1645.08768pt x 1370.87
+<Chapter 3/Figures/PolarisationEllipseBase.pdf, id=3034, 1645.08768pt x 1370.87
 72pt>
 File: Chapter 3/Figures/PolarisationEllipseBase.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/PolarisationEllipseBase.pdf>
@@ -1494,21 +1494,21 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 
 [104] [105] [106] [107] [108] [109] [110] [111]
-<Chapter 3/Figures/PoincareSphere.pdf, id=3130, 2193.86569pt x 2188.14952pt>
+<Chapter 3/Figures/PoincareSphere.pdf, id=3185, 2193.86569pt x 2188.14952pt>
 File: Chapter 3/Figures/PoincareSphere.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/PoincareSphere.pdf>
 Package pdftex.def Info: Chapter 3/Figures/PoincareSphere.pdf  used on input li
 ne 758.
 (pdftex.def)             Requested size: 281.85585pt x 281.0972pt.
  [112] [113 <./Chapter 3/Figures/PoincareSphere.pdf>] [114] [115]
-<Chapter 3/Figures/ProyStereo1.pdf, id=3234, 1643.8923pt x 843.0807pt>
+<Chapter 3/Figures/ProyStereo1.pdf, id=3290, 1643.8923pt x 843.0807pt>
 File: Chapter 3/Figures/ProyStereo1.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/ProyStereo1.pdf>
 Package pdftex.def Info: Chapter 3/Figures/ProyStereo1.pdf  used on input line 
 824.
 (pdftex.def)             Requested size: 352.31624pt x 180.67992pt.
  [116 <./Chapter 3/Figures/ProyStereo1.pdf>]
-<Chapter 3/Figures/ProyStereo2.pdf, id=3268, 1540.67538pt x 1284.70137pt>
+<Chapter 3/Figures/ProyStereo2.pdf, id=3324, 1540.67538pt x 1284.70137pt>
 File: Chapter 3/Figures/ProyStereo2.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/ProyStereo2.pdf>
 Package pdftex.def Info: Chapter 3/Figures/ProyStereo2.pdf  used on input line 
@@ -1516,14 +1516,14 @@ Package pdftex.def Info: Chapter 3/Figures/ProyStereo2.pdf  used on input line
 (pdftex.def)             Requested size: 375.80542pt x 313.35298pt.
 
 [117] [118 <./Chapter 3/Figures/ProyStereo2.pdf>]
-<Chapter 3/Figures/ProyStereo3.pdf, id=3371, 1158.43692pt x 1285.1699pt>
+<Chapter 3/Figures/ProyStereo3.pdf, id=3427, 1158.43692pt x 1285.1699pt>
 File: Chapter 3/Figures/ProyStereo3.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/ProyStereo3.pdf>
 Package pdftex.def Info: Chapter 3/Figures/ProyStereo3.pdf  used on input line 
 880.
 (pdftex.def)             Requested size: 281.85585pt x 312.68286pt.
  [119] [120 <./Chapter 3/Figures/ProyStereo3.pdf>]
-<Chapter 3/Figures/QuarterWavePlate.pdf, id=3508, 3197.56644pt x 1162.86864pt>
+<Chapter 3/Figures/QuarterWavePlate.pdf, id=3564, 3197.56644pt x 1162.86864pt>
 File: Chapter 3/Figures/QuarterWavePlate.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/QuarterWavePlate.pdf>
 Package pdftex.def Info: Chapter 3/Figures/QuarterWavePlate.pdf  used on input 
@@ -1531,7 +1531,7 @@ line 935.
 (pdftex.def)             Requested size: 375.80542pt x 136.6637pt.
  [121] [122 <./Chapter 3/Figures/QuarterWavePlate.pdf>]
 [123] [124]
-<Chapter 3/Figures/LinearPolarizer.pdf, id=3580, 3300.7733pt x 1083.75986pt>
+<Chapter 3/Figures/LinearPolarizer.pdf, id=3637, 3300.7733pt x 1083.75986pt>
 File: Chapter 3/Figures/LinearPolarizer.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/LinearPolarizer.pdf>
 Package pdftex.def Info: Chapter 3/Figures/LinearPolarizer.pdf  used on input l
@@ -1539,7 +1539,7 @@ ine 1035.
 (pdftex.def)             Requested size: 375.80542pt x 123.38123pt.
  [125 <./Chapter 3/Figures/LinearPolarizer.pdf>] [126] [127]
 [128] [129]
-<Chapter 3/Figures/RetarderOnPoincare.pdf, id=3664, 2145.8614pt x 2151.40482pt>
+<Chapter 3/Figures/RetarderOnPoincare.pdf, id=3720, 2145.8614pt x 2151.40482pt>
 
 File: Chapter 3/Figures/RetarderOnPoincare.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/RetarderOnPoincare.pdf>
@@ -1548,7 +1548,7 @@ t line 1156.
 (pdftex.def)             Requested size: 281.85585pt x 282.58128pt.
  [130] [131 <./Chapter 3/Figures/RetarderOnPoincare.pdf>] [132]
 [133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144]
-<Chapter 3/Figures/RotatingRetarderCone.pdf, id=3891, 2267.53398pt x 2188.14952
+<Chapter 3/Figures/RotatingRetarderCone.pdf, id=3954, 2267.53398pt x 2188.14952
 pt>
 File: Chapter 3/Figures/RotatingRetarderCone.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/RotatingRetarderCone.pdf>
@@ -1556,16 +1556,16 @@ Package pdftex.def Info: Chapter 3/Figures/RotatingRetarderCone.pdf  used on in
 put line 1478.
 (pdftex.def)             Requested size: 258.36667pt x 249.3114pt.
 
-[145 <./Chapter 3/Figures/RotatingRetarderCone.pdf>] [146] [147] [148] [149]
+[145] [146 <./Chapter 3/Figures/RotatingRetarderCone.pdf>] [147] [148] [149]
 [150] [151]
-<Chapter 3/Figures/BiplateSetup.pdf, id=4064, 288.07625pt x 155.58125pt>
+<Chapter 3/Figures/BiplateSetup.pdf, id=4126, 288.07625pt x 155.58125pt>
 File: Chapter 3/Figures/BiplateSetup.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/BiplateSetup.pdf>
 Package pdftex.def Info: Chapter 3/Figures/BiplateSetup.pdf  used on input line
  1646.
 (pdftex.def)             Requested size: 399.2946pt x 215.6543pt.
  [152] [153 <./Chapter 3/Figures/BiplateSetup.pdf>] [154]
-<Chapter 3/Figures/EllipticDecomposition.pdf, id=4219, 4222.22978pt x 1501.6183
+<Chapter 3/Figures/EllipticDecomposition.pdf, id=4280, 4222.22978pt x 1501.6183
 3pt>
 File: Chapter 3/Figures/EllipticDecomposition.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/EllipticDecomposition.pdf>
@@ -1574,7 +1574,7 @@ nput line 1704.
 (pdftex.def)             Requested size: 469.75499pt x 167.05737pt.
  [155]
 [156 <./Chapter 3/Figures/EllipticDecomposition.pdf>]
-<Chapter 3/Figures/EllipticBirefringentCone.pdf, id=4384, 3295.89473pt x 1550.5
+<Chapter 3/Figures/EllipticBirefringentCone.pdf, id=4444, 3295.89473pt x 1550.5
 6303pt>
 File: Chapter 3/Figures/EllipticBirefringentCone.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/EllipticBirefringentCone.pdf>
@@ -1584,27 +1584,28 @@ n input line 1738.
  [157] [158 <./Chapter 3/Figures/EllipticBirefringentCone.pdf>] [159] [160] [16
 1] [162] [163] [164]
 [165] [166] [167]
-<Chapter 3/Figures/PolElip.pdf, id=4642, 3289.88472pt x 1600.18457pt>
+<Chapter 3/Figures/PolElip.pdf, id=4702, 3289.88472pt x 1600.18457pt>
 File: Chapter 3/Figures/PolElip.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/PolElip.pdf>
 Package pdftex.def Info: Chapter 3/Figures/PolElip.pdf  used on input line 1970
 .
 (pdftex.def)             Requested size: 422.77661pt x 205.61403pt.
  [168] [169 <./Chapter 3/Figures/PolElip.pdf>] [170]
-<Chapter 3/Figures/MalusGen.pdf, id=4777, 3258.20117pt x 891.34016pt>
+<Chapter 3/Figures/MalusGen.pdf, id=4839, 3258.20117pt x 891.34016pt>
 File: Chapter 3/Figures/MalusGen.pdf Graphic file (type pdf)
 <use Chapter 3/Figures/MalusGen.pdf>
 Package pdftex.def Info: Chapter 3/Figures/MalusGen.pdf  used on input line 203
 7.
 (pdftex.def)             Requested size: 469.75499pt x 128.49977pt.
- [171 <./Chapter 3/Figures/MalusGen.pdf>] [172] [173] [174]) [175] [176
+ [171]
+[172 <./Chapter 3/Figures/MalusGen.pdf>] [173] [174]) [175] [176
 
 ]
 Chapter 4.
 [177] (./Chapter 4/chap4.tex [178
 
 ] [179] [180]
-<Chapter 4/Figures/PlaneWavesInterferences.pdf, id=5067, 1560.86984pt x 870.181
+<Chapter 4/Figures/PlaneWavesInterferences.pdf, id=5131, 1560.86984pt x 870.181
 78pt>
 File: Chapter 4/Figures/PlaneWavesInterferences.pdf Graphic file (type pdf)
 <use Chapter 4/Figures/PlaneWavesInterferences.pdf>
@@ -1612,7 +1613,7 @@ Package pdftex.def Info: Chapter 4/Figures/PlaneWavesInterferences.pdf  used on
  input line 140.
 (pdftex.def)             Requested size: 422.77661pt x 235.69579pt.
  [181]
-<Chapter 4/Figures/SphericalWavesInterferences.pdf, id=5083, 1672.48373pt x 184
+<Chapter 4/Figures/SphericalWavesInterferences.pdf, id=5147, 1672.48373pt x 184
 9.84227pt>
 File: Chapter 4/Figures/SphericalWavesInterferences.pdf Graphic file (type pdf)
 
@@ -1622,7 +1623,7 @@ d on input line 178.
 (pdftex.def)             Requested size: 281.85585pt x 311.73108pt.
  [182 <./Chapter 4/Figures/PlaneWavesInterferences.pdf>] [183 <./Chapter 4/Figu
 res/SphericalWavesInterferences.pdf>] [184] [185] [186] [187]
-<Chapter 4/Figures/YoungSphericalWave.pdf, id=5231, 2287.8587pt x 1350.09778pt>
+<Chapter 4/Figures/YoungSphericalWave.pdf, id=5295, 2287.8587pt x 1350.09778pt>
 
 File: Chapter 4/Figures/YoungSphericalWave.pdf Graphic file (type pdf)
 <use Chapter 4/Figures/YoungSphericalWave.pdf>
@@ -1630,7 +1631,7 @@ Package pdftex.def Info: Chapter 4/Figures/YoungSphericalWave.pdf  used on inpu
 t line 329.
 (pdftex.def)             Requested size: 399.2946pt x 235.61142pt.
  [188] [189 <./Chapter 4/Figures/YoungSphericalWave.pdf>] [190] [191] [192]
-<Chapter 4/Figures/FresnelBiprism.pdf, id=5286, 2223.0656pt x 2075.35703pt>
+<Chapter 4/Figures/FresnelBiprism.pdf, id=5349, 2223.0656pt x 2075.35703pt>
 File: Chapter 4/Figures/FresnelBiprism.pdf Graphic file (type pdf)
 <use Chapter 4/Figures/FresnelBiprism.pdf>
 Package pdftex.def Info: Chapter 4/Figures/FresnelBiprism.pdf  used on input li
@@ -1638,7 +1639,7 @@ ne 420.
 (pdftex.def)             Requested size: 328.82706pt x 306.95169pt.
  [193 <./Chapter 4/Figures/FresnelBiprism.pdf>]
 [194] [195] [196]
-<Chapter 4/Figures/MichelsonInterferometer.pdf, id=5340, 2949.96072pt x 1892.91
+<Chapter 4/Figures/MichelsonInterferometer.pdf, id=5404, 2949.96072pt x 1892.91
 296pt>
 File: Chapter 4/Figures/MichelsonInterferometer.pdf Graphic file (type pdf)
 <use Chapter 4/Figures/MichelsonInterferometer.pdf>
@@ -1647,14 +1648,14 @@ Package pdftex.def Info: Chapter 4/Figures/MichelsonInterferometer.pdf  used on
 (pdftex.def)             Requested size: 328.82706pt x 210.99388pt.
  [197 <./Chapter 4/Figures/MichelsonInterferometer.pdf>]
 [198] [199] [200]
-<Chapter 4/Figures/MichelsonImages1.pdf, id=5398, 1517.67pt x 1170.3725pt>
+<Chapter 4/Figures/MichelsonImages1.pdf, id=5461, 1517.67pt x 1170.3725pt>
 File: Chapter 4/Figures/MichelsonImages1.pdf Graphic file (type pdf)
 <use Chapter 4/Figures/MichelsonImages1.pdf>
 Package pdftex.def Info: Chapter 4/Figures/MichelsonImages1.pdf  used on input 
 line 611.
 (pdftex.def)             Requested size: 366.40831pt x 282.55597pt.
  [201]
-<Chapter 4/Figures/MichelsonImages2.pdf, id=5413, 1470.49374pt x 1204.5pt>
+<Chapter 4/Figures/MichelsonImages2.pdf, id=5476, 1470.49374pt x 1204.5pt>
 File: Chapter 4/Figures/MichelsonImages2.pdf Graphic file (type pdf)
 <use Chapter 4/Figures/MichelsonImages2.pdf>
 Package pdftex.def Info: Chapter 4/Figures/MichelsonImages2.pdf  used on input 
@@ -1662,7 +1663,7 @@ line 646.
 (pdftex.def)             Requested size: 281.85585pt x 230.8607pt.
  [202 <./Chapter 4/Figures/MichelsonImages1.pdf>]
 [203 <./Chapter 4/Figures/MichelsonImages2.pdf>]
-<Chapter 4/Figures/MichelsonImages3.pdf, id=5696, 1797.71625pt x 1325.95375pt>
+<Chapter 4/Figures/MichelsonImages3.pdf, id=5759, 1797.71625pt x 1325.95375pt>
 File: Chapter 4/Figures/MichelsonImages3.pdf Graphic file (type pdf)
 <use Chapter 4/Figures/MichelsonImages3.pdf>
 Package pdftex.def Info: Chapter 4/Figures/MichelsonImages3.pdf  used on input 
@@ -1676,20 +1677,21 @@ Chapter 5.
 
 ] [211] [212] [213] [214] [215] [216] [217]
 [218] [219]
-<Chapter 5/Figures/GreenImagenes.pdf, id=6010, 587.62173pt x 607.19585pt>
+<Chapter 5/Figures/GreenImagenes.pdf, id=6075, 587.62173pt x 607.19585pt>
 File: Chapter 5/Figures/GreenImagenes.pdf Graphic file (type pdf)
 <use Chapter 5/Figures/GreenImagenes.pdf>
 Package pdftex.def Info: Chapter 5/Figures/GreenImagenes.pdf  used on input lin
 e 225.
 (pdftex.def)             Requested size: 328.82706pt x 339.79573pt.
  [220] [221 <./Chapter 5/Figures/GreenImagenes.pdf>]
-<Chapter 5/Figures/GreenPuntual.pdf, id=6032, 561.81592pt x 498.02902pt>
+<Chapter 5/Figures/GreenPuntual.pdf, id=6095, 561.81592pt x 498.02902pt>
 File: Chapter 5/Figures/GreenPuntual.pdf Graphic file (type pdf)
 <use Chapter 5/Figures/GreenPuntual.pdf>
 Package pdftex.def Info: Chapter 5/Figures/GreenPuntual.pdf  used on input line
  248.
 (pdftex.def)             Requested size: 328.82706pt x 291.49399pt.
-<Chapter 5/Figures/GreenNoPuntual.pdf, id=6035, 543.80663pt x 502.00859pt>
+ [222 <./Chapter 5/Figures/GreenPuntual.pdf>]
+<Chapter 5/Figures/GreenNoPuntual.pdf, id=6156, 543.80663pt x 502.00859pt>
 File: Chapter 5/Figures/GreenNoPuntual.pdf Graphic file (type pdf)
 <use Chapter 5/Figures/GreenNoPuntual.pdf>
 Package pdftex.def Info: Chapter 5/Figures/GreenNoPuntual.pdf  used on input li
@@ -1701,32 +1703,32 @@ Overfull \hbox (0.65611pt too wide) in paragraph at lines 268--269
 rom in-fin-ity, the field on the hemi-sphere
  []
 
-[222 <./Chapter 5/Figures/GreenPuntual.pdf>] [223 <./Chapter 5/Figures/GreenNoP
-untual.pdf>] [224] [225] [226] [227] [228] [229] [230] [231]
-<Chapter 5/Figures/ConfocalSpheres.pdf, id=6241, 3122.66919pt x 2064.53168pt>
+[223 <./Chapter 5/Figures/GreenNoPuntual.pdf>] [224] [225] [226] [227] [228]
+[229] [230] [231]
+<Chapter 5/Figures/ConfocalSpheres.pdf, id=6306, 3122.66919pt x 2064.53168pt>
 File: Chapter 5/Figures/ConfocalSpheres.pdf Graphic file (type pdf)
 <use Chapter 5/Figures/ConfocalSpheres.pdf>
 Package pdftex.def Info: Chapter 5/Figures/ConfocalSpheres.pdf  used on input l
 ine 519.
 (pdftex.def)             Requested size: 328.82706pt x 217.39651pt.
  [232 <./Chapter 5/Figures/ConfocalSpheres.pdf>] [233]
-<Chapter 5/Figures/Cardinales.pdf, id=6294, 456.5832pt x 491.9958pt>
+<Chapter 5/Figures/Cardinales.pdf, id=6358, 456.5832pt x 491.9958pt>
 File: Chapter 5/Figures/Cardinales.pdf Graphic file (type pdf)
 <use Chapter 5/Figures/Cardinales.pdf>
 Package pdftex.def Info: Chapter 5/Figures/Cardinales.pdf  used on input line 5
 92.
 (pdftex.def)             Requested size: 234.87749pt x 253.09163pt.
- [234] [235 <./Chapter 5/Figures/Cardinales.pdf>] [236] [237] [238] [239] [240]
- [241] [242] [243] [244] [245] [246]
-[247] [248] [249] [250]
-<Chapter 5/Figures/CardinalSpheres.pdf, id=6666, 3087.09904pt x 2058.78731pt>
+
+[234] [235 <./Chapter 5/Figures/Cardinales.pdf>] [236] [237] [238] [239]
+[240] [241] [242] [243] [244] [245] [246] [247] [248] [249] [250]
+<Chapter 5/Figures/CardinalSpheres.pdf, id=6730, 3087.09904pt x 2058.78731pt>
 File: Chapter 5/Figures/CardinalSpheres.pdf Graphic file (type pdf)
 <use Chapter 5/Figures/CardinalSpheres.pdf>
 Package pdftex.def Info: Chapter 5/Figures/CardinalSpheres.pdf  used on input l
 ine 954.
 (pdftex.def)             Requested size: 375.80542pt x 250.62508pt.
- [251] [252 <./Chapter 5/Figures/CardinalSpheres.pdf>]
-[253] [254] [255]) [256]
+ [251]
+[252 <./Chapter 5/Figures/CardinalSpheres.pdf>] [253] [254] [255]) [256]
 Chapter 6.
 [257
 
@@ -1735,7 +1737,7 @@ Chapter 6.
 ] [259] [260] [261] [262] [263] [264] [265]
 [266] [267] [268] [269] [270] [271] [272] [273] [274] [275] [276] [277]
 [278]
-<Chapter 6/Figures/RandomVar.pdf, id=7064, 472.44035pt x 866.30989pt>
+<Chapter 6/Figures/RandomVar.pdf, id=7130, 472.44035pt x 866.30989pt>
 File: Chapter 6/Figures/RandomVar.pdf Graphic file (type pdf)
 <use Chapter 6/Figures/RandomVar.pdf>
 Package pdftex.def Info: Chapter 6/Figures/RandomVar.pdf  used on input line 11
@@ -1743,68 +1745,92 @@ Package pdftex.def Info: Chapter 6/Figures/RandomVar.pdf  used on input line 11
 (pdftex.def)             Requested size: 187.89912pt x 344.54822pt.
  [279 <./Chapter 6/Figures/RandomVar.pdf>] [280] [281] [282] [283]
 [284] [285] [286] [287] [288] [289]
-<Chapter 6/Figures/Estrecho.pdf, id=7221, 549.38483pt x 459.57813pt>
+<Chapter 6/Figures/Estrecho.pdf, id=7289, 549.38483pt x 459.57813pt>
 File: Chapter 6/Figures/Estrecho.pdf Graphic file (type pdf)
 <use Chapter 6/Figures/Estrecho.pdf>
 Package pdftex.def Info: Chapter 6/Figures/Estrecho.pdf  used on input line 170
-8.
+9.
 (pdftex.def)             Requested size: 328.82706pt x 275.07579pt.
  [290 <./Chapter 6/Figures/Estrecho.pdf>]
-<Chapter 6/Figures/Propagation.pdf, id=7235, 586.54031pt x 380.42159pt>
+[291]
+<Chapter 6/Figures/Propagation.pdf, id=7316, 586.54031pt x 380.42159pt>
 File: Chapter 6/Figures/Propagation.pdf Graphic file (type pdf)
 <use Chapter 6/Figures/Propagation.pdf>
 Package pdftex.def Info: Chapter 6/Figures/Propagation.pdf  used on input line 
-1784.
+1785.
 (pdftex.def)             Requested size: 375.80542pt x 243.74179pt.
-
-[291] [292 <./Chapter 6/Figures/Propagation.pdf>]
-<Chapter 6/Figures/Propagation2.pdf, id=7280, 592.28485pt x 567.3423pt>
+ [292 <./Chapter 6/Figures/Propagation.pdf>] [293]
+<Chapter 6/Figures/Propagation2.pdf, id=7356, 592.28485pt x 567.3423pt>
 File: Chapter 6/Figures/Propagation2.pdf Graphic file (type pdf)
 <use Chapter 6/Figures/Propagation2.pdf>
 Package pdftex.def Info: Chapter 6/Figures/Propagation2.pdf  used on input line
- 1869.
+ 1870.
 (pdftex.def)             Requested size: 375.80542pt x 359.97267pt.
- [293] [294 <./Chapter 6/Figures/Propagation2.pdf>]
-<Chapter 6/Figures/Random2.pdf, id=7301, 639.8206pt x 825.70494pt>
+ [294 <./Chapter 6/Figures/Propagation2.pdf>]
+<Chapter 6/Figures/Random2.pdf, id=7370, 639.8206pt x 825.70494pt>
 File: Chapter 6/Figures/Random2.pdf Graphic file (type pdf)
 <use Chapter 6/Figures/Random2.pdf>
-Package pdftex.def Info: Chapter 6/Figures/Random2.pdf  used on input line 1913
+Package pdftex.def Info: Chapter 6/Figures/Random2.pdf  used on input line 1914
 .
 (pdftex.def)             Requested size: 281.85585pt x 363.73967pt.
  [295] [296 <./Chapter 6/Figures/Random2.pdf>] [297]
-[298]
-<Chapter 6/Figures/FourierGamma.pdf, id=7358, 440.77277pt x 770.00833pt>
+<Chapter 6/Figures/FourierGamma.pdf, id=7417, 440.77277pt x 770.00833pt>
 File: Chapter 6/Figures/FourierGamma.pdf Graphic file (type pdf)
 <use Chapter 6/Figures/FourierGamma.pdf>
 Package pdftex.def Info: Chapter 6/Figures/FourierGamma.pdf  used on input line
- 2044.
+ 2045.
 (pdftex.def)             Requested size: 305.33788pt x 533.43295pt.
-) (out/main.bbl [299] [300 <./Chapter 6/Figures/FourierGamma.pdf>]
-[301
 
-] [302] [303] [304] [305]
-Underfull \hbox (badness 2213) in paragraph at lines 524--527
+[298] [299] [300 <./Chapter 6/Figures/FourierGamma.pdf>] [301] [302] [303]
+[304] [305] [306] [307] [308] [309] [310]
+<Chapter 6/Figures/PolDegreeLinearRetarder.pdf, id=7649, 677.53125pt x 421.575p
+t>
+File: Chapter 6/Figures/PolDegreeLinearRetarder.pdf Graphic file (type pdf)
+<use Chapter 6/Figures/PolDegreeLinearRetarder.pdf>
+Package pdftex.def Info: Chapter 6/Figures/PolDegreeLinearRetarder.pdf  used on
+ input line 2753.
+(pdftex.def)             Requested size: 375.80542pt x 233.8418pt.
+ [311] [312 <./Chapter 6/Figures/PolDegreeLinearRetarder.pdf>] [313] [314] [315
+]
+<Chapter 6/Figures/RotatingRetarderMean.pdf, id=7751, 752.8125pt x 391.4625pt>
+File: Chapter 6/Figures/RotatingRetarderMean.pdf Graphic file (type pdf)
+<use Chapter 6/Figures/RotatingRetarderMean.pdf>
+Package pdftex.def Info: Chapter 6/Figures/RotatingRetarderMean.pdf  used on in
+put line 2995.
+(pdftex.def)             Requested size: 446.2658pt x 232.06592pt.
+ [316] [317 <./Chapter 6/Figures/RotatingRetarderMean.pdf>] [318] [319]) (out/m
+ain.bbl [320]
+Underfull \hbox (badness 1533) in paragraph at lines 88--91
+[]\T1/cmr/m/n/10.95 (+20) Brosseau, C. (1998).  \T1/cmr/m/it/10.95 (+20) Fun-da
+-men-tals of Po-lar-ized Light: A Sta-tis-ti-cal Op-tics Ap-proach\T1/cmr/m/n/1
+0.95 (+20) .
+ []
+
+[321
+
+] [322] [323] [324] [325] [326]
+Underfull \hbox (badness 2213) in paragraph at lines 590--593
 []\T1/cmr/m/n/10.95 (+20) Shih, C.-C. (1995a).  Frac-tion-al-iza-tion of fourie
 r trans-form.  \T1/cmr/m/it/10.95 (+20) Op-tics Com-mu-ni-ca-tions\T1/cmr/m/n/1
 0.95 (+20) ,
  []
 
-[306]) [307] (out/main.aux)
+[327]) [328] (out/main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: D285F2CE46C2253A9B5AE2AC6D3A2486;37225.
+(rerunfilecheck)             Checksum: F4DE742F8952A9B55139A57C10F397B7;39848.
  ) 
 Here is how much of TeX's memory you used:
- 23720 strings out of 467525
- 393067 string characters out of 5418982
- 911576 words of memory out of 5000000
- 50302 multiletter control sequences out of 15000+600000
- 680086 words of font info for 383 fonts, out of 8000000 for 9000
+ 23925 strings out of 467525
+ 397418 string characters out of 5418982
+ 920941 words of memory out of 5000000
+ 50408 multiletter control sequences out of 15000+600000
+ 680256 words of font info for 385 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,19n,79p,2442b,831s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,19n,79p,2442b,863s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbsy10.pf
 b></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 ></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb><
@@ -1846,10 +1872,10 @@ lic/cm-super/sfti0800.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/publi
 c/cm-super/sfti1095.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/
 cm-super/sfti1200.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm
 -super/sfti2488.pfb>
-Output written on out/main.pdf (325 pages, 8633107 bytes).
+Output written on out/main.pdf (346 pages, 8872377 bytes).
 PDF statistics:
- 7915 PDF objects out of 8907 (max. 8388607)
- 6554 compressed objects within 66 object streams
- 1464 named destinations out of 1728 (max. 500000)
- 87549 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 8355 PDF objects out of 8907 (max. 8388607)
+ 6955 compressed objects within 70 object streams
+ 1559 named destinations out of 1728 (max. 500000)
+ 87615 words of extra memory for PDF output out of 89155 (max. 10000000)
 

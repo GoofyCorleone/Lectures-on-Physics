@@ -56,7 +56,7 @@
 	\end{equation}
 	whose direct solution presents notable complexities. To tackle this problem one resorts to simplifying strategies, such as decomposing the field into scalar components. These scalar solutions may afterwards be combined to reconstruct the full vector behaviour.
 
-	The temporal variation of amplitude, phase and polarisation is analysed rigorously through coherence theory (explored in depth in Chapter~\ref{chap:Coherence}). Nevertheless, under certain approximations the temporal dependence of the amplitude is attributed solely to the intrinsic oscillations of the field, while the polarisation is regarded as static. Also, from an electromagnetic point of view, the polarisation states is completely determintaed by the Fresnel Coefficients, therefore in each spatial position the electric wave can have a completelety different polarisation state, so, we are going to need to do some others assumptions:
+	The temporal variation of amplitude, phase and polarisation is analysed rigorously in the chapter on statistical optics (Chapter~\ref{chap:StatisticalOptics}), where the propagation of the coherence of the light, the van Cittert-Zernike theorem of Section~\ref{sec:VanCittertZernike}, appears as the natural continuation of the scalar theory of diffraction developed here, and where the depolarisation of light is described through the same coherence functions. Nevertheless, under certain approximations the temporal dependence of the amplitude is attributed solely to the intrinsic oscillations of the field, while the polarisation is regarded as static. Also, from an electromagnetic point of view, the polarisation states is completely determintaed by the Fresnel Coefficients, therefore in each spatial position the electric wave can have a completelety different polarisation state, so, we are going to need to do some others assumptions:
 
 	\begin{Assumption}
 		The polarisation of the wave does not evolve in time.
@@ -438,7 +438,7 @@
 		\end{equation}
 		where the last equality is nothing but $-ik/2\pi = -i/\lambda = 1/(i\lambda)$. This is a mathematical expression that embodies the Huygens-Fresnel principle: as can be appreciated, there is one spherical wave per point of the integration surface, weighted by the obliquity factor $\cos\theta$ and by the constant $1/(i\lambda)$, which is the constant Fresnel had to postulate and which the derivation now delivers, quarter-wave advance and $1/\lambda$ included.
 
-\section{The Fresnel approximation}
+\section{The Fresnel approximation}\label{Sec:Fresnel}
 
 Starting from the field
 \begin{align}
@@ -565,7 +565,7 @@ which describes the propagation or diffraction of the electromagnetic field in t
 
 		Finally, it is worth recording that this example is the first instance of a much more general fact. Nothing forces the two reference spheres to be confocal, and if they are given a common radius $R$ different from $z'$ the two quadratic factors no longer cancel but combine into a chirp, and the propagation becomes a fractional Fourier transformation of an order fixed by the ratio $z'/R$. The confocal case treated here is the particular order $\alpha = \pi/2$. This is the subject of Section~\ref{sec:FrFT}.
 
-\section{The Fraunhofer approximation}
+\section{The Fraunhofer approximation}\label{Sec:Fraunhofer}
 
 Finally, from expression \eqref{Fresnel} a second approximation may be carried out, corresponding to the far field or Fraunhofer regime, in which the observation distances are considerably larger than the area over which one wishes to study the propagated field (whether through a slit or another object). We focus on the factor
 \begin{align}

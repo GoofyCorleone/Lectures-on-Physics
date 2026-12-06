@@ -1062,7 +1062,7 @@
 		$\vec{r}=\vec{r}\,'$ and $t=t'$, the diagonal entries $\Gamma_{jj}$ give the mean
 		intensity carried by each Cartesian component while the off diagonal entries measure the
 		correlation between components, and the resulting matrix is exactly the polarisation
-		matrix \eqref{eq:CoherenceMatrix} introduced in the chapter on polarisation.
+		matrix \eqref{eq:CoherenceMatrix} introduced in Section~\ref{sec:LightPolarisation}.
 		Polarisation is coherence between the components of the field at one point;
 		coherence proper is correlation between the field at different points. They are the
 		same tensor read in two different regimes, which is the reason a unified treatment of
@@ -1214,7 +1214,7 @@
 		\begin{itemize}
 			\item all moments (mean, variance, skewness, etc.) are constant;
 			\item the marginal distributions are identical at any instant;
-			\item it is a sufficient but not necessary condition for ARMA models.
+			\item when the second moments are finite it implies weak stationarity, while the converse holds only in special cases, the Gaussian processes being the standard example.
 		\end{itemize}
 
 		\item Weak (second-order) stationarity: more practical in applications, it only requires invariance of the first two moments:
@@ -1225,7 +1225,7 @@
 				\text{Cov}(X_t, X_{t+h}) = \gamma(h) \quad (\text{depends only on } h, \text{ not on } t)
 			\end{cases}
 		\end{equation}
-		This is the definition used in most econometric models (ARIMA, GARCH) and in the Wiener-Khinchin spectral analysis (which we shall use later).
+		This is the notion used in the classical analysis of time series, where for instance the ARMA models are the weakly stationary solutions of linear difference equations, and in the Wiener-Khinchin spectral analysis (which we shall use later).
 
 		\item Trend stationarity (deterministic stationarity): a non-stationary process that can be made stationary by removing deterministic components:
 		\begin{equation}
@@ -1306,18 +1306,19 @@
 			|\Gamma(\vec{r}',\tau)|^2 = | \braket{\mathcal{E}(\vec{r}')\mathcal{E}^*(\vec{r}',t+\tau)} |^2 \leq  \braket{\mathcal{E}(\vec{r}',t)\mathcal{E}^*(\vec{r}',t)} \braket{\mathcal{E}(\vec{r}',t+\tau)\mathcal{E}^*(\vec{r}',t+\tau)} = \Gamma^2(\vec{r}',0),
 		\end{equation}
 
-		which implies that $|\Gamma(\vec{r}',\tau)|$ can never exceed its initial value $\Gamma(\vec{r}',0)$. (This property is, let us recall, exclusive to the mutual coherence function; when we consider the coherence between two sources we will see that it is not satisfied - on the contrary, it will increase.)
+		which implies that $|\Gamma(\vec{r}',\tau)|$ can never exceed its initial value $\Gamma(\vec{r}',0)$. (This bound holds for the coherence function of a single point. For two different points the inequality \eqref{eq:GammaBound} only bounds $|\Gamma|$ by the geometric mean of the two intensities, and the maximum of $|\Gamma(\vec{r}_{1},\vec{r}_{2};\tau)|$ need not sit at $\tau=0$: as the van Cittert-Zernike integral \eqref{eq:IntGamma} below shows, it is the delay $\tau=(R_2-R_1)/C$, which compensates the difference of the travel times, that brings the correlation to its peak.)
 
-		\item[d)] $\Gamma(\vec{r}',\tau)$ is non-negative. We can see this from the definition through the following, rather obvious, inequality
+		\item[d)] $\Gamma(\vec{r}',\tau)$ is a \textit{positive semidefinite function} of the delay. This does not mean that $\Gamma$ itself is non-negative, since it is complex valued for $\tau\neq0$ and only $\Gamma(\vec{r}',0)$ is real, but that the following, rather obvious, inequality holds
 
 		\begin{equation}
-			\left\langle \left| \int_{T_1}^{T_2} f(t)\mathcal{E}(t)\,dt \right|^2\right\rangle \geq 0,
+			\left\langle \left| \int_{T_1}^{T_2} f^*(t)\mathcal{E}(t)\,dt \right|^2\right\rangle \geq 0,
 		\end{equation}
 		where $f(t)$ is an arbitrary function and $T_1,T_2$ are arbitrary times. In this way we obtain the inequality
 
 		\begin{equation}
-			\int_{T_1}^{T_2}\int_{T_1}^{T_2} f^*(\vec{r}',t)f(\vec{r}',t')\Gamma(\vec{r}',t'-t)\,dt\,dt' \geq 0.
+			\int_{T_1}^{T_2}\int_{T_1}^{T_2} f^*(t)f(t')\Gamma(\vec{r}',t'-t)\,dt\,dt' \geq 0,
 		\end{equation}
+		which by the Wiener-Khinchin theorem below is equivalent to the non negativity of the power spectral density.
 
 		\item[e)] If the electric field is random, stationary and differentiable, then we can find a velocity $\xi (\vec{r}',t) = \dot{\mathcal{E}}(\vec{r}',t)$, which is stationary, random and of zero mean value, and whose mutual coherence function is
 
@@ -1777,7 +1778,7 @@
 		that is, without doubt, remarkable. We can take this result even further and study this
 		propagation in the next section.
 
-	\subsection{Propagation of coherence and the direction of time: the van Cittert-Zernike theorem}
+	\subsection{Propagation of coherence and the direction of time: the van Cittert-Zernike theorem}\label{sec:VanCittertZernike}
 
 		\begin{figure}[htbp]
 			\centering
@@ -1793,8 +1794,8 @@
 		in Figure~\ref{fig:propagation}. The way to do it is already contained in the choice
 		\eqref{eq:FieldSampleSpace} of the sample space: every realisation $\omega$ is a solution
 		of Maxwell's equations, randomness enters only through the source, and therefore each
-		realisation propagates exactly as a deterministic field does in the diffraction chapter
-		(see Section~\ref{Sec:Diffraction}). We propagate the realisations and then average, and
+		realisation propagates exactly as a deterministic field does in the scalar theory of
+		diffraction (see Section~\ref{Sec:Diffraction}). We propagate the realisations and then average, and
 		the statistics are simply carried along by the propagation. As in the definition
 		\eqref{eq:CoherenceFunction} we work with a single Cartesian component $\mathcal{E}$ of
 		the analytic signal, so the treatment is scalar: at each point of the wavefront that
@@ -1985,7 +1986,7 @@
 		\textit{coherence diffracts}.
 
 		To make the result transparent we place ourselves in the paraxial regime of the
-		diffraction chapter: the source and the observation region are small compared with the
+		Fresnel approximation (Section~\ref{Sec:Fresnel}): the source and the observation region are small compared with the
 		distance $z$, so that $\cos\theta_{1}\approx\cos\theta_{2}\approx1$ and, in the amplitude,
 		$R_{1}R_{2}\approx z^{2}$, while in the phase, multiplied by the enormous $\tilde{k}$, the
 		quadratic term must be retained, exactly as in \eqref{aprox_r}. With $\vec{r}=(x,y,0)$ on
@@ -2024,7 +2025,7 @@
 		$x^{2}+y^{2}$, has cancelled exactly, because both distances are measured from the same
 		source point; for this reason \eqref{eq:VanCittertZernike} requires only the paraxial
 		approximation, and not the far field condition that the Fraunhofer formula of diffraction
-		demands. The second is that $\kappa$ disappears from the normalised quantity. The
+		(Section~\ref{Sec:Fraunhofer}) demands. The second is that $\kappa$ disappears from the normalised quantity. The
 		intensity on the observation plane is
 		$I(\vec{S}_{1})=\Gamma(\vec{S}_{1},\vec{S}_{1};0)=\kappa\int I_{0}\,\mathrm{d}^{2}S/\tilde{\lambda}^{2}z^{2}$,
 		since $\psi(\vec{S}_{1},\vec{S}_{1})=0$, so the complex degree of coherence between the
@@ -2070,3 +2071,1071 @@
 		propagates, it gradually becomes correlated; time grows and so does coherence, until a point is reached at
 		which its radiation is coherent. This is, without doubt, one of the
 		strongest and most beautiful results we can find in statistical physics.
+
+\section{From scalar to vector coherence: the depolarisation of light}\label{sec:Depolarisation}
+
+	Up to this point the electric field has been a scalar. We kept a single Cartesian
+	component, promoted it to the analytic signal \eqref{eq:AnalyticSignal}, and asked how
+	that one random function resembles itself at two instants, which gave the coherence
+	function and the Wiener-Khinchin theorem, and at two points of space, which gave the van
+	Cittert-Zernike theorem. That last result is the natural continuation of the scalar
+	theory of diffraction: every realisation propagates as a deterministic field does
+	through the Rayleigh-Sommerfeld integral of Section~\ref{Sec:Diffraction}, it is the
+	Fresnel approximation of Section~\ref{Sec:Fresnel} that reduces the phase of the
+	propagator to the quadratic form used in \eqref{eq:VanCittertZernike}, and it is the
+	Fourier transform of the Fraunhofer approximation of Section~\ref{Sec:Fraunhofer} that
+	comes back once the source is incoherent, the only difference being that what travels
+	from plane to plane is now a correlation and not an amplitude.
+
+	But light is not a scalar. At every point of space the field has got two independent
+	transverse components, and the coherence tensor \eqref{eq:CoherenceTensor} that opened
+	this chapter had off diagonal entries which we have left aside until now. We saw,
+	evaluating that tensor at one point and one instant, that those entries are the
+	polarisation matrix \eqref{eq:CoherenceMatrix} of Section~\ref{sec:LightPolarisation},
+	so polarisation is the correlation between the two components of the field. What happens
+	when the two instants are not the same? The components of a random field are two random
+	functions, and nothing guarantees that the relation between them, which at a given
+	moment makes the light fully polarised, survives a delay. The loss of that relation is
+	the \textit{depolarisation} of the beam, and this part of the chapter goes from the
+	scalar to the vector coherence precisely to describe it: depolarisation is the loss of
+	coherence between the two components of the field.
+
+	This chapter can now close a debt left by Chapter~\ref{chap:Polarisation}. In
+	Section~\ref{sec:NoJonesDepolarisation} we proved that no Jones matrix can reduce the
+	degree of polarisation of a beam, \eqref{eq:DetTransform}, and that depolarisation has
+	to be modelled as a statistical ensemble of Jones matrices, \eqref{eq:MuellerEnsemble},
+	but we did not say where the ensemble comes from. The answer is contained in what we
+	have built. A retarder is a Jones matrix only for monochromatic light; for a field with
+	a spectrum its retardance is a time delay, the ensemble is the spectrum of the source,
+	and the weights $p_k$ of \eqref{eq:MuellerEnsemble} turn out to be the power spectral
+	density of the Wiener-Khinchin theorem. The Jones matrices of
+	Chapter~\ref{chap:Polarisation} are all we need, therefore, provided we let them act on
+	random signals instead of on constant spinors.
+
+	The approach of the following sections is the one developed in the master's thesis of
+	Cristian Eduardo Hern\'andez Cely, written at the Universidad Industrial de Santander in
+	2023 under the direction of Rafael \'Angel Torres Amaris
+	\citep{hernandezcely2023thesis}, and the treatment of composite waveplates as products
+	of retarders comes from the work of Pab\'on, Hern\'andez and Torres
+	\citep{pabon2023tunable}. We follow their physical ideas but we have rederived every
+	formula with the conventions of these notes, which differ from theirs in the sign of
+	$S_3$, fixed here by \eqref{eq:StokesFromAlphaChi}, so a sign in a component of $S_3$
+	may not coincide with the one of the original works. Four hypotheses are used throughout
+	and will not be repeated: the field is stationary and ergodic in the sense of the
+	previous sections, so that ensemble and time averages are the same thing and we may
+	write $\braket{\cdots}$ for both; the retarders are non dispersive, that is, the
+	difference of refractive indices of the plate is the same for every frequency of the
+	band; no element absorbs, since we are interested in what depolarises and not in what
+	attenuates; and we look at a single point of space, the spatial side of the problem having been treated for the scalar case by the van Cittert-Zernike theorem.
+
+	\subsection{Dynamic states of polarisation and the retarder as a time shift}\label{sec:DynamicStates}
+
+		In Chapter~\ref{chap:Polarisation} the Jones spinor \eqref{eq:JonesVec} was a constant,
+		a point of the Poincaré sphere that did not move. For a random field the two components
+		are two analytic signals $\mathcal{E}_{1}(t)$ and $\mathcal{E}_{2}(t)$ along two
+		transverse axes, the propagation factor being taken out as in \eqref{eq:JonesVec}, and
+		the spinor
+
+		\begin{equation}\label{eq:DynamicSpinor}
+			\vec{\mathcal{E}}(t) = \begin{bmatrix}\mathcal{E}_{1}(t)\\ \mathcal{E}_{2}(t)\end{bmatrix}
+		\end{equation}
+		is a function of time and of the realisation $\omega$. At a fixed instant it is nothing
+		but a pair of complex numbers, that is, a Jones spinor, so the Stokes parameters of
+		Chapter~\ref{chap:Polarisation} can be attached to it, and with
+		$z(t)=\mathcal{E}_{1}(t)\mathcal{E}_{2}^{*}(t)$ the last of them,
+		$S_{3}=i(\mathcal{E}_{1}^{*}\mathcal{E}_{2}-\mathcal{E}_{1}\mathcal{E}_{2}^{*})=i(z^{*}-z)=2\,\mathrm{Im}\,z$,
+		takes the form
+
+		\begin{equation}\label{eq:InstantaneousStokes}
+			S_{0}(t)=|\mathcal{E}_{1}|^{2}+|\mathcal{E}_{2}|^{2}, \qquad S_{1}(t)=|\mathcal{E}_{1}|^{2}-|\mathcal{E}_{2}|^{2}, \qquad S_{2}(t)=2\,\mathrm{Re}\,z(t), \qquad S_{3}(t)=2\,\mathrm{Im}\,z(t).
+		\end{equation}
+		These four numbers describe a fully polarised state at every instant, because
+		$|z|^{2}=|\mathcal{E}_{1}|^{2}|\mathcal{E}_{2}|^{2}$ and therefore
+		$S_{1}^{2}+S_{2}^{2}+S_{3}^{2}=(|\mathcal{E}_{1}|^{2}-|\mathcal{E}_{2}|^{2})^{2}+4|\mathcal{E}_{1}|^{2}|\mathcal{E}_{2}|^{2}=S_{0}^{2}$,
+		which is the identity \eqref{eq:StokesIdentityTrig}. We call $\vec{\mathcal{E}}(t)$ a
+		\textit{dynamic state} of polarisation: a single realisation is a point that wanders on
+		the surface of the Poincaré sphere, never leaving it, and the interior of the sphere is
+		reached only when we average over the wandering, which is what a detector with a finite
+		response time does. The remark we made in Chapter~\ref{chap:Polarisation} about averages
+		of unit vectors being shorter than the vectors themselves is, in this language, the
+		whole of depolarisation.
+
+		There is one precaution on the meaning of the word ellipse. For narrowband light
+		\eqref{eq:NarrowBand} each component can be written
+		$\mathcal{E}_{j}(t)=A_{j}(t)e^{-i2\pi\tilde{\nu}t}$ with an envelope $A_{j}(t)$ that
+		varies slowly on the scale of the period $1/\tilde{\nu}$, and then the real field traces
+		an ellipse in each period whose shape is the one fixed by the spinor
+		$[A_{1}(t),A_{2}(t)]^{\mathsf{T}}$, an ellipse that changes slowly from one period to
+		the next. The polarisation ellipse of Chapter~\ref{chap:Polarisation} is therefore a
+		snapshot of a random function and not a property that nature has got to respect, which
+		is the long answer, announced there, to the question of why light seems to prefer
+		ellipses.
+
+		The retarder acts on this dynamic state as follows. A plate of thickness $d$ with
+		a slow axis, index $n_{s}$, and a fast axis, index $n_{f}$, multiplies the spectral
+		component of frequency $\nu$ that travels along the slow axis by the phase
+		$e^{i\delta(\nu)}$, where by \eqref{eq:Retardance} with $\lambda=C/\nu$ the retardance
+		is
+
+		\begin{equation}
+			\delta(\nu)=\frac{2\pi d\,(n_{s}-n_{f})}{C}\,\nu = 2\pi\nu\,\tau_{\delta}, \qquad \tau_{\delta}=\frac{d\,(n_{s}-n_{f})}{C}\ [\mathrm{s}],
+		\end{equation}
+		the non dispersive hypothesis being the statement that $\tau_{\delta}$ does not depend
+		on $\nu$, so that the retardance is exactly proportional to the frequency. The time
+		$\tau_{\delta}$ is the time by which the slow component lags behind the fast one. Take
+		the plate with the slow axis along the first axis, whose Jones matrix
+		\eqref{eq:LinRetarderMatrix} is
+		$\mathrm{diag}(e^{i\delta/2},e^{-i\delta/2})=e^{-i\delta/2}\,\mathrm{diag}(e^{i\delta},1)$,
+		and notice that the common factor $e^{-i\delta(\nu)/2}$ is a time shift of
+		$\tau_{\delta}/2$ applied to both components at once; by stationarity
+		\eqref{eq:GammaTau} a shift applied to the whole spinor changes no correlation between
+		the components, so it can be dropped. Inserting the remaining phase in the analytic
+		signal \eqref{eq:AnalyticSignal} of the first component,
+
+		\begin{align}
+			\mathcal{E}_{1}'(t) &= 2\int_{0}^{\infty}\tilde{\mathcal{E}}_{1}(\nu)\,e^{\textcolor{blue}{i\delta(\nu)}}\,e^{-i2\pi\nu t}\,\mathrm{d}\nu = 2\int_{0}^{\infty}\tilde{\mathcal{E}}_{1}(\nu)\,e^{\textcolor{blue}{i2\pi\nu\tau_{\delta}}}\,e^{-i2\pi\nu t}\,\mathrm{d}\nu \nonumber\\
+			&= 2\int_{0}^{\infty}\tilde{\mathcal{E}}_{1}(\nu)\,e^{-i2\pi\nu\left(t-\tau_{\delta}\right)}\,\mathrm{d}\nu = \mathcal{E}_{1}(t-\tau_{\delta}),
+		\end{align}
+		where in the last step we recognised the same integral \eqref{eq:AnalyticSignal}
+		evaluated at the instant $t-\tau_{\delta}$. A linear phase in frequency is a shift in
+		time, and this is the central fact of the whole subject: \textit{a retarder is a delay
+		line for one of the two components of the field}. For a retarder of arbitrary
+		eigenstates $\ket{\psi_{1}},\ket{\psi_{2}}$ \eqref{eq:RetarderSpectral} the same
+		argument, applied to the component along $\ket{\psi_{1}}$, gives
+
+		\begin{equation}\label{eq:RetarderShift}
+			\vec{\mathcal{E}}\,'(t) = \Pi_{1}\,\vec{\mathcal{E}}(t-\tau_{\delta}) + \Pi_{2}\,\vec{\mathcal{E}}(t), \qquad \Pi_{j}=\ket{\psi_{j}}\bra{\psi_{j}},
+		\end{equation}
+		in which $\Pi_{1}+\Pi_{2}=\sigma_{0}$ and $\Pi_{1}\Pi_{2}=0$; the delay acts on the part
+		of the spinor that points along the slow eigenstate and the rest of the spinor goes
+		through untouched.
+
+		The Jones phase $e^{i\delta}$ is then the value of this time shift at a single
+		frequency, and it is all that is needed as long as the light is monochromatic. For light
+		with a spectrum the Jones matrix does not know how long the delay is, because $\delta$
+		is defined modulo $2\pi$ and a plate of order $m$, with $\delta=2\pi m+\delta_{0}$, has
+		got exactly the same matrix as the zero order plate of retardance $\delta_{0}$, while
+		its delay $\tau_{\delta}$ is $m$ periods longer. Writing the field in the narrowband
+		form above, the shift \eqref{eq:RetarderShift} is
+		$\mathcal{E}_{1}'(t)=e^{i\tilde{\delta}}A_{1}(t-\tau_{\delta})e^{-i2\pi\tilde{\nu}t}$
+		with $\tilde{\delta}=2\pi\tilde{\nu}\tau_{\delta}$: the Jones phase multiplies the
+		envelope, which is delayed on top of it. When $\tau_{\delta}$ is much smaller than the
+		coherence time the delay of the envelope is invisible and
+		Chapter~\ref{chap:Polarisation} is recovered; when it is comparable the envelope of the
+		slow component is no longer aligned with the one of the fast component, and the relation
+		between them is exactly what is going to be lost.
+
+		The dynamic Stokes parameters after the plate follow from \eqref{eq:InstantaneousStokes}
+		with $\mathcal{E}_{1}(t)$ replaced by $\mathcal{E}_{1}(t-\tau_{\delta})$. With
+		$z'(t)=\mathcal{E}_{1}'(t)\mathcal{E}_{2}^{*}(t)=\mathcal{E}_{1}(t-\tau_{\delta})\mathcal{E}_{2}^{*}(t)$,
+
+		\begin{equation}\label{eq:DynamicStokes}
+			S_{1}'(t)=|\mathcal{E}_{1}(t-\tau_{\delta})|^{2}-|\mathcal{E}_{2}(t)|^{2}, \qquad S_{2}'(t)+iS_{3}'(t)=2\,\mathcal{E}_{1}(t-\tau_{\delta})\,\mathcal{E}_{2}^{*}(t),
+		\end{equation}
+		and $S_{0}'(t)=|\mathcal{E}_{1}(t-\tau_{\delta})|^{2}+|\mathcal{E}_{2}(t)|^{2}$, where
+		the second equality is just
+		$S_{2}'+iS_{3}'=2\,\mathrm{Re}\,z'+i\,2\,\mathrm{Im}\,z'=2z'$. For a monochromatic
+		component $\mathcal{E}_{1}(t-\tau_{\delta})=e^{i\delta}\mathcal{E}_{1}(t)$ and
+		\eqref{eq:DynamicStokes} says $S_{2}'+iS_{3}'=e^{i\delta}(S_{2}+iS_{3})$, that is
+		$S_{2}'=S_{2}\cos\delta-S_{3}\sin\delta$ and $S_{3}'=S_{2}\sin\delta+S_{3}\cos\delta$,
+		the rotation about $S_{1}$ of \eqref{eq:MuellerLinRetarder}. Otherwise the complex
+		combination $S_{2}+iS_{3}$ is the product of the two components evaluated at two
+		different instants, and the new dynamic state is still on the sphere, because
+		$\vec{\mathcal{E}}\,'(t)$ is again a spinor, but it is not the rotated old one. Two features of this result will be used below. The instantaneous intensity is not
+		conserved, since the plate re-times the arrival of the energy of one component with
+		respect to the other, although the mean intensity is, because by stationarity
+		$\braket{|\mathcal{E}_{1}(t-\tau_{\delta})|^{2}}=\braket{|\mathcal{E}_{1}(t)|^{2}}$ and
+		therefore $\braket{S_{0}'}=\braket{S_{0}}$ and $\braket{S_{1}'}=\braket{S_{1}}$. And the
+		only quantity that the plate really modifies on average is the product
+		$\mathcal{E}_{1}\mathcal{E}_{2}^{*}$, whose mean is the correlation between the
+		components at a lag $\tau_{\delta}$, which is the object of the next subsection.
+
+	\subsection{The statistical description: the coherence matrix and the covariance of the Stokes parameters}\label{sec:StatisticalPolarisation}
+
+		A single realisation never leaves the sphere, as we have just seen, so what leaves it is
+		the average. The first average is the second order one. With the coherence tensor
+		\eqref{eq:CoherenceTensor} restricted to the two transverse components of one point, and
+		with stationarity \eqref{eq:GammaTau}, we define the matrix function of the delay
+
+		\begin{equation}\label{eq:LaggedMatrix}
+			\Gamma_{jk}(\tau) = \braket{\mathcal{E}_{j}(t)\,\mathcal{E}_{k}^{*}(t+\tau)}, \qquad \Phi=\Gamma(0),
+		\end{equation}
+		whose value at zero delay is the polarisation matrix \eqref{eq:CoherenceMatrix} (not
+		normalised, so that $\mathrm{tr}\,\Phi$ is the mean intensity). For a non zero delay the
+		matrix $\Gamma(\tau)$ is no longer Hermitian, but it satisfies
+		$\Gamma(-\tau)=\Gamma(\tau)^{\dagger}$: shifting the time origin by $\tau$ and
+		conjugating,
+
+		\begin{equation}
+			\Gamma_{jk}(-\tau)=\braket{\mathcal{E}_{j}(t)\,\mathcal{E}_{k}^{*}(t-\tau)} = \braket{\mathcal{E}_{j}(t+\tau)\,\mathcal{E}_{k}^{*}(t)} = \braket{\mathcal{E}_{k}(t)\,\mathcal{E}_{j}^{*}(t+\tau)}^{*} = \Gamma_{kj}(\tau)^{*},
+		\end{equation}
+		which for the diagonal entries is the Hermitian property of the coherence function
+		proved above and for the off diagonal ones says that the cross correlation of the two
+		components at the lag $-\tau$ is the conjugate of the one with the roles exchanged at
+		$+\tau$. The mean Stokes parameters are $\braket{S_{\mu}}=\mathrm{tr}(\Phi\sigma_{\mu})$
+		by \eqref{eq:StokesFromCoherence}, and the degree of polarisation
+		\eqref{eq:DegreePolarisation} can be written in terms of the matrix alone. Since
+		$\mathrm{tr}\,\Phi=S_{0}$ and
+		$\det\Phi=\frac{1}{4}(S_{0}^{2}-S_{1}^{2}-S_{2}^{2}-S_{3}^{2})$ by the determinant that
+		accompanies \eqref{eq:StokesFromCoherence}, with the means understood in every
+		$S_{\mu}$,
+
+		\begin{equation}\label{eq:DegreeFromDet}
+			P^{2}=\frac{S_{1}^{2}+S_{2}^{2}+S_{3}^{2}}{S_{0}^{2}}=\frac{S_{0}^{2}-4\det\Phi}{S_{0}^{2}}=1-\frac{4\det\Phi}{\left(\mathrm{tr}\,\Phi\right)^{2}} .
+		\end{equation}
+		The coherence between the components is hidden in the determinant. Defining the complex
+		degree of coherence between the two components at one instant,
+		$\mu_{12}=\Phi_{12}/\sqrt{\Phi_{11}\Phi_{22}}$, which obeys $|\mu_{12}|\leq1$ by the
+		Cauchy-Schwarz inequality \eqref{eq:GammaBound}, we have
+		$\det\Phi=\Phi_{11}\Phi_{22}(1-|\mu_{12}|^{2})$ and
+
+		\begin{equation}
+			P^{2}=1-\frac{4\Phi_{11}\Phi_{22}}{(\Phi_{11}+\Phi_{22})^{2}}\left(1-|\mu_{12}|^{2}\right),
+		\end{equation}
+		and it can be read directly. The light is fully polarised, $P=1$, if and only if
+		$|\mu_{12}|=1$ or one of the two components is absent, and $|\mu_{12}|=1$ is the
+		equality case of the Cauchy-Schwarz inequality, that is,
+		$\mathcal{E}_{2}=c\,\mathcal{E}_{1}$ with a constant $c$ in every realisation: the two
+		components are the same random function up to a fixed complex factor, so the ratio
+		$\mathcal{E}_{2}/\mathcal{E}_{1}$, which is the polarisation ratio
+		\eqref{eq:ComplexRatio}, does not fluctuate. For equal powers in the two components
+		$4\Phi_{11}\Phi_{22}=(\Phi_{11}+\Phi_{22})^{2}$ and the formula reduces to
+		$P=|\mu_{12}|$, so the degree of polarisation is literally the degree of coherence
+		between the components.
+
+		The second step is to ask how the matrix transforms. For a Jones element whose matrix
+		$T$ does not depend on frequency the answer is the one of
+		Chapter~\ref{chap:Polarisation}, because $\vec{\mathcal{E}}\,'=T\vec{\mathcal{E}}$ for
+		every realisation and the average of
+		$\vec{\mathcal{E}}\,'\vec{\mathcal{E}}^{\,'\dagger}=T\,\vec{\mathcal{E}}\vec{\mathcal{E}}^{\dagger}T^{\dagger}$
+		is $\Phi'=T\Phi T^{\dagger}$, the congruence \eqref{eq:CoherenceTransform} (the
+		transformation of the coherence matrix by a linear element that can be found in
+		\citep{mandel1995optical}), and then $\det\Phi'=|\det T|^{2}\det\Phi$, so that a unitary
+		element cannot change $P$, as proved in \eqref{eq:DetTransform}. But a stationary field
+		has no Fourier transform as a function, by the theorem that precedes
+		\eqref{eq:WienerKhinchin}, and the way out that the Wiener-Khinchin theorem offers is to
+		work with the spectral matrix
+
+		\begin{equation}\label{eq:SpectralMatrix}
+			W(\nu)=\int_{\mathbb{R}}\Gamma(\tau)\,e^{-i2\pi\nu\tau}\,\mathrm{d}\tau, \qquad \Gamma(\tau)=\int_{\mathbb{R}}W(\nu)\,e^{i2\pi\nu\tau}\,\mathrm{d}\nu,
+		\end{equation}
+		obtained by repeating the derivation of that theorem with the product of the truncated
+		spectra of two different components in place of $|\tilde{\mathcal{E}}_{T}|^{2}$. For
+		every frequency $W(\nu)$ is a Hermitian positive semidefinite matrix, being the limit of
+		expectations of matrices of the form
+		$\tilde{\vec{\mathcal{E}}}_{T}\tilde{\vec{\mathcal{E}}}_{T}^{\dagger}$, and $\Phi=\int
+		W(\nu)\,\mathrm{d}\nu$. The polarisation matrix is therefore the sum of the polarisation
+		matrices of the spectral components, and this has a consequence that no monochromatic
+		reasoning can foresee: light can be fully polarised at every frequency and still be
+		partially polarised as a whole, if the state of polarisation changes from one frequency
+		to the next, since the sum of rank one matrices of different directions has got rank
+		two. Each spectral component is monochromatic and the Jones calculus applies to it with
+		the matrix $T(\nu)$ of the element at that frequency,
+		$\tilde{\vec{\mathcal{E}}}\,'(\nu)=T(\nu)\tilde{\vec{\mathcal{E}}}(\nu)$, which gives
+
+		\begin{equation}\label{eq:SpectralRule}
+			W'(\nu)=T(\nu)\,W(\nu)\,T(\nu)^{\dagger}, \qquad \Phi'=\int_{\mathbb{R}}T(\nu)\,W(\nu)\,T(\nu)^{\dagger}\,\mathrm{d}\nu .
+		\end{equation}
+		When $T$ does not depend on $\nu$ it leaves the integral and we are back at $\Phi'=T\Phi
+		T^{\dagger}$; when it does, the integrand rotates the different spectral components by
+		different amounts, the sum of rank one matrices of different directions appears, and
+		$\det\Phi'\neq|\det T|^{2}\det\Phi$ in general. This is the mechanism of depolarisation,
+		and the retarder is the simplest element that has got it, since by
+		\eqref{eq:RetarderShift} its matrix is
+		$T(\nu)=e^{i2\pi\nu\tau_{\delta}}\Pi_{1}+\Pi_{2}$. It is easier to carry the calculation
+		in the time domain, where it is a bookkeeping of shifts. Expanding
+		$\Phi'=\braket{\vec{\mathcal{E}}\,'\vec{\mathcal{E}}^{\,'\dagger}}$ with
+		\eqref{eq:RetarderShift} gives four terms,
+
+		\begin{align}
+			\Phi' &= \Pi_{1}\braket{\vec{\mathcal{E}}(t-\tau_{\delta})\,\vec{\mathcal{E}}^{\dagger}(t-\tau_{\delta})}\Pi_{1} + \Pi_{2}\braket{\vec{\mathcal{E}}(t)\,\vec{\mathcal{E}}^{\dagger}(t)}\Pi_{2} \nonumber\\
+			&\quad + \Pi_{1}\braket{\vec{\mathcal{E}}(t-\tau_{\delta})\,\vec{\mathcal{E}}^{\dagger}(t)}\Pi_{2} + \Pi_{2}\braket{\vec{\mathcal{E}}(t)\,\vec{\mathcal{E}}^{\dagger}(t-\tau_{\delta})}\Pi_{1},
+		\end{align}
+		in which the first two averages are $\Phi$, because a common shift of the two factors
+		changes nothing by stationarity, and in the other two the first factor sits at the
+		instant $t-\tau_{\delta}$ and the second one at $t$, that is, a lag $+\tau_{\delta}$
+		after the first, so that they are $\Gamma(\tau_{\delta})$ and, with the roles exchanged,
+		$\Gamma(-\tau_{\delta})$. Therefore
+
+		\begin{equation}\label{eq:RetarderCoherence}
+			\Phi'=\Pi_{1}\Phi\,\Pi_{1}+\Pi_{2}\Phi\,\Pi_{2}+\Pi_{1}\,\Gamma(\tau_{\delta})\,\Pi_{2}+\Pi_{2}\,\Gamma(-\tau_{\delta})\,\Pi_{1}.
+		\end{equation}
+		The retarder does not multiply the cross correlation of the components by a phase. It
+		replaces $\Gamma_{12}(0)$ by $\Gamma_{12}(\tau_{\delta})$, that is, it reads the
+		correlation between the components at a lag other than zero, and when the components are
+		correlated only for lags shorter than $\tau_{\delta}$ there is nothing left to read. For
+		a monochromatic field $\Gamma_{12}(\tau)=\Gamma_{12}(0)e^{i2\pi\nu\tau}$ and
+		\eqref{eq:RetarderCoherence} reduces to the Jones congruence with the phase
+		$e^{i\delta}$, as it should. In what follows we use the simplest model that is still
+		general enough for the physics, the one of the thesis \citep{hernandezcely2023thesis}:
+		the polarisation matrix is the same for every frequency, $W(\nu)=\Phi\,\rho(\nu)$ with
+		$\rho\geq0$ a normalised spectrum, which means
+
+		\begin{equation}\label{eq:FactorisedCoherence}
+			\Gamma(\tau)=\Phi\,\gamma(\tau), \qquad \gamma(\tau)=\int_{\mathbb{R}}\rho(\nu)\,e^{i2\pi\nu\tau}\,\mathrm{d}\nu, \qquad \gamma(0)=1, \quad |\gamma(\tau)|\leq1,
+		\end{equation}
+		with $\gamma$ the complex degree of coherence of the chapter. It describes a polarised
+		source of light of scalar random fluctuations, $\vec{\mathcal{E}}(t)=\vec{a}\,s(t)$, such
+		as what comes out of a polariser placed after a thermal lamp, and also the unpolarised
+		lamp itself when its two components have got the same spectrum.
+
+		The first moment does not tell the whole story. It is the average of the point of the
+		sphere, and the average forgets everything about how the point is spread. To study the
+		spread we separate the polarisation from the intensity, and for the
+		rest of this subsection and the next we assume that the intensity does not fluctuate,
+		$S_{0}(t)=1$, as happens for a single mode laser with phase noise: then
+		$\vec{s}(t)=(S_{1},S_{2},S_{3})$ is a point of the unit sphere at every instant,
+		$\braket{\vec{s}}=(\braket{S_{1}},\braket{S_{2}},\braket{S_{3}})$ and
+		$P=|\braket{\vec{s}}|$. The next simplest statistical object is the matrix of second
+		moments and its centred version, the covariance matrix,
+
+		\begin{equation}\label{eq:StokesSecondMoment}
+			\Sigma=\braket{\vec{s}\,\vec{s}^{\,\mathsf{T}}}, \qquad K=\Sigma-\braket{\vec{s}}\braket{\vec{s}}^{\mathsf{T}}, \qquad \mathrm{tr}\,\Sigma=\braket{|\vec{s}|^{2}}=1, \qquad \mathrm{tr}\,K=1-P^{2},
+		\end{equation}
+		the two traces following because $|\vec{s}|=1$ at every instant. The last equality says
+		that the sum of the variances of the three Stokes parameters is exactly the part of the
+		sphere that the degree of polarisation does not account for, $P^{2}+\mathrm{tr}\,K=1$.
+		$\Sigma$ is real, symmetric and positive semidefinite, so
+		$\Sigma=Q\,\mathrm{diag}(\lambda_{1},\lambda_{2},\lambda_{3})Q^{\mathsf{T}}$ with
+		$\lambda_{i}\geq0$, $\lambda_{1}+\lambda_{2}+\lambda_{3}=1$, and
+		$\lambda_{i}=\braket{(\vec{q}_{i}\cdot\vec{s})^{2}}$ is the mean square projection of
+		the state on the $i$-th eigenvector $\vec{q}_{i}$ of $\Sigma$, that is, how much the
+		states of the beam extend along each axis.
+
+		Three beams show why the second moment is needed. Take light whose state is uniformly
+		distributed over the whole sphere, light that is always linear but with an orientation
+		$\alpha$ uniformly random, so that $\vec{s}=(\cos2\alpha,\sin2\alpha,0)$, and light that
+		jumps at random between two orthogonal states, say the horizontal and the vertical one,
+		$\vec{s}=(\pm1,0,0)$ with equal probabilities. In the three cases $\braket{\vec{s}}=0$,
+		so $\Phi=\frac{1}{2}\sigma_{0}$ by \eqref{eq:StokesFromCoherence} and the three beams
+		are, for every second order measurement, the same unpolarised light. Their second
+		moments, on the other hand, are different,
+
+		\begin{equation}
+			\Sigma_{\mathrm{sphere}}=\frac{1}{3}\begin{bmatrix}1&0&0\\0&1&0\\0&0&1\end{bmatrix}, \qquad \Sigma_{\mathrm{linear}}=\frac{1}{2}\begin{bmatrix}1&0&0\\0&1&0\\0&0&0\end{bmatrix}, \qquad \Sigma_{\mathrm{jump}}=\begin{bmatrix}1&0&0\\0&0&0\\0&0&0\end{bmatrix},
+		\end{equation}
+		where for the second one we used
+		$\braket{\cos^{2}2\alpha}=\braket{\sin^{2}2\alpha}=\frac{1}{2}$ and
+		$\braket{\sin2\alpha\cos2\alpha}=0$. The difference is physical and measurable:
+		$\Sigma_{11}=\braket{S_{1}^{2}}=\braket{(I_{H}-I_{V})^{2}}$ is the mean square of the
+		difference of the intensities behind a polarising beam splitter, which is largest in the
+		third beam, where one of the two detectors always receives all the light, and smallest
+		in the first. A second moment of the Stokes parameters is a fourth order moment of the
+		field, and this is the reason why no matrix of second order, $\Phi$ or $\Gamma(\tau)$,
+		can see it. To handle it with the same algebra we collect the products of components
+		into the four component vector
+		$y=\vec{\mathcal{E}}\otimes\vec{\mathcal{E}}^{*}=(\mathcal{E}_{1}\mathcal{E}_{1}^{*},\mathcal{E}_{1}\mathcal{E}_{2}^{*},\mathcal{E}_{2}\mathcal{E}_{1}^{*},\mathcal{E}_{2}\mathcal{E}_{2}^{*})^{\mathsf{T}}$,
+		in terms of which the Stokes parameters \eqref{eq:InstantaneousStokes} are linear,
+
+		\begin{equation}\label{eq:StokesLinearMap}
+			\begin{bmatrix}S_{0}\\S_{1}\\S_{2}\\S_{3}\end{bmatrix}=\underbrace{\begin{bmatrix}1&0&0&1\\1&0&0&-1\\0&1&1&0\\0&-i&i&0\end{bmatrix}}_{A}\begin{bmatrix}\mathcal{E}_{1}\mathcal{E}_{1}^{*}\\\mathcal{E}_{1}\mathcal{E}_{2}^{*}\\\mathcal{E}_{2}\mathcal{E}_{1}^{*}\\\mathcal{E}_{2}\mathcal{E}_{2}^{*}\end{bmatrix},
+		\end{equation}
+		and we define the fourth order coherence matrix $\Gamma^{(2)}=\braket{y\,y^{\dagger}}$,
+		a $4\times4$ Hermitian positive semidefinite matrix of entries
+		$\braket{\mathcal{E}_{j}\mathcal{E}_{k}^{*}\mathcal{E}_{l}^{*}\mathcal{E}_{m}}$. Since
+		the $S_{\mu}$ are real, the matrix of all their second moments,
+		$C=\braket{S_{\mu}S_{\nu}}$, is $C=\braket{SS^{\dagger}}=A\,\Gamma^{(2)}A^{\dagger}$.
+		The rows of $A$ are orthogonal and of squared norm two, $AA^{\dagger}=2I_{4}$, so
+		$A/\sqrt{2}$ is unitary and $C/2$ is unitarily similar to $\Gamma^{(2)}$: they have the
+		same eigenvalues, and in particular
+		$\mathrm{tr}\,\Gamma^{(2)}=\frac{1}{2}\mathrm{tr}\,C=\braket{S_{0}^{2}}$. With $S_{0}=1$
+		the matrix $C$ is
+		$\left[\begin{smallmatrix}1&\braket{\vec{s}}^{\mathsf{T}}\\\braket{\vec{s}}&\Sigma\end{smallmatrix}\right]$,
+		so the first and the second moments of the state live together in the same matrix.
+
+		The transformation of these moments by an optical element is simple in two cases and
+		instructive in the third. For a frequency independent unitary element each realisation
+		is rotated, $\vec{s}\,'=O\vec{s}$ with $O$ the rotation of the sphere of
+		\eqref{eq:MuellerRetarderGeneral}, hence $\braket{\vec{s}\,'}=O\braket{\vec{s}}$,
+		$\Sigma'=O\Sigma O^{\mathsf{T}}$ and $K'=OKO^{\mathsf{T}}$: the eigenvalues
+		$\lambda_{i}$ are invariant, exactly like $P$. For the retarder,
+		\eqref{eq:RetarderShift} says that in each product of $y$ the factors with the index of
+		the slow axis are evaluated at $t-\tau_{\delta}$ and the others at $t$, so every entry
+		of $\Gamma^{(2)}$ becomes a fourth order correlation at displaced arguments, the exact
+		analogue of \eqref{eq:RetarderCoherence}. A fourth order function is not fixed by the
+		second order one in general, and a closed rule requires a model of the source, which we
+		shall see in a particular case further on. What the two rules have in common is that the
+		shifts do not commute with the matrix products, which is why the elements that
+		depolarise do not obey the group law of Jones and Mueller matrices.
+
+		The determinant of $\Gamma^{(2)}$ allows a degree of polarisation of second order to be
+		defined by analogy with \eqref{eq:DegreeFromDet},
+		$P^{(2)}=\sqrt{1-4\det\Gamma^{(2)}/(\mathrm{tr}\,\Gamma^{(2)})^{2}}$
+		\citep{hernandezcely2023thesis}, which equals one for a fully polarised state because
+		then $y$ is deterministic and $\Gamma^{(2)}=yy^{\dagger}$ has rank one. Its content can
+		be made explicit. By the Schur complement, the determinant of $C$ with $S_{0}=1$ is
+		$\det C=\det(\Sigma-\braket{\vec{s}}\braket{\vec{s}}^{\mathsf{T}})=\det K$, and from
+		$C=A\Gamma^{(2)}A^{\dagger}$ and $|\det A|^{2}=\det(AA^{\dagger})=2^{4}$ we obtain
+		$\det\Gamma^{(2)}=\det K/16$ with $\mathrm{tr}\,\Gamma^{(2)}=1$, so that
+
+		\begin{equation}\label{eq:SecondOrderDegree}
+			P^{(2)}=\sqrt{1-\frac{\det K}{4}},
+		\end{equation}
+		and $\det K\leq\left(\frac{1-P^{2}}{3}\right)^{3}\leq\frac{1}{27}$ because the three
+		eigenvalues of $K$ are non negative with sum $1-P^{2}$. The quantity is thus a function
+		of the covariance alone, but it is confined to the narrow interval
+		$P^{(2)}\geq\sqrt{107/108}\approx0.995$, and it would take a very sharp measurement to
+		tell two beams apart with it. Moreover $\det K$ vanishes not only for a fully polarised
+		beam but whenever the states of the beam lie in one plane, since then $K$ has got a zero
+		eigenvalue: the second and the third beams above, both unpolarised, have
+		$\Sigma_{\mathrm{linear}}$ and $\Sigma_{\mathrm{jump}}$ singular and therefore
+		$P^{(2)}=1$, the value of a fully polarised beam, while the uniform beam reaches the
+		lower bound. $P^{(2)}$ measures, then, how far the cloud of states is from lying in a
+		plane, and not how polarised the beam is. A more sensitive proposal of the same
+		group \citep{hernandezcely2023second} defines a coherence function of the state,
+		$\gamma_{GP}(\tau)=\braket{\vec{s}^{\mathsf{T}}(t)\,\Lambda\,\vec{s}(t+\tau)}$ with
+		$\Lambda$ a real symmetric $3\times3$ matrix, and $P'^{(2)}=\sqrt{\gamma_{GP}(0)}$, that
+		is,
+
+		\begin{equation}
+			\left[P'^{(2)}\right]^{2}=\sum_{n,m=1}^{3}\Lambda_{nm}\braket{S_{n}S_{m}}=\mathrm{tr}\left(\Lambda\,\Sigma\right).
+		\end{equation}
+		For $\Lambda=\hat{s}\hat{s}^{\mathsf{T}}$ with $\hat{s}=\braket{\vec{s}}/P$ the mean
+		direction, it is $P'^{(2)}=\sqrt{\braket{(\hat{s}\cdot\vec{s})^{2}}}$, the root mean
+		square of the projection of the state on the mean direction, which is one for a
+		deterministic state and, since
+		$\braket{(\hat{s}\cdot\vec{s})^{2}}\geq\braket{\hat{s}\cdot\vec{s}}^{2}=P^{2}$ by the
+		Cauchy-Schwarz inequality, never smaller than $P$.
+
+	\subsection{Probability distributions on the Poincaré sphere}\label{sec:PoincareDistributions}
+
+		Moments summarise a distribution but they are not a model of it. To say how the states
+		of a beam are spread over the sphere we need a probability density $f(\vec{s})$ with
+		respect to the area element
+		$\mathrm{d}\Omega=\sin\vartheta\,\mathrm{d}\vartheta\,\mathrm{d}\varphi$, normalised as
+		$\int_{S^{2}}f\,\mathrm{d}\Omega=1$, from which the moments of the previous subsection
+		are $\braket{\vec{s}}=\int\vec{s}\,f\,\mathrm{d}\Omega$ and
+		$\Sigma=\int\vec{s}\,\vec{s}^{\,\mathsf{T}}f\,\mathrm{d}\Omega$. The distribution of
+		each Stokes parameter taken separately is known for Gaussian fields
+		\citep{barakat1987statistics,brosseau1991statistics,brosseau1998fundamentals}, but it
+		does not behave well under a retarder, which mixes the three parameters among
+		themselves, and for this reason the thesis \citep{hernandezcely2023thesis} resorts to
+		the directional distributions of the statistics on the sphere
+		\citep{mardia2000directional}, whose parameters are the moments themselves.
+
+		The simplest one is the von Mises-Fisher distribution \citep{fisher1953dispersion},
+
+		\begin{equation}\label{eq:vMF}
+			f(\vec{s};\kappa)=\frac{\kappa}{4\pi\sinh\kappa}\,e^{\kappa\,\hat{\mu}\cdot\vec{s}}, \qquad \kappa\geq0,
+		\end{equation}
+		where the unit vector $\hat{\mu}$ is the mean direction and $\kappa$ the concentration.
+		The prefactor is the normalisation: taking the polar axis along $\hat{\mu}$ and calling
+		$u=\cos\vartheta$,
+
+		\begin{equation}
+			c(\kappa)=\int_{S^{2}}e^{\kappa\cos\vartheta}\,\mathrm{d}\Omega=2\pi\int_{-1}^{1}e^{\kappa u}\,\mathrm{d}u=2\pi\,\frac{e^{\kappa}-e^{-\kappa}}{\kappa}=\frac{4\pi\sinh\kappa}{\kappa}.
+		\end{equation}
+		The moments follow from derivatives of $c$ with respect to $\kappa$, since
+		$\partial_{\kappa}c=\int(\hat{\mu}\cdot\vec{s})\,e^{\kappa\hat{\mu}\cdot\vec{s}}\,\mathrm{d}\Omega$
+		and the same holds for higher derivatives. The component of $\braket{\vec{s}}$ along
+		$\hat{\mu}$ is $c_{\kappa}/c=\partial_{\kappa}\ln c=\coth\kappa-1/\kappa$, and the
+		perpendicular ones vanish because the integrand is odd under $\varphi\to\varphi+\pi$, so
+		that
+
+		\begin{equation}\label{eq:vMFmean}
+			\braket{\vec{s}}=L(\kappa)\,\hat{\mu}, \qquad P=L(\kappa)=\coth\kappa-\frac{1}{\kappa},
+		\end{equation}
+		the Langevin function, which is the same function that gives the magnetisation of a
+		classical paramagnet, with $L\approx\kappa/3$ for small $\kappa$ and
+		$L\approx1-1/\kappa$ for large $\kappa$. The second moment needs one more derivative,
+		$c_{\kappa\kappa}=4\pi(\kappa^{2}\sinh\kappa-2\kappa\cosh\kappa+2\sinh\kappa)/\kappa^{3}$,
+		from which $\braket{(\hat{\mu}\cdot\vec{s})^{2}}=c_{\kappa\kappa}/c=1-2L/\kappa$, and
+		since the density has axial symmetry the remaining weight $2L/\kappa$ is shared equally
+		by the two perpendicular directions,
+
+		\begin{equation}
+			\Sigma=\left(1-\frac{2L}{\kappa}\right)\hat{\mu}\hat{\mu}^{\mathsf{T}}+\frac{L}{\kappa}\left(I_{3}-\hat{\mu}\hat{\mu}^{\mathsf{T}}\right).
+		\end{equation}
+		Physically \eqref{eq:vMF} describes a state that fluctuates around a mean state with the
+		same spread in every direction, circular contours on the sphere. For $\kappa\to0$ it is
+		uniform, $P=0$ and $\Sigma=I_{3}/3$, which is the first beam of the previous subsection;
+		for $\kappa\to\infty$ it becomes a delta at $\hat{\mu}$, $P=1$, the fully polarised
+		beam. It is, among all the distributions with a given mean $\braket{\vec{s}}$, the one
+		that commits to least, and it has got exactly three parameters, the two angles of
+		$\hat{\mu}$ and $\kappa$, as many as the three components of $\braket{\vec{s}}$: it
+		contains nothing that $\Phi$ does not contain, and $\kappa=L^{-1}(P)$. The thesis,
+		following \citep{salazar2019statistical}, takes \eqref{eq:vMF} as the density of the
+		state of polarisation of a field with Gaussian fluctuations, comparing its marginals with
+		those found by Barakat and by Brosseau and collaborators. The identification can only be
+		approximate. For a circular Gaussian spinor of polarisation matrix $\Phi$ the density of
+		$\vec{\mathcal{E}}$ is $\exp(-\vec{\mathcal{E}}^{\dagger}\Phi^{-1}\vec{\mathcal{E}})/(\pi^{2}\det\Phi)$.
+		Writing $\vec{\mathcal{E}}=r\,e^{i\varphi_{0}}\hat{e}$, with $\hat{e}$ a unit spinor
+		whose Stokes vector $\hat{e}^{\dagger}\vec{\sigma}\hat{e}$ is $\vec{s}$, the volume
+		element of $\mathbb{C}^{2}$ is proportional to
+		$r^{3}\,\mathrm{d}r\,\mathrm{d}\varphi_{0}\,\mathrm{d}\Omega$, and the integrals over the
+		global phase and over $r$, with $\int_{0}^{\infty}r^{3}e^{-br^{2}}\mathrm{d}r=1/2b^{2}$,
+		leave $f(\vec{s})\propto(\hat{e}^{\dagger}\Phi^{-1}\hat{e})^{-2}$. For a $2\times2$
+		matrix $\Phi^{-1}=(\mathrm{tr}\,\Phi\,\sigma_{0}-\Phi)/\det\Phi$, which by
+		\eqref{eq:StokesFromCoherence} is
+		$(S_{0}\sigma_{0}-\vec{S}\cdot\vec{\sigma})/(2\det\Phi)$, so that
+		$\hat{e}^{\dagger}\Phi^{-1}\hat{e}=S_{0}(1-P\,\hat{\mu}\cdot\vec{s})/(2\det\Phi)$ with
+		$\hat{\mu}=\vec{S}/|\vec{S}|$, and normalising with
+		$2\pi\int_{-1}^{1}(1-Pu)^{-2}\mathrm{d}u=4\pi/(1-P^{2})$,
+
+		\begin{equation}\label{eq:GaussianStateDensity}
+			f(\vec{s})=\frac{1-P^{2}}{4\pi\left(1-P\,\hat{\mu}\cdot\vec{s}\right)^{2}} .
+		\end{equation}
+		It has circular contours around $\hat{\mu}$, as \eqref{eq:vMF} has, but it decays as a
+		power and not as an exponential, and it coincides with \eqref{eq:vMF} for no value of
+		$\kappa$. Its mean is not $P\hat{\mu}$ either, because the intensity of a Gaussian
+		field fluctuates and $P=|\braket{\vec{S}}|/\braket{S_{0}}$ is the ratio of the means and
+		not the mean of the ratio $\vec{S}/S_{0}$. The von Mises-Fisher density is therefore a
+		model with the right symmetry and the fewest assumptions, and not the exact law of
+		thermal light.
+
+		When the spread is not the same in every direction the minimal enlargement is to add a
+		quadratic form to the exponent, which gives the Fisher-Bingham distribution
+		\citep{kent1982fisher},
+
+		\begin{equation}\label{eq:FisherBingham}
+			f(\vec{s})=\frac{1}{c}\exp\left\{\kappa\,\hat{\mu}\cdot\vec{s}+\vec{s}^{\,\mathsf{T}}A\,\vec{s}\right\},
+		\end{equation}
+		with $A$ a real symmetric $3\times3$ matrix. Because $|\vec{s}|=1$, adding a multiple of
+		the identity to $A$ only multiplies the density by a constant that the normalisation
+		absorbs, so $A$ can be taken traceless. For $\kappa=0$ the density is even,
+		$f(\vec{s})=f(-\vec{s})$, and then $\braket{\vec{s}}=0$ whatever $A$ may be: this is the
+		Bingham distribution, and it contains the other two beams of the previous subsection.
+		With $A=b\,\hat{\mu}\hat{\mu}^{\mathsf{T}}$ and $b>0$ the density has two antipodal
+		caps, the light that jumps between two orthogonal states; with
+		$A=-b\,\hat{e}_{3}\hat{e}_{3}^{\mathsf{T}}$ the density piles up on the equator, a
+		girdle, the light that is always linear with a random orientation. When $\kappa>0$ and
+		$A$ is negative along $\hat{\mu}$ the states pile up on a parallel of the sphere, a ring
+		around $\hat{\mu}$, because $e^{-b(\hat{\mu}\cdot\vec{s}-u_{0})^{2}}$ has the form
+		\eqref{eq:FisherBingham} with $\kappa=2bu_{0}$ and
+		$A=-b\,\hat{\mu}\hat{\mu}^{\mathsf{T}}$, and we shall meet such rings at the output of a
+		retarder.
+
+		The case with a single maximum and elliptical contours is the distribution of Kent
+		\citep{kent1982fisher}, in which
+		$A=\beta(\vec{\gamma}_{2}\vec{\gamma}_{2}^{\mathsf{T}}-\vec{\gamma}_{3}\vec{\gamma}_{3}^{\mathsf{T}})$
+		for three orthonormal vectors $\vec{\gamma}_{i}$,
+
+		\begin{equation}\label{eq:Kent}
+			f(\vec{s};\kappa,\beta)=\frac{1}{c(\kappa,\beta)}\exp\left\{\kappa\,\vec{\gamma}_{1}\cdot\vec{s}+\beta\left[(\vec{\gamma}_{2}\cdot\vec{s})^{2}-(\vec{\gamma}_{3}\cdot\vec{s})^{2}\right]\right\},
+		\end{equation}
+		with $\vec{\gamma}_{1}$ the mean direction, $\kappa$ the concentration around it and
+		$\beta$ the ellipticity of the contours, which are elongated along $\vec{\gamma}_{2}$
+		for $\beta>0$; the density has a single maximum at $\vec{\gamma}_{1}$ when
+		$2\beta<\kappa$. Its normalisation is a series of modified Bessel functions $I_{\nu}$,
+
+		\begin{equation}
+			c(\kappa,\beta)=2\pi^{3/2}\sum_{j=0}^{\infty}\frac{(2j)!}{4^{j}\,(j!)^{2}}\,\beta^{2j}\left(\frac{\kappa}{2}\right)^{-2j-1/2}I_{2j+1/2}(\kappa),
+		\end{equation}
+		which for $\beta=0$ reduces to $4\pi\sinh\kappa/\kappa$ because
+		$I_{1/2}(\kappa)=\sqrt{2/\pi\kappa}\,\sinh\kappa$. Its moments follow again from
+		derivatives of $c$, and this time we derive them in full, because they are the ones that the transformation of the second moment will need. The density is invariant under
+		$\vec{\gamma}_{2}\cdot\vec{s}\to-\vec{\gamma}_{2}\cdot\vec{s}$ and under
+		$\vec{\gamma}_{3}\cdot\vec{s}\to-\vec{\gamma}_{3}\cdot\vec{s}$ separately, so
+		$\braket{\vec{\gamma}_{2}\cdot\vec{s}}=\braket{\vec{\gamma}_{3}\cdot\vec{s}}=0$ and
+		every crossed moment
+		$\braket{(\vec{\gamma}_{i}\cdot\vec{s})(\vec{\gamma}_{j}\cdot\vec{s})}$ with $i\neq j$
+		vanishes: the $\vec{\gamma}_{i}$ are the eigenvectors of $\Sigma$. For the rest,
+		$\partial_{\kappa}c$, $\partial_{\kappa}^{2}c$ and $\partial_{\beta}c$ are the integrals
+		of $\vec{\gamma}_{1}\cdot\vec{s}$, $(\vec{\gamma}_{1}\cdot\vec{s})^{2}$ and
+		$(\vec{\gamma}_{2}\cdot\vec{s})^{2}-(\vec{\gamma}_{3}\cdot\vec{s})^{2}$ against the
+		unnormalised density, so that
+
+		\begin{equation}
+			\braket{\vec{s}}=\frac{c_{\kappa}}{c}\,\vec{\gamma}_{1}, \qquad \lambda_{1}=\frac{c_{\kappa\kappa}}{c}, \qquad \lambda_{2}-\lambda_{3}=\frac{c_{\beta}}{c},
+		\end{equation}
+		and with $\lambda_{1}+\lambda_{2}+\lambda_{3}=1$,
+
+		\begin{equation}\label{eq:KentMoments}
+			P=\frac{c_{\kappa}}{c}, \qquad \lambda_{1}=\frac{c_{\kappa\kappa}}{c}, \qquad \lambda_{2}=\frac{c-c_{\kappa\kappa}+c_{\beta}}{2c}, \qquad \lambda_{3}=\frac{c-c_{\kappa\kappa}-c_{\beta}}{2c}.
+		\end{equation}
+		The distribution has five parameters, the three angles that orient the frame
+		$\vec{\gamma}_{i}$ together with $\kappa$ and $\beta$, and they are fixed by
+		$\braket{\vec{s}}$ and $\Sigma$: the frame by the eigenvectors of $\Sigma$, and the pair
+		$(\kappa,\beta)$ by the two numbers $P=c_{\kappa}/c$ and
+		$\lambda_{2}-\lambda_{3}=c_{\beta}/c$, which is why a beam whose state is anisotropic
+		cannot be described by $\Phi$ alone and needs the fourth order information of $\Sigma$.
+		Conversely, once the first two moments have been transformed by an optical element, the
+		Kent distribution with the new moments is the model of the output, the mean direction
+		giving $\vec{\gamma}_{1}$ and the eigenvectors of $\Sigma$ restricted to the plane
+		perpendicular to it giving $\vec{\gamma}_{2}$ and $\vec{\gamma}_{3}$. It does not mean that the true
+		distribution is of the Kent type, only that the Kent distribution is the simplest one
+		that shares its first two moments.
+
+	\subsection{Depolarisation by a retarder of arbitrary eigenstates}\label{sec:RetarderDepolarisation}
+
+		Let a fully polarised beam, of Jones spinor $\vec{a}$ with $|\vec{a}|=1$, have the
+		factorised coherence \eqref{eq:FactorisedCoherence},
+		$\Gamma(\tau)=\vec{a}\vec{a}^{\dagger}\gamma(\tau)$, and let it cross a retarder of
+		eigenstates $\ket{\psi_{1}},\ket{\psi_{2}}$ and delay $\tau_{\delta}$. In the basis of
+		the eigenstates, $V=[\ket{\psi_{1}},\ket{\psi_{2}}]$, the spinor has components
+		$c_{j}=\braket{\psi_{j}|\vec{a}}$ and $\tilde{\Phi}=V^{\dagger}\Phi V$ has entries
+		$c_{j}c_{k}^{*}$, while the projectors of \eqref{eq:RetarderShift} are
+		$\Pi_{1}=\mathrm{diag}(1,0)$ and $\Pi_{2}=\mathrm{diag}(0,1)$. Equation
+		\eqref{eq:RetarderCoherence} keeps the diagonal entries and puts the lagged correlation
+		in the off diagonal ones,
+		$\tilde{\Gamma}_{12}(\tau_{\delta})=c_{1}c_{2}^{*}\gamma(\tau_{\delta})$ and
+		$\tilde{\Gamma}_{21}(-\tau_{\delta})=c_{2}c_{1}^{*}\gamma(-\tau_{\delta})=c_{2}c_{1}^{*}\gamma^{*}(\tau_{\delta})$,
+		so
+
+		\begin{equation}\label{eq:EllipticRetarderCoherence}
+			\tilde{\Phi}'=\begin{bmatrix}|c_{1}|^{2} & c_{1}c_{2}^{*}\,\gamma(\tau_{\delta})\\ c_{2}c_{1}^{*}\,\gamma^{*}(\tau_{\delta}) & |c_{2}|^{2}\end{bmatrix}.
+		\end{equation}
+		For a monochromatic beam $\gamma(\tau_{\delta})=e^{i\delta}$ and this is the Jones
+		result, a phase for the off diagonal entries. In general the modulus of
+		$\gamma(\tau_{\delta})$ multiplies them, and when the delay is longer than the coherence
+		time $\gamma\to0$ and $\tilde{\Phi}'$ becomes diagonal: the output is an incoherent
+		mixture of the two eigenstates with probabilities $|c_{1}|^{2}$ and $|c_{2}|^{2}$, since
+		all the information that tied the phase of one component to the other has been lost in
+		the delay. The determinant and the trace are
+
+		\begin{equation}
+			\det\tilde{\Phi}'=|c_{1}|^{2}|c_{2}|^{2}-|c_{1}|^{2}|c_{2}|^{2}|\gamma(\tau_{\delta})|^{2}=|c_{1}|^{2}|c_{2}|^{2}\left(1-|\gamma(\tau_{\delta})|^{2}\right), \qquad \mathrm{tr}\,\tilde{\Phi}'=|c_{1}|^{2}+|c_{2}|^{2}=1,
+		\end{equation}
+		where the product of the two off diagonal entries is
+		$c_{1}c_{2}^{*}c_{2}c_{1}^{*}|\gamma|^{2}$, and the invariance of determinant and trace
+		under the change of basis $V$ lets us insert them in \eqref{eq:DegreeFromDet},
+
+		\begin{equation}\label{eq:RetarderDegree}
+			P(\tau_{\delta})=\sqrt{1-4|c_{1}|^{2}|c_{2}|^{2}\left(1-|\gamma(\tau_{\delta})|^{2}\right)}.
+		\end{equation}
+		The coefficients have a geometrical meaning. Let $\hat{n}$ be the point of the Poincaré
+		sphere of the eigenstate $\ket{\psi_{1}}$, the axis \eqref{eq:RetarderAxis} of the
+		retarder, and $\vec{s}$ the point of the input. The probability of finding the input in
+		$\ket{\psi_{1}}$ is $|c_{1}|^{2}=\mathrm{tr}(\Pi_{1}\Phi)$, and expanding both matrices
+		as in \eqref{eq:StokesFromCoherence},
+		$\Pi_{1}=\frac{1}{2}(\sigma_{0}+\hat{n}\cdot\vec{\sigma})$ and
+		$\Phi=\frac{1}{2}(\sigma_{0}+\vec{s}\cdot\vec{\sigma})$, together with
+		$\mathrm{tr}(\sigma_{i}\sigma_{j})=2\delta_{ij}$ and $\mathrm{tr}\,\sigma_{i}=0$ for
+		$i\geq1$,
+
+		\begin{equation}
+			|c_{1}|^{2}=\frac{1}{4}\,\mathrm{tr}\left[\left(\sigma_{0}+\hat{n}\cdot\vec{\sigma}\right)\left(\sigma_{0}+\vec{s}\cdot\vec{\sigma}\right)\right]=\frac{1}{4}\left(2+2\,\hat{n}\cdot\vec{s}\right)=\frac{1+\hat{n}\cdot\vec{s}}{2}, \qquad |c_{2}|^{2}=\frac{1-\hat{n}\cdot\vec{s}}{2},
+		\end{equation}
+		and then
+		$4|c_{1}|^{2}|c_{2}|^{2}=(1+\hat{n}\cdot\vec{s})(1-\hat{n}\cdot\vec{s})=1-(\hat{n}\cdot\vec{s})^{2}=\sin^{2}\Theta$,
+		with $\Theta$ the angle between $\hat{n}$ and $\vec{s}$ on the sphere. Therefore
+
+		\begin{equation}\label{eq:RetarderDegreeGeometric}
+			\boxed{P(\tau_{\delta})^{2}=1-\left(1-|\gamma(\tau_{\delta})|^{2}\right)\sin^{2}\Theta=\left(\hat{n}\cdot\vec{s}\right)^{2}+|\gamma(\tau_{\delta})|^{2}\sin^{2}\Theta }.
+		\end{equation}
+		The retarder can only depolarise by comparing the two components of the field, so when
+		the input is one of its eigenstates, $\Theta=0$ or $\pi$ and all the power sits in one
+		component, there is nothing to compare and $P=1$ whatever the delay. The comparison is
+		most sensitive when the two components carry the same power, $\Theta=\pi/2$, and then
+		$P=|\gamma(\tau_{\delta})|$, the minimum: the degree of polarisation of the output is
+		the degree of coherence of the source evaluated at the delay of the plate. For
+		$\tau_{\delta}\ll\tau_{C}$ we have $|\gamma|\approx1$ and $P\approx1$ for every input,
+		which is the Jones calculus of Chapter~\ref{chap:Polarisation} and the reason why zero
+		order plates do not depolarise.
+
+		The two cases most used in the laboratory follow from \eqref{eq:StokesFromAlphaChi}. For
+		a plate with linear eigenstates, $\ket{\psi_{1}}=\ket{0;0}$ and $\hat{n}=(1,0,0)$, and
+		for an input $\ket{\alpha;\chi}$ we have $\hat{n}\cdot\vec{s}=\cos2\alpha\cos2\chi$, so
+		that
+
+		\begin{equation}\label{eq:LinearRetarderDegree}
+			P_{\mathrm{lin}}=\sqrt{1-\left(1-\cos^{2}2\alpha\cos^{2}2\chi\right)\left(1-|\gamma(\tau_{\delta})|^{2}\right)}, \qquad 1-\cos^{2}2\alpha\cos^{2}2\chi=\sin^{2}2\chi+\cos^{2}2\chi\sin^{2}2\alpha .
+		\end{equation}
+		A linear input, $\chi=0$, is not depolarised when $\alpha=0$ or $\pi/2$, that is, when
+		it is aligned with the axes of the plate, and it is depolarised the most, down to
+		$P=|\gamma|$, when $\alpha=\pi/4$ and the two components have equal power; a circular
+		input, $\chi=\pm\pi/4$, has $\sin^{2}2\chi=1$ and gives $P=|\gamma(\tau_{\delta})|$ for
+		every $\alpha$, as in Figure~\ref{fig:PolDegreeLinear}. For a plate with circular
+		eigenstates, which is the birefringent of Chapter~\ref{chap:Polarisation} whose axis is
+		$\hat{n}=(0,0,\mp1)$, we have $(\hat{n}\cdot\vec{s})^{2}=S_{3}^{2}=\sin^{2}2\chi$ and
+
+		\begin{equation}\label{eq:CircularRetarderDegree}
+			P_{\mathrm{circ}}=\sqrt{1-\cos^{2}2\chi\left(1-|\gamma(\tau_{\delta})|^{2}\right)},
+		\end{equation}
+		which does not depend on $\alpha$, is one for circular light, its eigenstates, and is
+		$|\gamma|$ for linear light of any orientation. The orientation does not matter in this
+		case because the formula only needs the power in each of the two circular components,
+		and a rotation of the ellipse changes the phase between those components and not their
+		powers.
+
+		\begin{figure}[htbp]
+			\centering
+			\includegraphics[width=0.8\linewidth]{Chapter 6/Figures/PolDegreeLinearRetarder.pdf}
+			\caption{Degree of polarisation of a fully polarised elliptical beam after a retarder with linear eigenstates, as a function of the orientation $\alpha$ of its ellipse and for three ellipticities $\chi$, when the delay of the plate is comparable with the coherence time of a source of Gaussian coherence function, here with $|\gamma(\tau_{\delta})|=0.28$. The linear beam, $\chi=0$, is not depolarised when it is aligned with the axes of the plate and is depolarised the most at $\alpha=\pi/4$, while the circular beams, $\chi=\pm\pi/4$, have the constant value $P=|\gamma(\tau_{\delta})|$.}
+			\label{fig:PolDegreeLinear}
+		\end{figure}
+
+		To follow the state and not only its modulus we apply the Stokes definitions to
+		\eqref{eq:EllipticRetarderCoherence}. In the eigenbasis the combination $S_{2}+iS_{3}$
+		is $(\Phi_{12}+\Phi_{21})+i\cdot i(\Phi_{21}-\Phi_{12})=2\Phi_{12}$, so
+		$\tilde{S}_{2}'+i\tilde{S}_{3}'=2c_{1}c_{2}^{*}\gamma(\tau_{\delta})=\gamma(\tau_{\delta})\left(\tilde{S}_{2}+i\tilde{S}_{3}\right)$
+		while $\tilde{S}_{0}$ and $\tilde{S}_{1}=|c_{1}|^{2}-|c_{2}|^{2}$ do not change. Writing
+		$\gamma=\gamma_{r}+i\gamma_{i}$ for the real and imaginary parts and separating the real
+		and imaginary parts of the product,
+
+		\begin{equation}\label{eq:DepolarisationMueller}
+			\begin{bmatrix}\tilde{S}_{0}'\\\tilde{S}_{1}'\\\tilde{S}_{2}'\\\tilde{S}_{3}'\end{bmatrix}=\underbrace{\begin{bmatrix}1&0&0&0\\0&1&0&0\\0&0&\mathrm{Re}\,\gamma&-\mathrm{Im}\,\gamma\\0&0&\mathrm{Im}\,\gamma&\mathrm{Re}\,\gamma\end{bmatrix}}_{M_{\gamma}(\tau_{\delta})}\begin{bmatrix}\tilde{S}_{0}\\\tilde{S}_{1}\\\tilde{S}_{2}\\\tilde{S}_{3}\end{bmatrix}.
+		\end{equation}
+		For $\gamma=e^{i\delta}$ it is exactly the Mueller matrix \eqref{eq:MuellerLinRetarder}
+		of the linear retarder. In general $\gamma=|\gamma|e^{i\phi}$ and the block that acts on
+		$(S_{2},S_{3})$ is a rotation by $\phi=\arg\gamma$ times a contraction by $|\gamma|$:
+		the retarder behaves as an ideal retarder of retardance $\arg\gamma(\tau_{\delta})$,
+		which for narrowband light is close to the central retardance
+		$\tilde{\delta}=2\pi\tilde{\nu}\tau_{\delta}$, followed by a partial depolariser that
+		shrinks $S_{2}$ and $S_{3}$ by $|\gamma(\tau_{\delta})|$ and leaves $S_{1}$ alone, which
+		is natural, because $S_{1}$ is the difference of the powers in the two components and a
+		delay cannot change it, while $S_{2}$ and $S_{3}$ are the correlation between them and
+		it is the correlation that the delay destroys. The matrix has also a second reading,
+		which is the one that closes the debt with Chapter~\ref{chap:Polarisation}. Since
+		$\gamma(\tau)=\int\rho(\nu)e^{i2\pi\nu\tau}\mathrm{d}\nu$, its real and imaginary parts
+		are $\int\rho\cos(2\pi\nu\tau_{\delta})\,\mathrm{d}\nu$ and
+		$\int\rho\sin(2\pi\nu\tau_{\delta})\,\mathrm{d}\nu$, and therefore
+
+		\begin{equation}\label{eq:DepolarisationEnsemble}
+			M_{\gamma}(\tau_{\delta})=\int_{\mathbb{R}}\rho(\nu)\,M_{W}\left(2\pi\nu\tau_{\delta}\right)\mathrm{d}\nu,
+		\end{equation}
+		with $M_{W}(\delta)$ the Mueller matrix of the plate at retardance $\delta$. This is the
+		ensemble \eqref{eq:MuellerEnsemble} with the discrete probabilities $p_{k}$ replaced by
+		the normalised spectrum of the source: every frequency of the beam sees a different
+		retardance $\delta(\nu)=2\pi\nu\tau_{\delta}$, rotates the sphere by a different angle,
+		and the detector adds the Stokes vectors of the frequencies because different
+		frequencies do not interfere in the average, so the sphere is shrunk exactly as the
+		average of unit vectors pointing in different directions shortens the resultant. It is
+		the same depolarisation that Dlugnikov obtained by integrating the Mueller matrix over
+		the spectrum \citep{dlugnikov1984changes}, as is reported in
+		\citep{hernandezcely2023thesis}, here derived without leaving the Jones formalism. A
+		last remark on this matrix is that the map
+		$\tilde{\Phi}\to\tilde{\Phi}\circ\left[\begin{smallmatrix}1&\gamma\\\gamma^{*}&1\end{smallmatrix}\right]$,
+		with $\circ$ the entrywise product, leaves the populations of $\tilde{\Phi}$ alone and
+		multiplies its coherences by $\gamma$, which is the dephasing channel of a two level
+		system whose coherence decays as the coherence function of the source: the decoherence
+		of Chapter~\ref{chap:Polarisation} with its time scale made explicit.
+
+		An arbitrary axis is obtained from this result by a change of basis. The unitary $V$ is,
+		by \eqref{eq:RetarderPauli}, an elliptical retarder up to a global phase, and by
+		\eqref{eq:MuellerRetarderGeneral} its Mueller matrix is a rotation $O$ of the sphere
+		that takes the point $(1,0,0)$ of the horizontal state to the axis $\hat{n}$ of the
+		plate. The Stokes vector in the eigenbasis is therefore
+		$\tilde{\vec{S}}=O^{\mathsf{T}}\vec{S}$, and the output in the original basis is
+		$\vec{S}\,'=O\,M_{\gamma}\,O^{\mathsf{T}}\vec{S}$. The $3\times3$ block of
+		\eqref{eq:DepolarisationMueller} is
+		$\hat{e}_{1}\hat{e}_{1}^{\mathsf{T}}+|\gamma|\left[R(\hat{e}_{1},\phi)-\hat{e}_{1}\hat{e}_{1}^{\mathsf{T}}\right]$,
+		with $R(\hat{n},\phi)$ the rotation about $\hat{n}$ by $\phi$, and since
+		$O\,R(\hat{e}_{1},\phi)\,O^{\mathsf{T}}=R(O\hat{e}_{1},\phi)=R(\hat{n},\phi)$ and
+		$O\hat{e}_{1}\hat{e}_{1}^{\mathsf{T}}O^{\mathsf{T}}=\hat{n}\hat{n}^{\mathsf{T}}$,
+
+		\begin{equation}\label{eq:GeneralDepolarisation}
+			\vec{S}\,'=\left(1-|\gamma|\right)\left(\hat{n}\cdot\vec{S}\right)\hat{n}+|\gamma|\,R(\hat{n},\phi)\,\vec{S}, \qquad R(\hat{n},\phi)\vec{S}=\cos\phi\,\vec{S}+(1-\cos\phi)(\hat{n}\cdot\vec{S})\hat{n}+\sin\phi\;\hat{n}\times\vec{S},
+		\end{equation}
+		with $|\gamma|$ and $\phi=\arg\gamma$ evaluated at $\tau_{\delta}$. The component of
+		$\vec{S}$ along the axis is untouched, since the rotation does not move it and the
+		factors $(1-|\gamma|)+|\gamma|$ add to one, while the perpendicular part is rotated by
+		$\phi$ and contracted by $|\gamma|$, and taking the modulus of
+		\eqref{eq:GeneralDepolarisation} for $|\vec{S}|=1$ gives
+		$|\vec{S}\,'|^{2}=(\hat{n}\cdot\vec{S})^{2}+|\gamma|^{2}\left[1-(\hat{n}\cdot\vec{S})^{2}\right]$,
+		which is \eqref{eq:RetarderDegreeGeometric} again by a different road. Since
+		$\hat{n}\hat{n}^{\mathsf{T}}=\frac{1}{2}\left[I_{3}+R(\hat{n},\pi)\right]$ the same
+		matrix can be written
+		$\frac{1-|\gamma|}{2}\left[R(\hat{n},0)+R(\hat{n},\pi)\right]+|\gamma|R(\hat{n},\phi)$,
+		a convex combination of three retarders as in \eqref{eq:MuellerEnsemble}; different
+		ensembles, such as the spectrum in \eqref{eq:DepolarisationEnsemble}, can have the same
+		mean, and the Mueller matrix does not know which of them produced it.
+
+		There is a limitation that this matrix has got and that explains why the thesis avoids
+		it. The product of two matrices $M_{\gamma}(\tau_{1})M_{\gamma}(\tau_{2})$ is a matrix
+		whose block is the multiplication by $\gamma(\tau_{1})\gamma(\tau_{2})$, but two plates
+		with the same axes are one plate of delay $\tau_{1}+\tau_{2}$, as
+		\eqref{eq:RetarderShift} applied twice shows, since $\Pi_{1}\Pi_{1}=\Pi_{1}$ and
+		$\Pi_{1}\Pi_{2}=0$ give
+		$\vec{\mathcal{E}}\,''(t)=\Pi_{1}\vec{\mathcal{E}}(t-\tau_{1}-\tau_{2})+\Pi_{2}\vec{\mathcal{E}}(t)$,
+		and its matrix is $M_{\gamma}(\tau_{1}+\tau_{2})$ with $\gamma(\tau_{1}+\tau_{2})$ and
+		not the product $\gamma(\tau_{1})\gamma(\tau_{2})$. For a Gaussian coherence function
+		with $|\gamma(\tau)|=e^{-(\tau/\tau_{0})^{2}}$ and $\tau_{1}=\tau_{2}=\tau$ the true
+		modulus is $e^{-4(\tau/\tau_{0})^{2}}$ and the product gives
+		$e^{-2(\tau/\tau_{0})^{2}}$, so the Mueller product underestimates the depolarisation.
+		The reason is that $M_{\gamma}(\tau_{1})$ keeps only the mean Stokes vector of the light
+		that leaves the first plate, whereas the second plate needs its whole coherence function
+		$\Gamma(\tau)$, whose lagged correlations the first plate has displaced and which is no
+		longer of the factorised form \eqref{eq:FactorisedCoherence}. The group law
+		\eqref{eq:MuellerComposition} is a property of non depolarising elements, and for
+		depolarising ones the right procedure is to carry the field, or $\Gamma(\tau)$, through
+		the system by means of the shifts and to average only at the end, which is what we do
+		for the composite plates.
+
+		The second moment can be followed exactly in one model, the one of a field of constant
+		modulus with Gaussian phase noise,
+		$\vec{\mathcal{E}}(t)=\vec{a}\,e^{-i2\pi\tilde{\nu}t+i\varphi(t)}$, with $\varphi(t)$ a
+		real Gaussian process with stationary increments. It has $S_{0}$ constant, as required
+		in \eqref{eq:StokesSecondMoment}, and it is of the form \eqref{eq:FactorisedCoherence}.
+		If $X=\varphi(t)-\varphi(t+\tau)$ is a zero mean Gaussian variable of variance
+		$\sigma^{2}(\tau)$, then $\braket{e^{iX}}=e^{-\sigma^{2}/2}$ and
+		$\gamma(\tau)=e^{i2\pi\tilde{\nu}\tau}e^{-\sigma^{2}(\tau)/2}$; for a diffusing phase,
+		$\sigma^{2}\propto|\tau|$, the modulus decays exponentially and the line is Lorentzian.
+		Calling $g=e^{-\sigma^{2}(\tau_{\delta})/2}=|\gamma(\tau_{\delta})|$ and
+		$D(t)=\varphi(t)-\varphi(t-\tau_{\delta})$, a variable $N(0,\sigma^{2})$, a retarder
+		with the slow axis along the first component gives
+		$\mathcal{E}_{1}'(t)=a_{1}e^{-i2\pi\tilde{\nu}(t-\tau_{\delta})+i\varphi(t-\tau_{\delta})}$
+		and $\mathcal{E}_{2}'=\mathcal{E}_{2}$, and the product that appears in
+		\eqref{eq:DynamicStokes} is
+
+		\begin{equation}
+			\mathcal{E}_{1}'\mathcal{E}_{2}^{*}=a_{1}a_{2}^{*}\,e^{i2\pi\tilde{\nu}\tau_{\delta}}\,e^{i\left[\varphi(t-\tau_{\delta})-\varphi(t)\right]}=a_{1}a_{2}^{*}\,e^{i\left(\tilde{\delta}-D\right)},
+		\end{equation}
+		while $S_{0}$ and $S_{1}$ stay constant because both moduli are constant. Writing the
+		input as $S_{1}=\cos\Theta$ and $S_{2}+iS_{3}=\sin\Theta\,e^{i\psi_{0}}$, with $\Theta$
+		the angle between $\vec{s}$ and the axis of the plate, and
+		$\bar{\psi}=\psi_{0}+\tilde{\delta}$, the output state is
+		$S_{2}'+iS_{3}'=\sin\Theta\,e^{i(\bar{\psi}-D)}$: in the frame formed by the axis
+		$\hat{e}_{1}$ of the plate and by the unit vectors
+		$\hat{e}_{r}=(0,\cos\bar{\psi},\sin\bar{\psi})$ and
+		$\hat{e}_{t}=(0,-\sin\bar{\psi},\cos\bar{\psi})$, since
+		$(\cos(\bar{\psi}-D),\sin(\bar{\psi}-D))=\cos D\,(\cos\bar{\psi},\sin\bar{\psi})-\sin
+		D\,(-\sin\bar{\psi},\cos\bar{\psi})$,
+
+		\begin{equation}
+			\vec{s}\,'(t)=\cos\Theta\;\hat{e}_{1}+\sin\Theta\cos D(t)\;\hat{e}_{r}-\sin\Theta\sin D(t)\;\hat{e}_{t},
+		\end{equation}
+		a point that runs along the parallel at colatitude $\Theta$ around the axis, with the
+		random azimuth $-D$ around the mean azimuth $\bar{\psi}$. The averages use $\braket{\cos
+		kD}=e^{-k^{2}\sigma^{2}/2}=g^{k^{2}}$ and $\braket{\sin kD}=0$, the last one because $D$
+		is symmetric about zero. For $k=1$,
+
+		\begin{equation}\label{eq:GaussianPhaseMean}
+			\braket{\vec{s}\,'}=\cos\Theta\;\hat{e}_{1}+g\sin\Theta\;\hat{e}_{r}, \qquad P^{2}=\cos^{2}\Theta+g^{2}\sin^{2}\Theta,
+		\end{equation}
+		in agreement with \eqref{eq:GeneralDepolarisation} and
+		\eqref{eq:RetarderDegreeGeometric}, because
+		$g\sin\Theta\,e^{i\bar{\psi}}=\gamma(\tau_{\delta})\sin\Theta\,e^{i\psi_{0}}$. For the
+		second moment, $\cos^{2}D=\frac{1}{2}(1+\cos2D)$, $\sin^{2}D=\frac{1}{2}(1-\cos2D)$ and
+		$\sin D\cos D=\frac{1}{2}\sin2D$ give, with $k=2$ and $g^{4}$ from $e^{-2\sigma^{2}}$,
+
+		\begin{equation}
+			\braket{\cos^{2}D}=\frac{1+g^{4}}{2}, \qquad \braket{\sin^{2}D}=\frac{1-g^{4}}{2}, \qquad \braket{\sin D\cos D}=\frac{1}{2}\textcolor{red}{\cancel{\braket{\sin2D}}}=0,
+		\end{equation}
+		so that, subtracting $\braket{\vec{s}\,'}\braket{\vec{s}\,'}^{\mathsf{T}}$ from
+		$\Sigma'$ to obtain the covariance in the frame $(\hat{e}_{1},\hat{e}_{r},\hat{e}_{t})$,
+
+		\begin{equation}\label{eq:GaussianPhaseCovariance}
+			K'=\mathrm{diag}\left(0,\;\frac{1}{2}\sin^{2}\Theta\left(1-g^{2}\right)^{2},\;\frac{1}{2}\sin^{2}\Theta\left(1-g^{4}\right)\right),
+		\end{equation}
+		where the radial entry is
+		$\frac{1}{2}\sin^{2}\Theta(1+g^{4})-g^{2}\sin^{2}\Theta=\frac{1}{2}\sin^{2}\Theta(1-g^{2})^{2}$,
+		and the crossed ones vanish because they are odd in $D$. The trace is
+		$\sin^{2}\Theta\,(1-g^{2})=1-P^{2}$, as \eqref{eq:StokesSecondMoment} demands, which is
+		a check. Its content is the following. For $g\to1$ the covariance vanishes, the state
+		does not move, and the beam is the fully polarised one of the zero order plate. For
+		$g\to0$ the mean is $\cos\Theta\,\hat{e}_{1}$ and $K'$ becomes
+		$\frac{1}{2}\sin^{2}\Theta\,\mathrm{diag}(0,1,1)$: the states fill the parallel
+		uniformly, a ring of the type of the Fisher-Bingham distribution of the previous
+		subsection, and the beam keeps the degree of polarisation $|\cos\Theta|=|S_{1}|$,
+		partially polarised and not unpolarised, because the plate cannot touch $S_{1}$. The
+		first moment decays with $g=|\gamma|$ but the tangential variance grows as $1-g^{4}$,
+		and the fourth power is the second harmonic of the phase,
+		$\braket{e^{2iD}}=|\gamma(\tau_{\delta})|^{4}$, a property of Gaussian phase noise and
+		not a general law. The fourth order coherence that governs the second moment, which the
+		thesis denotes $\gamma^{(2)}$, is in this model a different function of the delay than
+		$\gamma$, and this is why the first moment, the only one that the matrix
+		\eqref{eq:DepolarisationMueller} knows about, is not enough to predict the second.
+
+	\subsection{The rotating linear retarder}\label{sec:RotatingDepolarisation}
+
+		Turning a plate bodily in its own plane is the commonest gesture of a polarisation
+		laboratory, and in Chapter~\ref{chap:Polarisation} it was shown that, for fully
+		polarised light, the emerging state runs over the circular cone
+		\eqref{eq:RotatingRetarderCone} of the Poincaré sphere. We ask now what survives of that law when the source has got a finite coherence time. The plate has a fixed delay
+		$\tau_{\delta}$, since the retardance depends on the thickness and the indices and not
+		on the orientation, and a slow axis at the angle $\theta$ from the horizontal, so that
+		its axis on the sphere is $\hat{n}(\theta)=(\cos2\theta,\sin2\theta,0)$
+		\eqref{eq:PlateAxis}. Nothing else in \eqref{eq:GeneralDepolarisation} depends on
+		$\theta$, and the output is
+
+		\begin{equation}\label{eq:RotatingDepolarisation}
+			\vec{S}\,'(\theta)=\left(1-g\right)\left(\hat{n}(\theta)\cdot\vec{S}\right)\hat{n}(\theta)+g\,R\left(\hat{n}(\theta),\phi\right)\vec{S}, \qquad g=|\gamma(\tau_{\delta})|, \quad \phi=\arg\gamma(\tau_{\delta}),
+		\end{equation}
+		with $g$ and $\phi$ constant in the rotation. The simplest input is the horizontal
+		state, $\vec{S}=(1,0,0)$, for which $\hat{n}\cdot\vec{S}=\cos2\theta$. The perpendicular
+		part of $\vec{S}$ and the cross product are
+
+		\begin{align}
+			\vec{S}-(\hat{n}\cdot\vec{S})\hat{n} &= \left(1-\cos^{2}2\theta,\;-\cos2\theta\sin2\theta,\;0\right)=\sin2\theta\left(\sin2\theta,\;-\cos2\theta,\;0\right), \nonumber\\
+			\hat{n}\times\vec{S} &= \left(0,\;0,\;-\sin2\theta\right),
+		\end{align}
+		and writing \eqref{eq:GeneralDepolarisation} as
+		$\vec{S}\,'=(\hat{n}\cdot\vec{S})\hat{n}+g\cos\phi\left[\vec{S}-(\hat{n}\cdot\vec{S})\hat{n}\right]+g\sin\phi\,\hat{n}\times\vec{S}$,
+		where $g\cos\phi=\mathrm{Re}\,\gamma$ and $g\sin\phi=\mathrm{Im}\,\gamma$, we get
+		component by component
+
+		\begin{align}
+			S_{1}' &= \cos^{2}2\theta+\mathrm{Re}\,\gamma\,\sin^{2}2\theta=1-\left(1-\mathrm{Re}\,\gamma\right)\sin^{2}2\theta, \nonumber\\
+			S_{2}' &= \frac{1}{2}\left(1-\mathrm{Re}\,\gamma\right)\sin4\theta, \nonumber\\
+			S_{3}' &= -\mathrm{Im}\,\gamma\,\sin2\theta. \label{eq:RotatingStokes}
+		\end{align}
+		In terms of the polarisation matrix,
+		$\Phi'=\frac{1}{2}\left[\begin{smallmatrix}1+S_{1}'&S_{2}'+iS_{3}'\\S_{2}'-iS_{3}'&1-S_{1}'\end{smallmatrix}\right]$,
+		the entries that carry the information are
+		$\Phi_{11}'=1-\frac{1}{2}(1-\mathrm{Re}\,\gamma)\sin^{2}2\theta$ and
+		$\Phi_{12}'=\frac{1}{4}(1-\mathrm{Re}\,\gamma)\sin4\theta-\frac{i}{2}\mathrm{Im}\,\gamma\,\sin2\theta$.
+		The degree of polarisation is the modulus of $\vec{S}\,'$, or directly
+		\eqref{eq:RetarderDegreeGeometric} with $\hat{n}\cdot\vec{S}=\cos2\theta$,
+
+		\begin{equation}\label{eq:RotatingDegree}
+			P(\theta)^{2}=1-\left(1-|\gamma(\tau_{\delta})|^{2}\right)\sin^{2}2\theta,
+		\end{equation}
+		which equals one at $\theta=0$, where the plate is aligned with the input and the state
+		does not change, and falls to its minimum $P=|\gamma(\tau_{\delta})|$ at $\theta=\pi/4$,
+		where $\vec{S}\,'=(\mathrm{Re}\,\gamma,0,-\mathrm{Im}\,\gamma)$ and the input has equal
+		power in the two components. The curve \eqref{eq:RotatingStokes} has two regimes, shown
+		in Figure~\ref{fig:RotatingDepolarisation}. For a zero order plate
+		$\tau_{\delta}\ll\tau_{C}$, $\gamma\approx e^{i\delta}$, $g=1$, and the point stays on
+		the surface of the sphere: inserting $\mathrm{Re}\,\gamma=\cos\delta$ and
+		$\mathrm{Im}\,\gamma=\sin\delta$ in \eqref{eq:RotatingStokes} gives
+		$(S_{1}'-1)^{2}+S_{2}'^{2}=(1-\cos\delta)^{2}\sin^{2}2\theta=\tan^{2}\frac{\delta}{2}\,S_{3}'^{2}$,
+		which is the cone \eqref{eq:RotatingRetarderCone} with its vertex at the input, since a
+		linear state is its own enantiogyre. For a plate of the same retardance modulo $2\pi$
+		but of higher order, whose delay is comparable with the coherence time, $g<1$ and the
+		curve lies inside the sphere, its depth at $\theta=\pi/4$ being the measure of
+		$|\gamma(\tau_{\delta})|$. The Jones matrices of the two plates are the same and the two
+		curves are different, which is a clean display of what the Jones calculus cannot see.
+		The direction $\hat{s}\,'=\vec{S}\,'/P$, the one that a polarimeter that normalises by
+		the degree of polarisation would report, stays on the sphere in both cases but leaves
+		the cone in the second.
+
+		\begin{figure}[htbp]
+			\centering
+			\includegraphics[width=0.95\linewidth]{Chapter 6/Figures/RotatingRetarderMean.pdf}
+			\caption{Mean Stokes vector $\braket{\vec{S}\,'(\theta)}$ at the output of a linear retarder turned through $\theta$, for a horizontally polarised input of Gaussian coherence function. In blue, a zero order quarter wave plate, whose curve stays on the surface of the Poincaré sphere; in red, a quarter wave plate of multiple order, with the same retardance modulo $2\pi$ and therefore the same Jones matrix, whose curve goes inside the sphere and reaches the minimum degree of polarisation $P_{\min}$ at $\theta=\pi/4$. On the left the mean vector, on the right the mean direction $\hat{s}\,'=\braket{\vec{S}\,'}/P$ on the sphere.  Both curves are drawn with $\mathrm{Re}\,\gamma=0$ and $\mathrm{Im}\,\gamma=g$, that is, a retardance of a quarter of a wave, with $g=1$ for the zero order plate and $g=1/2$ for the other.}
+			\label{fig:RotatingDepolarisation}
+		\end{figure}
+
+	\subsection{Composite waveplates: the biplate and the echoes of the source}\label{sec:BiplateDepolarisation}
+
+		In Section~\ref{sec:CompositionWaveplates} a stack of retarders was shown to be a single
+		elliptical retarder, and the biplate of two quarter wave plates,
+		\eqref{eq:BiplateRetardance} and \eqref{eq:BiplateEigenstate}, was a clean example of
+		it, with elliptical eigenstates, a tunable retardance, and no way of depolarising the
+		beam, since all the elements are unitary. With the time shift of
+		\eqref{eq:RetarderShift} that statement stops being true, and the reason can be seen at
+		once. Let two plates of equal delay $\tau$ have slow projectors $\Pi_{1}$ and $\Pi_{2}$,
+		with $\Pi_{j}^{\perp}=\sigma_{0}-\Pi_{j}$ the projectors on the fast axes, and let $D$
+		be the shift operator, $(Df)(t)=f(t-\tau)$. Each plate is $\Pi_{j}D+\Pi_{j}^{\perp}$,
+		and since $D$ commutes with constant matrices the stack is a polynomial in $D$,
+
+		\begin{align}
+			\left(\Pi_{2}D+\Pi_{2}^{\perp}\right)\left(\Pi_{1}D+\Pi_{1}^{\perp}\right) &= W_{0}+W_{1}D+W_{2}D^{2}, \label{eq:BiplateEchoes}\\
+			W_{0}=\Pi_{2}^{\perp}\Pi_{1}^{\perp}, \qquad W_{1} &= \Pi_{2}\Pi_{1}^{\perp}+\Pi_{2}^{\perp}\Pi_{1}, \qquad W_{2}=\Pi_{2}\Pi_{1}, \nonumber
+		\end{align}
+		so that
+		$\vec{\mathcal{E}}\,'(t)=W_{0}\vec{\mathcal{E}}(t)+W_{1}\vec{\mathcal{E}}(t-\tau)+W_{2}\vec{\mathcal{E}}(t-2\tau)$.
+		The biplate cuts every wave into three replicas, three \textit{echoes} delayed by $0$,
+		$\tau$ and $2\tau$, each with its own Jones matrix, and the light that leaves is their
+		sum. For a monochromatic beam $D\to e^{i\delta}$ and the polynomial is the Jones matrix
+		of the stack, equal up to a global phase to the product of the two plates of
+		\eqref{eq:BiplateOperator} when $\delta=\pi/2$; for $D\to1$ it is
+		$W_{0}+W_{1}+W_{2}=(\Pi_{2}+\Pi_{2}^{\perp})(\Pi_{1}+\Pi_{1}^{\perp})=\sigma_{0}$, a
+		stack with no delay does nothing. For a beam with a coherence time the three replicas
+		are compared with one another, and it is their mutual coherence that decides what is
+		measured. The second order matrix is
+
+		\begin{equation}
+			\Phi'=\Bigl\langle\sum_{k=0}^{2}W_{k}\vec{\mathcal{E}}(t-k\tau)\sum_{l=0}^{2}\vec{\mathcal{E}}^{\dagger}(t-l\tau)W_{l}^{\dagger}\Bigr\rangle=\sum_{k,l=0}^{2}W_{k}\,\Gamma\left((k-l)\tau\right)W_{l}^{\dagger},
+		\end{equation}
+		because in $\braket{\vec{\mathcal{E}}(t-k\tau)\vec{\mathcal{E}}^{\dagger}(t-l\tau)}$ the
+		second instant is $(k-l)\tau$ after the first and stationarity gives the lagged matrix
+		\eqref{eq:LaggedMatrix}. For a fully polarised input with
+		$\Gamma(\tau)=\vec{a}\vec{a}^{\dagger}\gamma(\tau)$, calling $\vec{v}_{k}=W_{k}\vec{a}$
+		the Jones vector of the $k$-th echo and using $\gamma(-\tau)=\gamma^{*}(\tau)$,
+
+		\begin{equation}\label{eq:BiplateCoherence}
+			\Phi'=\sum_{k=0}^{2}\vec{v}_{k}\vec{v}_{k}^{\dagger}+\gamma(\tau)\left(\vec{v}_{1}\vec{v}_{0}^{\dagger}+\vec{v}_{2}\vec{v}_{1}^{\dagger}\right)+\gamma^{*}(\tau)\left(\vec{v}_{0}\vec{v}_{1}^{\dagger}+\vec{v}_{1}\vec{v}_{2}^{\dagger}\right)+\gamma(2\tau)\,\vec{v}_{2}\vec{v}_{0}^{\dagger}+\gamma^{*}(2\tau)\,\vec{v}_{0}\vec{v}_{2}^{\dagger}.
+		\end{equation}
+		This is the whole calculation, and no Mueller matrix of the stack has been needed. The
+		adjacent echoes are tied by $\gamma(\tau)$ and the extreme ones by $\gamma(2\tau)$. When
+		the plates are thick enough for both to vanish,
+		$\Phi'=\sum_{k}\vec{v}_{k}\vec{v}_{k}^{\dagger}$ is an incoherent sum, the Stokes
+		vectors of the echoes simply add, as we said in Chapter~\ref{chap:Polarisation} of the
+		incoherent superposition of beams, and the output is fully polarised only if all the
+		echoes that are not zero have the same polarisation. In the opposite limit,
+		$\gamma\to1$, the double sum factorises into
+		$\left(\sum_{k}\vec{v}_{k}\right)\left(\sum_{k}\vec{v}_{k}\right)^{\dagger}=\vec{a}\vec{a}^{\dagger}$
+		because $\sum_{k}W_{k}=\sigma_{0}$, and for a monochromatic beam,
+		$\gamma(k\tau)=e^{ik\delta}$, it factorises into the rank one matrix of the Jones
+		product: in both cases the beam stays fully polarised.
+
+		The cases in which the biplate can be read off are three. If the two plates are
+		parallel, $\Pi_{2}=\Pi_{1}=\Pi$, then $W_{1}=\Pi\Pi^{\perp}+\Pi^{\perp}\Pi=0$ and
+		$\vec{\mathcal{E}}\,'=\Pi\vec{\mathcal{E}}(t-2\tau)+\Pi^{\perp}\vec{\mathcal{E}}(t)$: a
+		single plate of delay $2\tau$, with the same eigenstates, that depolarises through
+		$\gamma(2\tau)$ in \eqref{eq:RetarderDegreeGeometric} and does not depolarise its own
+		eigenstates. If the plates are crossed, $\Pi_{2}=\Pi_{1}^{\perp}$, then
+		$W_{0}=\Pi_{1}\Pi_{1}^{\perp}=0$, $W_{2}=\Pi_{1}^{\perp}\Pi_{1}=0$ and
+		$W_{1}=\Pi_{1}^{\perp}+\Pi_{1}=\sigma_{0}$, so
+		$\vec{\mathcal{E}}\,'(t)=\vec{\mathcal{E}}(t-\tau)$: the whole beam is delayed by $\tau$
+		and nothing else happens, for any input and for any source, because what one plate
+		delays the other one gives back. This is the compensator, and it is the case in which
+		the stack is optically invisible, the retardance \eqref{eq:BiplateRetardance} of two
+		crossed quarter wave plates being zero. In between, take the first plate with its slow
+		axis along $\ket{\psi_{1}}$ and the second at an angle $\theta'$ from it,
+		$\ket{\psi_{2}}=\cos\theta'\ket{\psi_{1}}+\sin\theta'\ket{\psi_{1}^{\perp}}$, and an
+		input along $\ket{\psi_{1}}$. Then $\Pi_{1}^{\perp}\vec{a}=0$, so $\vec{v}_{0}=0$,
+		$\vec{v}_{1}=\Pi_{2}^{\perp}\ket{\psi_{1}}=-\sin\theta'\ket{\psi_{2}^{\perp}}$ and
+		$\vec{v}_{2}=\Pi_{2}\ket{\psi_{1}}=\cos\theta'\ket{\psi_{2}}$, where
+		$\ket{\psi_{2}^{\perp}}=-\sin\theta'\ket{\psi_{1}}+\cos\theta'\ket{\psi_{1}^{\perp}}$.
+		The two echoes are orthogonal and in the basis
+		$\left(\ket{\psi_{2}^{\perp}},\ket{\psi_{2}}\right)$ the matrix
+		\eqref{eq:BiplateCoherence} is
+
+		\begin{align}
+			\Phi' &= \begin{bmatrix}\sin^{2}\theta' & -\gamma^{*}(\tau)\sin\theta'\cos\theta'\\ -\gamma(\tau)\sin\theta'\cos\theta' & \cos^{2}\theta'\end{bmatrix}, \nonumber\\
+			P^{2} &= 1-4\sin^{2}\theta'\cos^{2}\theta'\left(1-|\gamma(\tau)|^{2}\right)=1-\sin^{2}2\theta'\left(1-|\gamma(\tau)|^{2}\right),
+		\end{align}
+		with $\mathrm{tr}\,\Phi'=1$ and
+		$\det\Phi'=\sin^{2}\theta'\cos^{2}\theta'\left(1-|\gamma|^{2}\right)$. It is the result
+		for a single plate of delay $\tau$ with its axis at $\theta'$ from the input, which is
+		obvious in hindsight, since a beam polarised along the slow axis of the first plate is
+		merely delayed by it as a whole, and the second plate is then the only one that acts.
+		For $\theta'=0$ and $\theta'=\pi/2$ it reproduces the two previous cases, and for
+		$\theta'=\pi/4$ it gives $P=|\gamma(\tau)|$, the deepest depolarisation that a single
+		delay can produce.
+
+		The conclusion on eigenstates is the one that sets the biplate apart from a single
+		elliptical retarder. For $\theta'$ different from $0$ and $\pi/2$ and for incoherent
+		echoes, no input leaves the device fully polarised. To see it, notice that
+		$W_{2}=\Pi_{2}\Pi_{1}$ and $W_{0}=\Pi_{2}^{\perp}\Pi_{1}^{\perp}$ give
+		$\vec{v}_{2}=\cos\theta'\braket{\psi_{1}|\vec{a}}\ket{\psi_{2}}$ and
+		$\vec{v}_{0}=\cos\theta'\braket{\psi_{1}^{\perp}|\vec{a}}\ket{\psi_{2}^{\perp}}$, which
+		are orthogonal and so can be parallel only if one of them vanishes, that is, only if
+		$\vec{a}=\ket{\psi_{1}}$ or $\vec{a}=\ket{\psi_{1}^{\perp}}$. But for
+		$\vec{a}=\ket{\psi_{1}}$ the middle echo is $-\sin\theta'\ket{\psi_{2}^{\perp}}$,
+		orthogonal to $\vec{v}_{2}$, and for $\vec{a}=\ket{\psi_{1}^{\perp}}$ it is
+		$\sin\theta'\ket{\psi_{2}}$, orthogonal to $\vec{v}_{0}$, and in neither case do the
+		three echoes have the same polarisation. A numerical scan of the whole Poincaré sphere
+		shows that for $\theta'=\pi/4$ the best input reaches only $P=1/2$. This is what the
+		monochromatic theory could not foresee, since there the biplate has the elliptical
+		eigenstates of \eqref{eq:BiplateEigenstate} that come out untouched. It means that a
+		discrete stack of plates is not equivalent to a retarder with elliptical eigenstates
+		when the light has a short coherence time, and therefore that the modelling of a
+		continuous birefringent medium, such as a single mode fibre, by a sequence of plates
+		\citep{chartier2001measurement} holds for monochromatic sources and cannot be extended
+		to sources that depolarise. What may survive is weaker: an input, fully or partially
+		polarised, whose mean direction $\hat{s}$ is not changed by the device although its
+		degree of polarisation is, which the thesis calls a \textit{directional state}, and
+		whether a partially polarised state exists whose direction and degree of polarisation are
+		both left invariant is a question that the thesis leaves open. The classical depolariser of Lyot is the extreme example,
+		and it can be computed in three lines with the echoes. Take two plates of delays $\tau$
+		and $2\tau$, with slow axes at $0$ and at $\pi/4$, so the delays of the four echoes are
+		$0,\tau,2\tau,3\tau$, with Jones matrices $\Pi_{2}^{\perp}\Pi_{1}^{\perp}$,
+		$\Pi_{2}^{\perp}\Pi_{1}$, $\Pi_{2}\Pi_{1}^{\perp}$ and $\Pi_{2}\Pi_{1}$. For an input
+		$\vec{a}=(a_{x},a_{y})^{\mathsf{T}}$, with $\ket{\psi_{2}}=(1,1)^{\mathsf{T}}/\sqrt{2}$
+		and $\ket{\psi_{2}^{\perp}}=(-1,1)^{\mathsf{T}}/\sqrt{2}$, the echoes are
+		$\frac{a_{y}}{\sqrt{2}}\ket{\psi_{2}^{\perp}}$,
+		$-\frac{a_{x}}{\sqrt{2}}\ket{\psi_{2}^{\perp}}$, $\frac{a_{y}}{\sqrt{2}}\ket{\psi_{2}}$
+		and $\frac{a_{x}}{\sqrt{2}}\ket{\psi_{2}}$, and if the light is broad enough for
+		$\gamma(\tau)$, $\gamma(2\tau)$ and $\gamma(3\tau)$ to vanish,
+
+		\begin{equation}
+			\Phi'=\frac{|a_{x}|^{2}+|a_{y}|^{2}}{2}\left(\ket{\psi_{2}^{\perp}}\bra{\psi_{2}^{\perp}}+\ket{\psi_{2}}\bra{\psi_{2}}\right)=\frac{1}{2}\sigma_{0},
+		\end{equation}
+		which is unpolarised light for every input, because the thickness ratio one to two makes
+		all the echo delays different and no two of them fall within a coherence time of each
+		other.
+
+		Everything in this part of the chapter is a comparison between two times, the delay that
+		an optical element introduces between the two components of the field and the coherence
+		time of the source, and it is only in the monochromatic limit, where the coherence time
+		is infinite, that the comparison is always won by the coherence and the Jones calculus
+		of Chapter~\ref{chap:Polarisation} is enough. What we have done for the field at one
+		point can be done for two, with the matrix $\Gamma_{jk}(\vec{r}_{1},\vec{r}_{2};\tau)$
+		of two points and two components, which would join the propagation of the van
+		Cittert-Zernike theorem with the depolarisation of this section; we do not pursue it
+		here.
+
