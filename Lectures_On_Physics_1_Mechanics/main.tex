@@ -108,29 +108,38 @@
 \newcounter{ley}
 \renewcommand{\theprincipio}{P\arabic{principio}}
 \renewcommand{\theley}{L\arabic{ley}}
-\makeatletter
-\newtcolorbox{principio}[1]{
-	before upper={\phantomsection\def\@currentlabel{\theprincipio}},
-	enhanced,breakable,
-	colback=principioRojo!5,colframe=principioRojo,
-	coltitle=white,fonttitle=\bfseries,
-	title={\refstepcounter{principio}Principio~\theprincipio.\ #1},
-	left=8pt,right=8pt,top=6pt,bottom=6pt,
-	before skip=12pt,after skip=12pt
+\tcbset{
+	principiostyle/.style={enhanced,breakable,
+		colback=principioRojo!5,colframe=principioRojo,
+		coltitle=white,fonttitle=\bfseries,
+		left=8pt,right=8pt,top=6pt,bottom=6pt,
+		before skip=12pt,after skip=12pt},
+	leystyle/.style={enhanced,breakable,
+		colback=leyVerde!5,colframe=leyVerde,
+		coltitle=white,fonttitle=\bfseries,
+		left=8pt,right=8pt,top=6pt,bottom=6pt,
+		before skip=12pt,after skip=12pt}
 }
-\newtcolorbox{ley}[1]{
-	before upper={\phantomsection\def\@currentlabel{\theley}},
-	enhanced,breakable,
-	colback=leyVerde!5,colframe=leyVerde,
-	coltitle=white,fonttitle=\bfseries,
-	title={\refstepcounter{ley}Ley~\theley.\ #1},
-	left=8pt,right=8pt,top=6pt,bottom=6pt,
-	before skip=12pt,after skip=12pt
-}
-\makeatother
+% Se avanza el contador al abrir el entorno para que \label, \ref y \cref lo vean
+\newenvironment{principio}[1]
+	{\refstepcounter{principio}\begin{tcolorbox}[principiostyle,title={Principio~\theprincipio.\ #1}]}
+	{\end{tcolorbox}}
+\newenvironment{ley}[1]
+	{\refstepcounter{ley}\begin{tcolorbox}[leystyle,title={Ley~\theley.\ #1}]}
+	{\end{tcolorbox}}
 
 % Referencias inteligentes (se carga al final, después de hyperref y de los teoremas)
 \usepackage{cleveref}
+\crefname{myteo}{teorema}{teoremas}
+\Crefname{myteo}{Teorema}{Teoremas}
+\crefname{myDef}{definición}{definiciones}
+\Crefname{myDef}{Definición}{Definiciones}
+\crefname{Assumption}{supuesto}{supuestos}
+\Crefname{Assumption}{Supuesto}{Supuestos}
+\crefname{principio}{principio}{principios}
+\Crefname{principio}{Principio}{Principios}
+\crefname{ley}{ley}{leyes}
+\Crefname{ley}{Ley}{Leyes}
 
 \begin{document}
 	

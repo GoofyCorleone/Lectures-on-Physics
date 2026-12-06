@@ -343,10 +343,127 @@
 	
 	Hay, sin embargo, una diferencia importante. A un axioma matemático se le exige que sea consistente y, si es posible, independiente de los demás, y nada más. A un principio físico se le exige además que el mundo lo respete. Los axiomas de la geometría euclidiana siguen siendo matemáticamente tan consistentes como siempre, y fue la relatividad general la que mostró que el espacio físico no los cumple exactamente. Por eso un principio físico se puede refutar con un experimento, y los axiomas son la parte de la teoría que uno prefiere poner a prueba primero. Esto es lo que justifica el método que seguiremos: enunciar pocos principios, decir cuáles son los términos que no se definen, y deducir de ahí la cinemática y después la dinámica, en lugar de ajustar fórmulas a datos.
 
-	Vamos a empezar con uno de los principios más fundamentales que podemos tener en la mécanica. Este se remonta al libro de Galileo Galileo: Diálogos sobre las dos nuevas ciencias, en el cual se enuncia
-
+	Vamos a empezar con uno de los principios más fundamentales que podemos tener en la mecánica. Se remonta a Galileo, que en sus \textit{Discorsi} de 1638 \citep{galilei1638discorsi} sostuvo que, descontada la resistencia del aire, todos los cuerpos caen de la misma manera, y a quien se le atribuye, seguramente de forma apócrifa, haber soltado pesos desde la torre de Pisa. Antes que él Juan Filópono, en el siglo VI, y Simon Stevin, en 1586 \citep{stevin1973beghinselen}, habían hecho observaciones parecidas con balas de plomo. Lo que sí hizo Galileo con seguridad fue medir con planos inclinados, que frenan la caída lo suficiente para poder cronometrarla.
+	
 	\begin{principio}{Principio de equivalencia débil o principio de Galileo}\label{pri:EquivDeb}
-		El movimiento de cualqueir partícula de prueba en caida libre es independiente de su composición y estructura. En dodne el concepto de partícula de prueba es el de un objeto que se puede asumir puntual y solo se meuve bajo la influencia de la gravedad.
+		El movimiento de cualquier partícula de prueba en caída libre es independiente de su composición y estructura. Aquí una partícula de prueba es un objeto que se puede suponer puntual, cuya propia gravedad es despreciable y que se mueve solamente bajo la influencia de la gravedad.
 	\end{principio}
+	
+	Este \cref{pri:EquivDeb} acarrea uno de los conceptos más importantes de la física, la diferencia entre masa inercial y masa gravitacional. Cuando hablamos de unidades se definió el kilogramo, pero como veremos en el capítulo de dinámica la masa es un concepto más complejo, que tiene que ver con la \textbf{inercia}. Por ahora basta con decir que la masa inercial $m_I$ es la que mide la resistencia de un cuerpo a cambiar su movimiento, y que la masa gravitacional $m_g$ es la que hace de intermediaria entre el cuerpo y un campo gravitacional. Si la fuerza sobre el cuerpo es $F=m_g\,g$ y la segunda ley de Newton dice $F=m_I\,a$, entonces la aceleración de caída es
+	\begin{equation}
+		a=\frac{m_g}{m_I}\,g,
+	\end{equation}
+	y que todos los cuerpos caigan igual quiere decir que el cociente $m_g/m_I$ es el mismo para todos. Si es así, basta con elegir las unidades de la masa gravitacional para que ese cociente valga $1$ y las dos masas se confundan. Esto se ha puesto a prueba con una precisión creciente. Eötvös lo hizo con una balanza de torsión a principios del siglo XX y encontró que el cociente es igual a $1$ con una precisión de unas pocas partes en $10^{9}$ \citep{eotvos1922beitrage}, y la misión espacial MICROSCOPE, con dos cilindros de materiales distintos en órbita, lo ha llevado hasta
+	\begin{equation}
+		\eta=\left|\frac{m_g}{m_I}-1\right|\lesssim10^{-14},
+	\end{equation}
+	es decir, no se ha observado ninguna diferencia a ese nivel \citep{touboul2022microscope}. Ningún experimento puede probar que $\eta$ sea exactamente cero, pero un resultado así es la razón por la que aceptamos el principio.
+	
+	Con esto en mente, el \cref{pri:EquivDeb} funcionará como nuestro primer axioma, junto a los siguientes dos:
+	
+	\begin{principio}{Tiempo}\label{pri:Tiempo}
+		El tiempo es una cantidad escalar, continua y está dirigida hacia el futuro.
+	\end{principio}
+	
+	\begin{principio}{Velocidad de la luz en el vacío}\label{pri:VelocidadLuz}
+		La velocidad de la luz en el vacío es $c=299\,792\,458\,[\mathrm{m/s}]$ y es la misma para todo observador inercial.
+	\end{principio}
+	
+	Una aclaración sobre estos dos. Si además se supone que el tiempo transcurre igual para todos los observadores, como hace la mecánica de Newton, la velocidad de la luz no puede ser la misma para todos, porque las velocidades se suman. Einstein resolvió esa tensión en 1905 renunciando al tiempo absoluto \citep{einstein1905elektrodynamik}. En este curso no vamos a hacerlo, porque trabajamos con velocidades muy por debajo de $c$. Para un cuerpo que se mueve a $1000\,[\mathrm{m/s}]$ el cociente $v^2/c^2$ es del orden de $10^{-11}$, y la diferencia entre las dos descripciones es imposible de notar. Por eso, mientras no se diga lo contrario, el tiempo se va a tratar como el mismo en todos los marcos de referencia, y $c$ solo aparecerá como un límite que ninguna velocidad puede superar. Con la relatividad especial se vuelve sobre esto.
+	
+	Existe otro principio que, desde un punto de vista físico y matemático, es el más fundamental, el \textbf{principio de mínima acción} o principio de Hamilton \citep{hamilton1834general}. Dice que la trayectoria que sigue un sistema es aquella que hace estacionaria una cantidad llamada acción. Como esto es un curso introductorio podemos prescindir de él, pero en el curso de mecánica clásica será fundamental. No es una teoría del todo, pero sí es el marco común en el que se formulan la mecánica de Newton, el electromagnetismo, la relatividad general y el modelo estándar, y eso lo hace lo más parecido que tenemos a una forma unificada de escribir las teorías físicas.
+	
+\section{Movimiento en una y dos dimensiones}
+	
+	
+	Empezamos con el movimiento de una \textbf{partícula}, un cuerpo cuyo tamaño y estructura interna no importan para el problema, de modo que podemos describirlo con un solo punto. Es una idealización, igual que el \cref{pri:EquivDeb} la usa para la partícula de prueba, y funciona cuando las dimensiones del cuerpo son pequeñas frente a las distancias que recorre: un planeta en su órbita, un balón en un tiro. Antes de hablar de movimiento hay que ponerse de acuerdo en qué significan las palabras con las que se describe, y eso es lo que hacemos en esta sección.
+	
+	Todo movimiento es relativo a algo. Decir que un pasajero está quieto no tiene sentido sin decir respecto a qué, porque lo está para el tren y se mueve a $30\,[\mathrm{m/s}]$ para alguien que mira desde el andén. Eso lleva a la primera definición.
+	
+	\begin{myDef}\label{def:Marco}
+		Un \textbf{marco de referencia} (o sistema de referencia) es un cuerpo, o conjunto de cuerpos, que se toma como referencia para describir el movimiento, junto con un reloj para medir el tiempo.
+	\end{myDef}
+	
+	Un marco es entonces un objeto físico, el andén, el laboratorio, la Tierra, y no hay que confundirlo con un \textbf{sistema de coordenadas}, que es una herramienta matemática, un origen y unos ejes, para asignarle números a las posiciones dentro del marco. El mismo marco admite muchos sistemas de coordenadas, cartesianas, polares, esféricas, y la física no depende de cuál usemos aunque las cuentas sí.
+	
+	\begin{myDef}\label{def:Posicion}
+		La \textbf{posición} de una partícula en un instante $t$, respecto a un marco de referencia y un origen $O$, es el vector $\vec{r}(t)$ que va de $O$ a la partícula. En coordenadas cartesianas,
+		\begin{equation}
+			\vec{r}(t)=x(t)\,\hat{\imath}+y(t)\,\hat{\jmath}\quad(+\,z(t)\,\hat{k}),
+		\end{equation}
+		y su norma $||\vec{r}||$ es la distancia al origen.
+	\end{myDef}
+	
+	En una dimensión la partícula se mueve sobre una recta, que se toma como el eje $x$, y todo se reduce a $\vec{r}=x(t)\,\hat{\imath}$. El signo de $x$ dice de qué lado del origen está. En dos dimensiones la partícula se mueve en un plano y hacen falta $x(t)$ y $y(t)$. Como vimos en el capítulo anterior, la curva que recorre la punta de $\vec{r}(t)$ es la \textbf{trayectoria}, y $\vec{r}(t)$ es la función vectorial que la parametriza (figura \ref{fig:FuncionVectorial}).
+	
+	\begin{myDef}\label{def:Desplazamiento}
+		El \textbf{desplazamiento} entre los instantes $t_1$ y $t_2$ es el cambio de posición,
+		\begin{equation}
+			\Delta\vec{r}=\vec{r}(t_2)-\vec{r}(t_1).
+		\end{equation}
+	\end{myDef}
+	
+	Hay dos diferencias que son fáciles de olvidar. El desplazamiento es un vector, mientras que la \textbf{distancia recorrida} $s$ es un escalar que mide la longitud de la trayectoria, $s=\int|\vec{r}\,'|\,dt$, y siempre cumple $|\Delta\vec{r}|\leq s$, con igualdad solo si la partícula va en línea recta sin devolverse. Y el desplazamiento no depende del origen elegido, porque al cambiar el origen se suma el mismo vector a $\vec{r}(t_1)$ y a $\vec{r}(t_2)$ y se cancela en la resta, mientras que la posición sí depende de él.
+	
+	\begin{ejemplo}{Media vuelta en una pista circular}
+		Un corredor recorre media vuelta de una pista circular de radio $R=50\,[\mathrm{m}]$ con centro en el origen, partiendo de $(R,0)$. Termina en $(-R,0)$, así que
+		\begin{equation}
+			\Delta\vec{r}=(-R,0)-(R,0)=(-2R,\,0)=(-100,\,0)\,[\mathrm{m}],\qquad|\Delta\vec{r}|=100\,[\mathrm{m}].
+		\end{equation}
+		La distancia recorrida es la mitad de la circunferencia, $s=\pi R\approx157\,[\mathrm{m}]$. Como la trayectoria es curva, $|\Delta\vec{r}|<s$. Si completa la vuelta, $\Delta\vec{r}=\vec{0}$ pero $s=2\pi R\approx314\,[\mathrm{m}]$.
+	\end{ejemplo}
+	
+	La velocidad responde a qué tan rápido y hacia dónde cambia la posición. Si en un intervalo $\Delta t=t_2-t_1$ la partícula tiene un desplazamiento $\Delta\vec{r}$, su \textbf{velocidad media} en ese intervalo es el cociente
+	\begin{equation}
+		\vec{v}_{\mathrm{med}}=\frac{\Delta\vec{r}}{\Delta t},
+	\end{equation}
+	un vector con la dirección del desplazamiento. Pero la velocidad media borra lo que pasó dentro del intervalo, y para saber qué pasa en un instante hay que hacer $\Delta t\to0$.
+	
+	\begin{myDef}\label{def:Velocidad}
+		La \textbf{velocidad} (instantánea) es la derivada de la posición respecto al tiempo,
+		\begin{equation}
+			\vec{v}(t)=\lim_{\Delta t\to0}\frac{\Delta\vec{r}}{\Delta t}=\frac{d\vec{r}}{dt}=\big(\dot{x},\,\dot{y}\big),
+		\end{equation}
+		y la \textbf{rapidez} es su norma, $v=|\vec{v}|$.
+	\end{myDef}
+	
+	Esto es lo que vimos al derivar funciones vectoriales: $\vec{v}$ es tangente a la trayectoria y apunta en el sentido en que se recorre. En una dimensión, $v_x=dx/dt$ es un número con signo, positivo si la partícula va hacia $+x$ y negativo si va hacia $-x$. La rapidez es siempre no negativa, y es justamente la rapidez con la que crece la distancia recorrida, $ds/dt=v$. Por eso no hay que mezclar la \textit{velocidad media}, que usa el desplazamiento, con la \textit{rapidez media}, que usa la distancia recorrida $s/\Delta t$, y que en general no coinciden.
+	
+	\begin{ejemplo}{Velocidad y rapidez media del corredor}
+		Supongamos que el corredor del ejemplo anterior tarda $\Delta t=20\,[\mathrm{s}]$ en la media vuelta. Su velocidad media es
+		\begin{equation}
+			\vec{v}_{\mathrm{med}}=\frac{(-100,\,0)\,[\mathrm{m}]}{20\,[\mathrm{s}]}=(-5,\,0)\,[\mathrm{m/s}],
+		\end{equation}
+		con módulo $5\,[\mathrm{m/s}]$, y su rapidez media es $s/\Delta t=157\,[\mathrm{m}]/20\,[\mathrm{s}]\approx7.9\,[\mathrm{m/s}]$. Son distintas, y para una vuelta completa la velocidad media es cero mientras que la rapidez media es $15.7\,[\mathrm{m/s}]$.
+	\end{ejemplo}
+	
+	La velocidad también puede cambiar, en módulo, en dirección o en ambos, y la aceleración mide ese cambio. La \textbf{aceleración media} en $\Delta t$ es $\vec{a}_{\mathrm{med}}=\Delta\vec{v}/\Delta t$ y, otra vez, el paso al límite da la cantidad que usamos.
+	
+	\begin{myDef}\label{def:Aceleracion}
+		La \textbf{aceleración} (instantánea) es la derivada de la velocidad respecto al tiempo, o la segunda derivada de la posición,
+		\begin{equation}
+			\vec{a}(t)=\frac{d\vec{v}}{dt}=\frac{d^2\vec{r}}{dt^2}=\big(\ddot{x},\,\ddot{y}\big).
+		\end{equation}
+	\end{myDef}
+	
+	En una dimensión, $a_x=d^2x/dt^2$ es un número con signo, y el signo por sí solo no dice si el cuerpo acelera o frena: si $v_x$ y $a_x$ tienen el mismo signo la rapidez aumenta, y si tienen signos contrarios disminuye. En dos dimensiones la aceleración no tiene por qué ser paralela a la velocidad, y la parte perpendicular a $\vec{v}$ es la que cambia la dirección del movimiento. Por eso un cuerpo puede acelerar sin cambiar de rapidez.
+	
+	\begin{ejemplo}{La aceleración del movimiento circular uniforme}
+		Una partícula recorre una circunferencia de radio $R$ con $\vec{r}(t)=(R\cos\omega t,\,R\sin\omega t)$. Derivando componente a componente,
+		\begin{equation}
+			\vec{v}=\omega R\,(-\sin\omega t,\,\cos\omega t),\qquad \vec{a}=-\omega^2R\,(\cos\omega t,\,\sin\omega t)=-\omega^2\,\vec{r}.
+		\end{equation}
+		La rapidez es $v=\omega R$ y es constante, pero la aceleración no es cero: apunta hacia el centro y vale $a=\omega^2R=v^2/R$. Para el corredor de antes, si corre a $v=7.9\,[\mathrm{m/s}]$ en la pista de $R=50\,[\mathrm{m}]$, es $a=7.9^2/50\approx1.2\,[\mathrm{m/s^2}]$, aunque no acelere ni frene en ningún momento.
+	\end{ejemplo}
+	
+	Hay marcos de referencia en los que la descripción del movimiento es particularmente sencilla, y marcos en los que no. La diferencia está en cómo se mueven los cuerpos libres, es decir, los que no interactúan con nada.
+	
+	\begin{myDef}\label{def:Inercial}
+		Un marco de referencia es \textbf{inercial} si en él toda partícula libre se mueve con velocidad constante, o sea con aceleración nula. Un marco que no cumple esto es \textbf{no inercial}.
+	\end{myDef}
+	
+	Esta definición es la que sirve para el primer enunciado de la dinámica, y se puede reformular de una manera muy útil. Si un marco $S$ es inercial, cualquier otro marco $S'$ que se mueva respecto a $S$ con velocidad constante $\vec{V}$ también lo es (esto lo demostraremos más adelante).
+	
+	\subsection{Movimiento rectilíneo a velocidad constante}
 
-	Este \ref{pri:EquivDeb}
+		Para analizar movimiento de aquí en adelante, vamos a apoyarnos de gráficos $2D$ del tipo $x-t$, $v-t$, $a-t$, $v-x$, $a-x$. 
