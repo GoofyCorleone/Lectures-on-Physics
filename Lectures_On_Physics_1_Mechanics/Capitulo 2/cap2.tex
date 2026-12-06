@@ -159,346 +159,346 @@ Despejando $c_1=5-3c_2$ de la primera y reemplazando en la segunda, $10-6c_2+4c_
 		\end{ejemplo}
 
 		\subsubsection{Suma y resta de vectores}
-		
-		Supongamos que tenemos dos vectores $\vec{v}_1, \vec{v}_2$ que, en la base trivial, se escriben como
-		\begin{equation}
-			\vec{v}_1 = 
-			\begin{bmatrix}
-				a\\
-				b
-			\end{bmatrix},\quad
-			\vec{v}_2 = 
-			\begin{bmatrix}
-				c\\
-				d
-			\end{bmatrix},
-		\end{equation}
-		entonces la suma de estos dos vectores está dada por
-		\begin{equation}
-			\vec{v}_1+\vec{v}_2 =
-			\begin{bmatrix}
-				a+c\\
-				b+d
-			\end{bmatrix},
-		\end{equation}
-		mientras que la diferencia está dada por
-		\begin{equation}
-			\vec{v}_1-\vec{v}_2 =
-			\begin{bmatrix}
-				a-c\\
-				b-d
-			\end{bmatrix}.
-		\end{equation}
-		
-		Estas operaciones se pueden representar geométricamente en $\mathbb{R}^2$ si tomamos la representación de los vectores como flechas. La suma de vectores $\vec{v}_1,\vec{v}_2,...,\vec{v}_n$ corresponde a tomar la cola del vector $\vec{v}_2$ y ponerla sobre la punta del vector $\vec{v}_1$, luego se pone la cola del vector $\vec{v}_3$ sobre la punta del vector $\vec{v}_2$, y así sucesivamente hasta llegar con el vector $\vec{v}_n$, el cual tendrá su cola en la punta del vector $\vec{v}_{n-1}$. El resultado final será un vector que inicia en el origen y termina en la misma punta que el vector $\vec{v}_n$, esto se puede ver gráficamente en la figura \ref{fig:SumaVec}. La resta se puede ver también de manera gráfica, la diferencia de dos vectores $\vec{v}_1$ y $\vec{v}_2$ corresponderá al vector cuya dirección va desde la punta de $\vec{v}_2$ hasta la punta de $\vec{v}_1$, como se muestra en la figura \ref{fig:RestaVec}.
-		
-		\begin{figure}[h]
-			\centering
-			\begin{subfigure}[b]{0.45\textwidth}
+			
+			Supongamos que tenemos dos vectores $\vec{v}_1, \vec{v}_2$ que, en la base trivial, se escriben como
+			\begin{equation}
+				\vec{v}_1 = 
+				\begin{bmatrix}
+					a\\
+					b
+				\end{bmatrix},\quad
+				\vec{v}_2 = 
+				\begin{bmatrix}
+					c\\
+					d
+				\end{bmatrix},
+			\end{equation}
+			entonces la suma de estos dos vectores está dada por
+			\begin{equation}
+				\vec{v}_1+\vec{v}_2 =
+				\begin{bmatrix}
+					a+c\\
+					b+d
+				\end{bmatrix},
+			\end{equation}
+			mientras que la diferencia está dada por
+			\begin{equation}
+				\vec{v}_1-\vec{v}_2 =
+				\begin{bmatrix}
+					a-c\\
+					b-d
+				\end{bmatrix}.
+			\end{equation}
+			
+			Estas operaciones se pueden representar geométricamente en $\mathbb{R}^2$ si tomamos la representación de los vectores como flechas. La suma de vectores $\vec{v}_1,\vec{v}_2,...,\vec{v}_n$ corresponde a tomar la cola del vector $\vec{v}_2$ y ponerla sobre la punta del vector $\vec{v}_1$, luego se pone la cola del vector $\vec{v}_3$ sobre la punta del vector $\vec{v}_2$, y así sucesivamente hasta llegar con el vector $\vec{v}_n$, el cual tendrá su cola en la punta del vector $\vec{v}_{n-1}$. El resultado final será un vector que inicia en el origen y termina en la misma punta que el vector $\vec{v}_n$, esto se puede ver gráficamente en la figura \ref{fig:SumaVec}. La resta se puede ver también de manera gráfica, la diferencia de dos vectores $\vec{v}_1$ y $\vec{v}_2$ corresponderá al vector cuya dirección va desde la punta de $\vec{v}_2$ hasta la punta de $\vec{v}_1$, como se muestra en la figura \ref{fig:RestaVec}.
+			
+			\begin{figure}[h]
 				\centering
-				\includegraphics[width=\textwidth]{Capitulo 2/Figuras/SumaVec}
-				\caption{Representación gráfica de la suma de $5$ vectores como flechas.}
-				\label{fig:SumaVec}
-			\end{subfigure}
-			\hfill
-			\begin{subfigure}[b]{0.45\textwidth}
-				\centering
-				\includegraphics[width=\textwidth]{Capitulo 2/Figuras/RestaVec}
-				\caption{Representación gráfica de la resta de dos vectores. Como la resta es una operación anticonmutativa, la dirección del resultado depende del orden de la resta.}
-				\label{fig:RestaVec}
-			\end{subfigure}
-			\caption{Suma y resta de vectores en $\mathbb{R}^2$.}
-			\label{fig:SumResVec}
-		\end{figure}
-		
+				\begin{subfigure}[b]{0.45\textwidth}
+					\centering
+					\includegraphics[width=\textwidth]{Capitulo 2/Figuras/SumaVec}
+					\caption{Representación gráfica de la suma de $5$ vectores como flechas.}
+					\label{fig:SumaVec}
+				\end{subfigure}
+				\hfill
+				\begin{subfigure}[b]{0.45\textwidth}
+					\centering
+					\includegraphics[width=\textwidth]{Capitulo 2/Figuras/RestaVec}
+					\caption{Representación gráfica de la resta de dos vectores. Como la resta es una operación anticonmutativa, la dirección del resultado depende del orden de la resta.}
+					\label{fig:RestaVec}
+				\end{subfigure}
+				\caption{Suma y resta de vectores en $\mathbb{R}^2$.}
+				\label{fig:SumResVec}
+			\end{figure}
+			
 		\subsubsection{Producto por un escalar}
-		
-		A diferencia de la suma y la resta de vectores, que funcionan como una generalización de la suma de escalares, el producto y la división entre vectores no funcionan como uno se imagina. Para hablar de productos o divisiones primero vamos a tomar un escalar $\alpha \in \mathbb{R}$, entonces se define la multiplicación y la división de un vector por un escalar como
-		
-		\begin{align}
-			& \alpha\vec{v} = \alpha
-			\begin{bmatrix}
-				a\\
-				b
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				\alpha a\\
-				\alpha b
-			\end{bmatrix},\\
-			& \frac{\vec{v}}{\alpha} = \frac{1}{\alpha}
-			\begin{bmatrix}
-				a\\
-				b
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				\frac{a}{\alpha}\\
-				\frac{b}{\alpha}
-			\end{bmatrix}, \quad \alpha\neq 0.
-		\end{align}
-		
-		A nivel geométrico estas operaciones se ven de manera muy simple. Multiplicar a cualquier vector $\vec{v}$ por un escalar real $\alpha \in \mathbb{R}$ equivale a un reescalamiento del vector, es decir, si $|\alpha| > 1$ el tamaño de la flecha se hará más grande, mientras que si $|\alpha|<1$ el tamaño de la flecha se hará más pequeño. Si $\alpha$ es un escalar negativo, además de ser un reescalamiento como ya se mencionó, también funciona como una reflexión, es decir, los vectores $\alpha\vec{v}$ y $\vec{v}$ son antiparalelos.
-		
-		¿Qué pasa si intentamos multiplicar o dividir dos vectores entre sí? Una opción ingenua es hacerlo componente a componente
-		
-		\begin{align}
-			& \vec{v}_1 * \vec{v}_2 = 
-			\begin{bmatrix}
-				a\\
-				b
-			\end{bmatrix}
-			*
-			\begin{bmatrix}
-				c\\
-				d
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				a*c\\
-				b*d
-			\end{bmatrix},\\
-			& \frac{\vec{v}_1}{\vec{v}_2} = 
-			\begin{bmatrix}
-				a\\
-				b
-			\end{bmatrix}
-			/
-			\begin{bmatrix}
-				c\\
-				d
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				a/c\\
-				b/d
-			\end{bmatrix}.
-		\end{align}
-		Estas operaciones están bien definidas como operaciones entre listas de números (el primero se conoce como producto de Hadamard), pero no tienen significado geométrico, puesto que el resultado cambia si giramos los ejes, y una cantidad física no puede depender de cómo hayamos decidido orientar la hoja. Sin embargo, son de enorme utilidad a nivel computacional, puesto que lenguajes de programación como $C$, $FORTRAN$ y $Python$, entre otros, tienen como operaciones básicas entre arreglos a estas dos.
-		
+			
+			A diferencia de la suma y la resta de vectores, que funcionan como una generalización de la suma de escalares, el producto y la división entre vectores no funcionan como uno se imagina. Para hablar de productos o divisiones primero vamos a tomar un escalar $\alpha \in \mathbb{R}$, entonces se define la multiplicación y la división de un vector por un escalar como
+			
+			\begin{align}
+				& \alpha\vec{v} = \alpha
+				\begin{bmatrix}
+					a\\
+					b
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					\alpha a\\
+					\alpha b
+				\end{bmatrix},\\
+				& \frac{\vec{v}}{\alpha} = \frac{1}{\alpha}
+				\begin{bmatrix}
+					a\\
+					b
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					\frac{a}{\alpha}\\
+					\frac{b}{\alpha}
+				\end{bmatrix}, \quad \alpha\neq 0.
+			\end{align}
+			
+			A nivel geométrico estas operaciones se ven de manera muy simple. Multiplicar a cualquier vector $\vec{v}$ por un escalar real $\alpha \in \mathbb{R}$ equivale a un reescalamiento del vector, es decir, si $|\alpha| > 1$ el tamaño de la flecha se hará más grande, mientras que si $|\alpha|<1$ el tamaño de la flecha se hará más pequeño. Si $\alpha$ es un escalar negativo, además de ser un reescalamiento como ya se mencionó, también funciona como una reflexión, es decir, los vectores $\alpha\vec{v}$ y $\vec{v}$ son antiparalelos.
+			
+			¿Qué pasa si intentamos multiplicar o dividir dos vectores entre sí? Una opción ingenua es hacerlo componente a componente
+			
+			\begin{align}
+				& \vec{v}_1 * \vec{v}_2 = 
+				\begin{bmatrix}
+					a\\
+					b
+				\end{bmatrix}
+				*
+				\begin{bmatrix}
+					c\\
+					d
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					a*c\\
+					b*d
+				\end{bmatrix},\\
+				& \frac{\vec{v}_1}{\vec{v}_2} = 
+				\begin{bmatrix}
+					a\\
+					b
+				\end{bmatrix}
+				/
+				\begin{bmatrix}
+					c\\
+					d
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					a/c\\
+					b/d
+				\end{bmatrix}.
+			\end{align}
+			Estas operaciones están bien definidas como operaciones entre listas de números (el primero se conoce como producto de Hadamard), pero no tienen significado geométrico, puesto que el resultado cambia si giramos los ejes, y una cantidad física no puede depender de cómo hayamos decidido orientar la hoja. Sin embargo, son de enorme utilidad a nivel computacional, puesto que lenguajes de programación como $C$, $FORTRAN$ y $Python$, entre otros, tienen como operaciones básicas entre arreglos a estas dos.
+			
 		\subsubsection{Norma de un vector}
-		
-		Dado cualquier vector $\vec{v} \in \mathbb{R}^2$ se tiene que la magnitud $\|\vec{v}\|$ está dada por el teorema de Pitágoras tomando como catetos a las componentes del vector. Es decir, si $\vec{v}=[a,b]^T$, entonces la norma o magnitud del vector es $\|\vec{v}\| = \sqrt{a^2 + b^2}$. En $\mathbb{R}^n$ la definición no cambia, $\|\vec{v}\|=\sqrt{v_1^2+v_2^2+\dots+v_n^2}$. Dos propiedades que vamos a usar todo el tiempo son $\|\alpha\vec{v}\|=|\alpha|\,\|\vec{v}\|$, que dice que estirar una flecha un factor $\alpha$ cambia su longitud en ese mismo factor, y la desigualdad triangular $\|\vec{v}_1+\vec{v}_2\|\leq\|\vec{v}_1\|+\|\vec{v}_2\|$, que dice que el camino directo entre dos puntos nunca es más largo que uno con desvíos. Si dividimos un vector no nulo por su propia norma obtenemos un vector de longitud uno que conserva la dirección, $\hat{v}=\vec{v}/\|\vec{v}\|$, al que se le llama \textit{vector unitario}, y es la manera usual de dar una dirección sin hablar de tamaño, los vectores $\hat{i},\hat{j}$ de la base cartesiana son ejemplos.
-		
+			
+			Dado cualquier vector $\vec{v} \in \mathbb{R}^2$ se tiene que la magnitud $\|\vec{v}\|$ está dada por el teorema de Pitágoras tomando como catetos a las componentes del vector. Es decir, si $\vec{v}=[a,b]^T$, entonces la norma o magnitud del vector es $\|\vec{v}\| = \sqrt{a^2 + b^2}$. En $\mathbb{R}^n$ la definición no cambia, $\|\vec{v}\|=\sqrt{v_1^2+v_2^2+\dots+v_n^2}$. Dos propiedades que vamos a usar todo el tiempo son $\|\alpha\vec{v}\|=|\alpha|\,\|\vec{v}\|$, que dice que estirar una flecha un factor $\alpha$ cambia su longitud en ese mismo factor, y la desigualdad triangular $\|\vec{v}_1+\vec{v}_2\|\leq\|\vec{v}_1\|+\|\vec{v}_2\|$, que dice que el camino directo entre dos puntos nunca es más largo que uno con desvíos. Si dividimos un vector no nulo por su propia norma obtenemos un vector de longitud uno que conserva la dirección, $\hat{v}=\vec{v}/\|\vec{v}\|$, al que se le llama \textit{vector unitario}, y es la manera usual de dar una dirección sin hablar de tamaño, los vectores $\hat{i},\hat{j}$ de la base cartesiana son ejemplos.
+			
 
-		\begin{ejemplo}{Fuerza resultante}
-			Sobre un cuerpo actúan dos fuerzas, $\vec{F}_1=[3,1]^T\,[\mathrm{N}]$ y $\vec{F}_2=[2,4]^T\,[\mathrm{N}]$. ¿Cuál es la fuerza total y qué tan grande es? La suma se hace componente a componente, $\vec{F}=\vec{F}_1+\vec{F}_2=[5,5]^T\,[\mathrm{N}]$, y su magnitud es $\|\vec{F}\|=\sqrt{5^2+5^2}=5\sqrt{2}\approx7.07\,[\mathrm{N}]$, que es menor que la suma de las magnitudes, $\|\vec{F}_1\|+\|\vec{F}_2\|=\sqrt{10}+\sqrt{20}\approx7.63\,[\mathrm{N}]$, como lo exige la desigualdad triangular. La dirección de la fuerza total es el vector unitario $\hat{F}=\vec{F}/\|\vec{F}\|=[1,1]^T/\sqrt{2}$, a $45^\circ$ del eje $x$, y para que el cuerpo quede en equilibrio habría que aplicar una tercera fuerza $-\vec{F}=[-5,-5]^T\,[\mathrm{N}]$.
-		\end{ejemplo}
+			\begin{ejemplo}{Fuerza resultante}
+				Sobre un cuerpo actúan dos fuerzas, $\vec{F}_1=[3,1]^T\,[\mathrm{N}]$ y $\vec{F}_2=[2,4]^T\,[\mathrm{N}]$. ¿Cuál es la fuerza total y qué tan grande es? La suma se hace componente a componente, $\vec{F}=\vec{F}_1+\vec{F}_2=[5,5]^T\,[\mathrm{N}]$, y su magnitud es $\|\vec{F}\|=\sqrt{5^2+5^2}=5\sqrt{2}\approx7.07\,[\mathrm{N}]$, que es menor que la suma de las magnitudes, $\|\vec{F}_1\|+\|\vec{F}_2\|=\sqrt{10}+\sqrt{20}\approx7.63\,[\mathrm{N}]$, como lo exige la desigualdad triangular. La dirección de la fuerza total es el vector unitario $\hat{F}=\vec{F}/\|\vec{F}\|=[1,1]^T/\sqrt{2}$, a $45^\circ$ del eje $x$, y para que el cuerpo quede en equilibrio habría que aplicar una tercera fuerza $-\vec{F}=[-5,-5]^T\,[\mathrm{N}]$.
+			\end{ejemplo}
 
 		\subsubsection{Producto punto}
-		
-		El producto punto es una aplicación bilineal denotada por $\cdot$ tal que, dados dos vectores $\vec{v}_1,\vec{v}_2$ que pertenecen sí o sí al mismo espacio vectorial, da un número real, es decir
-		
-		\begin{equation}
-			\begin{matrix}
-				\cdot: V \times V \rightarrow \mathbb{R}\\
-				\quad \quad (\vec{v}_1,\vec{v}_2) \mapsto \vec{v}_1\cdot\vec{v}_2 = ac+bd.
-			\end{matrix}
-		\end{equation}
-		
-		Este producto punto satisface las siguientes propiedades, heredadas de la noción de producto interno \citep{poole2011algebra,strang2016introduction}. Sean $\vec{v}_1,\vec{v}_2,\vec{v}_3 \in \mathbb{R}^2$ y sean $\alpha,\beta \in \mathbb{R}$, entonces se cumple que
-		
-		\begin{enumerate}
-			\item $(\vec{v}_1 + \vec{v}_2) \cdot \vec{v}_3 = \vec{v}_1\cdot\vec{v}_3+\vec{v}_2\cdot\vec{v}_3 $,
 			
-			\item $\vec{v}_1 \cdot ( \vec{v}_2 + \vec{v}_3 ) = \vec{v}_1\cdot \vec{v}_2 + \vec{v}_1 \cdot \vec{v}_3$,
+			El producto punto es una aplicación bilineal denotada por $\cdot$ tal que, dados dos vectores $\vec{v}_1,\vec{v}_2$ que pertenecen sí o sí al mismo espacio vectorial, da un número real, es decir
 			
-			\item $(\alpha\vec{v}_1) \cdot \vec{v}_2 = \alpha (\vec{v}_1 \cdot \vec{v}_2)$,
+			\begin{equation}
+				\begin{matrix}
+					\cdot: V \times V \rightarrow \mathbb{R}\\
+					\quad \quad (\vec{v}_1,\vec{v}_2) \mapsto \vec{v}_1\cdot\vec{v}_2 = ac+bd.
+				\end{matrix}
+			\end{equation}
 			
-			\item $ \vec{v}_1 \cdot (\beta \vec{v}_2)  = \beta (\vec{v}_1 \cdot \vec{v}_2)$,
+			Este producto punto satisface las siguientes propiedades, heredadas de la noción de producto interno \citep{poole2011algebra,strang2016introduction}. Sean $\vec{v}_1,\vec{v}_2,\vec{v}_3 \in \mathbb{R}^2$ y sean $\alpha,\beta \in \mathbb{R}$, entonces se cumple que
 			
-			\item $\vec{v}_1\cdot\vec{v}_2=\vec{v}_2\cdot\vec{v}_1$,
+			\begin{enumerate}
+				\item $(\vec{v}_1 + \vec{v}_2) \cdot \vec{v}_3 = \vec{v}_1\cdot\vec{v}_3+\vec{v}_2\cdot\vec{v}_3 $,
+				
+				\item $\vec{v}_1 \cdot ( \vec{v}_2 + \vec{v}_3 ) = \vec{v}_1\cdot \vec{v}_2 + \vec{v}_1 \cdot \vec{v}_3$,
+				
+				\item $(\alpha\vec{v}_1) \cdot \vec{v}_2 = \alpha (\vec{v}_1 \cdot \vec{v}_2)$,
+				
+				\item $ \vec{v}_1 \cdot (\beta \vec{v}_2)  = \beta (\vec{v}_1 \cdot \vec{v}_2)$,
+				
+				\item $\vec{v}_1\cdot\vec{v}_2=\vec{v}_2\cdot\vec{v}_1$,
+				
+				\item $\vec{v}_1\cdot\vec{v}_1\geq 0$, y la igualdad se da solamente cuando $\vec{v}_1=\vec{0}$.
+			\end{enumerate}
 			
-			\item $\vec{v}_1\cdot\vec{v}_1\geq 0$, y la igualdad se da solamente cuando $\vec{v}_1=\vec{0}$.
-		\end{enumerate}
-		
-		Es fácil ver que $ \|\vec{v}\|^2 = \vec{v}\cdot\vec{v} $. Cabe mencionar que en la literatura se puede encontrar expresado este mismo producto punto de diferentes maneras, es decir $\vec{v}_1 \cdot \vec{v}_2 = \left(\vec{v}_1, \vec{v}_2\right) = \braket{\vec{v}_1, \vec{v}_2} = \braket{\vec{v}_1|\vec{v}_2} $, pero todas significan lo mismo en nuestro contexto. Este producto punto es una operación muy rica en información, para descubrirlo vamos a encontrar su representación geométrica y para ello nos vamos a apoyar en la figura \ref{fig:dotprod}.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/DotProd}
-			\caption{Representación gráfica de la proyección del vector $\vec{u}$ sobre $\vec{v}$, y del vector $\vec{b}$ ortogonal a $\vec{v}$.}
-			\label{fig:dotprod}
-		\end{figure}
-		
-		Vamos a calcular la magnitud del vector $\vec{c}$ mediante dos metodologías, primero con el teorema del coseno, el cual nos da
-		
-		\begin{equation}\label{eq:TeoCoseno}
-			\| \vec{c} \| ^2 = \| \vec{u}\|^2 + \| \vec{v}\|^2 - 2\|\vec{u}\|\;\|\vec{v}\|\cos\theta.
-		\end{equation}
-		Ahora, si calculamos la norma usando las propiedades del producto punto, tenemos
-		
-		\begin{align}
-			& \| \vec{c} \| ^2 = \left(  \vec{v}- \vec{u} \right) \cdot \left( \vec{v} - \vec{u} \right) = \vec{v}\cdot\vec{v} - \vec{v}\cdot\vec{u} - \vec{u}\cdot\vec{v} + \vec{u}\cdot\vec{u},\\
-			& \| \vec{c} \| ^2 = \| \vec{u} \|^2 + \| \vec{v} \|^2 - 2\vec{u}\cdot\vec{v}.
-		\end{align}
-		
-		Si comparamos este resultado con el teorema del coseno \eqref{eq:TeoCoseno} podemos ver que, dados dos vectores $\vec{u},\vec{v} \in \mathbb{R}^2$, el producto punto entre estos dos está dado por
-		
-		\begin{equation}\label{eq:DotCos}
-			\vec{u}\cdot\vec{v} = \|\vec{u}\|\;\|\vec{v}\|\cos\theta,
-		\end{equation}
-		donde $\theta$ es el ángulo entre los dos vectores. Este resultado es realmente interesante y surgen preguntas, una de estas es ¿qué representación geométrica tiene el producto punto?
-		
-		Para dar respuesta a esta pregunta vamos a apoyarnos, nuevamente, en la figura \ref{fig:dotprod}. Por propiedades trigonométricas se sabe que
-		\begin{equation}
-			\cos\theta = \frac{\|\vec{a}\|}{\|\vec{u}\|},
-		\end{equation}
-		pero si tenemos en cuenta nuestro resultado anterior, también se tiene que
-		\begin{equation}
-			\cos\theta = \frac{\vec{u}\cdot\vec{v}}{\|\vec{u}\|\;\|\vec{v}\|},
-		\end{equation}
-		por ende, la magnitud del vector $\vec{a}$, el cual representa la proyección del vector $\vec{u}$ sobre el vector $\vec{v}$, está dada por
-		\begin{equation}
-			\|\vec{a}\| = \frac{\vec{u}\cdot\vec{v}}{\|\vec{v}\|}.
-		\end{equation}
-		O, de manera vectorial, si nos fijamos en que $\vec{a}=\|\vec{a}\|\hat{v}$, donde $\hat{v}$ es el vector unitario en dirección de $\vec{v}$ dado por $\hat{v}=\vec{v}/\|\vec{v}\|$, tendremos el siguiente resultado
-		\begin{equation}\label{eq:Proyeccion}
-			\vec{a} = \frac{\vec{u}\cdot\vec{v}}{\|\vec{v}\|^2}\vec{v}.
-		\end{equation}
-		
-		En este orden de ideas, el producto punto es una medida de la proyección entre dos vectores, es decir, \textit{cuán similares son dos vectores}. Es fácil ver que si dos vectores $\vec{u},\vec{v}$ son ortogonales (es decir $\theta=\pi/2$) el producto punto será cero, y será máximo cuando $\theta=0$ (vectores paralelos) y mínimo cuando $\theta=\pi$ (vectores antiparalelos). En mecánica esto es justo lo que necesitamos para el trabajo: la fuerza que empuja perpendicular al movimiento no hace trabajo alguno, solo cuenta la parte de la fuerza que apunta en la dirección del desplazamiento.
-		
-		Como último dato, vale la pena ver que el vector $\vec{b}$ mostrado en la figura \ref{fig:dotprod} representa a un vector ortogonal a $\vec{v}$ y calcularlo es tan fácil como 
-		\begin{equation}
-			\vec{b} = \vec{u}-\vec{a} = \vec{u}-\frac{\vec{u}\cdot\vec{v}}{\|\vec{v}\|^2}\vec{v}.
-		\end{equation} 
-		
+			Es fácil ver que $ \|\vec{v}\|^2 = \vec{v}\cdot\vec{v} $. Cabe mencionar que en la literatura se puede encontrar expresado este mismo producto punto de diferentes maneras, es decir $\vec{v}_1 \cdot \vec{v}_2 = \left(\vec{v}_1, \vec{v}_2\right) = \braket{\vec{v}_1, \vec{v}_2} = \braket{\vec{v}_1|\vec{v}_2} $, pero todas significan lo mismo en nuestro contexto. Este producto punto es una operación muy rica en información, para descubrirlo vamos a encontrar su representación geométrica y para ello nos vamos a apoyar en la figura \ref{fig:dotprod}.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/DotProd}
+				\caption{Representación gráfica de la proyección del vector $\vec{u}$ sobre $\vec{v}$, y del vector $\vec{b}$ ortogonal a $\vec{v}$.}
+				\label{fig:dotprod}
+			\end{figure}
+			
+			Vamos a calcular la magnitud del vector $\vec{c}$ mediante dos metodologías, primero con el teorema del coseno, el cual nos da
+			
+			\begin{equation}\label{eq:TeoCoseno}
+				\| \vec{c} \| ^2 = \| \vec{u}\|^2 + \| \vec{v}\|^2 - 2\|\vec{u}\|\;\|\vec{v}\|\cos\theta.
+			\end{equation}
+			Ahora, si calculamos la norma usando las propiedades del producto punto, tenemos
+			
+			\begin{align}
+				& \| \vec{c} \| ^2 = \left(  \vec{v}- \vec{u} \right) \cdot \left( \vec{v} - \vec{u} \right) = \vec{v}\cdot\vec{v} - \vec{v}\cdot\vec{u} - \vec{u}\cdot\vec{v} + \vec{u}\cdot\vec{u},\\
+				& \| \vec{c} \| ^2 = \| \vec{u} \|^2 + \| \vec{v} \|^2 - 2\vec{u}\cdot\vec{v}.
+			\end{align}
+			
+			Si comparamos este resultado con el teorema del coseno \eqref{eq:TeoCoseno} podemos ver que, dados dos vectores $\vec{u},\vec{v} \in \mathbb{R}^2$, el producto punto entre estos dos está dado por
+			
+			\begin{equation}\label{eq:DotCos}
+				\vec{u}\cdot\vec{v} = \|\vec{u}\|\;\|\vec{v}\|\cos\theta,
+			\end{equation}
+			donde $\theta$ es el ángulo entre los dos vectores. Este resultado es realmente interesante y surgen preguntas, una de estas es ¿qué representación geométrica tiene el producto punto?
+			
+			Para dar respuesta a esta pregunta vamos a apoyarnos, nuevamente, en la figura \ref{fig:dotprod}. Por propiedades trigonométricas se sabe que
+			\begin{equation}
+				\cos\theta = \frac{\|\vec{a}\|}{\|\vec{u}\|},
+			\end{equation}
+			pero si tenemos en cuenta nuestro resultado anterior, también se tiene que
+			\begin{equation}
+				\cos\theta = \frac{\vec{u}\cdot\vec{v}}{\|\vec{u}\|\;\|\vec{v}\|},
+			\end{equation}
+			por ende, la magnitud del vector $\vec{a}$, el cual representa la proyección del vector $\vec{u}$ sobre el vector $\vec{v}$, está dada por
+			\begin{equation}
+				\|\vec{a}\| = \frac{\vec{u}\cdot\vec{v}}{\|\vec{v}\|}.
+			\end{equation}
+			O, de manera vectorial, si nos fijamos en que $\vec{a}=\|\vec{a}\|\hat{v}$, donde $\hat{v}$ es el vector unitario en dirección de $\vec{v}$ dado por $\hat{v}=\vec{v}/\|\vec{v}\|$, tendremos el siguiente resultado
+			\begin{equation}\label{eq:Proyeccion}
+				\vec{a} = \frac{\vec{u}\cdot\vec{v}}{\|\vec{v}\|^2}\vec{v}.
+			\end{equation}
+			
+			En este orden de ideas, el producto punto es una medida de la proyección entre dos vectores, es decir, \textit{cuán similares son dos vectores}. Es fácil ver que si dos vectores $\vec{u},\vec{v}$ son ortogonales (es decir $\theta=\pi/2$) el producto punto será cero, y será máximo cuando $\theta=0$ (vectores paralelos) y mínimo cuando $\theta=\pi$ (vectores antiparalelos). En mecánica esto es justo lo que necesitamos para el trabajo: la fuerza que empuja perpendicular al movimiento no hace trabajo alguno, solo cuenta la parte de la fuerza que apunta en la dirección del desplazamiento.
+			
+			Como último dato, vale la pena ver que el vector $\vec{b}$ mostrado en la figura \ref{fig:dotprod} representa a un vector ortogonal a $\vec{v}$ y calcularlo es tan fácil como 
+			\begin{equation}
+				\vec{b} = \vec{u}-\vec{a} = \vec{u}-\frac{\vec{u}\cdot\vec{v}}{\|\vec{v}\|^2}\vec{v}.
+			\end{equation} 
+			
 
-		\begin{ejemplo}{El trabajo como producto punto}
-			Una fuerza $\vec{F}=[12,5]^T\,[\mathrm{N}]$ empuja una caja a lo largo de un desplazamiento $\vec{d}=[3,4]^T\,[\mathrm{m}]$. El trabajo es el producto punto, $W=\vec{F}\cdot\vec{d}=12\cdot3+5\cdot4=56\,[\mathrm{J}]$. Con las normas $\|\vec{F}\|=13\,[\mathrm{N}]$ y $\|\vec{d}\|=5\,[\mathrm{m}]$, la ecuación \eqref{eq:DotCos} da el ángulo entre los dos vectores, $\cos\theta=56/(13\cdot5)\approx0.862$, o sea $\theta\approx30.5^\circ$. La parte de la fuerza que apunta en la dirección del desplazamiento es $\vec{F}\cdot\vec{d}/\|\vec{d}\|=56/5=11.2\,[\mathrm{N}]$, que multiplicada por los $5\,[\mathrm{m}]$ recorridos reproduce los $56\,[\mathrm{J}]$. Si la misma fuerza actuara sobre un desplazamiento $\vec{d}\,'=[-5,12]^T\,[\mathrm{m}]$, el producto punto sería $-60+60=0$, y la fuerza no haría trabajo alguno porque es perpendicular al movimiento.
-		\end{ejemplo}
+			\begin{ejemplo}{El trabajo como producto punto}
+				Una fuerza $\vec{F}=[12,5]^T\,[\mathrm{N}]$ empuja una caja a lo largo de un desplazamiento $\vec{d}=[3,4]^T\,[\mathrm{m}]$. El trabajo es el producto punto, $W=\vec{F}\cdot\vec{d}=12\cdot3+5\cdot4=56\,[\mathrm{J}]$. Con las normas $\|\vec{F}\|=13\,[\mathrm{N}]$ y $\|\vec{d}\|=5\,[\mathrm{m}]$, la ecuación \eqref{eq:DotCos} da el ángulo entre los dos vectores, $\cos\theta=56/(13\cdot5)\approx0.862$, o sea $\theta\approx30.5^\circ$. La parte de la fuerza que apunta en la dirección del desplazamiento es $\vec{F}\cdot\vec{d}/\|\vec{d}\|=56/5=11.2\,[\mathrm{N}]$, que multiplicada por los $5\,[\mathrm{m}]$ recorridos reproduce los $56\,[\mathrm{J}]$. Si la misma fuerza actuara sobre un desplazamiento $\vec{d}\,'=[-5,12]^T\,[\mathrm{m}]$, el producto punto sería $-60+60=0$, y la fuerza no haría trabajo alguno porque es perpendicular al movimiento.
+			\end{ejemplo}
 
 		\subsubsection{Producto cruz}
-		
-		Esta es otra de las operaciones más importantes que se pueden realizar entre vectores. Mientras que el producto punto nos da un escalar, el producto cruz nos da un vector. Cabe mencionar que este producto solo se podrá aplicar, en nuestro contexto, para vectores $2D$ y $3D$. Sean dos vectores $\vec{u}=[a,b]^T, \vec{v}=[c,d]^T \in \mathbb{R}^2$, que podemos pensar dentro de $\mathbb{R}^3$ con tercera componente nula, entonces el producto cruz $\vec{w} = \vec{u}\times\vec{v}$ está dado por 
-		
-		\begin{equation}
-			\vec{w}=\vec{u}\times\vec{v} = 
-			\left|
-			\begin{matrix}
-				\hat{i} & \hat{j} & \hat{k}\\
-				a & b & 0\\
-				c & d & 0
-			\end{matrix}
-			\right|
-			=
-			\left(ad-bc\right)\hat{k} = \left[0,0,ad-bc\right]^T.
-		\end{equation}
-		
-		Si tomamos a los vectores en $3D$ dados por $\vec{u}=[a,b,c]^T,\vec{v}=[d,e,f]^T\in\mathbb{R}^3$ entonces el producto cruz está dado por
-		
-		\begin{align}
-			\vec{w}=\vec{u}\times\vec{v} & = 
-			\left|
-			\begin{matrix}
-				\hat{i} & \hat{j} & \hat{k}\\
-				a & b & c\\
-				d & e & f
-			\end{matrix}
-			\right|
-			= \nonumber\\
-			& = \left( bf-ce \right)\hat{i} - \left( af-cd \right)\hat{j} + \left( ae-bd \right)\hat{k} = \left[ bf-ce,cd-af,ae-bd \right]^T.
-		\end{align}
-		
-		Este producto también es muy rico en su naturaleza geométrica, para darle sentido vamos a apoyarnos en la figura \ref{fig:ProdCruz}.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.6\linewidth]{Capitulo 2/Figuras/ProdCruz}
-			\caption{El producto cruz de $\vec{u}$ y $\vec{v}$ es un vector perpendicular al plano que ambos generan, y su magnitud es el área del paralelogramo sombreado, base $\|\vec{u}\|$ por altura $h=\|\vec{v}\|\sin\theta$.}
-			\label{fig:ProdCruz}
-		\end{figure}
-		
-		Vamos a empezar por la magnitud. En el caso plano el producto cruz solo tiene componente en $\hat{k}$ y su magnitud es $|ad-bc|$. Si comparamos el cuadrado de este número con las normas y el producto punto de los dos vectores, expandiendo todo término a término, se obtiene
-		
-		\begin{align}
-			\|\vec{u}\|^2\|\vec{v}\|^2-(\vec{u}\cdot\vec{v})^2 & = (a^2+b^2)(c^2+d^2)-(ac+bd)^2 \nonumber\\
-			& = \cancel{a^2c^2}+a^2d^2+b^2c^2+\cancel{b^2d^2}-\cancel{a^2c^2}-2abcd-\cancel{b^2d^2} \nonumber\\
-			& = a^2d^2-2abcd+b^2c^2 = (ad-bc)^2,
-		\end{align}
-		donde los términos tachados en rojo se cancelan entre sí. Por lo tanto, usando \eqref{eq:DotCos} y la identidad $1-\cos^2\theta=\sin^2\theta$,
-		\begin{equation}
-			\|\vec{u}\times\vec{v}\|^2=\|\vec{u}\|^2\|\vec{v}\|^2\left(1-\cos^2\theta\right)=\|\vec{u}\|^2\|\vec{v}\|^2\sin^2\theta
-			\quad\Longrightarrow\quad
-			\|\vec{u}\times\vec{v}\|=\|\vec{u}\|\,\|\vec{v}\|\sin\theta,
-		\end{equation}
-		donde la raíz es positiva porque $\theta\in[0,\pi]$. Pero $\|\vec{v}\|\sin\theta$ es la altura $h$ del paralelogramo de la figura \ref{fig:ProdCruz} cuando tomamos a $\vec{u}$ como base, así que la magnitud del producto cruz es el área del paralelogramo que forman los dos vectores. La misma identidad vale en $\mathbb{R}^3$ (se llama identidad de Lagrange), solo que el desarrollo tiene más términos.
-		
-		Sobre la dirección, el vector $\vec{w}$ es perpendicular tanto a $\vec{u}$ como a $\vec{v}$. Para verlo en el caso tridimensional basta calcular su producto punto con $\vec{u}=[a,b,c]^T$,
-		\begin{equation}
-			\vec{u}\cdot(\vec{u}\times\vec{v})=a(bf-ce)+b(cd-af)+c(ae-bd)=\cancel{abf}-\cancel{ace}+\cancel{bcd}-\cancel{abf}+\cancel{ace}-\cancel{bcd}=0,
-		\end{equation}
-		y lo mismo ocurre con $\vec{v}$. De los dos sentidos posibles perpendiculares al plano, se escoge el que da la regla de la mano derecha: si los dedos van de $\vec{u}$ hacia $\vec{v}$ por el ángulo más corto, el pulgar apunta en la dirección de $\vec{u}\times\vec{v}$. Intercambiar las filas de un determinante cambia su signo, así que $\vec{v}\times\vec{u}=-\vec{u}\times\vec{v}$, y si los dos vectores son paralelos el paralelogramo se aplasta, su área es cero y $\vec{u}\times\vec{u}=\vec{0}$. El producto cruz va a aparecer cada vez que una magnitud física dependa de dos direcciones a la vez y apunte perpendicular a ambas, como el torque, el momento angular o la fuerza magnética.
-		
+			
+			Esta es otra de las operaciones más importantes que se pueden realizar entre vectores. Mientras que el producto punto nos da un escalar, el producto cruz nos da un vector. Cabe mencionar que este producto solo se podrá aplicar, en nuestro contexto, para vectores $2D$ y $3D$. Sean dos vectores $\vec{u}=[a,b]^T, \vec{v}=[c,d]^T \in \mathbb{R}^2$, que podemos pensar dentro de $\mathbb{R}^3$ con tercera componente nula, entonces el producto cruz $\vec{w} = \vec{u}\times\vec{v}$ está dado por 
+			
+			\begin{equation}
+				\vec{w}=\vec{u}\times\vec{v} = 
+				\left|
+				\begin{matrix}
+					\hat{i} & \hat{j} & \hat{k}\\
+					a & b & 0\\
+					c & d & 0
+				\end{matrix}
+				\right|
+				=
+				\left(ad-bc\right)\hat{k} = \left[0,0,ad-bc\right]^T.
+			\end{equation}
+			
+			Si tomamos a los vectores en $3D$ dados por $\vec{u}=[a,b,c]^T,\vec{v}=[d,e,f]^T\in\mathbb{R}^3$ entonces el producto cruz está dado por
+			
+			\begin{align}
+				\vec{w}=\vec{u}\times\vec{v} & = 
+				\left|
+				\begin{matrix}
+					\hat{i} & \hat{j} & \hat{k}\\
+					a & b & c\\
+					d & e & f
+				\end{matrix}
+				\right|
+				= \nonumber\\
+				& = \left( bf-ce \right)\hat{i} - \left( af-cd \right)\hat{j} + \left( ae-bd \right)\hat{k} = \left[ bf-ce,cd-af,ae-bd \right]^T.
+			\end{align}
+			
+			Este producto también es muy rico en su naturaleza geométrica, para darle sentido vamos a apoyarnos en la figura \ref{fig:ProdCruz}.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.6\linewidth]{Capitulo 2/Figuras/ProdCruz}
+				\caption{El producto cruz de $\vec{u}$ y $\vec{v}$ es un vector perpendicular al plano que ambos generan, y su magnitud es el área del paralelogramo sombreado, base $\|\vec{u}\|$ por altura $h=\|\vec{v}\|\sin\theta$.}
+				\label{fig:ProdCruz}
+			\end{figure}
+			
+			Vamos a empezar por la magnitud. En el caso plano el producto cruz solo tiene componente en $\hat{k}$ y su magnitud es $|ad-bc|$. Si comparamos el cuadrado de este número con las normas y el producto punto de los dos vectores, expandiendo todo término a término, se obtiene
+			
+			\begin{align}
+				\|\vec{u}\|^2\|\vec{v}\|^2-(\vec{u}\cdot\vec{v})^2 & = (a^2+b^2)(c^2+d^2)-(ac+bd)^2 \nonumber\\
+				& = \cancel{a^2c^2}+a^2d^2+b^2c^2+\cancel{b^2d^2}-\cancel{a^2c^2}-2abcd-\cancel{b^2d^2} \nonumber\\
+				& = a^2d^2-2abcd+b^2c^2 = (ad-bc)^2,
+			\end{align}
+			donde los términos tachados en rojo se cancelan entre sí. Por lo tanto, usando \eqref{eq:DotCos} y la identidad $1-\cos^2\theta=\sin^2\theta$,
+			\begin{equation}
+				\|\vec{u}\times\vec{v}\|^2=\|\vec{u}\|^2\|\vec{v}\|^2\left(1-\cos^2\theta\right)=\|\vec{u}\|^2\|\vec{v}\|^2\sin^2\theta
+				\quad\Longrightarrow\quad
+				\|\vec{u}\times\vec{v}\|=\|\vec{u}\|\,\|\vec{v}\|\sin\theta,
+			\end{equation}
+			donde la raíz es positiva porque $\theta\in[0,\pi]$. Pero $\|\vec{v}\|\sin\theta$ es la altura $h$ del paralelogramo de la figura \ref{fig:ProdCruz} cuando tomamos a $\vec{u}$ como base, así que la magnitud del producto cruz es el área del paralelogramo que forman los dos vectores. La misma identidad vale en $\mathbb{R}^3$ (se llama identidad de Lagrange), solo que el desarrollo tiene más términos.
+			
+			Sobre la dirección, el vector $\vec{w}$ es perpendicular tanto a $\vec{u}$ como a $\vec{v}$. Para verlo en el caso tridimensional basta calcular su producto punto con $\vec{u}=[a,b,c]^T$,
+			\begin{equation}
+				\vec{u}\cdot(\vec{u}\times\vec{v})=a(bf-ce)+b(cd-af)+c(ae-bd)=\cancel{abf}-\cancel{ace}+\cancel{bcd}-\cancel{abf}+\cancel{ace}-\cancel{bcd}=0,
+			\end{equation}
+			y lo mismo ocurre con $\vec{v}$. De los dos sentidos posibles perpendiculares al plano, se escoge el que da la regla de la mano derecha: si los dedos van de $\vec{u}$ hacia $\vec{v}$ por el ángulo más corto, el pulgar apunta en la dirección de $\vec{u}\times\vec{v}$. Intercambiar las filas de un determinante cambia su signo, así que $\vec{v}\times\vec{u}=-\vec{u}\times\vec{v}$, y si los dos vectores son paralelos el paralelogramo se aplasta, su área es cero y $\vec{u}\times\vec{u}=\vec{0}$. El producto cruz va a aparecer cada vez que una magnitud física dependa de dos direcciones a la vez y apunte perpendicular a ambas, como el torque, el momento angular o la fuerza magnética.
+			
 
-		\begin{ejemplo}{Torque de una fuerza}
-			Una llave de $0.5\,[\mathrm{m}]$ se apoya sobre una tuerca ubicada en el origen, $\vec{r}=[0.5,0,0]^T\,[\mathrm{m}]$, y en su extremo se aplica una fuerza $\vec{F}=[0,20,10]^T\,[\mathrm{N}]$. El torque es $\vec{\tau}=\vec{r}\times\vec{F}$ y, con la fórmula tridimensional tomando $\vec{r}=[a,b,c]^T$ y $\vec{F}=[d,e,f]^T$,
-\begin{equation}
-	\vec{\tau}=
-	\begin{bmatrix}
-			bf-ce\\
-			cd-af\\
-			ae-bd
-	\end{bmatrix}
-	=
-	\begin{bmatrix}
-			0\cdot10-0\cdot20\\
-			0\cdot0-0.5\cdot10\\
-			0.5\cdot20-0\cdot0
-	\end{bmatrix}
-	=
-	\begin{bmatrix}
-			0\\
-			-5\\
-			10
-	\end{bmatrix}\,[\mathrm{N\,m}].
-\end{equation}
-Su magnitud es $\|\vec{\tau}\|=\sqrt{125}\approx11.2\,[\mathrm{N\,m}]$, que coincide con $\|\vec{r}\|\,\|\vec{F}\|\sin\theta=0.5\cdot\sqrt{500}\cdot1$ puesto que $\vec{r}\cdot\vec{F}=0$ y entonces $\theta=90^\circ$. El torque es perpendicular a $\vec{r}$ y a $\vec{F}$ (compruébese que $\vec{\tau}\cdot\vec{r}=0$ y $\vec{\tau}\cdot\vec{F}=-100+100=0$). La componente $F_y$ hace girar la tuerca alrededor del eje $z$, y la componente $F_z$ alrededor del eje $y$, en sentido contrario al positivo.
-		\end{ejemplo}
+			\begin{ejemplo}{Torque de una fuerza}
+				Una llave de $0.5\,[\mathrm{m}]$ se apoya sobre una tuerca ubicada en el origen, $\vec{r}=[0.5,0,0]^T\,[\mathrm{m}]$, y en su extremo se aplica una fuerza $\vec{F}=[0,20,10]^T\,[\mathrm{N}]$. El torque es $\vec{\tau}=\vec{r}\times\vec{F}$ y, con la fórmula tridimensional tomando $\vec{r}=[a,b,c]^T$ y $\vec{F}=[d,e,f]^T$,
+	\begin{equation}
+		\vec{\tau}=
+		\begin{bmatrix}
+				bf-ce\\
+				cd-af\\
+				ae-bd
+		\end{bmatrix}
+		=
+		\begin{bmatrix}
+				0\cdot10-0\cdot20\\
+				0\cdot0-0.5\cdot10\\
+				0.5\cdot20-0\cdot0
+		\end{bmatrix}
+		=
+		\begin{bmatrix}
+				0\\
+				-5\\
+				10
+		\end{bmatrix}\,[\mathrm{N\,m}].
+	\end{equation}
+	Su magnitud es $\|\vec{\tau}\|=\sqrt{125}\approx11.2\,[\mathrm{N\,m}]$, que coincide con $\|\vec{r}\|\,\|\vec{F}\|\sin\theta=0.5\cdot\sqrt{500}\cdot1$ puesto que $\vec{r}\cdot\vec{F}=0$ y entonces $\theta=90^\circ$. El torque es perpendicular a $\vec{r}$ y a $\vec{F}$ (compruébese que $\vec{\tau}\cdot\vec{r}=0$ y $\vec{\tau}\cdot\vec{F}=-100+100=0$). La componente $F_y$ hace girar la tuerca alrededor del eje $z$, y la componente $F_z$ alrededor del eje $y$, en sentido contrario al positivo.
+			\end{ejemplo}
 
 		\subsubsection{Producto tensorial}
-		
-		Hay una tercera manera de combinar dos vectores y esta no entrega ni un escalar ni un vector. Dados $\vec{u}=[a,b]^T$ y $\vec{v}=[c,d]^T$, el \textit{producto tensorial} (o producto externo) es el arreglo
-		
-		\begin{equation}
-			\vec{u}\otimes\vec{v}=\vec{u}\,\vec{v}^{\,T}=
-			\begin{bmatrix}
-				a\\
-				b
-			\end{bmatrix}
-			\begin{bmatrix}
-				c & d
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				ac & ad\\
-				bc & bd
-			\end{bmatrix},
-		\end{equation}
-		donde cada entrada es el producto de una componente de $\vec{u}$ por una componente de $\vec{v}$. Es decir, mientras el producto punto \textit{cierra} a los dos vectores en un número, el producto tensorial los \textit{abre} en una tabla con tantas filas como componentes tiene $\vec{u}$ y tantas columnas como componentes tiene $\vec{v}$. Ese objeto es una matriz, y con él ya tenemos la excusa perfecta para pasar a la siguiente sección, en la que vamos a ver que esta tabla de números tiene un significado geométrico muy concreto.
+			
+			Hay una tercera manera de combinar dos vectores y esta no entrega ni un escalar ni un vector. Dados $\vec{u}=[a,b]^T$ y $\vec{v}=[c,d]^T$, el \textit{producto tensorial} (o producto externo) es el arreglo
+			
+			\begin{equation}
+				\vec{u}\otimes\vec{v}=\vec{u}\,\vec{v}^{\,T}=
+				\begin{bmatrix}
+					a\\
+					b
+				\end{bmatrix}
+				\begin{bmatrix}
+					c & d
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					ac & ad\\
+					bc & bd
+				\end{bmatrix},
+			\end{equation}
+			donde cada entrada es el producto de una componente de $\vec{u}$ por una componente de $\vec{v}$. Es decir, mientras el producto punto \textit{cierra} a los dos vectores en un número, el producto tensorial los \textit{abre} en una tabla con tantas filas como componentes tiene $\vec{u}$ y tantas columnas como componentes tiene $\vec{v}$. Ese objeto es una matriz, y con él ya tenemos la excusa perfecta para pasar a la siguiente sección, en la que vamos a ver que esta tabla de números tiene un significado geométrico muy concreto.
 
-		
+			
 
-		\begin{ejemplo}{Un producto tensorial}
-			Con $\vec{u}=[1,2]^T$ y $\vec{v}=[3,-1]^T$,
-\begin{equation}
-	\vec{u}\otimes\vec{v}=
-	\begin{bmatrix}
-			1\\
-			2
-	\end{bmatrix}
-	\begin{bmatrix}
-			3 & -1
-	\end{bmatrix}
-	=
-	\begin{bmatrix}
-			3 & -1\\
-			6 & -2
-	\end{bmatrix}.
-\end{equation}
-La segunda fila es el doble de la primera, y la segunda columna es $-1/3$ de la primera, de manera que el determinante es $3\cdot(-2)-(-1)\cdot6=0$. Siempre ocurre así con el producto tensorial de dos vectores: todas sus filas son múltiplos de $\vec{v}^{\,T}$ y todas sus columnas son múltiplos de $\vec{u}$, o sea que es una matriz que aplasta el plano sobre la recta generada por $\vec{u}$.
-		\end{ejemplo}
+			\begin{ejemplo}{Un producto tensorial}
+				Con $\vec{u}=[1,2]^T$ y $\vec{v}=[3,-1]^T$,
+	\begin{equation}
+		\vec{u}\otimes\vec{v}=
+		\begin{bmatrix}
+				1\\
+				2
+		\end{bmatrix}
+		\begin{bmatrix}
+				3 & -1
+		\end{bmatrix}
+		=
+		\begin{bmatrix}
+				3 & -1\\
+				6 & -2
+		\end{bmatrix}.
+	\end{equation}
+	La segunda fila es el doble de la primera, y la segunda columna es $-1/3$ de la primera, de manera que el determinante es $3\cdot(-2)-(-1)\cdot6=0$. Siempre ocurre así con el producto tensorial de dos vectores: todas sus filas son múltiplos de $\vec{v}^{\,T}$ y todas sus columnas son múltiplos de $\vec{u}$, o sea que es una matriz que aplasta el plano sobre la recta generada por $\vec{u}$.
+			\end{ejemplo}
 
 	\subsection{Matrices}
 		
@@ -526,687 +526,687 @@ La segunda fila es el doble de la primera, y la segunda columna es $-1/3$ de la 
 		Un vector columna de $\mathbb{R}^n$ es entonces una matriz de $n$ filas y una columna, que es justamente la convención que adoptamos antes. Cuando $m=n$ se dice que la matriz es cuadrada. En este curso vamos a trabajar sobre todo con matrices de $2\times2$ y de $3\times3$, no porque las demás no existan, sino porque son las que podemos dibujar.
 		
 		\subsubsection{La matriz como una transformación}
-		
-		Si tenemos una matriz de $2\times2$, la podemos leer como dos vectores columna puestos uno al lado del otro
-		\begin{equation}
-			A=
-			\begin{bmatrix}
-				a & b\\
-				c & d
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				\vec{a}_1 & \vec{a}_2
-			\end{bmatrix},
-			\qquad
-			\vec{a}_1=
-			\begin{bmatrix}
-				a\\
-				c
-			\end{bmatrix},\quad
-			\vec{a}_2=
-			\begin{bmatrix}
-				b\\
-				d
-			\end{bmatrix}.
-		\end{equation}
-		Vamos a definir su acción sobre un vector $\vec{v}=[x,y]^T$ como
-		\begin{equation}\label{eq:MatVec}
-			A\vec{v}=x\,\vec{a}_1+y\,\vec{a}_2=
-			\begin{bmatrix}
-				ax+by\\
-				cx+dy
-			\end{bmatrix}.
-		\end{equation}
-		Es decir, el resultado es una combinación lineal de las columnas de $A$ en la que los coeficientes son las componentes de $\vec{v}$. En particular, $A\hat{i}=\vec{a}_1$ y $A\hat{j}=\vec{a}_2$: la primera columna de $A$ es lo que le pasa a $\hat{i}$ y la segunda columna es lo que le pasa a $\hat{j}$. Como todo vector de $\mathbb{R}^2$ se escribe como $x\hat{i}+y\hat{j}$, y la ecuación \eqref{eq:MatVec} respeta las sumas y los productos por escalares, se tiene que $A(x\hat{i}+y\hat{j})=xA\hat{i}+yA\hat{j}$, y por lo tanto \textbf{saber a dónde van a parar $\hat{i}$ y $\hat{j}$ basta para saber a dónde va a parar cualquier vector del plano}.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=\linewidth]{Capitulo 2/Figuras/MatrizColumnas}
-			\caption{Acción de la matriz $A$ sobre el plano. El cuadrado unidad, de lados $\hat{\imath}$ y $\hat{\jmath}$, se convierte en el paralelogramo de lados $A\hat{\imath}$ y $A\hat{\jmath}$, las columnas de $A$, y toda la cuadrícula se deforma con él.}
-			\label{fig:MatrizColumnas}
-		\end{figure}
-		
-		La figura \ref{fig:MatrizColumnas} muestra esto para una matriz concreta. El cuadrado unidad, cuyos lados son $\hat{i}$ y $\hat{j}$, se convierte en el paralelogramo cuyos lados son las columnas de $A$, y toda la cuadrícula del plano se deforma junto con él. Hay tres cosas que se pueden observar a simple vista: el origen no se mueve, las rectas siguen siendo rectas, y las rectas paralelas siguen siendo paralelas e igualmente espaciadas. Estas tres propiedades son la firma de una transformación lineal, y la matriz es simplemente la tabla donde anotamos en qué se convirtieron $\hat{i}$ y $\hat{j}$.
-		
-		Hay una segunda manera de leer la ecuación \eqref{eq:MatVec}, fila por fila. Si llamamos $\vec{r}_1=[a,b]^T$ y $\vec{r}_2=[c,d]^T$ a las filas de $A$, entonces
-		\begin{equation}
-			A\vec{v}=
-			\begin{bmatrix}
-				\vec{r}_1\cdot\vec{v}\\
-				\vec{r}_2\cdot\vec{v}
-			\end{bmatrix},
-		\end{equation}
-		es decir, cada componente del resultado es un producto punto de $\vec{v}$ con una fila. Las dos lecturas dan los mismos números pero cuentan historias distintas: en la lectura por columnas armamos el resultado sumando flechas, y en la lectura por filas cada componente es una proyección de $\vec{v}$ sobre una fila. La primera sirve para dibujar y la segunda para calcular a mano. Por ejemplo, con la matriz de la figura anterior y el vector $\vec{v}=[2,1]^T$
-		\begin{equation}
-			\begin{bmatrix}
-				2 & -1\\
-				1 & 1
-			\end{bmatrix}
-			\begin{bmatrix}
-				2\\
-				1
-			\end{bmatrix}
-			=2
-			\begin{bmatrix}
-				2\\
-				1
-			\end{bmatrix}
-			+1
-			\begin{bmatrix}
-				-1\\
-				1
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				4\\
-				2
-			\end{bmatrix}
-			+
-			\begin{bmatrix}
-				-1\\
-				1
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				3\\
-				3
-			\end{bmatrix},
-		\end{equation}
-		que es justo lo que se ve en la figura \ref{fig:ProdMatVec}: se camina dos veces la primera columna y luego una vez la segunda.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.75\linewidth]{Capitulo 2/Figuras/ProdMatVec}
-			\caption{Lectura por columnas del producto $A\vec{v}$ con $\vec{v}=[2,1]^T$: se recorre dos veces $\vec{a}_1$ y después una vez $\vec{a}_2$.}
-			\label{fig:ProdMatVec}
-		\end{figure}
-		
-		Nada obliga a que $A$ sea cuadrada. Si $A\in\mathbb{R}^{m\times n}$ la ecuación \eqref{eq:MatVec} toma un vector de $\mathbb{R}^n$ y devuelve uno de $\mathbb{R}^m$: una matriz de $3\times2$ toma vectores del plano y los coloca dentro del espacio, y una matriz de $2\times3$ hace lo contrario, es como proyectar la sombra del espacio sobre una pared.
-		
-
-		\begin{ejemplo}{Construir una matriz a partir de las imágenes de la base}
-			Una transformación lineal manda $\hat{i}$ a $[1,1]^T$ y $\hat{j}$ a $[-1,1]^T$. Las columnas de su matriz son justamente esas imágenes, y entonces
-\begin{equation}
-	A=
-	\begin{bmatrix}
-			1 & -1\\
-			1 & 1
-	\end{bmatrix},\qquad
-	A\begin{bmatrix}2\\3\end{bmatrix}=2\begin{bmatrix}1\\1\end{bmatrix}+3\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-1\\5\end{bmatrix}.
-\end{equation}
-La longitud pasó de $\|[2,3]^T\|=\sqrt{13}$ a $\|[-1,5]^T\|=\sqrt{26}=\sqrt{2}\,\sqrt{13}$, o sea que se multiplicó por $\sqrt{2}$. Es la matriz de rotación y escalamiento de la figura \ref{fig:TransfBasicas}, que gira $45^\circ$ y multiplica las longitudes por $\sqrt{2}$.
-		\end{ejemplo}
-
-		\subsubsection{Suma y producto de matrices}
-		
-		Dos matrices del mismo tamaño se suman entrada a entrada, $(A+B)_{ij}=a_{ij}+b_{ij}$, y una matriz se multiplica por un escalar multiplicando cada una de sus entradas, $(\alpha A)_{ij}=\alpha a_{ij}$. Con estas dos operaciones las matrices de $m\times n$ cumplen los diez axiomas que escribimos para un espacio vectorial, o sea que ¡las matrices también son vectores!, de dimensión $mn$. En términos de transformaciones, $(A+B)\vec{v}=A\vec{v}+B\vec{v}$ dice que sumar dos matrices equivale a aplicar las dos transformaciones por separado y sumar los vectores que resultan.
-		
-		Lo más interesante es el producto de dos matrices. Si primero aplicamos $B$ a un vector y al resultado le aplicamos $A$, obtenemos la composición de las dos transformaciones, y la pregunta es qué matriz hace ese trabajo de una sola vez. Llamemos $\vec{b}_1,\vec{b}_2$ a las columnas de $B$. La primera columna de la matriz buscada, que vamos a llamar $AB$, es lo que le pasa a $\hat{i}$ al aplicar primero $B$ y luego $A$, es decir $A(B\hat{i})=A\vec{b}_1$, y lo mismo para $\hat{j}$. Por lo tanto
-		\begin{equation}
-			AB=
-			\begin{bmatrix}
-				A\vec{b}_1 & A\vec{b}_2
-			\end{bmatrix},
-			\qquad
-			(AB)\vec{v}=A(B\vec{v}).
-		\end{equation}
-		Si cada columna se calcula con \eqref{eq:MatVec}, se obtiene que la entrada de la fila $i$ y la columna $j$ de $AB$ es el producto punto de la fila $i$ de $A$ con la columna $j$ de $B$,
-		\begin{equation}
-			(AB)_{ij}=\sum_{k}a_{ik}b_{kj}.
-		\end{equation}
-		Esta es la fórmula que se suele aprender de memoria, solo que ahora sabemos de dónde sale. Para que el producto tenga sentido, el número de columnas de $A$ debe coincidir con el número de filas de $B$, puesto que la salida de $B$ tiene que ser una entrada válida para $A$.
-		
-		El producto de matrices es asociativo, $(AB)C=A(BC)$, porque componer funciones lo es, y es distributivo respecto a la suma, pero no es conmutativo. Para verlo tomemos un corte $S$ y un giro de $90^\circ$ que llamaremos $R$,
-		\begin{equation}
-			S=
-			\begin{bmatrix}
-				1 & 1\\
-				0 & 1
-			\end{bmatrix},\quad
-			R=
-			\begin{bmatrix}
-				0 & -1\\
-				1 & 0
-			\end{bmatrix},
-		\end{equation}
-		cuyos productos en ambos órdenes son
-		\begin{equation}
-			RS=
-			\begin{bmatrix}
-				0 & -1\\
-				1 & 0
-			\end{bmatrix}
-			\begin{bmatrix}
-				1 & 1\\
-				0 & 1
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				0 & -1\\
-				1 & 1
-			\end{bmatrix},
-			\qquad
-			SR=
-			\begin{bmatrix}
-				1 & 1\\
-				0 & 1
-			\end{bmatrix}
-			\begin{bmatrix}
-				0 & -1\\
-				1 & 0
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				1 & -1\\
-				1 & 0
-			\end{bmatrix}.
-		\end{equation}
-		Son matrices distintas, y la figura \ref{fig:ComposicionMat} muestra por qué: cortar y después girar no deja al cuadrado en el mismo lugar que girar y después cortar.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=\linewidth]{Capitulo 2/Figuras/ComposicionMat}
-			\caption{Arriba, el cuadrado unidad se corta con $S$ y luego se gira con $R$, lo cual da $RS$. Abajo, primero se gira y luego se corta, lo cual da $SR$. Las matrices $RS$ y $SR$ no coinciden, el orden importa.}
-			\label{fig:ComposicionMat}
-		\end{figure}
-		
-		Tampoco vale la ley de cancelación: $AB=0$ no implica que $A=0$ o $B=0$. Basta con proyectar un vector sobre el eje $x$ y después proyectar el resultado sobre el eje $y$, lo cual lo aplasta todo contra el origen aunque ninguna de las dos proyecciones sea nula.
-		
-		El hecho de que el orden importe tiene una consecuencia muy concreta en mecánica. Si se toma un libro y se gira $90^\circ$ alrededor del eje $x$ y luego $90^\circ$ alrededor del eje $z$, el libro termina en una orientación distinta a la que se obtiene haciendo los giros en el orden contrario. Los giros finitos en tres dimensiones no conmutan, y por eso el ángulo de giro de un cuerpo no se puede tratar como un vector (la suma de vectores sí es conmutativa), mientras que la velocidad angular, que describe giros infinitesimales, sí \citep{kleppner2013introduction}.
-		
-
-		\begin{ejemplo}{Producto de matrices y determinante}\label{ej:ProdDet}
-			Sean
+			
+			Si tenemos una matriz de $2\times2$, la podemos leer como dos vectores columna puestos uno al lado del otro
 			\begin{equation}
 				A=
 				\begin{bmatrix}
+					a & b\\
+					c & d
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					\vec{a}_1 & \vec{a}_2
+				\end{bmatrix},
+				\qquad
+				\vec{a}_1=
+				\begin{bmatrix}
+					a\\
+					c
+				\end{bmatrix},\quad
+				\vec{a}_2=
+				\begin{bmatrix}
+					b\\
+					d
+				\end{bmatrix}.
+			\end{equation}
+			Vamos a definir su acción sobre un vector $\vec{v}=[x,y]^T$ como
+			\begin{equation}\label{eq:MatVec}
+				A\vec{v}=x\,\vec{a}_1+y\,\vec{a}_2=
+				\begin{bmatrix}
+					ax+by\\
+					cx+dy
+				\end{bmatrix}.
+			\end{equation}
+			Es decir, el resultado es una combinación lineal de las columnas de $A$ en la que los coeficientes son las componentes de $\vec{v}$. En particular, $A\hat{i}=\vec{a}_1$ y $A\hat{j}=\vec{a}_2$: la primera columna de $A$ es lo que le pasa a $\hat{i}$ y la segunda columna es lo que le pasa a $\hat{j}$. Como todo vector de $\mathbb{R}^2$ se escribe como $x\hat{i}+y\hat{j}$, y la ecuación \eqref{eq:MatVec} respeta las sumas y los productos por escalares, se tiene que $A(x\hat{i}+y\hat{j})=xA\hat{i}+yA\hat{j}$, y por lo tanto \textbf{saber a dónde van a parar $\hat{i}$ y $\hat{j}$ basta para saber a dónde va a parar cualquier vector del plano}.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/MatrizColumnas}
+				\caption{Acción de la matriz $A$ sobre el plano. El cuadrado unidad, de lados $\hat{\imath}$ y $\hat{\jmath}$, se convierte en el paralelogramo de lados $A\hat{\imath}$ y $A\hat{\jmath}$, las columnas de $A$, y toda la cuadrícula se deforma con él.}
+				\label{fig:MatrizColumnas}
+			\end{figure}
+			
+			La figura \ref{fig:MatrizColumnas} muestra esto para una matriz concreta. El cuadrado unidad, cuyos lados son $\hat{i}$ y $\hat{j}$, se convierte en el paralelogramo cuyos lados son las columnas de $A$, y toda la cuadrícula del plano se deforma junto con él. Hay tres cosas que se pueden observar a simple vista: el origen no se mueve, las rectas siguen siendo rectas, y las rectas paralelas siguen siendo paralelas e igualmente espaciadas. Estas tres propiedades son la firma de una transformación lineal, y la matriz es simplemente la tabla donde anotamos en qué se convirtieron $\hat{i}$ y $\hat{j}$.
+			
+			Hay una segunda manera de leer la ecuación \eqref{eq:MatVec}, fila por fila. Si llamamos $\vec{r}_1=[a,b]^T$ y $\vec{r}_2=[c,d]^T$ a las filas de $A$, entonces
+			\begin{equation}
+				A\vec{v}=
+				\begin{bmatrix}
+					\vec{r}_1\cdot\vec{v}\\
+					\vec{r}_2\cdot\vec{v}
+				\end{bmatrix},
+			\end{equation}
+			es decir, cada componente del resultado es un producto punto de $\vec{v}$ con una fila. Las dos lecturas dan los mismos números pero cuentan historias distintas: en la lectura por columnas armamos el resultado sumando flechas, y en la lectura por filas cada componente es una proyección de $\vec{v}$ sobre una fila. La primera sirve para dibujar y la segunda para calcular a mano. Por ejemplo, con la matriz de la figura anterior y el vector $\vec{v}=[2,1]^T$
+			\begin{equation}
+				\begin{bmatrix}
 					2 & -1\\
 					1 & 1
-				\end{bmatrix},\qquad
-				B=
+				\end{bmatrix}
 				\begin{bmatrix}
-					1 & 2\\
+					2\\
+					1
+				\end{bmatrix}
+				=2
+				\begin{bmatrix}
+					2\\
+					1
+				\end{bmatrix}
+				+1
+				\begin{bmatrix}
+					-1\\
+					1
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					4\\
+					2
+				\end{bmatrix}
+				+
+				\begin{bmatrix}
+					-1\\
+					1
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					3\\
+					3
+				\end{bmatrix},
+			\end{equation}
+			que es justo lo que se ve en la figura \ref{fig:ProdMatVec}: se camina dos veces la primera columna y luego una vez la segunda.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.75\linewidth]{Capitulo 2/Figuras/ProdMatVec}
+				\caption{Lectura por columnas del producto $A\vec{v}$ con $\vec{v}=[2,1]^T$: se recorre dos veces $\vec{a}_1$ y después una vez $\vec{a}_2$.}
+				\label{fig:ProdMatVec}
+			\end{figure}
+			
+			Nada obliga a que $A$ sea cuadrada. Si $A\in\mathbb{R}^{m\times n}$ la ecuación \eqref{eq:MatVec} toma un vector de $\mathbb{R}^n$ y devuelve uno de $\mathbb{R}^m$: una matriz de $3\times2$ toma vectores del plano y los coloca dentro del espacio, y una matriz de $2\times3$ hace lo contrario, es como proyectar la sombra del espacio sobre una pared.
+			
+
+			\begin{ejemplo}{Construir una matriz a partir de las imágenes de la base}
+				Una transformación lineal manda $\hat{i}$ a $[1,1]^T$ y $\hat{j}$ a $[-1,1]^T$. Las columnas de su matriz son justamente esas imágenes, y entonces
+	\begin{equation}
+		A=
+		\begin{bmatrix}
+				1 & -1\\
+				1 & 1
+		\end{bmatrix},\qquad
+		A\begin{bmatrix}2\\3\end{bmatrix}=2\begin{bmatrix}1\\1\end{bmatrix}+3\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-1\\5\end{bmatrix}.
+	\end{equation}
+	La longitud pasó de $\|[2,3]^T\|=\sqrt{13}$ a $\|[-1,5]^T\|=\sqrt{26}=\sqrt{2}\,\sqrt{13}$, o sea que se multiplicó por $\sqrt{2}$. Es la matriz de rotación y escalamiento de la figura \ref{fig:TransfBasicas}, que gira $45^\circ$ y multiplica las longitudes por $\sqrt{2}$.
+			\end{ejemplo}
+
+		\subsubsection{Suma y producto de matrices}
+			
+			Dos matrices del mismo tamaño se suman entrada a entrada, $(A+B)_{ij}=a_{ij}+b_{ij}$, y una matriz se multiplica por un escalar multiplicando cada una de sus entradas, $(\alpha A)_{ij}=\alpha a_{ij}$. Con estas dos operaciones las matrices de $m\times n$ cumplen los diez axiomas que escribimos para un espacio vectorial, o sea que ¡las matrices también son vectores!, de dimensión $mn$. En términos de transformaciones, $(A+B)\vec{v}=A\vec{v}+B\vec{v}$ dice que sumar dos matrices equivale a aplicar las dos transformaciones por separado y sumar los vectores que resultan.
+			
+			Lo más interesante es el producto de dos matrices. Si primero aplicamos $B$ a un vector y al resultado le aplicamos $A$, obtenemos la composición de las dos transformaciones, y la pregunta es qué matriz hace ese trabajo de una sola vez. Llamemos $\vec{b}_1,\vec{b}_2$ a las columnas de $B$. La primera columna de la matriz buscada, que vamos a llamar $AB$, es lo que le pasa a $\hat{i}$ al aplicar primero $B$ y luego $A$, es decir $A(B\hat{i})=A\vec{b}_1$, y lo mismo para $\hat{j}$. Por lo tanto
+			\begin{equation}
+				AB=
+				\begin{bmatrix}
+					A\vec{b}_1 & A\vec{b}_2
+				\end{bmatrix},
+				\qquad
+				(AB)\vec{v}=A(B\vec{v}).
+			\end{equation}
+			Si cada columna se calcula con \eqref{eq:MatVec}, se obtiene que la entrada de la fila $i$ y la columna $j$ de $AB$ es el producto punto de la fila $i$ de $A$ con la columna $j$ de $B$,
+			\begin{equation}
+				(AB)_{ij}=\sum_{k}a_{ik}b_{kj}.
+			\end{equation}
+			Esta es la fórmula que se suele aprender de memoria, solo que ahora sabemos de dónde sale. Para que el producto tenga sentido, el número de columnas de $A$ debe coincidir con el número de filas de $B$, puesto que la salida de $B$ tiene que ser una entrada válida para $A$.
+			
+			El producto de matrices es asociativo, $(AB)C=A(BC)$, porque componer funciones lo es, y es distributivo respecto a la suma, pero no es conmutativo. Para verlo tomemos un corte $S$ y un giro de $90^\circ$ que llamaremos $R$,
+			\begin{equation}
+				S=
+				\begin{bmatrix}
+					1 & 1\\
+					0 & 1
+				\end{bmatrix},\quad
+				R=
+				\begin{bmatrix}
+					0 & -1\\
+					1 & 0
+				\end{bmatrix},
+			\end{equation}
+			cuyos productos en ambos órdenes son
+			\begin{equation}
+				RS=
+				\begin{bmatrix}
+					0 & -1\\
+					1 & 0
+				\end{bmatrix}
+				\begin{bmatrix}
+					1 & 1\\
+					0 & 1
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					0 & -1\\
+					1 & 1
+				\end{bmatrix},
+				\qquad
+				SR=
+				\begin{bmatrix}
+					1 & 1\\
+					0 & 1
+				\end{bmatrix}
+				\begin{bmatrix}
+					0 & -1\\
+					1 & 0
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					1 & -1\\
+					1 & 0
+				\end{bmatrix}.
+			\end{equation}
+			Son matrices distintas, y la figura \ref{fig:ComposicionMat} muestra por qué: cortar y después girar no deja al cuadrado en el mismo lugar que girar y después cortar.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/ComposicionMat}
+				\caption{Arriba, el cuadrado unidad se corta con $S$ y luego se gira con $R$, lo cual da $RS$. Abajo, primero se gira y luego se corta, lo cual da $SR$. Las matrices $RS$ y $SR$ no coinciden, el orden importa.}
+				\label{fig:ComposicionMat}
+			\end{figure}
+			
+			Tampoco vale la ley de cancelación: $AB=0$ no implica que $A=0$ o $B=0$. Basta con proyectar un vector sobre el eje $x$ y después proyectar el resultado sobre el eje $y$, lo cual lo aplasta todo contra el origen aunque ninguna de las dos proyecciones sea nula.
+			
+			El hecho de que el orden importe tiene una consecuencia muy concreta en mecánica. Si se toma un libro y se gira $90^\circ$ alrededor del eje $x$ y luego $90^\circ$ alrededor del eje $z$, el libro termina en una orientación distinta a la que se obtiene haciendo los giros en el orden contrario. Los giros finitos en tres dimensiones no conmutan, y por eso el ángulo de giro de un cuerpo no se puede tratar como un vector (la suma de vectores sí es conmutativa), mientras que la velocidad angular, que describe giros infinitesimales, sí \citep{kleppner2013introduction}.
+			
+
+			\begin{ejemplo}{Producto de matrices y determinante}\label{ej:ProdDet}
+				Sean
+				\begin{equation}
+					A=
+					\begin{bmatrix}
+						2 & -1\\
+						1 & 1
+					\end{bmatrix},\qquad
+					B=
+					\begin{bmatrix}
+						1 & 2\\
+						0 & 1
+					\end{bmatrix}.
+				\end{equation}
+				Se pide calcular $AB$ y $BA$, y comprobar que $\det(AB)=\det A\,\det B$. Los productos se obtienen multiplicando filas de la primera matriz por columnas de la segunda,
+				\begin{align}
+					AB & =
+					\begin{bmatrix}
+						2\cdot1+(-1)\cdot0 & 2\cdot2+(-1)\cdot1\\
+						1\cdot1+1\cdot0 & 1\cdot2+1\cdot1
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						2 & 3\\
+						1 & 3
+					\end{bmatrix},\\
+					BA & =
+					\begin{bmatrix}
+						1\cdot2+2\cdot1 & 1\cdot(-1)+2\cdot1\\
+						0\cdot2+1\cdot1 & 0\cdot(-1)+1\cdot1
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						4 & 1\\
+						1 & 1
+					\end{bmatrix}.
+				\end{align}
+				Las dos matrices son distintas, el producto no conmuta. Los determinantes valen $\det A=2\cdot1-(-1)\cdot1=3$, $\det B=1$, y
+				\begin{equation}
+					\det(AB)=2\cdot3-3\cdot1=3=\det A\,\det B,\qquad \det(BA)=4\cdot1-1\cdot1=3,
+				\end{equation}
+				o sea que, aunque $AB\neq BA$, las dos transformaciones multiplican las áreas por el mismo factor, que es lo que se espera porque en ambos casos se aplican las mismas dos transformaciones, solo que en orden distinto.
+			\end{ejemplo}
+
+		\subsubsection{Transpuesta}
+			
+			La transpuesta de una matriz $A=[a_{ij}]$ es la matriz $A^T=[a_{ji}]$ que se obtiene intercambiando filas por columnas. Esta es la misma operación que ya usamos para pasar de un vector columna a un vector fila. Una propiedad que usaremos bastante es que la transpuesta de un producto invierte el orden,
+			\begin{equation}
+				(AB)^T=B^TA^T,
+			\end{equation}
+			lo cual se comprueba mirando una entrada cualquiera,
+			\begin{equation}
+				\left((AB)^T\right)_{ij}=(AB)_{ji}=\sum_k a_{jk}b_{ki}=\sum_k (B^T)_{ik}(A^T)_{kj}=(B^TA^T)_{ij}.
+			\end{equation}
+			Por otro lado, el producto punto se puede escribir como un producto de matrices, $\vec{u}\cdot\vec{v}=\vec{u}^T\vec{v}$ (una matriz de $1\times n$ por una de $n\times1$), y juntando las dos ideas
+			\begin{equation}\label{eq:Adjunta}
+				(A\vec{u})\cdot\vec{v}=(A\vec{u})^T\vec{v}=\vec{u}^TA^T\vec{v}=\vec{u}\cdot(A^T\vec{v}).
+			\end{equation}
+			En palabras, $A^T$ es la matriz que se puede pasar al otro lado del producto punto. Una matriz que cumple $A=A^T$ se dice \textit{simétrica}, y toda matriz se puede separar en una parte simétrica y otra antisimétrica, $A=\tfrac12(A+A^T)+\tfrac12(A-A^T)$. Las simétricas son las más amigables, como veremos al hablar de valores propios.
+			
+
+			\begin{ejemplo}{Transpuesta de un producto y partes simétrica y antisimétrica}
+				Con las matrices $A$ y $B$ del ejemplo \ref{ej:ProdDet}, $AB=\begin{bmatrix}2&3\\1&3\end{bmatrix}$ y entonces
+	\begin{equation}
+		(AB)^T=\begin{bmatrix}2&1\\3&3\end{bmatrix},\qquad
+		B^TA^T=\begin{bmatrix}1&0\\2&1\end{bmatrix}\begin{bmatrix}2&1\\-1&1\end{bmatrix}=\begin{bmatrix}2&1\\3&3\end{bmatrix},
+	\end{equation}
+	que coinciden (en cambio, $A^TB^T=\begin{bmatrix}4&1\\1&1\end{bmatrix}$ es otra matriz). Separando $A$ en sus dos partes,
+	\begin{equation}
+		\tfrac{1}{2}\left(A+A^T\right)=\begin{bmatrix}2&0\\0&1\end{bmatrix},\qquad
+		\tfrac{1}{2}\left(A-A^T\right)=\begin{bmatrix}0&-1\\1&0\end{bmatrix},
+	\end{equation}
+	la parte simétrica es un escalamiento y la antisimétrica es una rotación de $90^\circ$, de modo que $A$ es la suma de las dos.
+			\end{ejemplo}
+
+		\subsubsection{Algunas transformaciones fundamentales}
+			
+			Con lo anterior ya podemos catalogar las transformaciones del plano que más se usan. La figura \ref{fig:TransfBasicas} muestra seis de ellas, cada una con la imagen del cuadrado unidad y de los vectores $\hat{i},\hat{j}$.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/TransfBasicas}
+				\caption{Seis transformaciones lineales del plano. En cada panel, el cuadrado punteado gris es el cuadrado unidad original, y el sombreado es su imagen.}
+				\label{fig:TransfBasicas}
+			\end{figure}
+			
+			El \textit{escalamiento} estira o comprime cada eje por separado y su matriz es diagonal, $\mathrm{diag}(s_1,s_2)$. La \textit{reflexión} sobre la recta $y=x$ intercambia las dos coordenadas. El \textit{corte} desliza cada punto horizontalmente una cantidad proporcional a su altura, igual que cuando se empuja la tapa de una baraja de cartas. La última, rotación y escalamiento, es la matriz $\begin{bmatrix}1&-1\\1&1\end{bmatrix}$, que gira todo $45^\circ$ y multiplica las longitudes por $\sqrt{2}$.
+			
+			La \textit{proyección} conecta directamente con lo que ya hicimos. Sea $\hat{v}=[1,1]^T/\sqrt{2}$ el vector unitario sobre la recta $y=x$. Según la ecuación \eqref{eq:Proyeccion}, la proyección de un vector $\vec{u}$ sobre esta recta es $\hat{v}(\hat{v}\cdot\vec{u})=\hat{v}(\hat{v}^T\vec{u})=(\hat{v}\hat{v}^T)\vec{u}$, o sea que la matriz que proyecta es justamente el producto tensorial $\hat{v}\otimes\hat{v}$ que dejamos pendiente,
+			\begin{equation}
+				P=\hat{v}\hat{v}^T=\frac{1}{2}
+				\begin{bmatrix}
+					1\\
+					1
+				\end{bmatrix}
+				\begin{bmatrix}
+					1 & 1
+				\end{bmatrix}
+				=\frac{1}{2}
+				\begin{bmatrix}
+					1 & 1\\
+					1 & 1
+				\end{bmatrix}.
+			\end{equation}
+			Proyectar dos veces es lo mismo que proyectar una, $P^2=P$, y el cuadrado unidad queda aplastado sobre un segmento de la recta, sin ninguna posibilidad de volver atrás. Esto último lo vamos a retomar al hablar del determinante y de la inversa.
+			
+
+			\begin{ejemplo}{Girar y luego escalar}
+				¿Cuál es la matriz de la transformación que primero gira el plano $90^\circ$ y después multiplica por $3$ las coordenadas $x$? Se aplica primero $R(90^\circ)=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$ y luego $D=\mathrm{diag}(3,1)$, y como el producto actúa de derecha a izquierda,
+	\begin{equation}
+		M=D\,R(90^\circ)=
+		\begin{bmatrix}
+				3 & 0\\
+				0 & 1
+		\end{bmatrix}
+		\begin{bmatrix}
+				0 & -1\\
+				1 & 0
+		\end{bmatrix}
+		=
+		\begin{bmatrix}
+				0 & -3\\
+				1 & 0
+		\end{bmatrix}.
+	\end{equation}
+	Aplicada a $\vec{v}=[1,2]^T$ da $M\vec{v}=[-6,1]^T$, que se puede comprobar a mano: el giro de $\vec{v}$ es $[-2,1]^T$ y al escalar la coordenada $x$ queda $[-6,1]^T$. El determinante $\det M=3$ dice que las áreas se triplican, que es lo que hace el escalamiento, puesto que el giro no las altera. En el orden contrario, $R(90^\circ)D=\begin{bmatrix}0&-1\\3&0\end{bmatrix}$, se obtiene una matriz distinta.
+			\end{ejemplo}
+
+		\subsubsection{Rotaciones}
+			
+			La rotación es la transformación más importante para la mecánica. Para encontrar su matriz basta con preguntarnos a dónde van $\hat{i}$ y $\hat{j}$ cuando se gira el plano un ángulo $\theta$ en sentido antihorario. Por trigonometría, $\hat{i}$ termina en $[\cos\theta,\sin\theta]^T$ y $\hat{j}$ en $[-\sin\theta,\cos\theta]^T$, y esas son las columnas
+			\begin{equation}\label{eq:Rotacion}
+				R(\theta)=
+				\begin{bmatrix}
+					\cos\theta & -\sin\theta\\
+					\sin\theta & \cos\theta
+				\end{bmatrix}.
+			\end{equation}
+			Vamos a ver qué propiedades tiene. Multiplicando $R^T$ por $R$ se obtiene
+			\begin{align}
+				R^TR & =
+				\begin{bmatrix}
+					\cos\theta & \sin\theta\\
+					-\sin\theta & \cos\theta
+				\end{bmatrix}
+				\begin{bmatrix}
+					\cos\theta & -\sin\theta\\
+					\sin\theta & \cos\theta
+				\end{bmatrix}\nonumber\\
+				& =
+				\begin{bmatrix}
+					\cos^2\theta+\sin^2\theta & \cancel{-\cos\theta\sin\theta}+\cancel{\sin\theta\cos\theta}\\
+					\cancel{-\sin\theta\cos\theta}+\cancel{\cos\theta\sin\theta} & \sin^2\theta+\cos^2\theta
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					1 & 0\\
+					0 & 1
+				\end{bmatrix},
+			\end{align}
+			donde los términos tachados en rojo se anulan por parejas. A una matriz con $R^TR=I$ se le llama \textit{ortogonal}. La consecuencia física es que una rotación no deforma nada, porque usando \eqref{eq:Adjunta}
+			\begin{equation}
+				(R\vec{u})\cdot(R\vec{v})=\vec{u}\cdot(R^TR\vec{v})=\vec{u}\cdot\vec{v},
+			\end{equation}
+			y entonces se conservan todas las longitudes y todos los ángulos, el paralelogramo de la imagen de un cuadrado sigue siendo un cuadrado del mismo tamaño. Además, aplicar dos giros seguidos es girar la suma de los ángulos, $R(\alpha)R(\beta)=R(\alpha+\beta)$, lo cual se comprueba multiplicando,
+			\begin{equation}
+				R(\alpha)R(\beta)=
+				\begin{bmatrix}
+					\cos\alpha\cos\beta-\sin\alpha\sin\beta & -(\cos\alpha\sin\beta+\sin\alpha\cos\beta)\\
+					\sin\alpha\cos\beta+\cos\alpha\sin\beta & \cos\alpha\cos\beta-\sin\alpha\sin\beta
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					\cos(\alpha+\beta) & -\sin(\alpha+\beta)\\
+					\sin(\alpha+\beta) & \cos(\alpha+\beta)
+				\end{bmatrix},
+			\end{equation}
+			y de paso, comparando entrada por entrada, recuperamos las fórmulas del seno y el coseno de una suma. En el plano los giros sí conmutan, $R(\alpha)R(\beta)=R(\beta)R(\alpha)$, porque todos son alrededor del mismo eje, el perpendicular a la hoja.
+			
+			Hay dos maneras de interpretar la matriz $R(\theta)$ y hay que mantenerlas separadas. En la interpretación \textit{activa} el vector se mueve: $R(\theta)\vec{v}$ es el vector $\vec{v}$ girado un ángulo $\theta$. En la interpretación \textit{pasiva} el vector se queda quieto y son los ejes los que giran. Si los ejes nuevos son $\hat{i}'=R(\theta)\hat{i}$ y $\hat{j}'=R(\theta)\hat{j}$, las componentes del mismo vector en los ejes nuevos se obtienen proyectando con el producto punto,
+			\begin{equation}\label{eq:RotPasiva}
+				\begin{bmatrix}
+					v_{x'}\\
+					v_{y'}
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					\vec{v}\cdot\hat{i}'\\
+					\vec{v}\cdot\hat{j}'
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					\cos\theta & \sin\theta\\
+					-\sin\theta & \cos\theta
+				\end{bmatrix}
+				\begin{bmatrix}
+					v_x\\
+					v_y
+				\end{bmatrix}
+				=R(\theta)^T\vec{v}=R(-\theta)\vec{v},
+			\end{equation}
+			es decir, girar los ejes un ángulo $\theta$ equivale a girar el vector un ángulo $-\theta$, como se ve en la figura \ref{fig:Rotacion}. El vector es el mismo objeto en los dos casos y su magnitud no cambia, lo único que cambia son los números con los que lo describimos. Esto es lo que sustenta, por ejemplo, la elección de ejes inclinados en un problema de plano inclinado, como se ve en el ejemplo que sigue.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/Rotacion}
+				\caption{Un mismo vector $\vec{v}$ descrito en dos sistemas de ejes. Los ejes $x'$ y $y'$ están girados un ángulo $\theta$ respecto a $x$ y $y$, y las componentes en el sistema nuevo se obtienen proyectando $\vec{v}$ sobre $\hat{\imath}'$ y $\hat{\jmath}'$.}
+				\label{fig:Rotacion}
+			\end{figure}
+			
+
+			\begin{ejemplo}{El peso sobre un plano inclinado}
+				Un bloque de $2.0\,[\mathrm{kg}]$ reposa sobre un plano inclinado $30^\circ$ respecto a la horizontal. Queremos las componentes de su peso a lo largo del plano y perpendicular a él. Tomemos $g=9.8\,[\mathrm{m/s^2}]$ y ejes $x,y$ usuales, con lo cual $\vec{W}=[0,-mg]^T=[0,-19.6]^T\,[\mathrm{N}]$. Los ejes convenientes son $x'$ a lo largo del plano (hacia arriba) y $y'$ perpendicular, que son los ejes usuales girados $\theta=30^\circ$. Por la ecuación \eqref{eq:RotPasiva}, las componentes en el sistema nuevo son
+				\begin{equation}
+					\begin{bmatrix}
+						W_{x'}\\
+						W_{y'}
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						\cos30^\circ & \sin30^\circ\\
+						-\sin30^\circ & \cos30^\circ
+					\end{bmatrix}
+					\begin{bmatrix}
+						0\\
+						-19.6
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						-19.6\sin30^\circ\\
+						-19.6\cos30^\circ
+					\end{bmatrix}
+					\approx
+					\begin{bmatrix}
+						-9.8\\
+						-17.0
+					\end{bmatrix}\,[\mathrm{N}].
+				\end{equation}
+				El signo negativo en $W_{x'}$ dice que el peso empuja al bloque plano abajo con $9.8\,[\mathrm{N}]$, y el de $W_{y'}$ que lo aprieta contra el plano con $17.0\,[\mathrm{N}]$. Como el bloque está en reposo, el plano tiene que responder con una normal $N=17.0\,[\mathrm{N}]$ y con una fricción de $9.8\,[\mathrm{N}]$ plano arriba. Como comprobación, la magnitud no cambió, $\sqrt{9.8^2+17.0^2}\approx19.6\,[\mathrm{N}]$, tal como debe ocurrir con una rotación de los ejes.
+			\end{ejemplo}
+
+		\subsubsection{Determinante}
+			
+			En la figura \ref{fig:MatrizColumnas} el cuadrado unidad, de área uno, se convierte en un paralelogramo de otra área. Como la cuadrícula se deforma de manera uniforme, todos los cuadraditos se transforman en paralelogramos congruentes con ese, y por lo tanto \textit{toda} área del plano se multiplica por el mismo factor. A ese factor, con signo, se le llama determinante de la matriz.
+			
+			Vamos a calcularlo. Los lados del paralelogramo son las columnas $\vec{a}_1=[a,c]^T$ y $\vec{a}_2=[b,d]^T$, y ya sabemos que el área de un paralelogramo es la magnitud del producto cruz de sus lados, $|ad-cb|$. Definimos entonces
+			\begin{equation}
+				\det A=
+				\begin{vmatrix}
+					a & b\\
+					c & d
+				\end{vmatrix}
+				=ad-bc,
+			\end{equation}
+			que es el área con signo: positivo si $\vec{a}_2$ queda a la izquierda de $\vec{a}_1$ (se conserva la orientación, como en la figura \ref{fig:Determinante} izquierda) y negativo si los vectores quedan en el orden contrario, lo cual significa que la transformación voltea el plano como un espejo. Si $\vec{a}_1$ y $\vec{a}_2$ son paralelos el paralelogramo se aplasta, el área es cero y $\det A=0$.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/Determinante}
+				\caption{El determinante de $A$ es el área con signo del paralelogramo que forman sus columnas. A la izquierda, $\vec{a}_2$ queda a la izquierda de $\vec{a}_1$ y $\det A>0$. Si intercambiamos las columnas, a la derecha, la orientación se invierte y $\det A'<0$.}
+				\label{fig:Determinante}
+			\end{figure}
+			
+			Con las matrices de la figura \ref{fig:TransfBasicas} se ve claro: la rotación y el corte tienen determinante $1$ (no cambian las áreas, aunque el corte sí cambia la forma), el escalamiento $\mathrm{diag}(2,\tfrac12)$ también, la reflexión tiene determinante $-1$, y la proyección tiene determinante $\tfrac14-\tfrac14=0$. Como al componer transformaciones los factores de área se multiplican, se cumple que
+			\begin{equation}
+				\det(AB)=\det A\,\det B.
+			\end{equation}
+			
+			En tres dimensiones el papel del paralelogramo lo juega el paralelepípedo que forman las tres columnas $\vec{u},\vec{v},\vec{w}$ (figura \ref{fig:Paralelepipedo}). Su base es el paralelogramo de $\vec{v}$ y $\vec{w}$, cuya área es $\|\vec{v}\times\vec{w}\|$, y la altura es la proyección de $\vec{u}$ sobre la perpendicular a esa base, que es $\vec{u}\cdot(\vec{v}\times\vec{w})/\|\vec{v}\times\vec{w}\|$. Multiplicando, el volumen con signo es
+			\begin{equation}
+				\det
+				\begin{bmatrix}
+					\vec{u} & \vec{v} & \vec{w}
+				\end{bmatrix}
+				=\vec{u}\cdot(\vec{v}\times\vec{w}),
+			\end{equation}
+			que se conoce como triple producto escalar, y desarrollado con la fórmula del producto cruz da el determinante usual de $3\times3$ \citep{strang2016introduction}.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.55\linewidth]{Capitulo 2/Figuras/Paralelepipedo}
+				\caption{El determinante de una matriz de $3\times3$ es el volumen con signo del paralelepípedo que forman sus tres columnas.}
+				\label{fig:Paralelepipedo}
+			\end{figure}
+			
+
+			\begin{ejemplo}{Áreas con determinantes}
+				¿Cuánto vale el área del triángulo de vértices $(1,1)$, $(4,2)$ y $(2,5)$? Dos de sus lados salen del primer vértice, $\vec{u}=[3,1]^T$ y $\vec{v}=[1,4]^T$, y esos vectores forman un paralelogramo cuya área es el valor absoluto del determinante de la matriz con ellos como columnas. El triángulo es la mitad,
+				\begin{equation}
+					\text{Área}=\frac{1}{2}\left|
+					\begin{matrix}
+						3 & 1\\
+						1 & 4
+					\end{matrix}
+					\right|=\frac{1}{2}\left|12-1\right|=5.5.
+				\end{equation}
+				Con el mismo argumento se calcula qué le hace la matriz simétrica $S$ de la sección anterior a una circunferencia de área $\pi$: como $\det S=3$, la elipse imagen tiene área $3\pi$, y esto coincide con la fórmula de una elipse de semiejes $3$ y $1$, que es $\pi\cdot3\cdot1$.
+			\end{ejemplo}
+
+		\subsubsection{Inversa y sistemas lineales}
+			
+			Si una matriz $A$ transforma el plano, a veces se puede deshacer lo que hizo. La \textit{inversa} de $A$ es la matriz $A^{-1}$ tal que $A^{-1}A=AA^{-1}=I$, donde $I$ es la matriz identidad, la que deja todo vector quieto. Para las matrices de $2\times2$ hay una fórmula explícita,
+			\begin{equation}\label{eq:Inversa2x2}
+				A^{-1}=\frac{1}{ad-bc}
+				\begin{bmatrix}
+					d & -b\\
+					-c & a
+				\end{bmatrix},
+			\end{equation}
+			y se verifica multiplicando,
+			\begin{equation}
+				AA^{-1}=\frac{1}{ad-bc}
+				\begin{bmatrix}
+					ad-bc & \cancel{-ab}+\cancel{ba}\\
+					\cancel{cd}-\cancel{dc} & -cb+da
+				\end{bmatrix}
+				=
+				\begin{bmatrix}
+					1 & 0\\
 					0 & 1
 				\end{bmatrix}.
 			\end{equation}
-			Se pide calcular $AB$ y $BA$, y comprobar que $\det(AB)=\det A\,\det B$. Los productos se obtienen multiplicando filas de la primera matriz por columnas de la segunda,
-			\begin{align}
-				AB & =
-				\begin{bmatrix}
-					2\cdot1+(-1)\cdot0 & 2\cdot2+(-1)\cdot1\\
-					1\cdot1+1\cdot0 & 1\cdot2+1\cdot1
-				\end{bmatrix}
-				=
-				\begin{bmatrix}
-					2 & 3\\
-					1 & 3
-				\end{bmatrix},\\
-				BA & =
-				\begin{bmatrix}
-					1\cdot2+2\cdot1 & 1\cdot(-1)+2\cdot1\\
-					0\cdot2+1\cdot1 & 0\cdot(-1)+1\cdot1
-				\end{bmatrix}
-				=
-				\begin{bmatrix}
-					4 & 1\\
-					1 & 1
-				\end{bmatrix}.
-			\end{align}
-			Las dos matrices son distintas, el producto no conmuta. Los determinantes valen $\det A=2\cdot1-(-1)\cdot1=3$, $\det B=1$, y
+			La fórmula necesita dividir por $\det A$, así que la inversa existe si y solo si $\det A\neq0$. Esto tiene una lectura geométrica clara: si $\det A=0$ la transformación aplasta el plano contra una recta (o contra un punto) y varios vectores distintos terminan en el mismo lugar, entonces ya no hay manera de saber de cuál venía cada uno. Es el caso de la proyección $P$. Las inversas conocidas son las que uno esperaría, la inversa de $R(\theta)$ es $R(-\theta)=R(\theta)^T$, la de un escalamiento es el escalamiento recíproco, y la de un corte es el corte hacia el otro lado. Al invertir una composición hay que deshacer los pasos en orden contrario, $(AB)^{-1}=B^{-1}A^{-1}$, igual que uno se quita primero los zapatos y después los calcetines si se los puso al revés, lo cual se comprueba así
 			\begin{equation}
-				\det(AB)=2\cdot3-3\cdot1=3=\det A\,\det B,\qquad \det(BA)=4\cdot1-1\cdot1=3,
+				(AB)(B^{-1}A^{-1})=A\left(BB^{-1}\right)A^{-1}=AIA^{-1}=AA^{-1}=I.
 			\end{equation}
-			o sea que, aunque $AB\neq BA$, las dos transformaciones multiplican las áreas por el mismo factor, que es lo que se espera porque en ambos casos se aplican las mismas dos transformaciones, solo que en orden distinto.
-		\end{ejemplo}
-
-		\subsubsection{Transpuesta}
-		
-		La transpuesta de una matriz $A=[a_{ij}]$ es la matriz $A^T=[a_{ji}]$ que se obtiene intercambiando filas por columnas. Esta es la misma operación que ya usamos para pasar de un vector columna a un vector fila. Una propiedad que usaremos bastante es que la transpuesta de un producto invierte el orden,
-		\begin{equation}
-			(AB)^T=B^TA^T,
-		\end{equation}
-		lo cual se comprueba mirando una entrada cualquiera,
-		\begin{equation}
-			\left((AB)^T\right)_{ij}=(AB)_{ji}=\sum_k a_{jk}b_{ki}=\sum_k (B^T)_{ik}(A^T)_{kj}=(B^TA^T)_{ij}.
-		\end{equation}
-		Por otro lado, el producto punto se puede escribir como un producto de matrices, $\vec{u}\cdot\vec{v}=\vec{u}^T\vec{v}$ (una matriz de $1\times n$ por una de $n\times1$), y juntando las dos ideas
-		\begin{equation}\label{eq:Adjunta}
-			(A\vec{u})\cdot\vec{v}=(A\vec{u})^T\vec{v}=\vec{u}^TA^T\vec{v}=\vec{u}\cdot(A^T\vec{v}).
-		\end{equation}
-		En palabras, $A^T$ es la matriz que se puede pasar al otro lado del producto punto. Una matriz que cumple $A=A^T$ se dice \textit{simétrica}, y toda matriz se puede separar en una parte simétrica y otra antisimétrica, $A=\tfrac12(A+A^T)+\tfrac12(A-A^T)$. Las simétricas son las más amigables, como veremos al hablar de valores propios.
-		
-
-		\begin{ejemplo}{Transpuesta de un producto y partes simétrica y antisimétrica}
-			Con las matrices $A$ y $B$ del ejemplo \ref{ej:ProdDet}, $AB=\begin{bmatrix}2&3\\1&3\end{bmatrix}$ y entonces
-\begin{equation}
-	(AB)^T=\begin{bmatrix}2&1\\3&3\end{bmatrix},\qquad
-	B^TA^T=\begin{bmatrix}1&0\\2&1\end{bmatrix}\begin{bmatrix}2&1\\-1&1\end{bmatrix}=\begin{bmatrix}2&1\\3&3\end{bmatrix},
-\end{equation}
-que coinciden (en cambio, $A^TB^T=\begin{bmatrix}4&1\\1&1\end{bmatrix}$ es otra matriz). Separando $A$ en sus dos partes,
-\begin{equation}
-	\tfrac{1}{2}\left(A+A^T\right)=\begin{bmatrix}2&0\\0&1\end{bmatrix},\qquad
-	\tfrac{1}{2}\left(A-A^T\right)=\begin{bmatrix}0&-1\\1&0\end{bmatrix},
-\end{equation}
-la parte simétrica es un escalamiento y la antisimétrica es una rotación de $90^\circ$, de modo que $A$ es la suma de las dos.
-		\end{ejemplo}
-
-		\subsubsection{Algunas transformaciones fundamentales}
-		
-		Con lo anterior ya podemos catalogar las transformaciones del plano que más se usan. La figura \ref{fig:TransfBasicas} muestra seis de ellas, cada una con la imagen del cuadrado unidad y de los vectores $\hat{i},\hat{j}$.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=\linewidth]{Capitulo 2/Figuras/TransfBasicas}
-			\caption{Seis transformaciones lineales del plano. En cada panel, el cuadrado punteado gris es el cuadrado unidad original, y el sombreado es su imagen.}
-			\label{fig:TransfBasicas}
-		\end{figure}
-		
-		El \textit{escalamiento} estira o comprime cada eje por separado y su matriz es diagonal, $\mathrm{diag}(s_1,s_2)$. La \textit{reflexión} sobre la recta $y=x$ intercambia las dos coordenadas. El \textit{corte} desliza cada punto horizontalmente una cantidad proporcional a su altura, igual que cuando se empuja la tapa de una baraja de cartas. La última, rotación y escalamiento, es la matriz $\begin{bmatrix}1&-1\\1&1\end{bmatrix}$, que gira todo $45^\circ$ y multiplica las longitudes por $\sqrt{2}$.
-		
-		La \textit{proyección} conecta directamente con lo que ya hicimos. Sea $\hat{v}=[1,1]^T/\sqrt{2}$ el vector unitario sobre la recta $y=x$. Según la ecuación \eqref{eq:Proyeccion}, la proyección de un vector $\vec{u}$ sobre esta recta es $\hat{v}(\hat{v}\cdot\vec{u})=\hat{v}(\hat{v}^T\vec{u})=(\hat{v}\hat{v}^T)\vec{u}$, o sea que la matriz que proyecta es justamente el producto tensorial $\hat{v}\otimes\hat{v}$ que dejamos pendiente,
-		\begin{equation}
-			P=\hat{v}\hat{v}^T=\frac{1}{2}
-			\begin{bmatrix}
-				1\\
-				1
-			\end{bmatrix}
-			\begin{bmatrix}
-				1 & 1
-			\end{bmatrix}
-			=\frac{1}{2}
-			\begin{bmatrix}
-				1 & 1\\
-				1 & 1
-			\end{bmatrix}.
-		\end{equation}
-		Proyectar dos veces es lo mismo que proyectar una, $P^2=P$, y el cuadrado unidad queda aplastado sobre un segmento de la recta, sin ninguna posibilidad de volver atrás. Esto último lo vamos a retomar al hablar del determinante y de la inversa.
-		
-
-		\begin{ejemplo}{Girar y luego escalar}
-			¿Cuál es la matriz de la transformación que primero gira el plano $90^\circ$ y después multiplica por $3$ las coordenadas $x$? Se aplica primero $R(90^\circ)=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$ y luego $D=\mathrm{diag}(3,1)$, y como el producto actúa de derecha a izquierda,
-\begin{equation}
-	M=D\,R(90^\circ)=
-	\begin{bmatrix}
-			3 & 0\\
-			0 & 1
-	\end{bmatrix}
-	\begin{bmatrix}
-			0 & -1\\
-			1 & 0
-	\end{bmatrix}
-	=
-	\begin{bmatrix}
-			0 & -3\\
-			1 & 0
-	\end{bmatrix}.
-\end{equation}
-Aplicada a $\vec{v}=[1,2]^T$ da $M\vec{v}=[-6,1]^T$, que se puede comprobar a mano: el giro de $\vec{v}$ es $[-2,1]^T$ y al escalar la coordenada $x$ queda $[-6,1]^T$. El determinante $\det M=3$ dice que las áreas se triplican, que es lo que hace el escalamiento, puesto que el giro no las altera. En el orden contrario, $R(90^\circ)D=\begin{bmatrix}0&-1\\3&0\end{bmatrix}$, se obtiene una matriz distinta.
-		\end{ejemplo}
-
-		\subsubsection{Rotaciones}
-		
-		La rotación es la transformación más importante para la mecánica. Para encontrar su matriz basta con preguntarnos a dónde van $\hat{i}$ y $\hat{j}$ cuando se gira el plano un ángulo $\theta$ en sentido antihorario. Por trigonometría, $\hat{i}$ termina en $[\cos\theta,\sin\theta]^T$ y $\hat{j}$ en $[-\sin\theta,\cos\theta]^T$, y esas son las columnas
-		\begin{equation}\label{eq:Rotacion}
-			R(\theta)=
-			\begin{bmatrix}
-				\cos\theta & -\sin\theta\\
-				\sin\theta & \cos\theta
-			\end{bmatrix}.
-		\end{equation}
-		Vamos a ver qué propiedades tiene. Multiplicando $R^T$ por $R$ se obtiene
-		\begin{align}
-			R^TR & =
-			\begin{bmatrix}
-				\cos\theta & \sin\theta\\
-				-\sin\theta & \cos\theta
-			\end{bmatrix}
-			\begin{bmatrix}
-				\cos\theta & -\sin\theta\\
-				\sin\theta & \cos\theta
-			\end{bmatrix}\nonumber\\
-			& =
-			\begin{bmatrix}
-				\cos^2\theta+\sin^2\theta & \cancel{-\cos\theta\sin\theta}+\cancel{\sin\theta\cos\theta}\\
-				\cancel{-\sin\theta\cos\theta}+\cancel{\cos\theta\sin\theta} & \sin^2\theta+\cos^2\theta
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				1 & 0\\
-				0 & 1
-			\end{bmatrix},
-		\end{align}
-		donde los términos tachados en rojo se anulan por parejas. A una matriz con $R^TR=I$ se le llama \textit{ortogonal}. La consecuencia física es que una rotación no deforma nada, porque usando \eqref{eq:Adjunta}
-		\begin{equation}
-			(R\vec{u})\cdot(R\vec{v})=\vec{u}\cdot(R^TR\vec{v})=\vec{u}\cdot\vec{v},
-		\end{equation}
-		y entonces se conservan todas las longitudes y todos los ángulos, el paralelogramo de la imagen de un cuadrado sigue siendo un cuadrado del mismo tamaño. Además, aplicar dos giros seguidos es girar la suma de los ángulos, $R(\alpha)R(\beta)=R(\alpha+\beta)$, lo cual se comprueba multiplicando,
-		\begin{equation}
-			R(\alpha)R(\beta)=
-			\begin{bmatrix}
-				\cos\alpha\cos\beta-\sin\alpha\sin\beta & -(\cos\alpha\sin\beta+\sin\alpha\cos\beta)\\
-				\sin\alpha\cos\beta+\cos\alpha\sin\beta & \cos\alpha\cos\beta-\sin\alpha\sin\beta
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				\cos(\alpha+\beta) & -\sin(\alpha+\beta)\\
-				\sin(\alpha+\beta) & \cos(\alpha+\beta)
-			\end{bmatrix},
-		\end{equation}
-		y de paso, comparando entrada por entrada, recuperamos las fórmulas del seno y el coseno de una suma. En el plano los giros sí conmutan, $R(\alpha)R(\beta)=R(\beta)R(\alpha)$, porque todos son alrededor del mismo eje, el perpendicular a la hoja.
-		
-		Hay dos maneras de interpretar la matriz $R(\theta)$ y hay que mantenerlas separadas. En la interpretación \textit{activa} el vector se mueve: $R(\theta)\vec{v}$ es el vector $\vec{v}$ girado un ángulo $\theta$. En la interpretación \textit{pasiva} el vector se queda quieto y son los ejes los que giran. Si los ejes nuevos son $\hat{i}'=R(\theta)\hat{i}$ y $\hat{j}'=R(\theta)\hat{j}$, las componentes del mismo vector en los ejes nuevos se obtienen proyectando con el producto punto,
-		\begin{equation}\label{eq:RotPasiva}
-			\begin{bmatrix}
-				v_{x'}\\
-				v_{y'}
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				\vec{v}\cdot\hat{i}'\\
-				\vec{v}\cdot\hat{j}'
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				\cos\theta & \sin\theta\\
-				-\sin\theta & \cos\theta
-			\end{bmatrix}
-			\begin{bmatrix}
-				v_x\\
-				v_y
-			\end{bmatrix}
-			=R(\theta)^T\vec{v}=R(-\theta)\vec{v},
-		\end{equation}
-		es decir, girar los ejes un ángulo $\theta$ equivale a girar el vector un ángulo $-\theta$, como se ve en la figura \ref{fig:Rotacion}. El vector es el mismo objeto en los dos casos y su magnitud no cambia, lo único que cambia son los números con los que lo describimos. Esto es lo que sustenta, por ejemplo, la elección de ejes inclinados en un problema de plano inclinado, como se ve en el ejemplo que sigue.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/Rotacion}
-			\caption{Un mismo vector $\vec{v}$ descrito en dos sistemas de ejes. Los ejes $x'$ y $y'$ están girados un ángulo $\theta$ respecto a $x$ y $y$, y las componentes en el sistema nuevo se obtienen proyectando $\vec{v}$ sobre $\hat{\imath}'$ y $\hat{\jmath}'$.}
-			\label{fig:Rotacion}
-		\end{figure}
-		
-
-		\begin{ejemplo}{El peso sobre un plano inclinado}
-			Un bloque de $2.0\,[\mathrm{kg}]$ reposa sobre un plano inclinado $30^\circ$ respecto a la horizontal. Queremos las componentes de su peso a lo largo del plano y perpendicular a él. Tomemos $g=9.8\,[\mathrm{m/s^2}]$ y ejes $x,y$ usuales, con lo cual $\vec{W}=[0,-mg]^T=[0,-19.6]^T\,[\mathrm{N}]$. Los ejes convenientes son $x'$ a lo largo del plano (hacia arriba) y $y'$ perpendicular, que son los ejes usuales girados $\theta=30^\circ$. Por la ecuación \eqref{eq:RotPasiva}, las componentes en el sistema nuevo son
-			\begin{equation}
-				\begin{bmatrix}
-					W_{x'}\\
-					W_{y'}
-				\end{bmatrix}
-				=
-				\begin{bmatrix}
-					\cos30^\circ & \sin30^\circ\\
-					-\sin30^\circ & \cos30^\circ
-				\end{bmatrix}
-				\begin{bmatrix}
-					0\\
-					-19.6
-				\end{bmatrix}
-				=
-				\begin{bmatrix}
-					-19.6\sin30^\circ\\
-					-19.6\cos30^\circ
-				\end{bmatrix}
-				\approx
-				\begin{bmatrix}
-					-9.8\\
-					-17.0
-				\end{bmatrix}\,[\mathrm{N}].
-			\end{equation}
-			El signo negativo en $W_{x'}$ dice que el peso empuja al bloque plano abajo con $9.8\,[\mathrm{N}]$, y el de $W_{y'}$ que lo aprieta contra el plano con $17.0\,[\mathrm{N}]$. Como el bloque está en reposo, el plano tiene que responder con una normal $N=17.0\,[\mathrm{N}]$ y con una fricción de $9.8\,[\mathrm{N}]$ plano arriba. Como comprobación, la magnitud no cambió, $\sqrt{9.8^2+17.0^2}\approx19.6\,[\mathrm{N}]$, tal como debe ocurrir con una rotación de los ejes.
-		\end{ejemplo}
-
-		\subsubsection{Determinante}
-		
-		En la figura \ref{fig:MatrizColumnas} el cuadrado unidad, de área uno, se convierte en un paralelogramo de otra área. Como la cuadrícula se deforma de manera uniforme, todos los cuadraditos se transforman en paralelogramos congruentes con ese, y por lo tanto \textit{toda} área del plano se multiplica por el mismo factor. A ese factor, con signo, se le llama determinante de la matriz.
-		
-		Vamos a calcularlo. Los lados del paralelogramo son las columnas $\vec{a}_1=[a,c]^T$ y $\vec{a}_2=[b,d]^T$, y ya sabemos que el área de un paralelogramo es la magnitud del producto cruz de sus lados, $|ad-cb|$. Definimos entonces
-		\begin{equation}
-			\det A=
-			\begin{vmatrix}
-				a & b\\
-				c & d
-			\end{vmatrix}
-			=ad-bc,
-		\end{equation}
-		que es el área con signo: positivo si $\vec{a}_2$ queda a la izquierda de $\vec{a}_1$ (se conserva la orientación, como en la figura \ref{fig:Determinante} izquierda) y negativo si los vectores quedan en el orden contrario, lo cual significa que la transformación voltea el plano como un espejo. Si $\vec{a}_1$ y $\vec{a}_2$ son paralelos el paralelogramo se aplasta, el área es cero y $\det A=0$.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=\linewidth]{Capitulo 2/Figuras/Determinante}
-			\caption{El determinante de $A$ es el área con signo del paralelogramo que forman sus columnas. A la izquierda, $\vec{a}_2$ queda a la izquierda de $\vec{a}_1$ y $\det A>0$. Si intercambiamos las columnas, a la derecha, la orientación se invierte y $\det A'<0$.}
-			\label{fig:Determinante}
-		\end{figure}
-		
-		Con las matrices de la figura \ref{fig:TransfBasicas} se ve claro: la rotación y el corte tienen determinante $1$ (no cambian las áreas, aunque el corte sí cambia la forma), el escalamiento $\mathrm{diag}(2,\tfrac12)$ también, la reflexión tiene determinante $-1$, y la proyección tiene determinante $\tfrac14-\tfrac14=0$. Como al componer transformaciones los factores de área se multiplican, se cumple que
-		\begin{equation}
-			\det(AB)=\det A\,\det B.
-		\end{equation}
-		
-		En tres dimensiones el papel del paralelogramo lo juega el paralelepípedo que forman las tres columnas $\vec{u},\vec{v},\vec{w}$ (figura \ref{fig:Paralelepipedo}). Su base es el paralelogramo de $\vec{v}$ y $\vec{w}$, cuya área es $\|\vec{v}\times\vec{w}\|$, y la altura es la proyección de $\vec{u}$ sobre la perpendicular a esa base, que es $\vec{u}\cdot(\vec{v}\times\vec{w})/\|\vec{v}\times\vec{w}\|$. Multiplicando, el volumen con signo es
-		\begin{equation}
-			\det
-			\begin{bmatrix}
-				\vec{u} & \vec{v} & \vec{w}
-			\end{bmatrix}
-			=\vec{u}\cdot(\vec{v}\times\vec{w}),
-		\end{equation}
-		que se conoce como triple producto escalar, y desarrollado con la fórmula del producto cruz da el determinante usual de $3\times3$ \citep{strang2016introduction}.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.55\linewidth]{Capitulo 2/Figuras/Paralelepipedo}
-			\caption{El determinante de una matriz de $3\times3$ es el volumen con signo del paralelepípedo que forman sus tres columnas.}
-			\label{fig:Paralelepipedo}
-		\end{figure}
-		
-
-		\begin{ejemplo}{Áreas con determinantes}
-			¿Cuánto vale el área del triángulo de vértices $(1,1)$, $(4,2)$ y $(2,5)$? Dos de sus lados salen del primer vértice, $\vec{u}=[3,1]^T$ y $\vec{v}=[1,4]^T$, y esos vectores forman un paralelogramo cuya área es el valor absoluto del determinante de la matriz con ellos como columnas. El triángulo es la mitad,
-			\begin{equation}
-				\text{Área}=\frac{1}{2}\left|
-				\begin{matrix}
-					3 & 1\\
-					1 & 4
-				\end{matrix}
-				\right|=\frac{1}{2}\left|12-1\right|=5.5.
-			\end{equation}
-			Con el mismo argumento se calcula qué le hace la matriz simétrica $S$ de la sección anterior a una circunferencia de área $\pi$: como $\det S=3$, la elipse imagen tiene área $3\pi$, y esto coincide con la fórmula de una elipse de semiejes $3$ y $1$, que es $\pi\cdot3\cdot1$.
-		\end{ejemplo}
-
-		\subsubsection{Inversa y sistemas lineales}
-		
-		Si una matriz $A$ transforma el plano, a veces se puede deshacer lo que hizo. La \textit{inversa} de $A$ es la matriz $A^{-1}$ tal que $A^{-1}A=AA^{-1}=I$, donde $I$ es la matriz identidad, la que deja todo vector quieto. Para las matrices de $2\times2$ hay una fórmula explícita,
-		\begin{equation}\label{eq:Inversa2x2}
-			A^{-1}=\frac{1}{ad-bc}
-			\begin{bmatrix}
-				d & -b\\
-				-c & a
-			\end{bmatrix},
-		\end{equation}
-		y se verifica multiplicando,
-		\begin{equation}
-			AA^{-1}=\frac{1}{ad-bc}
-			\begin{bmatrix}
-				ad-bc & \cancel{-ab}+\cancel{ba}\\
-				\cancel{cd}-\cancel{dc} & -cb+da
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				1 & 0\\
-				0 & 1
-			\end{bmatrix}.
-		\end{equation}
-		La fórmula necesita dividir por $\det A$, así que la inversa existe si y solo si $\det A\neq0$. Esto tiene una lectura geométrica clara: si $\det A=0$ la transformación aplasta el plano contra una recta (o contra un punto) y varios vectores distintos terminan en el mismo lugar, entonces ya no hay manera de saber de cuál venía cada uno. Es el caso de la proyección $P$. Las inversas conocidas son las que uno esperaría, la inversa de $R(\theta)$ es $R(-\theta)=R(\theta)^T$, la de un escalamiento es el escalamiento recíproco, y la de un corte es el corte hacia el otro lado. Al invertir una composición hay que deshacer los pasos en orden contrario, $(AB)^{-1}=B^{-1}A^{-1}$, igual que uno se quita primero los zapatos y después los calcetines si se los puso al revés, lo cual se comprueba así
-		\begin{equation}
-			(AB)(B^{-1}A^{-1})=A\left(BB^{-1}\right)A^{-1}=AIA^{-1}=AA^{-1}=I.
-		\end{equation}
-		
-		La inversa sirve para resolver sistemas de ecuaciones lineales. Un sistema como
-		\begin{equation}
-			\begin{cases}
-				2x-y=3\\
-				x+y=3
-			\end{cases}
-			\quad\Longleftrightarrow\quad
-			\underbrace{\begin{bmatrix}
-				2 & -1\\
-				1 & 1
-			\end{bmatrix}}_{A}
-			\underbrace{\begin{bmatrix}
-				x\\
-				y
-			\end{bmatrix}}_{\vec{x}}
-			=
-			\underbrace{\begin{bmatrix}
-				3\\
-				3
-			\end{bmatrix}}_{\vec{b}}
-		\end{equation}
-		se puede mirar de dos maneras. Por filas, cada ecuación es una recta en el plano y la solución es el punto donde se cortan (figura \ref{fig:SistemaLineal}, izquierda). Por columnas, la pregunta es qué combinación de $\vec{a}_1$ y $\vec{a}_2$ da el vector $\vec{b}$, que es la figura \ref{fig:ProdMatVec} vista al revés. Cuando $\det A\neq0$ el sistema tiene exactamente una solución, $\vec{x}=A^{-1}\vec{b}$. Si $\det A=0$ pueden pasar dos cosas, o las rectas son paralelas y no hay solución (el vector $\vec{b}$ no está en la imagen de $A$), o las dos ecuaciones describen la misma recta y hay infinitas soluciones.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=\linewidth]{Capitulo 2/Figuras/SistemaLineal}
-			\caption{Lectura por filas de un sistema de dos ecuaciones. Con $\det A\neq0$ las rectas se cortan en un único punto. Con $\det A=0$ o son paralelas (sin solución) o coinciden (infinitas soluciones).}
-			\label{fig:SistemaLineal}
-		\end{figure}
-		
-		Con la fórmula \eqref{eq:Inversa2x2} y $\det A=3$ la solución del sistema anterior es
-		\begin{equation}
-			\vec{x}=A^{-1}\vec{b}=\frac{1}{3}
-			\begin{bmatrix}
-				1 & 1\\
-				-1 & 2
-			\end{bmatrix}
-			\begin{bmatrix}
-				3\\
-				3
-			\end{bmatrix}
-			=\frac{1}{3}
-			\begin{bmatrix}
-				6\\
-				3
-			\end{bmatrix}
-			=
-			\begin{bmatrix}
-				2\\
-				1
-			\end{bmatrix}.
-		\end{equation}
-		Para sistemas grandes no se calcula la inversa, se usa el método de eliminación de Gauss, que consiste en sumar múltiplos de una ecuación a otra hasta ir dejando una incógnita por ecuación. Es, en el fondo, el mismo procedimiento que los matemáticos chinos del \textit{Jiuzhang Suanshu} aplicaban sobre su tablero de cálculo \citep{lay2012linear}.
-		
-
-		\begin{ejemplo}{Dos cables y un peso}
-			Un peso de $100\,[\mathrm{N}]$ cuelga de dos cables que forman ángulos de $30^\circ$ y $60^\circ$ con la horizontal, el primero hacia la izquierda y el segundo hacia la derecha. Para que el peso esté en equilibrio, las componentes horizontales de las tensiones deben anularse y las verticales deben sostener el peso,
+			
+			La inversa sirve para resolver sistemas de ecuaciones lineales. Un sistema como
 			\begin{equation}
 				\begin{cases}
-					T_1\cos30^\circ-T_2\cos60^\circ=0\\
-					T_1\sin30^\circ+T_2\sin60^\circ=100
+					2x-y=3\\
+					x+y=3
 				\end{cases}
 				\quad\Longleftrightarrow\quad
+				\underbrace{\begin{bmatrix}
+					2 & -1\\
+					1 & 1
+				\end{bmatrix}}_{A}
+				\underbrace{\begin{bmatrix}
+					x\\
+					y
+				\end{bmatrix}}_{\vec{x}}
+				=
+				\underbrace{\begin{bmatrix}
+					3\\
+					3
+				\end{bmatrix}}_{\vec{b}}
+			\end{equation}
+			se puede mirar de dos maneras. Por filas, cada ecuación es una recta en el plano y la solución es el punto donde se cortan (figura \ref{fig:SistemaLineal}, izquierda). Por columnas, la pregunta es qué combinación de $\vec{a}_1$ y $\vec{a}_2$ da el vector $\vec{b}$, que es la figura \ref{fig:ProdMatVec} vista al revés. Cuando $\det A\neq0$ el sistema tiene exactamente una solución, $\vec{x}=A^{-1}\vec{b}$. Si $\det A=0$ pueden pasar dos cosas, o las rectas son paralelas y no hay solución (el vector $\vec{b}$ no está en la imagen de $A$), o las dos ecuaciones describen la misma recta y hay infinitas soluciones.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/SistemaLineal}
+				\caption{Lectura por filas de un sistema de dos ecuaciones. Con $\det A\neq0$ las rectas se cortan en un único punto. Con $\det A=0$ o son paralelas (sin solución) o coinciden (infinitas soluciones).}
+				\label{fig:SistemaLineal}
+			\end{figure}
+			
+			Con la fórmula \eqref{eq:Inversa2x2} y $\det A=3$ la solución del sistema anterior es
+			\begin{equation}
+				\vec{x}=A^{-1}\vec{b}=\frac{1}{3}
 				\begin{bmatrix}
-					\frac{\sqrt{3}}{2} & -\frac{1}{2}\\
-					\frac{1}{2} & \frac{\sqrt{3}}{2}
+					1 & 1\\
+					-1 & 2
 				\end{bmatrix}
 				\begin{bmatrix}
-					T_1\\
-					T_2
+					3\\
+					3
+				\end{bmatrix}
+				=\frac{1}{3}
+				\begin{bmatrix}
+					6\\
+					3
 				\end{bmatrix}
 				=
 				\begin{bmatrix}
-					0\\
-					100
+					2\\
+					1
 				\end{bmatrix}.
 			\end{equation}
-			Nótese que la matriz de coeficientes es $R(30^\circ)$, con $\det=1$, así que su inversa es simplemente su transpuesta, y no hace falta eliminar nada,
-			\begin{equation}
-				\begin{bmatrix}
-					T_1\\
-					T_2
-				\end{bmatrix}
-				=R(30^\circ)^T
-				\begin{bmatrix}
-					0\\
-					100
-				\end{bmatrix}
-				=
-				\begin{bmatrix}
-					\frac{\sqrt{3}}{2} & \frac{1}{2}\\
-					-\frac{1}{2} & \frac{\sqrt{3}}{2}
-				\end{bmatrix}
-				\begin{bmatrix}
-					0\\
-					100
-				\end{bmatrix}
-				=
-				\begin{bmatrix}
-					50\\
-					50\sqrt{3}
-				\end{bmatrix}
-				\approx
-				\begin{bmatrix}
-					50.0\\
-					86.6
-				\end{bmatrix}\,[\mathrm{N}].
-			\end{equation}
-			Se puede verificar en la primera ecuación, $50\cos30^\circ\approx43.3\,[\mathrm{N}]$ y $86.6\cos60^\circ\approx43.3\,[\mathrm{N}]$, que se anulan. Que la matriz salga ortogonal tiene una razón: los dos cables son perpendiculares entre sí, y entonces cada tensión es simplemente la proyección del peso sobre la dirección de su cable.
-		\end{ejemplo}
+			Para sistemas grandes no se calcula la inversa, se usa el método de eliminación de Gauss, que consiste en sumar múltiplos de una ecuación a otra hasta ir dejando una incógnita por ecuación. Es, en el fondo, el mismo procedimiento que los matemáticos chinos del \textit{Jiuzhang Suanshu} aplicaban sobre su tablero de cálculo \citep{lay2012linear}.
+			
+
+			\begin{ejemplo}{Dos cables y un peso}
+				Un peso de $100\,[\mathrm{N}]$ cuelga de dos cables que forman ángulos de $30^\circ$ y $60^\circ$ con la horizontal, el primero hacia la izquierda y el segundo hacia la derecha. Para que el peso esté en equilibrio, las componentes horizontales de las tensiones deben anularse y las verticales deben sostener el peso,
+				\begin{equation}
+					\begin{cases}
+						T_1\cos30^\circ-T_2\cos60^\circ=0\\
+						T_1\sin30^\circ+T_2\sin60^\circ=100
+					\end{cases}
+					\quad\Longleftrightarrow\quad
+					\begin{bmatrix}
+						\frac{\sqrt{3}}{2} & -\frac{1}{2}\\
+						\frac{1}{2} & \frac{\sqrt{3}}{2}
+					\end{bmatrix}
+					\begin{bmatrix}
+						T_1\\
+						T_2
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						0\\
+						100
+					\end{bmatrix}.
+				\end{equation}
+				Nótese que la matriz de coeficientes es $R(30^\circ)$, con $\det=1$, así que su inversa es simplemente su transpuesta, y no hace falta eliminar nada,
+				\begin{equation}
+					\begin{bmatrix}
+						T_1\\
+						T_2
+					\end{bmatrix}
+					=R(30^\circ)^T
+					\begin{bmatrix}
+						0\\
+						100
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						\frac{\sqrt{3}}{2} & \frac{1}{2}\\
+						-\frac{1}{2} & \frac{\sqrt{3}}{2}
+					\end{bmatrix}
+					\begin{bmatrix}
+						0\\
+						100
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						50\\
+						50\sqrt{3}
+					\end{bmatrix}
+					\approx
+					\begin{bmatrix}
+						50.0\\
+						86.6
+					\end{bmatrix}\,[\mathrm{N}].
+				\end{equation}
+				Se puede verificar en la primera ecuación, $50\cos30^\circ\approx43.3\,[\mathrm{N}]$ y $86.6\cos60^\circ\approx43.3\,[\mathrm{N}]$, que se anulan. Que la matriz salga ortogonal tiene una razón: los dos cables son perpendiculares entre sí, y entonces cada tensión es simplemente la proyección del peso sobre la dirección de su cable.
+			\end{ejemplo}
 
 		\subsubsection{Una matriz en la mecánica: el resorte anisótropo}
-		
-		Vamos a ver una situación física donde aparece una matriz sin que nadie la haya puesto a propósito. Una masa está sujeta a dos resortes, uno horizontal de constante $k_1$ y uno vertical de constante $k_2$, como en la figura \ref{fig:ResorteAnisotropo}. Si la desplazamos un vector $\vec{x}=[x,y]^T$ del punto de equilibrio, y el desplazamiento es pequeño, el resorte horizontal ejerce una fuerza $-k_1x$ en la dirección $x$ y el vertical ejerce $-k_2y$ en la dirección $y$, de modo que
-		\begin{equation}\label{eq:ResorteMatriz}
-			\vec{F}=
-			\begin{bmatrix}
-				-k_1x\\
-				-k_2y
-			\end{bmatrix}
-			=-
-			\begin{bmatrix}
-				k_1 & 0\\
-				0 & k_2
-			\end{bmatrix}
-			\begin{bmatrix}
-				x\\
-				y
-			\end{bmatrix}
-			=-K\vec{x}.
-		\end{equation}
-		Si $k_1=k_2=k$ entonces $K=kI$ y la fuerza es antiparalela al desplazamiento, que es la ley de Hooke de siempre. Pero si $k_1\neq k_2$ la matriz $K$ estira unas direcciones más que otras, y la fuerza sigue apuntando hacia el equilibrio sin apuntar a lo largo de la recta que une la masa con él. La figura lo muestra para $k_1=4k_2$. Por eso la masa no vuelve al equilibrio en línea recta, y por eso necesitamos una matriz en lugar de un solo número: la relación entre dos vectores físicos, el desplazamiento y la fuerza, depende de la dirección.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.6\linewidth]{Capitulo 2/Figuras/ResorteAnisotropo}
-			\caption{Masa sujeta a dos resortes de constantes distintas. La fuerza $\vec{F}=-K\vec{x}$ apunta hacia el equilibrio pero no es antiparalela al desplazamiento $\vec{x}$.}
-			\label{fig:ResorteAnisotropo}
-		\end{figure}
-		
-		Lo mismo ocurre con la conductividad eléctrica en un cristal o con la inercia de un cuerpo rígido, y en cada uno de esos casos la pregunta natural es la misma: ¿hay direcciones en las que la matriz se comporta como un número? Esa pregunta es el tema de la siguiente sección.
+			
+			Vamos a ver una situación física donde aparece una matriz sin que nadie la haya puesto a propósito. Una masa está sujeta a dos resortes, uno horizontal de constante $k_1$ y uno vertical de constante $k_2$, como en la figura \ref{fig:ResorteAnisotropo}. Si la desplazamos un vector $\vec{x}=[x,y]^T$ del punto de equilibrio, y el desplazamiento es pequeño, el resorte horizontal ejerce una fuerza $-k_1x$ en la dirección $x$ y el vertical ejerce $-k_2y$ en la dirección $y$, de modo que
+			\begin{equation}\label{eq:ResorteMatriz}
+				\vec{F}=
+				\begin{bmatrix}
+					-k_1x\\
+					-k_2y
+				\end{bmatrix}
+				=-
+				\begin{bmatrix}
+					k_1 & 0\\
+					0 & k_2
+				\end{bmatrix}
+				\begin{bmatrix}
+					x\\
+					y
+				\end{bmatrix}
+				=-K\vec{x}.
+			\end{equation}
+			Si $k_1=k_2=k$ entonces $K=kI$ y la fuerza es antiparalela al desplazamiento, que es la ley de Hooke de siempre. Pero si $k_1\neq k_2$ la matriz $K$ estira unas direcciones más que otras, y la fuerza sigue apuntando hacia el equilibrio sin apuntar a lo largo de la recta que une la masa con él. La figura lo muestra para $k_1=4k_2$. Por eso la masa no vuelve al equilibrio en línea recta, y por eso necesitamos una matriz en lugar de un solo número: la relación entre dos vectores físicos, el desplazamiento y la fuerza, depende de la dirección.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.6\linewidth]{Capitulo 2/Figuras/ResorteAnisotropo}
+				\caption{Masa sujeta a dos resortes de constantes distintas. La fuerza $\vec{F}=-K\vec{x}$ apunta hacia el equilibrio pero no es antiparalela al desplazamiento $\vec{x}$.}
+				\label{fig:ResorteAnisotropo}
+			\end{figure}
+			
+			Lo mismo ocurre con la conductividad eléctrica en un cristal o con la inercia de un cuerpo rígido, y en cada uno de esos casos la pregunta natural es la misma: ¿hay direcciones en las que la matriz se comporta como un número? Esa pregunta es el tema de la siguiente sección.
 
-		
+			
 
-		\begin{ejemplo}{La fuerza de un resorte anisótropo}
-			Con $k_1=200\,[\mathrm{N/m}]$ y $k_2=50\,[\mathrm{N/m}]$, la masa se desplaza $\vec{x}=[0.04,0.03]^T\,[\mathrm{m}]$ del equilibrio. La fuerza es
-\begin{equation}
-	\vec{F}=-
-	\begin{bmatrix}
-			200 & 0\\
-			0 & 50
-	\end{bmatrix}
-	\begin{bmatrix}
-			0.04\\
-			0.03
-	\end{bmatrix}
-	=
-	\begin{bmatrix}
-			-8.0\\
-			-1.5
-	\end{bmatrix}\,[\mathrm{N}].
-\end{equation}
-El desplazamiento forma un ángulo de $\arctan(0.03/0.04)\approx36.9^\circ$ con el eje $x$, de modo que una fuerza antiparalela, como la de un resorte ordinario, apuntaría a $216.9^\circ$. Pero $\vec{F}$ apunta a $180^\circ+\arctan(1.5/8)\approx190.6^\circ$, unos $26^\circ$ más cerca del eje $x$ negativo, porque el resorte horizontal es cuatro veces más duro y domina.
-		\end{ejemplo}
+			\begin{ejemplo}{La fuerza de un resorte anisótropo}
+				Con $k_1=200\,[\mathrm{N/m}]$ y $k_2=50\,[\mathrm{N/m}]$, la masa se desplaza $\vec{x}=[0.04,0.03]^T\,[\mathrm{m}]$ del equilibrio. La fuerza es
+	\begin{equation}
+		\vec{F}=-
+		\begin{bmatrix}
+				200 & 0\\
+				0 & 50
+		\end{bmatrix}
+		\begin{bmatrix}
+				0.04\\
+				0.03
+		\end{bmatrix}
+		=
+		\begin{bmatrix}
+				-8.0\\
+				-1.5
+		\end{bmatrix}\,[\mathrm{N}].
+	\end{equation}
+	El desplazamiento forma un ángulo de $\arctan(0.03/0.04)\approx36.9^\circ$ con el eje $x$, de modo que una fuerza antiparalela, como la de un resorte ordinario, apuntaría a $216.9^\circ$. Pero $\vec{F}$ apunta a $180^\circ+\arctan(1.5/8)\approx190.6^\circ$, unos $26^\circ$ más cerca del eje $x$ negativo, porque el resorte horizontal es cuatro veces más duro y domina.
+			\end{ejemplo}
 
 	\subsection{Transformaciones lineales}
 		
@@ -1245,177 +1245,177 @@ $T_2$ no es lineal, porque $T_2(0,0)=(1,0)\neq(0,0)$, es una traslación. $T_3$ 
 		\end{ejemplo}
 
 		\subsubsection{Núcleo e imagen}
-		
-		Hay dos conjuntos que describen casi todo lo que hace una transformación lineal. El \textit{núcleo}, que es el conjunto de vectores que $T$ manda al origen, y la \textit{imagen}, que es el conjunto de todos los vectores a los que $T$ puede llegar,
-		\begin{equation}
-			\ker T=\left\{\vec{v}\in V\;:\;T(\vec{v})=\vec{0}\right\},\qquad \operatorname{im}T=\left\{T(\vec{v})\;:\;\vec{v}\in V\right\}.
-		\end{equation}
-		Los dos son subespacios (rectas o planos que pasan por el origen, en nuestros ejemplos). Para el núcleo, si $\vec{u},\vec{v}\in\ker T$ entonces $T(\vec{u}+\vec{v})=\vec{0}+\vec{0}=\vec{0}$ y $T(\alpha\vec{u})=\alpha\vec{0}=\vec{0}$, y para la imagen $T(\vec{u})+T(\vec{v})=T(\vec{u}+\vec{v})$ y $\alpha T(\vec{u})=T(\alpha\vec{u})$ también están en la imagen. La dimensión de la imagen se llama \textit{rango} de $T$.
-		
-		Tomemos la proyección $P$ sobre la recta $y=x$ de la sección anterior. Su imagen es justamente esa recta, y su núcleo es la recta $y=-x$, puesto que
-		\begin{equation}
-			P\begin{bmatrix}t\\-t\end{bmatrix}=\frac{1}{2}
-			\begin{bmatrix}
-				1 & 1\\
-				1 & 1
-			\end{bmatrix}
-			\begin{bmatrix}
-				t\\
-				-t
-			\end{bmatrix}
-			=\frac{1}{2}
-			\begin{bmatrix}
-				\textcolor{red}{t}\textcolor{red}{-t}\\
-				\textcolor{red}{t}\textcolor{red}{-t}
-			\end{bmatrix}
-			=\begin{bmatrix}0\\0\end{bmatrix},
-		\end{equation}
-		donde los términos en rojo se cancelan. La figura \ref{fig:NucleoImagen} muestra lo que significa tener un núcleo no trivial: dos vectores $\vec{v}_1$ y $\vec{v}_2$ que difieren en un vector del núcleo terminan en el mismo punto de la imagen. Dicho de otro modo, $T(\vec{u})=T(\vec{v})$ si y solo si $T(\vec{u}-\vec{v})=\vec{0}$, o sea que $T$ manda dos vectores distintos al mismo lugar exactamente cuando su núcleo es más grande que $\{\vec{0}\}$. Esa pérdida de información es lo que impide invertir la transformación.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=\linewidth]{Capitulo 2/Figuras/NucleoImagen}
-			\caption{La proyección $P$ manda toda la recta $\ker P$ al origen, de modo que dos vectores que difieren por un elemento de $\ker P$ comparten la misma imagen sobre la recta $\operatorname{im}P$.}
-			\label{fig:NucleoImagen}
-		\end{figure}
-		
-		Hay una relación entre las dos dimensiones, que no vamos a demostrar \citep{axler2015linear,hoffman1971linear}, conocida como el teorema del rango y la nulidad,
-		\begin{equation}
-			\dim(\ker T)+\dim(\operatorname{im}T)=\dim V.
-		\end{equation}
-		Para la proyección $1+1=2$, y para una rotación $0+2=2$, porque su núcleo es solo el origen. En una matriz cuadrada todo esto se resume en una sola condición: $A$ es invertible si y solo si $\ker A=\{\vec{0}\}$, si y solo si $\det A\neq0$.
-		
+			
+			Hay dos conjuntos que describen casi todo lo que hace una transformación lineal. El \textit{núcleo}, que es el conjunto de vectores que $T$ manda al origen, y la \textit{imagen}, que es el conjunto de todos los vectores a los que $T$ puede llegar,
+			\begin{equation}
+				\ker T=\left\{\vec{v}\in V\;:\;T(\vec{v})=\vec{0}\right\},\qquad \operatorname{im}T=\left\{T(\vec{v})\;:\;\vec{v}\in V\right\}.
+			\end{equation}
+			Los dos son subespacios (rectas o planos que pasan por el origen, en nuestros ejemplos). Para el núcleo, si $\vec{u},\vec{v}\in\ker T$ entonces $T(\vec{u}+\vec{v})=\vec{0}+\vec{0}=\vec{0}$ y $T(\alpha\vec{u})=\alpha\vec{0}=\vec{0}$, y para la imagen $T(\vec{u})+T(\vec{v})=T(\vec{u}+\vec{v})$ y $\alpha T(\vec{u})=T(\alpha\vec{u})$ también están en la imagen. La dimensión de la imagen se llama \textit{rango} de $T$.
+			
+			Tomemos la proyección $P$ sobre la recta $y=x$ de la sección anterior. Su imagen es justamente esa recta, y su núcleo es la recta $y=-x$, puesto que
+			\begin{equation}
+				P\begin{bmatrix}t\\-t\end{bmatrix}=\frac{1}{2}
+				\begin{bmatrix}
+					1 & 1\\
+					1 & 1
+				\end{bmatrix}
+				\begin{bmatrix}
+					t\\
+					-t
+				\end{bmatrix}
+				=\frac{1}{2}
+				\begin{bmatrix}
+					\textcolor{red}{t}\textcolor{red}{-t}\\
+					\textcolor{red}{t}\textcolor{red}{-t}
+				\end{bmatrix}
+				=\begin{bmatrix}0\\0\end{bmatrix},
+			\end{equation}
+			donde los términos en rojo se cancelan. La figura \ref{fig:NucleoImagen} muestra lo que significa tener un núcleo no trivial: dos vectores $\vec{v}_1$ y $\vec{v}_2$ que difieren en un vector del núcleo terminan en el mismo punto de la imagen. Dicho de otro modo, $T(\vec{u})=T(\vec{v})$ si y solo si $T(\vec{u}-\vec{v})=\vec{0}$, o sea que $T$ manda dos vectores distintos al mismo lugar exactamente cuando su núcleo es más grande que $\{\vec{0}\}$. Esa pérdida de información es lo que impide invertir la transformación.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/NucleoImagen}
+				\caption{La proyección $P$ manda toda la recta $\ker P$ al origen, de modo que dos vectores que difieren por un elemento de $\ker P$ comparten la misma imagen sobre la recta $\operatorname{im}P$.}
+				\label{fig:NucleoImagen}
+			\end{figure}
+			
+			Hay una relación entre las dos dimensiones, que no vamos a demostrar \citep{axler2015linear,hoffman1971linear}, conocida como el teorema del rango y la nulidad,
+			\begin{equation}
+				\dim(\ker T)+\dim(\operatorname{im}T)=\dim V.
+			\end{equation}
+			Para la proyección $1+1=2$, y para una rotación $0+2=2$, porque su núcleo es solo el origen. En una matriz cuadrada todo esto se resume en una sola condición: $A$ es invertible si y solo si $\ker A=\{\vec{0}\}$, si y solo si $\det A\neq0$.
+			
 
-		\begin{ejemplo}{Núcleo e imagen de una matriz}
-			Sea $A=\begin{bmatrix}1&2\\2&4\end{bmatrix}$, que tiene $\det A=0$. El núcleo se obtiene resolviendo $A\vec{v}=\vec{0}$, que da $v_1+2v_2=0$ en la primera fila y el doble de lo mismo en la segunda, de modo que $\ker A=\left\{t\,[-2,1]^T\right\}$, una recta. Las columnas son $[1,2]^T$ y $[2,4]^T=2[1,2]^T$, así que $\operatorname{im}A=\left\{s\,[1,2]^T\right\}$ es otra recta. El rango es $1$, la nulidad es $1$, y $1+1=2$ como pide el teorema del rango y la nulidad. Se comprueba que $A[-2,1]^T=[-2+2,\,-4+4]^T=[0,0]^T$. Además, $A\vec{x}=\vec{b}$ solo tiene solución si $\vec{b}$ está en la imagen: con $\vec{b}=[3,6]^T$ las soluciones son $\vec{x}=[3,0]^T+t[-2,1]^T$, infinitas, y con $\vec{b}=[3,5]^T$ no hay ninguna.
-		\end{ejemplo}
+			\begin{ejemplo}{Núcleo e imagen de una matriz}
+				Sea $A=\begin{bmatrix}1&2\\2&4\end{bmatrix}$, que tiene $\det A=0$. El núcleo se obtiene resolviendo $A\vec{v}=\vec{0}$, que da $v_1+2v_2=0$ en la primera fila y el doble de lo mismo en la segunda, de modo que $\ker A=\left\{t\,[-2,1]^T\right\}$, una recta. Las columnas son $[1,2]^T$ y $[2,4]^T=2[1,2]^T$, así que $\operatorname{im}A=\left\{s\,[1,2]^T\right\}$ es otra recta. El rango es $1$, la nulidad es $1$, y $1+1=2$ como pide el teorema del rango y la nulidad. Se comprueba que $A[-2,1]^T=[-2+2,\,-4+4]^T=[0,0]^T$. Además, $A\vec{x}=\vec{b}$ solo tiene solución si $\vec{b}$ está en la imagen: con $\vec{b}=[3,6]^T$ las soluciones son $\vec{x}=[3,0]^T+t[-2,1]^T$, infinitas, y con $\vec{b}=[3,5]^T$ no hay ninguna.
+			\end{ejemplo}
 
 		\subsubsection{Cambio de base}
-		
-		La matriz de una transformación depende de la base escogida. Tomemos una base nueva $\{\vec{b}_1,\vec{b}_2\}$ de $\mathbb{R}^2$ y pongamos sus vectores como columnas de una matriz $Q=\begin{bmatrix}\vec{b}_1&\vec{b}_2\end{bmatrix}$, que es invertible porque los $\vec{b}_j$ son linealmente independientes. Si un vector tiene coordenadas $\vec{v}'=[v_1',v_2']^T$ en la base nueva, es decir $\vec{v}=v_1'\vec{b}_1+v_2'\vec{b}_2$, la ecuación \eqref{eq:MatVec} dice que $\vec{v}=Q\vec{v}'$, y por lo tanto
-		\begin{equation}
-			\vec{v}'=Q^{-1}\vec{v}.
-		\end{equation}
-		Una transformación que en la base original es $\vec{w}=A\vec{v}$ se ve, en la base nueva, como $Q\vec{w}'=AQ\vec{v}'$, es decir $\vec{w}'=Q^{-1}AQ\,\vec{v}'$. La matriz de la misma transformación en la base nueva es entonces
-		\begin{equation}\label{eq:Semejanza}
-			A'=Q^{-1}AQ.
-		\end{equation}
-		Dos matrices relacionadas de esta manera se llaman semejantes, y representan la misma transformación vista desde bases distintas. Si la base nueva es una base ortonormal girada, $Q=R(\theta)$ y $Q^{-1}=R^T$, de modo que recuperamos la interpretación pasiva \eqref{eq:RotPasiva}. En el fondo, el vector $\vec{F}$ de la segunda ley de Newton es el mismo en cualquier sistema de ejes y lo que cambia son sus componentes, y por eso las ecuaciones de la física se escriben de una manera que no depende de los ejes, usando vectores y no listas de números.
-		
+			
+			La matriz de una transformación depende de la base escogida. Tomemos una base nueva $\{\vec{b}_1,\vec{b}_2\}$ de $\mathbb{R}^2$ y pongamos sus vectores como columnas de una matriz $Q=\begin{bmatrix}\vec{b}_1&\vec{b}_2\end{bmatrix}$, que es invertible porque los $\vec{b}_j$ son linealmente independientes. Si un vector tiene coordenadas $\vec{v}'=[v_1',v_2']^T$ en la base nueva, es decir $\vec{v}=v_1'\vec{b}_1+v_2'\vec{b}_2$, la ecuación \eqref{eq:MatVec} dice que $\vec{v}=Q\vec{v}'$, y por lo tanto
+			\begin{equation}
+				\vec{v}'=Q^{-1}\vec{v}.
+			\end{equation}
+			Una transformación que en la base original es $\vec{w}=A\vec{v}$ se ve, en la base nueva, como $Q\vec{w}'=AQ\vec{v}'$, es decir $\vec{w}'=Q^{-1}AQ\,\vec{v}'$. La matriz de la misma transformación en la base nueva es entonces
+			\begin{equation}\label{eq:Semejanza}
+				A'=Q^{-1}AQ.
+			\end{equation}
+			Dos matrices relacionadas de esta manera se llaman semejantes, y representan la misma transformación vista desde bases distintas. Si la base nueva es una base ortonormal girada, $Q=R(\theta)$ y $Q^{-1}=R^T$, de modo que recuperamos la interpretación pasiva \eqref{eq:RotPasiva}. En el fondo, el vector $\vec{F}$ de la segunda ley de Newton es el mismo en cualquier sistema de ejes y lo que cambia son sus componentes, y por eso las ecuaciones de la física se escriben de una manera que no depende de los ejes, usando vectores y no listas de números.
+			
 
-		\begin{ejemplo}{Una reflexión vista desde sus propios ejes}
-			La reflexión sobre la recta $y=x$ tiene matriz $A=\begin{bmatrix}0&1\\1&0\end{bmatrix}$. Tomemos como base un vector sobre el espejo y otro perpendicular, $\vec{b}_1=[1,1]^T$ y $\vec{b}_2=[1,-1]^T$, con lo cual $Q=\begin{bmatrix}1&1\\1&-1\end{bmatrix}$ y $Q^{-1}=\tfrac12\begin{bmatrix}1&1\\1&-1\end{bmatrix}$. Por la ecuación \eqref{eq:Semejanza},
-\begin{equation}
-	A'=Q^{-1}AQ=\frac{1}{2}
-	\begin{bmatrix}
-			1 & 1\\
-			1 & -1
-	\end{bmatrix}
-	\begin{bmatrix}
-			1 & -1\\
-			1 & 1
-	\end{bmatrix}
-	=\frac{1}{2}
-	\begin{bmatrix}
-			2 & 0\\
-			0 & -2
-	\end{bmatrix}
-	=
-	\begin{bmatrix}
-			1 & 0\\
-			0 & -1
-	\end{bmatrix}.
-\end{equation}
-En esa base la reflexión es lo que uno espera, deja intacta la componente sobre el espejo y cambia de signo la perpendicular. Las coordenadas de $\vec{v}=[4,2]^T$ son $\vec{v}'=Q^{-1}\vec{v}=[3,1]^T$ (en efecto $3\vec{b}_1+\vec{b}_2=[4,2]^T$), y su reflejo tiene coordenadas $A'\vec{v}'=[3,-1]^T$, es decir $3\vec{b}_1-\vec{b}_2=[2,4]^T$, el vector con las coordenadas intercambiadas.
-		\end{ejemplo}
+			\begin{ejemplo}{Una reflexión vista desde sus propios ejes}
+				La reflexión sobre la recta $y=x$ tiene matriz $A=\begin{bmatrix}0&1\\1&0\end{bmatrix}$. Tomemos como base un vector sobre el espejo y otro perpendicular, $\vec{b}_1=[1,1]^T$ y $\vec{b}_2=[1,-1]^T$, con lo cual $Q=\begin{bmatrix}1&1\\1&-1\end{bmatrix}$ y $Q^{-1}=\tfrac12\begin{bmatrix}1&1\\1&-1\end{bmatrix}$. Por la ecuación \eqref{eq:Semejanza},
+	\begin{equation}
+		A'=Q^{-1}AQ=\frac{1}{2}
+		\begin{bmatrix}
+				1 & 1\\
+				1 & -1
+		\end{bmatrix}
+		\begin{bmatrix}
+				1 & -1\\
+				1 & 1
+		\end{bmatrix}
+		=\frac{1}{2}
+		\begin{bmatrix}
+				2 & 0\\
+				0 & -2
+		\end{bmatrix}
+		=
+		\begin{bmatrix}
+				1 & 0\\
+				0 & -1
+		\end{bmatrix}.
+	\end{equation}
+	En esa base la reflexión es lo que uno espera, deja intacta la componente sobre el espejo y cambia de signo la perpendicular. Las coordenadas de $\vec{v}=[4,2]^T$ son $\vec{v}'=Q^{-1}\vec{v}=[3,1]^T$ (en efecto $3\vec{b}_1+\vec{b}_2=[4,2]^T$), y su reflejo tiene coordenadas $A'\vec{v}'=[3,-1]^T$, es decir $3\vec{b}_1-\vec{b}_2=[2,4]^T$, el vector con las coordenadas intercambiadas.
+			\end{ejemplo}
 
 		\subsubsection{Valores y vectores propios}
-		
-		Volvamos a la pregunta con la que terminamos la sección anterior: dada una matriz $A$, ¿hay direcciones en las que se comporta como un simple número? Es decir, queremos vectores $\vec{v}\neq\vec{0}$ tales que
-		\begin{equation}\label{eq:ValorPropio}
-			A\vec{v}=\lambda\vec{v}.
-		\end{equation}
-		A $\lambda$ se le llama \textit{valor propio} y a $\vec{v}$ \textit{vector propio} de $A$. Geométricamente, $A$ no gira a $\vec{v}$, lo estira si $|\lambda|>1$, lo encoge si $|\lambda|<1$, y lo voltea si $\lambda<0$. Para encontrarlos reescribimos \eqref{eq:ValorPropio} como $(A-\lambda I)\vec{v}=\vec{0}$, que tiene una solución no nula solamente si $A-\lambda I$ no es invertible, o sea si
-		\begin{equation}
-			\det(A-\lambda I)=0.
-		\end{equation}
-		Para una matriz de $2\times2$ esto se escribe como
-		\begin{equation}
-			\begin{vmatrix}
-				a-\lambda & b\\
-				c & d-\lambda
-			\end{vmatrix}
-			=(a-\lambda)(d-\lambda)-bc=\lambda^2-(a+d)\lambda+(ad-bc)=\lambda^2-\operatorname{tr}(A)\,\lambda+\det A=0,
-		\end{equation}
-		donde $\operatorname{tr}(A)=a+d$ es la traza. Es una ecuación de segundo grado cuyas raíces son los valores propios. Como ejemplo tomemos la matriz simétrica
-		\begin{equation}
-			S=
-			\begin{bmatrix}
-				2 & 1\\
-				1 & 2
-			\end{bmatrix},
-			\qquad
-			\lambda^2-4\lambda+3=0\ \Longrightarrow\ \lambda_1=3,\ \lambda_2=1.
-		\end{equation}
-		Para cada valor propio se resuelve $(S-\lambda I)\vec{v}=\vec{0}$. Con $\lambda_1=3$ queda $\begin{bmatrix}-1&1\\1&-1\end{bmatrix}\vec{v}=\vec{0}$, cuyas soluciones son los múltiplos de $[1,1]^T$, y con $\lambda_2=1$ queda $\begin{bmatrix}1&1\\1&1\end{bmatrix}\vec{v}=\vec{0}$, con soluciones los múltiplos de $[1,-1]^T$. Normalizando,
-		\begin{equation}
-			\vec{e}_1=\frac{1}{\sqrt{2}}\begin{bmatrix}1\\1\end{bmatrix},\qquad \vec{e}_2=\frac{1}{\sqrt{2}}\begin{bmatrix}1\\-1\end{bmatrix}.
-		\end{equation}
-		Nótese que $\vec{e}_1\cdot\vec{e}_2=0$, los dos vectores propios son perpendiculares. La figura \ref{fig:AutoVectores} muestra lo que hace $S$: si escribimos un punto de la circunferencia unidad como $\cos t\,\vec{e}_1+\sin t\,\vec{e}_2$, su imagen es $3\cos t\,\vec{e}_1+\sin t\,\vec{e}_2$, que recorre una elipse con semiejes $3$ y $1$ apuntando justamente en las direcciones propias.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=\linewidth]{Capitulo 2/Figuras/AutoVectores}
-			\caption{La matriz simétrica $S$ transforma la circunferencia unidad en una elipse. Los ejes de la elipse son las direcciones de los vectores propios $\vec{e}_1$ y $\vec{e}_2$, y los semiejes miden los valores propios $3$ y $1$.}
-			\label{fig:AutoVectores}
-		\end{figure}
-		
-		Que los vectores propios de $S$ sean perpendiculares no es casualidad. Si $A$ es simétrica y $A\vec{v}_1=\lambda_1\vec{v}_1$, $A\vec{v}_2=\lambda_2\vec{v}_2$ con $\lambda_1\neq\lambda_2$, usando \eqref{eq:Adjunta} con $A^T=A$,
-		\begin{equation}
-			\lambda_1\,\vec{v}_1\cdot\vec{v}_2=(A\vec{v}_1)\cdot\vec{v}_2=\vec{v}_1\cdot(A^T\vec{v}_2)=\vec{v}_1\cdot(A\vec{v}_2)=\lambda_2\,\vec{v}_1\cdot\vec{v}_2,
-		\end{equation}
-		de donde $(\lambda_1-\lambda_2)\,\vec{v}_1\cdot\vec{v}_2=0$, y como $\lambda_1\neq\lambda_2$ debe ser $\vec{v}_1\cdot\vec{v}_2=0$. Una versión más fuerte, el teorema espectral, dice que toda matriz simétrica real se puede llevar a una forma diagonal con una base ortonormal de vectores propios \citep{strang2016introduction,axler2015linear}. En el ejemplo, escogiendo $Q=\begin{bmatrix}\vec{e}_1&\vec{e}_2\end{bmatrix}$ y usando la ecuación \eqref{eq:Semejanza} con $Q^{-1}=Q^T$,
-		\begin{equation}
-			Q^TSQ=
-			\begin{bmatrix}
-				3 & 0\\
-				0 & 1
-			\end{bmatrix},
-		\end{equation}
-		o sea que en la base de los vectores propios la matriz se reduce a un escalamiento puro. No todas las matrices tienen vectores propios reales. La rotación $R(\theta)$ tiene como ecuación característica $\lambda^2-2\cos\theta\,\lambda+1=0$, cuyo discriminante $4\cos^2\theta-4$ es negativo salvo para $\theta=0,\pi$, y esto es lo esperable, porque al girar el plano ninguna dirección se conserva. Y el corte tiene $\lambda=1$ repetido con una sola dirección propia, la del eje $x$.
-		
-		En mecánica esto tiene consecuencias directas. En el resorte anisótropo de la ecuación \eqref{eq:ResorteMatriz} los ejes propios de $K$ son las únicas direcciones en las que la fuerza es paralela al desplazamiento, y si los resortes estuvieran montados en ejes girados la matriz $K$ ya no sería diagonal, pero por el teorema espectral siempre se pueden encontrar unos ejes en los que sí lo sea. Algo muy parecido pasa con un cuerpo rígido: su momento angular y su velocidad angular se relacionan con $\vec{L}=I\vec{\omega}$, donde $I$ es una matriz simétrica de $3\times3$, el tensor de inercia, y los ejes propios de $I$ son los ejes principales de inercia, los únicos alrededor de los cuales el cuerpo gira con $\vec{L}$ paralelo a $\vec{\omega}$, sin bambolearse \citep{goldstein2002classical,landau1976mechanics}. Por eso hay que balancear una llanta sobre su eje de giro.
-
-		
-
-		\begin{ejemplo}{Los ejes de un resorte}
-			Una partícula está sujeta a un sistema de resortes cuya matriz de constantes, en $[\mathrm{N/m}]$, es
+			
+			Volvamos a la pregunta con la que terminamos la sección anterior: dada una matriz $A$, ¿hay direcciones en las que se comporta como un simple número? Es decir, queremos vectores $\vec{v}\neq\vec{0}$ tales que
+			\begin{equation}\label{eq:ValorPropio}
+				A\vec{v}=\lambda\vec{v}.
+			\end{equation}
+			A $\lambda$ se le llama \textit{valor propio} y a $\vec{v}$ \textit{vector propio} de $A$. Geométricamente, $A$ no gira a $\vec{v}$, lo estira si $|\lambda|>1$, lo encoge si $|\lambda|<1$, y lo voltea si $\lambda<0$. Para encontrarlos reescribimos \eqref{eq:ValorPropio} como $(A-\lambda I)\vec{v}=\vec{0}$, que tiene una solución no nula solamente si $A-\lambda I$ no es invertible, o sea si
 			\begin{equation}
-				K=
+				\det(A-\lambda I)=0.
+			\end{equation}
+			Para una matriz de $2\times2$ esto se escribe como
+			\begin{equation}
+				\begin{vmatrix}
+					a-\lambda & b\\
+					c & d-\lambda
+				\end{vmatrix}
+				=(a-\lambda)(d-\lambda)-bc=\lambda^2-(a+d)\lambda+(ad-bc)=\lambda^2-\operatorname{tr}(A)\,\lambda+\det A=0,
+			\end{equation}
+			donde $\operatorname{tr}(A)=a+d$ es la traza. Es una ecuación de segundo grado cuyas raíces son los valores propios. Como ejemplo tomemos la matriz simétrica
+			\begin{equation}
+				S=
 				\begin{bmatrix}
-					5 & -2\\
-					-2 & 2
+					2 & 1\\
+					1 & 2
+				\end{bmatrix},
+				\qquad
+				\lambda^2-4\lambda+3=0\ \Longrightarrow\ \lambda_1=3,\ \lambda_2=1.
+			\end{equation}
+			Para cada valor propio se resuelve $(S-\lambda I)\vec{v}=\vec{0}$. Con $\lambda_1=3$ queda $\begin{bmatrix}-1&1\\1&-1\end{bmatrix}\vec{v}=\vec{0}$, cuyas soluciones son los múltiplos de $[1,1]^T$, y con $\lambda_2=1$ queda $\begin{bmatrix}1&1\\1&1\end{bmatrix}\vec{v}=\vec{0}$, con soluciones los múltiplos de $[1,-1]^T$. Normalizando,
+			\begin{equation}
+				\vec{e}_1=\frac{1}{\sqrt{2}}\begin{bmatrix}1\\1\end{bmatrix},\qquad \vec{e}_2=\frac{1}{\sqrt{2}}\begin{bmatrix}1\\-1\end{bmatrix}.
+			\end{equation}
+			Nótese que $\vec{e}_1\cdot\vec{e}_2=0$, los dos vectores propios son perpendiculares. La figura \ref{fig:AutoVectores} muestra lo que hace $S$: si escribimos un punto de la circunferencia unidad como $\cos t\,\vec{e}_1+\sin t\,\vec{e}_2$, su imagen es $3\cos t\,\vec{e}_1+\sin t\,\vec{e}_2$, que recorre una elipse con semiejes $3$ y $1$ apuntando justamente en las direcciones propias.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/AutoVectores}
+				\caption{La matriz simétrica $S$ transforma la circunferencia unidad en una elipse. Los ejes de la elipse son las direcciones de los vectores propios $\vec{e}_1$ y $\vec{e}_2$, y los semiejes miden los valores propios $3$ y $1$.}
+				\label{fig:AutoVectores}
+			\end{figure}
+			
+			Que los vectores propios de $S$ sean perpendiculares no es casualidad. Si $A$ es simétrica y $A\vec{v}_1=\lambda_1\vec{v}_1$, $A\vec{v}_2=\lambda_2\vec{v}_2$ con $\lambda_1\neq\lambda_2$, usando \eqref{eq:Adjunta} con $A^T=A$,
+			\begin{equation}
+				\lambda_1\,\vec{v}_1\cdot\vec{v}_2=(A\vec{v}_1)\cdot\vec{v}_2=\vec{v}_1\cdot(A^T\vec{v}_2)=\vec{v}_1\cdot(A\vec{v}_2)=\lambda_2\,\vec{v}_1\cdot\vec{v}_2,
+			\end{equation}
+			de donde $(\lambda_1-\lambda_2)\,\vec{v}_1\cdot\vec{v}_2=0$, y como $\lambda_1\neq\lambda_2$ debe ser $\vec{v}_1\cdot\vec{v}_2=0$. Una versión más fuerte, el teorema espectral, dice que toda matriz simétrica real se puede llevar a una forma diagonal con una base ortonormal de vectores propios \citep{strang2016introduction,axler2015linear}. En el ejemplo, escogiendo $Q=\begin{bmatrix}\vec{e}_1&\vec{e}_2\end{bmatrix}$ y usando la ecuación \eqref{eq:Semejanza} con $Q^{-1}=Q^T$,
+			\begin{equation}
+				Q^TSQ=
+				\begin{bmatrix}
+					3 & 0\\
+					0 & 1
 				\end{bmatrix},
 			\end{equation}
-			de modo que $\vec{F}=-K\vec{x}$. Si la desplazamos $\vec{x}=[0.1,0]^T\,[\mathrm{m}]$, la fuerza es
-			\begin{equation}
-				\vec{F}=-
-				\begin{bmatrix}
-					5 & -2\\
-					-2 & 2
-				\end{bmatrix}
-				\begin{bmatrix}
-					0.1\\
-					0
-				\end{bmatrix}
-				=
-				\begin{bmatrix}
-					-0.5\\
-					0.2
-				\end{bmatrix}\,[\mathrm{N}],
-			\end{equation}
-			que apunta hacia la izquierda pero también un poco hacia arriba, y no es paralela al desplazamiento. ¿Hay desplazamientos para los cuales sí lo sea? Son los ejes propios de $K$. La ecuación característica es $\lambda^2-7\lambda+6=0$ ($\operatorname{tr}K=7$ y $\det K=6$), con raíces $\lambda_1=6$ y $\lambda_2=1$. Para $\lambda_1=6$, $(K-6I)\vec{v}=\vec{0}$ da $-v_1-2v_2=0$, o sea $\vec{v}_1\propto[2,-1]^T$. Para $\lambda_2=1$ se obtiene $4v_1-2v_2=0$, $\vec{v}_2\propto[1,2]^T$. Se puede comprobar que $K\vec{v}_1=[12,-6]^T=6\vec{v}_1$ y $K\vec{v}_2=[1,2]^T=\vec{v}_2$, y que $\vec{v}_1\cdot\vec{v}_2=0$ como corresponde a una matriz simétrica. En la dirección $[2,-1]^T$ el resorte es seis veces más duro que en la dirección $[1,2]^T$, y solo si se desplaza la masa a lo largo de una de esas dos direcciones la fuerza de restitución apunta directamente hacia el equilibrio.
-		\end{ejemplo}
+			o sea que en la base de los vectores propios la matriz se reduce a un escalamiento puro. No todas las matrices tienen vectores propios reales. La rotación $R(\theta)$ tiene como ecuación característica $\lambda^2-2\cos\theta\,\lambda+1=0$, cuyo discriminante $4\cos^2\theta-4$ es negativo salvo para $\theta=0,\pi$, y esto es lo esperable, porque al girar el plano ninguna dirección se conserva. Y el corte tiene $\lambda=1$ repetido con una sola dirección propia, la del eje $x$.
+			
+			En mecánica esto tiene consecuencias directas. En el resorte anisótropo de la ecuación \eqref{eq:ResorteMatriz} los ejes propios de $K$ son las únicas direcciones en las que la fuerza es paralela al desplazamiento, y si los resortes estuvieran montados en ejes girados la matriz $K$ ya no sería diagonal, pero por el teorema espectral siempre se pueden encontrar unos ejes en los que sí lo sea. Algo muy parecido pasa con un cuerpo rígido: su momento angular y su velocidad angular se relacionan con $\vec{L}=I\vec{\omega}$, donde $I$ es una matriz simétrica de $3\times3$, el tensor de inercia, y los ejes propios de $I$ son los ejes principales de inercia, los únicos alrededor de los cuales el cuerpo gira con $\vec{L}$ paralelo a $\vec{\omega}$, sin bambolearse \citep{goldstein2002classical,landau1976mechanics}. Por eso hay que balancear una llanta sobre su eje de giro.
+
+			
+
+			\begin{ejemplo}{Los ejes de un resorte}
+				Una partícula está sujeta a un sistema de resortes cuya matriz de constantes, en $[\mathrm{N/m}]$, es
+				\begin{equation}
+					K=
+					\begin{bmatrix}
+						5 & -2\\
+						-2 & 2
+					\end{bmatrix},
+				\end{equation}
+				de modo que $\vec{F}=-K\vec{x}$. Si la desplazamos $\vec{x}=[0.1,0]^T\,[\mathrm{m}]$, la fuerza es
+				\begin{equation}
+					\vec{F}=-
+					\begin{bmatrix}
+						5 & -2\\
+						-2 & 2
+					\end{bmatrix}
+					\begin{bmatrix}
+						0.1\\
+						0
+					\end{bmatrix}
+					=
+					\begin{bmatrix}
+						-0.5\\
+						0.2
+					\end{bmatrix}\,[\mathrm{N}],
+				\end{equation}
+				que apunta hacia la izquierda pero también un poco hacia arriba, y no es paralela al desplazamiento. ¿Hay desplazamientos para los cuales sí lo sea? Son los ejes propios de $K$. La ecuación característica es $\lambda^2-7\lambda+6=0$ ($\operatorname{tr}K=7$ y $\det K=6$), con raíces $\lambda_1=6$ y $\lambda_2=1$. Para $\lambda_1=6$, $(K-6I)\vec{v}=\vec{0}$ da $-v_1-2v_2=0$, o sea $\vec{v}_1\propto[2,-1]^T$. Para $\lambda_2=1$ se obtiene $4v_1-2v_2=0$, $\vec{v}_2\propto[1,2]^T$. Se puede comprobar que $K\vec{v}_1=[12,-6]^T=6\vec{v}_1$ y $K\vec{v}_2=[1,2]^T=\vec{v}_2$, y que $\vec{v}_1\cdot\vec{v}_2=0$ como corresponde a una matriz simétrica. En la dirección $[2,-1]^T$ el resorte es seis veces más duro que en la dirección $[1,2]^T$, y solo si se desplaza la masa a lo largo de una de esas dos direcciones la fuerza de restitución apunta directamente hacia el equilibrio.
+			\end{ejemplo}
 
 	\Needspace{22\baselineskip}
 	\subsection{Ejercicios propuestos}
@@ -1480,49 +1480,49 @@ En esa base la reflexión es lo que uno espera, deja intacta la componente sobre
 		\end{ejemplo}
 
 		\subsubsection{Límites y continuidad}
-		
-		La derivada va a ser un límite, así que vale la pena dejar claro qué significa. Decimos que $f$ tiene límite $L$ cuando $x$ tiende a $a$, y lo escribimos $\lim_{x\to a}f(x)=L$, si podemos hacer que $f(x)$ quede tan cerca de $L$ como queramos con solo acercar suficientemente $x$ a $a$ (sin importar lo que pase exactamente en $x=a$). Dicho con la precisión que le dio Cauchy a comienzos del siglo XIX \citep{cauchy1821cours}:
-		
-		\begin{myDef}\label{def:Limite}
-			Se dice que $\lim_{x\to a}f(x)=L$ si para todo $\varepsilon>0$ existe un $\delta>0$ tal que
-			\begin{equation}
-				0<|x-a|<\delta\ \Longrightarrow\ |f(x)-L|<\varepsilon.
+			
+			La derivada va a ser un límite, así que vale la pena dejar claro qué significa. Decimos que $f$ tiene límite $L$ cuando $x$ tiende a $a$, y lo escribimos $\lim_{x\to a}f(x)=L$, si podemos hacer que $f(x)$ quede tan cerca de $L$ como queramos con solo acercar suficientemente $x$ a $a$ (sin importar lo que pase exactamente en $x=a$). Dicho con la precisión que le dio Cauchy a comienzos del siglo XIX \citep{cauchy1821cours}:
+			
+			\begin{myDef}\label{def:Limite}
+				Se dice que $\lim_{x\to a}f(x)=L$ si para todo $\varepsilon>0$ existe un $\delta>0$ tal que
+				\begin{equation}
+					0<|x-a|<\delta\ \Longrightarrow\ |f(x)-L|<\varepsilon.
+				\end{equation}
+			\end{myDef}
+			
+			Es un juego entre dos personas. Alguien nos da una tolerancia $\varepsilon$ para $f(x)$, la banda horizontal de la figura \ref{fig:LimiteEpsDelta}, y nosotros tenemos que responder con una distancia $\delta$ alrededor de $a$, la banda vertical, tal que toda la parte de la curva que cae dentro de la banda vertical también cae dentro de la horizontal. Si podemos ganar siempre, sin importar qué tan pequeña sea $\varepsilon$, el límite existe.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/LimiteEpsDelta}
+				\caption{Para que $\lim_{x\to a}f(x)=L$, a cada tolerancia $\varepsilon$ alrededor de $L$ (banda horizontal) debe corresponder una distancia $\delta$ alrededor de $a$ (banda vertical) tal que la curva, sobre la banda vertical, quede dentro de la banda horizontal.}
+				\label{fig:LimiteEpsDelta}
+			\end{figure}
+			
+			Una función es \textit{continua} en $a$ si $\lim_{x\to a}f(x)=f(a)$, o sea que el límite existe y coincide con el valor, y es continua en un intervalo si lo es en cada uno de sus puntos. Intuitivamente, su gráfica se puede trazar sin levantar el lápiz. Los límites respetan las operaciones usuales, el límite de una suma es la suma de los límites, el de un producto es el producto de los límites, y el de un cociente es el cociente siempre que el denominador no tenga límite cero \citep{spivak2008calculus}.
+			
+			Necesitamos dos límites especiales para derivar las funciones trigonométricas y la exponencial. El primero es
+			\begin{equation}\label{eq:LimSeno}
+				\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1,
 			\end{equation}
-		\end{myDef}
-		
-		Es un juego entre dos personas. Alguien nos da una tolerancia $\varepsilon$ para $f(x)$, la banda horizontal de la figura \ref{fig:LimiteEpsDelta}, y nosotros tenemos que responder con una distancia $\delta$ alrededor de $a$, la banda vertical, tal que toda la parte de la curva que cae dentro de la banda vertical también cae dentro de la horizontal. Si podemos ganar siempre, sin importar qué tan pequeña sea $\varepsilon$, el límite existe.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/LimiteEpsDelta}
-			\caption{Para que $\lim_{x\to a}f(x)=L$, a cada tolerancia $\varepsilon$ alrededor de $L$ (banda horizontal) debe corresponder una distancia $\delta$ alrededor de $a$ (banda vertical) tal que la curva, sobre la banda vertical, quede dentro de la banda horizontal.}
-			\label{fig:LimiteEpsDelta}
-		\end{figure}
-		
-		Una función es \textit{continua} en $a$ si $\lim_{x\to a}f(x)=f(a)$, o sea que el límite existe y coincide con el valor, y es continua en un intervalo si lo es en cada uno de sus puntos. Intuitivamente, su gráfica se puede trazar sin levantar el lápiz. Los límites respetan las operaciones usuales, el límite de una suma es la suma de los límites, el de un producto es el producto de los límites, y el de un cociente es el cociente siempre que el denominador no tenga límite cero \citep{spivak2008calculus}.
-		
-		Necesitamos dos límites especiales para derivar las funciones trigonométricas y la exponencial. El primero es
-		\begin{equation}\label{eq:LimSeno}
-			\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1,
-		\end{equation}
-		que se demuestra geométricamente. En la circunferencia unidad, para $0<\theta<\pi/2$, consideremos el punto $A$ a un ángulo $\theta$, su proyección $B$ sobre el eje horizontal y el punto $T$ donde la tangente en $(1,0)$ corta la recta que pasa por el origen y $A$. El triángulo $OAB$ está contenido en el sector circular de ángulo $\theta$, que a su vez está contenido en el triángulo $OT(1,0)$. Sus áreas son $\tfrac12\sin\theta$, $\tfrac12\theta$ y $\tfrac12\tan\theta$, de modo que $\sin\theta<\theta<\tan\theta$, y dividiendo entre $\sin\theta$,
-		\begin{equation}
-			\cos\theta<\frac{\sin\theta}{\theta}<1.
-		\end{equation}
-		Como $\cos\theta\to1$ cuando $\theta\to0$, el cociente queda atrapado entre dos cantidades que tienden a $1$, y por lo tanto tiende a $1$ (la desigualdad es la misma para $\theta<0$ porque ambos lados son pares). El segundo límite, que no vamos a demostrar, es
-		\begin{equation}\label{eq:LimExp}
-			\lim_{h\to0}\frac{e^h-1}{h}=1,
-		\end{equation}
-		y de hecho se puede tomar como definición del número $e\approx2.71828$, la base de la exponencial para la cual la pendiente en el origen es exactamente uno.
-		
+			que se demuestra geométricamente. En la circunferencia unidad, para $0<\theta<\pi/2$, consideremos el punto $A$ a un ángulo $\theta$, su proyección $B$ sobre el eje horizontal y el punto $T$ donde la tangente en $(1,0)$ corta la recta que pasa por el origen y $A$. El triángulo $OAB$ está contenido en el sector circular de ángulo $\theta$, que a su vez está contenido en el triángulo $OT(1,0)$. Sus áreas son $\tfrac12\sin\theta$, $\tfrac12\theta$ y $\tfrac12\tan\theta$, de modo que $\sin\theta<\theta<\tan\theta$, y dividiendo entre $\sin\theta$,
+			\begin{equation}
+				\cos\theta<\frac{\sin\theta}{\theta}<1.
+			\end{equation}
+			Como $\cos\theta\to1$ cuando $\theta\to0$, el cociente queda atrapado entre dos cantidades que tienden a $1$, y por lo tanto tiende a $1$ (la desigualdad es la misma para $\theta<0$ porque ambos lados son pares). El segundo límite, que no vamos a demostrar, es
+			\begin{equation}\label{eq:LimExp}
+				\lim_{h\to0}\frac{e^h-1}{h}=1,
+			\end{equation}
+			y de hecho se puede tomar como definición del número $e\approx2.71828$, la base de la exponencial para la cual la pendiente en el origen es exactamente uno.
+			
 
-		\begin{ejemplo}{Dos límites, uno con $\varepsilon$ y $\delta$}
-			Vamos a demostrar que $\lim_{x\to2}(3x-1)=5$. Dada $\varepsilon>0$ hay que encontrar $\delta>0$ tal que $|x-2|<\delta\Rightarrow|(3x-1)-5|<\varepsilon$. Como $|(3x-1)-5|=3|x-2|$, basta tomar $\delta=\varepsilon/3$: si $|x-2|<\varepsilon/3$ entonces $3|x-2|<\varepsilon$. Nótese que $\delta$ depende de $\varepsilon$ y que la pendiente $3$ de la recta es la que fija cuánto más pequeño hay que ser. El segundo límite tiene una indeterminación aparente,
-\begin{equation}
-	\lim_{x\to2}\frac{x^2-4}{x-2}=\lim_{x\to2}\frac{\cancel{(x-2)}(x+2)}{\cancel{x-2}}=\lim_{x\to2}(x+2)=4,
-\end{equation}
-donde se cancela el factor en rojo porque el límite no mira lo que pasa exactamente en $x=2$.
-		\end{ejemplo}
+			\begin{ejemplo}{Dos límites, uno con $\varepsilon$ y $\delta$}
+				Vamos a demostrar que $\lim_{x\to2}(3x-1)=5$. Dada $\varepsilon>0$ hay que encontrar $\delta>0$ tal que $|x-2|<\delta\Rightarrow|(3x-1)-5|<\varepsilon$. Como $|(3x-1)-5|=3|x-2|$, basta tomar $\delta=\varepsilon/3$: si $|x-2|<\varepsilon/3$ entonces $3|x-2|<\varepsilon$. Nótese que $\delta$ depende de $\varepsilon$ y que la pendiente $3$ de la recta es la que fija cuánto más pequeño hay que ser. El segundo límite tiene una indeterminación aparente,
+	\begin{equation}
+		\lim_{x\to2}\frac{x^2-4}{x-2}=\lim_{x\to2}\frac{\cancel{(x-2)}(x+2)}{\cancel{x-2}}=\lim_{x\to2}(x+2)=4,
+	\end{equation}
+	donde se cancela el factor en rojo porque el límite no mira lo que pasa exactamente en $x=2$.
+			\end{ejemplo}
 
 	\subsection{Derivadas ordinarias}
 		
@@ -1554,161 +1554,242 @@ donde se cancela el factor en rojo porque el límite no mira lo que pasa exactam
 		Una función derivable es continua. En efecto, para $h\neq0$ se puede escribir $f(x+h)-f(x)=\frac{f(x+h)-f(x)}{h}\,h$, y cuando $h\to0$ el primer factor tiende a $f'(x)$ y el segundo a $0$, de modo que $f(x+h)\to f(x)$. El recíproco es falso, la función $|x|$ es continua en el origen y no tiene derivada allí, porque la pendiente a la izquierda es $-1$ y a la derecha es $+1$.
 		
 		\subsubsection{Derivadas a partir de la definición}
-		
-		Vamos a calcular las derivadas de las funciones básicas con la definición. Para $f(x)=x^2$,
-		\begin{equation}
-			\frac{(x+h)^2-x^2}{h}=\frac{\cancel{x^2}+2xh+h^2-\cancel{x^2}}{h}=2x+h\ \xrightarrow{h\to0}\ 2x,
-		\end{equation}
-		donde los términos tachados en rojo se cancelan. Para una potencia entera $x^n$ se desarrolla $(x+h)^n=x^n+nx^{n-1}h+\binom{n}{2}x^{n-2}h^2+\dots+h^n$, y al restar $x^n$ y dividir entre $h$ todos los términos, salvo el primero, conservan una potencia de $h$ que se anula en el límite, así que $(x^n)'=nx^{n-1}$. Para la exponencial, con \eqref{eq:LimExp},
-		\begin{equation}
-			\frac{e^{x+h}-e^x}{h}=e^x\,\frac{e^h-1}{h}\ \xrightarrow{h\to0}\ e^x,
-		\end{equation}
-		y la exponencial es su propia derivada. Para el seno, usando la fórmula de la suma de ángulos,
-		\begin{equation}
-			\frac{\sin(x+h)-\sin x}{h}=\sin x\,\frac{\cos h-1}{h}+\cos x\,\frac{\sin h}{h}.
-		\end{equation}
-		El segundo sumando tiende a $\cos x$ por \eqref{eq:LimSeno}. Para el primero se multiplica y se divide por $\cos h+1$,
-		\begin{equation}
-			\frac{\cos h-1}{h}=\frac{(\cos h-1)(\cos h+1)}{h\,(\cos h+1)}=\frac{-\sin^2h}{h\,(\cos h+1)}=-\frac{\sin h}{h}\cdot\frac{\sin h}{\cos h+1}\ \xrightarrow{h\to0}\ -1\cdot\frac{0}{2}=0,
-		\end{equation}
-		y por lo tanto $(\sin x)'=\cos x$. Con un cálculo análogo, $(\cos x)'=-\sin x$.
-		
+			
+			Vamos a calcular las derivadas de las funciones básicas con la definición. Para $f(x)=x^2$,
+			\begin{equation}
+				\frac{(x+h)^2-x^2}{h}=\frac{\cancel{x^2}+2xh+h^2-\cancel{x^2}}{h}=2x+h\ \xrightarrow{h\to0}\ 2x,
+			\end{equation}
+			donde los términos tachados en rojo se cancelan. Para una potencia entera $x^n$ se desarrolla $(x+h)^n=x^n+nx^{n-1}h+\binom{n}{2}x^{n-2}h^2+\dots+h^n$, y al restar $x^n$ y dividir entre $h$ todos los términos, salvo el primero, conservan una potencia de $h$ que se anula en el límite, así que $(x^n)'=nx^{n-1}$. Para la exponencial, con \eqref{eq:LimExp},
+			\begin{equation}
+				\frac{e^{x+h}-e^x}{h}=e^x\,\frac{e^h-1}{h}\ \xrightarrow{h\to0}\ e^x,
+			\end{equation}
+			y la exponencial es su propia derivada. Para el seno, usando la fórmula de la suma de ángulos,
+			\begin{equation}
+				\frac{\sin(x+h)-\sin x}{h}=\sin x\,\frac{\cos h-1}{h}+\cos x\,\frac{\sin h}{h}.
+			\end{equation}
+			El segundo sumando tiende a $\cos x$ por \eqref{eq:LimSeno}. Para el primero se multiplica y se divide por $\cos h+1$,
+			\begin{equation}
+				\frac{\cos h-1}{h}=\frac{(\cos h-1)(\cos h+1)}{h\,(\cos h+1)}=\frac{-\sin^2h}{h\,(\cos h+1)}=-\frac{\sin h}{h}\cdot\frac{\sin h}{\cos h+1}\ \xrightarrow{h\to0}\ -1\cdot\frac{0}{2}=0,
+			\end{equation}
+			y por lo tanto $(\sin x)'=\cos x$. Con un cálculo análogo, $(\cos x)'=-\sin x$.
+			
 
-		\begin{ejemplo}{La derivada de la raíz cuadrada}
-			Con la definición, para $f(x)=\sqrt{x}$ con $x>0$,
-\begin{align}
-				\frac{\sqrt{x+h}-\sqrt{x}}{h} & =\frac{\left(\sqrt{x+h}-\sqrt{x}\right)\textcolor{blue}{\left(\sqrt{x+h}+\sqrt{x}\right)}}{h\,\textcolor{blue}{\left(\sqrt{x+h}+\sqrt{x}\right)}}=\frac{(x+h)-x}{h\left(\sqrt{x+h}+\sqrt{x}\right)}\nonumber\\
-				& =\frac{\cancel{h}}{\cancel{h}\left(\sqrt{x+h}+\sqrt{x}\right)}\ \xrightarrow{h\to0}\ \frac{1}{2\sqrt{x}}.
-			\end{align}
-El factor en azul se insertó (multiplicar y dividir por el conjugado) para eliminar la resta de raíces, y el resultado coincide con la regla $(x^{1/2})'=\tfrac12x^{-1/2}$.
-		\end{ejemplo}
+			\begin{ejemplo}{La derivada de la raíz cuadrada}
+				Con la definición, para $f(x)=\sqrt{x}$ con $x>0$,
+	\begin{align}
+					\frac{\sqrt{x+h}-\sqrt{x}}{h} & =\frac{\left(\sqrt{x+h}-\sqrt{x}\right)\textcolor{blue}{\left(\sqrt{x+h}+\sqrt{x}\right)}}{h\,\textcolor{blue}{\left(\sqrt{x+h}+\sqrt{x}\right)}}=\frac{(x+h)-x}{h\left(\sqrt{x+h}+\sqrt{x}\right)}\nonumber\\
+					& =\frac{\cancel{h}}{\cancel{h}\left(\sqrt{x+h}+\sqrt{x}\right)}\ \xrightarrow{h\to0}\ \frac{1}{2\sqrt{x}}.
+				\end{align}
+	El factor en azul se insertó (multiplicar y dividir por el conjugado) para eliminar la resta de raíces, y el resultado coincide con la regla $(x^{1/2})'=\tfrac12x^{-1/2}$.
+			\end{ejemplo}
 
 		\subsubsection{Reglas de derivación}
-		
-		Calcular cada derivada con la definición sería interminable, así que se usan unas reglas. Sean $f$ y $g$ derivables y $\alpha,\beta$ constantes. La derivada es lineal, $(\alpha f+\beta g)'=\alpha f'+\beta g'$, lo cual sale directamente de la linealidad del límite. Para el producto hay que sumar y restar un término cuidadosamente escogido (el que está en azul),
-		\begin{align}
-			\frac{f(x+h)g(x+h)-f(x)g(x)}{h} & = \frac{f(x+h)g(x+h)\textcolor{blue}{-f(x+h)g(x)+f(x+h)g(x)}-f(x)g(x)}{h}\nonumber\\
-			& = f(x+h)\,\frac{g(x+h)-g(x)}{h}+g(x)\,\frac{f(x+h)-f(x)}{h},
-		\end{align}
-		donde el término en azul se insertó para poder agrupar. Como $f$ es continua, $f(x+h)\to f(x)$, y se obtiene la regla del producto
-		\begin{equation}
-			(fg)'=f'g+fg'.
-		\end{equation}
-		Para $1/g$, con $g(x)\neq0$,
-		\begin{equation}
-			\frac{1}{h}\left[\frac{1}{g(x+h)}-\frac{1}{g(x)}\right]=-\frac{g(x+h)-g(x)}{h}\cdot\frac{1}{g(x)\,g(x+h)}\ \xrightarrow{h\to0}\ -\frac{g'(x)}{g(x)^2},
-		\end{equation}
-		y aplicando el producto a $f\cdot(1/g)$ queda la regla del cociente $(f/g)'=(f'g-fg')/g^2$.
-		
-		La regla más usada es la de la cadena. Si $y=g(u)$ y $u=f(x)$, un cambio $k=f(x+h)-f(x)$ en $u$ produce un cambio en $y$, y escribimos el cociente como
-		\begin{equation}
-			\frac{g(f(x+h))-g(f(x))}{h}=\frac{g(f(x)+k)-g(f(x))}{k}\cdot\frac{k}{h}\ \xrightarrow{h\to0}\ g'(f(x))\,f'(x),
-		\end{equation}
-		puesto que $k\to0$ cuando $h\to0$ (por continuidad). El caso en el que $k=0$ para valores de $h$ arbitrariamente pequeños requiere un cuidado técnico, que se puede consultar en \citet{spivak2008calculus}. En la notación de Leibniz la regla se escribe como una cancelación aparente, $dy/dx=(dy/du)(du/dx)$. De la regla de la cadena sale también la derivada de una inversa: derivando $f(f^{-1}(y))=y$ resulta $f'(f^{-1}(y))\,(f^{-1})'(y)=1$, o sea $(f^{-1})'(y)=1/f'(f^{-1}(y))$. Aplicada a $e^{\ln x}=x$,
-		\begin{equation}
-			e^{\ln x}\,(\ln x)'=1\ \Longrightarrow\ (\ln x)'=\frac{1}{x},
-		\end{equation}
-		y escribiendo $x^a=e^{a\ln x}$ con la regla de la cadena se tiene que $(x^a)'=e^{a\ln x}\cdot a/x=a\,x^{a-1}$ para cualquier exponente real $a$. Resumimos lo anterior en la siguiente tabla.
-		\begin{center}
-			\renewcommand{\arraystretch}{1.3}
-			\begin{tabular}{c|c|c|c|c|c|c}
-				$f(x)$ & $x^a$ & $e^x$ & $\ln x$ & $\sin x$ & $\cos x$ & $\tan x$\\
-				\hline
-				$f'(x)$ & $a\,x^{a-1}$ & $e^x$ & $1/x$ & $\cos x$ & $-\sin x$ & $1/\cos^2x$
-			\end{tabular}
-		\end{center}
-		
-		La derivada de una derivada es la segunda derivada, $f''=d^2f/dx^2$, y así sucesivamente. En mecánica, si $y(t)$ es la posición, $v=\dot{y}$ es la velocidad y $a=\ddot{y}$ es la aceleración, y la segunda ley de Newton, $m\ddot{y}=F$, es una ecuación para la segunda derivada. Un lanzamiento vertical con $y(t)=v_0t-\tfrac12gt^2$ da
-		\begin{equation}
-			v(t)=\dot{y}=v_0-gt,\qquad a(t)=\ddot{y}=-g,
-		\end{equation}
-		y la figura \ref{fig:PosVelAcc} muestra las tres gráficas para $v_0=10\,[\mathrm{m/s}]$, $g=10\,[\mathrm{m/s^2}]$. La pendiente de $y(t)$ es $v(t)$, y por eso $y$ llega a su máximo justo cuando $v$ cruza el cero, a $t=1\,[\mathrm{s}]$. La pendiente de $v(t)$ es $a(t)=-g$ y es la misma en todos los instantes, tanto subiendo como bajando.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.55\linewidth]{Capitulo 2/Figuras/PosVelAcc}
-			\caption{Posición, velocidad y aceleración de una partícula lanzada verticalmente. La velocidad es la pendiente de la posición y la aceleración es la pendiente de la velocidad.}
-			\label{fig:PosVelAcc}
-		\end{figure}
-		
-
-		\begin{ejemplo}{Velocidad de un oscilador amortiguado}
-			La posición de una masa en un resorte con rozamiento es $x(t)=x_0e^{-\gamma t}\cos(\omega t)$. Su velocidad se obtiene con la regla del producto y la de la cadena,
+			
+			Calcular cada derivada con la definición sería interminable, así que se usan unas reglas. Sean $f$ y $g$ derivables y $\alpha,\beta$ constantes. La derivada es lineal, $(\alpha f+\beta g)'=\alpha f'+\beta g'$, lo cual sale directamente de la linealidad del límite. Para el producto hay que sumar y restar un término cuidadosamente escogido (el que está en azul),
 			\begin{align}
-				\dot{x}(t) & =x_0\left[\left(e^{-\gamma t}\right)'\cos(\omega t)+e^{-\gamma t}\left(\cos(\omega t)\right)'\right]\nonumber\\
-				& =x_0\left[-\gamma e^{-\gamma t}\cos(\omega t)-\omega e^{-\gamma t}\sin(\omega t)\right]=-x_0\,e^{-\gamma t}\left[\gamma\cos(\omega t)+\omega\sin(\omega t)\right],
+				\frac{f(x+h)g(x+h)-f(x)g(x)}{h} & = \frac{f(x+h)g(x+h)\textcolor{blue}{-f(x+h)g(x)+f(x+h)g(x)}-f(x)g(x)}{h}\nonumber\\
+				& = f(x+h)\,\frac{g(x+h)-g(x)}{h}+g(x)\,\frac{f(x+h)-f(x)}{h},
 			\end{align}
-			donde $\left(e^{-\gamma t}\right)'=-\gamma e^{-\gamma t}$ y $\left(\cos(\omega t)\right)'=-\omega\sin(\omega t)$ salen de la cadena con $u=-\gamma t$ y $u=\omega t$. En $t=0$ la velocidad es $\dot{x}(0)=-x_0\gamma$, o sea que con esta forma de la solución la masa no parte exactamente del reposo, y solo cuando el amortiguamiento es pequeño la velocidad inicial es casi nula. El factor $e^{-\gamma t}$ hace que la amplitud de las oscilaciones se apague con el tiempo.
-		\end{ejemplo}
+			donde el término en azul se insertó para poder agrupar. Como $f$ es continua, $f(x+h)\to f(x)$, y se obtiene la regla del producto
+			\begin{equation}
+				(fg)'=f'g+fg'.
+			\end{equation}
+			Para $1/g$, con $g(x)\neq0$,
+			\begin{equation}
+				\frac{1}{h}\left[\frac{1}{g(x+h)}-\frac{1}{g(x)}\right]=-\frac{g(x+h)-g(x)}{h}\cdot\frac{1}{g(x)\,g(x+h)}\ \xrightarrow{h\to0}\ -\frac{g'(x)}{g(x)^2},
+			\end{equation}
+			y aplicando el producto a $f\cdot(1/g)$ queda la regla del cociente $(f/g)'=(f'g-fg')/g^2$.
+			
+			La regla más usada es la de la cadena. Si $y=g(u)$ y $u=f(x)$, un cambio $k=f(x+h)-f(x)$ en $u$ produce un cambio en $y$, y escribimos el cociente como
+			\begin{equation}
+				\frac{g(f(x+h))-g(f(x))}{h}=\frac{g(f(x)+k)-g(f(x))}{k}\cdot\frac{k}{h}\ \xrightarrow{h\to0}\ g'(f(x))\,f'(x),
+			\end{equation}
+			puesto que $k\to0$ cuando $h\to0$ (por continuidad). El caso en el que $k=0$ para valores de $h$ arbitrariamente pequeños requiere un cuidado técnico, que se puede consultar en \citet{spivak2008calculus}. En la notación de Leibniz la regla se escribe como una cancelación aparente, $dy/dx=(dy/du)(du/dx)$. De la regla de la cadena sale también la derivada de una inversa: derivando $f(f^{-1}(y))=y$ resulta $f'(f^{-1}(y))\,(f^{-1})'(y)=1$, o sea $(f^{-1})'(y)=1/f'(f^{-1}(y))$. Aplicada a $e^{\ln x}=x$,
+			\begin{equation}
+				e^{\ln x}\,(\ln x)'=1\ \Longrightarrow\ (\ln x)'=\frac{1}{x},
+			\end{equation}
+			y escribiendo $x^a=e^{a\ln x}$ con la regla de la cadena se tiene que $(x^a)'=e^{a\ln x}\cdot a/x=a\,x^{a-1}$ para cualquier exponente real $a$. Resumimos lo anterior en la siguiente tabla.
+			\begin{center}
+				\renewcommand{\arraystretch}{1.3}
+				\begin{tabular}{c|c|c|c|c|c|c}
+					$f(x)$ & $x^a$ & $e^x$ & $\ln x$ & $\sin x$ & $\cos x$ & $\tan x$\\
+					\hline
+					$f'(x)$ & $a\,x^{a-1}$ & $e^x$ & $1/x$ & $\cos x$ & $-\sin x$ & $1/\cos^2x$
+				\end{tabular}
+			\end{center}
+			
+			La derivada de una derivada es la segunda derivada, $f''=d^2f/dx^2$, y así sucesivamente. En mecánica, si $y(t)$ es la posición, $v=\dot{y}$ es la velocidad y $a=\ddot{y}$ es la aceleración, y la segunda ley de Newton, $m\ddot{y}=F$, es una ecuación para la segunda derivada. Un lanzamiento vertical con $y(t)=v_0t-\tfrac12gt^2$ da
+			\begin{equation}
+				v(t)=\dot{y}=v_0-gt,\qquad a(t)=\ddot{y}=-g,
+			\end{equation}
+			y la figura \ref{fig:PosVelAcc} muestra las tres gráficas para $v_0=10\,[\mathrm{m/s}]$, $g=10\,[\mathrm{m/s^2}]$. La pendiente de $y(t)$ es $v(t)$, y por eso $y$ llega a su máximo justo cuando $v$ cruza el cero, a $t=1\,[\mathrm{s}]$. La pendiente de $v(t)$ es $a(t)=-g$ y es la misma en todos los instantes, tanto subiendo como bajando.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.55\linewidth]{Capitulo 2/Figuras/PosVelAcc}
+				\caption{Posición, velocidad y aceleración de una partícula lanzada verticalmente. La velocidad es la pendiente de la posición y la aceleración es la pendiente de la velocidad.}
+				\label{fig:PosVelAcc}
+			\end{figure}
+			
 
-		\begin{ejemplo}{Movimiento de una partícula sobre una recta}
-			La posición de una partícula es $x(t)=t^3-6t^2+9t$ (en metros, con $t$ en segundos). Derivando, $v(t)=3t^2-12t+9=3(t-1)(t-3)$ y $a(t)=6t-12$. La partícula está en reposo cuando $v=0$, o sea en $t=1\,[\mathrm{s}]$ y en $t=3\,[\mathrm{s}]$, y en esos instantes $x(1)=4\,[\mathrm{m}]$ con $a(1)=-6\,[\mathrm{m/s^2}]$ (la aceleración negativa indica un máximo de la posición), y $x(3)=0$ con $a(3)=6\,[\mathrm{m/s^2}]$ (un mínimo). Para la distancia recorrida entre $0$ y $4\,[\mathrm{s}]$ no basta restar posiciones, hay que sumar los tramos: sube de $x(0)=0$ a $x(1)=4$ (son $4\,[\mathrm{m}]$), baja hasta $x(3)=0$ ($4\,[\mathrm{m}]$) y vuelve a subir hasta $x(4)=4$ ($4\,[\mathrm{m}]$), para un total de $12\,[\mathrm{m}]$, aunque el desplazamiento neto es de $4\,[\mathrm{m}]$.
-		\end{ejemplo}
+			\begin{ejemplo}{Velocidad de un oscilador amortiguado}
+				La posición de una masa en un resorte con rozamiento es $x(t)=x_0e^{-\gamma t}\cos(\omega t)$. Su velocidad se obtiene con la regla del producto y la de la cadena,
+				\begin{align}
+					\dot{x}(t) & =x_0\left[\left(e^{-\gamma t}\right)'\cos(\omega t)+e^{-\gamma t}\left(\cos(\omega t)\right)'\right]\nonumber\\
+					& =x_0\left[-\gamma e^{-\gamma t}\cos(\omega t)-\omega e^{-\gamma t}\sin(\omega t)\right]=-x_0\,e^{-\gamma t}\left[\gamma\cos(\omega t)+\omega\sin(\omega t)\right],
+				\end{align}
+				donde $\left(e^{-\gamma t}\right)'=-\gamma e^{-\gamma t}$ y $\left(\cos(\omega t)\right)'=-\omega\sin(\omega t)$ salen de la cadena con $u=-\gamma t$ y $u=\omega t$. En $t=0$ la velocidad es $\dot{x}(0)=-x_0\gamma$, o sea que con esta forma de la solución la masa no parte exactamente del reposo, y solo cuando el amortiguamiento es pequeño la velocidad inicial es casi nula. El factor $e^{-\gamma t}$ hace que la amplitud de las oscilaciones se apague con el tiempo.
+			\end{ejemplo}
+
+			\begin{ejemplo}{Movimiento de una partícula sobre una recta}
+				La posición de una partícula es $x(t)=t^3-6t^2+9t$ (en metros, con $t$ en segundos). Derivando, $v(t)=3t^2-12t+9=3(t-1)(t-3)$ y $a(t)=6t-12$. La partícula está en reposo cuando $v=0$, o sea en $t=1\,[\mathrm{s}]$ y en $t=3\,[\mathrm{s}]$, y en esos instantes $x(1)=4\,[\mathrm{m}]$ con $a(1)=-6\,[\mathrm{m/s^2}]$ (la aceleración negativa indica un máximo de la posición), y $x(3)=0$ con $a(3)=6\,[\mathrm{m/s^2}]$ (un mínimo). Para la distancia recorrida entre $0$ y $4\,[\mathrm{s}]$ no basta restar posiciones, hay que sumar los tramos: sube de $x(0)=0$ a $x(1)=4$ (son $4\,[\mathrm{m}]$), baja hasta $x(3)=0$ ($4\,[\mathrm{m}]$) y vuelve a subir hasta $x(4)=4$ ($4\,[\mathrm{m}]$), para un total de $12\,[\mathrm{m}]$, aunque el desplazamiento neto es de $4\,[\mathrm{m}]$.
+			\end{ejemplo}
 
 	\subsection{Aplicaciones de las derivadas}
 		
 		\subsubsection{Máximos, mínimos y concavidad}
-		
-		Una de las utilidades de la derivada es encontrar dónde una cantidad es máxima o mínima. Supongamos que $f$ tiene un máximo local en un punto interior $c$, o sea que $f(c+h)\leq f(c)$ para $|h|$ pequeño. Entonces el cociente $[f(c+h)-f(c)]/h$ es $\leq0$ si $h>0$ y $\geq0$ si $h<0$, y como el límite existe tiene que ser a la vez $\leq0$ y $\geq0$, es decir cero. Esta es la idea de Fermat: en un extremo local interior $f'(c)=0$, la tangente es horizontal. La condición no basta (en $f(x)=x^3$ la derivada se anula en el origen y no hay extremo), así que hay que distinguir los casos mirando cómo cambia la pendiente. Si $f'$ pasa de positiva a negativa hay un máximo, y si pasa de negativa a positiva hay un mínimo. De manera equivalente, mirando la segunda derivada, si $f'(c)=0$ y $f''(c)<0$ la curva se dobla hacia abajo y hay un máximo, y si $f''(c)>0$ se dobla hacia arriba y hay un mínimo. Los puntos donde $f''$ cambia de signo, y la curva cambia su concavidad, son los \textit{puntos de inflexión}. La figura \ref{fig:Extremos} lo ilustra con $f(x)=x^3/3-x$, para la cual $f'(x)=x^2-1$ y $f''(x)=2x$.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/Extremos}
-			\caption{La función $f(x)=x^3/3-x$ tiene un máximo local en $x=-1$ y un mínimo local en $x=1$, donde $f'=0$, y un punto de inflexión en el origen, donde $f''$ cambia de signo.}
-			\label{fig:Extremos}
-		\end{figure}
-		
-		Hay un resultado que relaciona el comportamiento global con el local: el teorema del valor medio. Si $f$ es continua en $[a,b]$ y derivable en $(a,b)$, existe un punto $c$ entre $a$ y $b$ con
-		\begin{equation}
-			f'(c)=\frac{f(b)-f(a)}{b-a}.
-		\end{equation}
-		Con $f=x(t)$ dice que en algún instante la velocidad instantánea es igual a la velocidad media del recorrido: si un auto recorre $180\,[\mathrm{km}]$ en dos horas, en algún momento marcó exactamente $90\,[\mathrm{km/h}]$. Una consecuencia inmediata es que si $f'=0$ en todo un intervalo, entonces $f$ es constante, es decir, si la velocidad es cero siempre, la partícula no se mueve. La demostración se puede consultar en \citet{spivak2008calculus}.
-		
-
-		\begin{ejemplo}{Altura máxima de un proyectil}
-			Se lanza una piedra verticalmente hacia arriba con $v_0=20\,[\mathrm{m/s}]$. Con $y(t)=v_0t-\tfrac12gt^2$ y $g=9.8\,[\mathrm{m/s^2}]$ buscamos el máximo. La condición $\dot{y}=v_0-gt=0$ da $t^*=v_0/g\approx2.04\,[\mathrm{s}]$, y como $\ddot{y}=-g<0$ se trata de un máximo. La altura es
+			
+			Una de las utilidades de la derivada es encontrar dónde una cantidad es máxima o mínima. Supongamos que $f$ tiene un máximo local en un punto interior $c$, o sea que $f(c+h)\leq f(c)$ para $|h|$ pequeño. Entonces el cociente $[f(c+h)-f(c)]/h$ es $\leq0$ si $h>0$ y $\geq0$ si $h<0$, y como el límite existe tiene que ser a la vez $\leq0$ y $\geq0$, es decir cero. Esta es la idea de Fermat: en un extremo local interior $f'(c)=0$, la tangente es horizontal. La condición no basta (en $f(x)=x^3$ la derivada se anula en el origen y no hay extremo), así que hay que distinguir los casos mirando cómo cambia la pendiente. Si $f'$ pasa de positiva a negativa hay un máximo, y si pasa de negativa a positiva hay un mínimo. De manera equivalente, mirando la segunda derivada, si $f'(c)=0$ y $f''(c)<0$ la curva se dobla hacia abajo y hay un máximo, y si $f''(c)>0$ se dobla hacia arriba y hay un mínimo. Los puntos donde $f''$ cambia de signo, y la curva cambia su concavidad, son los \textit{puntos de inflexión}. La figura \ref{fig:Extremos} lo ilustra con $f(x)=x^3/3-x$, para la cual $f'(x)=x^2-1$ y $f''(x)=2x$.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/Extremos}
+				\caption{La función $f(x)=x^3/3-x$ tiene un máximo local en $x=-1$ y un mínimo local en $x=1$, donde $f'=0$, y un punto de inflexión en el origen, donde $f''$ cambia de signo.}
+				\label{fig:Extremos}
+			\end{figure}
+			
+			Hay un resultado que relaciona el comportamiento global con el local: el teorema del valor medio. Si $f$ es continua en $[a,b]$ y derivable en $(a,b)$, existe un punto $c$ entre $a$ y $b$ con
 			\begin{equation}
-				y(t^*)=v_0\frac{v_0}{g}-\frac{1}{2}g\left(\frac{v_0}{g}\right)^2=\frac{v_0^2}{2g}=\frac{400}{19.6}\approx20.4\,[\mathrm{m}].
+				f'(c)=\frac{f(b)-f(a)}{b-a}.
 			\end{equation}
-		\end{ejemplo}
+			Con $f=x(t)$ dice que en algún instante la velocidad instantánea es igual a la velocidad media del recorrido: si un auto recorre $180\,[\mathrm{km}]$ en dos horas, en algún momento marcó exactamente $90\,[\mathrm{km/h}]$. Una consecuencia inmediata es que si $f'=0$ en todo un intervalo, entonces $f$ es constante, es decir, si la velocidad es cero siempre, la partícula no se mueve. La demostración se puede consultar en \citet{spivak2008calculus}.
+			
 
-		\begin{ejemplo}{El ángulo de máximo alcance}
-			Un proyectil se lanza con rapidez $v_0$ y ángulo $\theta$ sobre la horizontal. El tiempo de vuelo, hasta que regresa a la altura inicial, es $t_v=2v_0\sin\theta/g$ y en ese tiempo avanza horizontalmente a $v_0\cos\theta$, de modo que el alcance es
-			\begin{equation}
-				R(\theta)=v_0\cos\theta\cdot\frac{2v_0\sin\theta}{g}=\frac{v_0^2\sin2\theta}{g}.
-			\end{equation}
-			Para maximizarlo respecto a $\theta$, $dR/d\theta=2v_0^2\cos2\theta/g=0$ da $2\theta=\pi/2$, o sea $\theta=45^\circ$, y como $R''=-4v_0^2\sin2\theta/g<0$ allí, es un máximo. Con $v_0=20\,[\mathrm{m/s}]$ el alcance máximo es $v_0^2/g\approx40.8\,[\mathrm{m}]$.
-		\end{ejemplo}
+			\begin{ejemplo}{Altura máxima de un proyectil}
+				Se lanza una piedra verticalmente hacia arriba con $v_0=20\,[\mathrm{m/s}]$. Con $y(t)=v_0t-\tfrac12gt^2$ y $g=9.8\,[\mathrm{m/s^2}]$ buscamos el máximo. La condición $\dot{y}=v_0-gt=0$ da $t^*=v_0/g\approx2.04\,[\mathrm{s}]$, y como $\ddot{y}=-g<0$ se trata de un máximo. La altura es
+				\begin{equation}
+					y(t^*)=v_0\frac{v_0}{g}-\frac{1}{2}g\left(\frac{v_0}{g}\right)^2=\frac{v_0^2}{2g}=\frac{400}{19.6}\approx20.4\,[\mathrm{m}].
+				\end{equation}
+			\end{ejemplo}
+
+			\begin{ejemplo}{El ángulo de máximo alcance}
+				Un proyectil se lanza con rapidez $v_0$ y ángulo $\theta$ sobre la horizontal. El tiempo de vuelo, hasta que regresa a la altura inicial, es $t_v=2v_0\sin\theta/g$ y en ese tiempo avanza horizontalmente a $v_0\cos\theta$, de modo que el alcance es
+				\begin{equation}
+					R(\theta)=v_0\cos\theta\cdot\frac{2v_0\sin\theta}{g}=\frac{v_0^2\sin2\theta}{g}.
+				\end{equation}
+				Para maximizarlo respecto a $\theta$, $dR/d\theta=2v_0^2\cos2\theta/g=0$ da $2\theta=\pi/2$, o sea $\theta=45^\circ$, y como $R''=-4v_0^2\sin2\theta/g<0$ allí, es un máximo. Con $v_0=20\,[\mathrm{m/s}]$ el alcance máximo es $v_0^2/g\approx40.8\,[\mathrm{m}]$.
+			\end{ejemplo}
 
 		\subsubsection{Linealización y serie de Taylor}
-		
-		Cerca de un punto $a$, una función derivable se parece a su recta tangente. Despejando de la definición de derivada, $f(a+h)-f(a)\approx f'(a)\,h$, o sea
-		\begin{equation}
-			f(x)\approx f(a)+f'(a)(x-a).
-		\end{equation}
-		Este es el primer término de una serie que sigue, para funciones suficientemente buenas, con las derivadas de orden superior \citep{taylor1715methodus},
-		\begin{equation}\label{eq:Taylor}
-			f(x)=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\frac{f'''(a)}{3!}(x-a)^3+\cdots.
-		\end{equation}
-		Con $a=0$ y las derivadas del seno ($\sin0=0$, $\cos0=1$, y alternando) se obtiene $\sin\theta=\theta-\theta^3/6+\cdots$, y con la exponencial $e^x=1+x+x^2/2+\cdots$. La figura \ref{fig:Linealizacion} compara el seno con sus dos primeras aproximaciones. Cerca del origen las tres curvas se confunden, y se separan a medida que $\theta$ crece, la recta antes que la cúbica.
-		
-		\begin{figure}[h]
-			\centering
-			\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/Linealizacion}
-			\caption{El seno (negro) y sus aproximaciones de Taylor de primer orden (azul) y de tercer orden (verde discontinua) alrededor del origen.}
-			\label{fig:Linealizacion}
-		\end{figure}
-		
-		Esta aproximación es la razón por la que se puede resolver el péndulo. Para un péndulo de longitud $L$, la segunda ley de Newton en la dirección tangencial da $\ddot{\theta}=-(g/L)\sin\theta$, una ecuación que no se resuelve con funciones elementales. Pero para ángulos pequeños $\sin\theta\approx\theta$ y queda $\ddot{\theta}=-(g/L)\theta$, la ecuación del oscilador armónico, con frecuencia $\omega=\sqrt{g/L}$. ¿Qué tan buena es la aproximación? Para $\theta=0.2\,[\mathrm{rad}]\approx11^\circ$ el seno vale $0.1987$ y el error relativo es de $0.7\%$. Para $\theta=30^\circ\approx0.524\,[\mathrm{rad}]$ el seno vale exactamente $0.5$ y el error ya es de casi $5\%$. Por eso los resultados del oscilador armónico se aplican a un péndulo solamente cuando las oscilaciones son pequeñas.
-		
-
-		\begin{ejemplo}{Una raíz con la recta tangente}
-			Para estimar $\sqrt{1.02}$ sin calculadora usamos la linealización de $f(x)=\sqrt{x}$ alrededor de $a=1$, con $f'(x)=1/(2\sqrt{x})$ y $f'(1)=1/2$,
+			
+			Cerca de un punto $a$, una función derivable se parece a su recta tangente. Despejando de la definición de derivada, $f(a+h)-f(a)\approx f'(a)\,h$, o sea
 			\begin{equation}
-				\sqrt{1.02}\approx f(1)+f'(1)(1.02-1)=1+\frac{1}{2}(0.02)=1.01,
+				f(x)\approx f(a)+f'(a)(x-a).
 			\end{equation}
-			que se compara con el valor exacto $1.00995\ldots$, un error de menos de una parte en diez mil.
-		\end{ejemplo}
+			Este es el primer término de una serie que sigue, para funciones suficientemente buenas, con las derivadas de orden superior \citep{taylor1715methodus},
+			\begin{equation}\label{eq:Taylor}
+				f(x)=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\frac{f'''(a)}{3!}(x-a)^3+\cdots.
+			\end{equation}
+			Con $a=0$ y las derivadas del seno ($\sin0=0$, $\cos0=1$, y alternando) se obtiene $\sin\theta=\theta-\theta^3/6+\cdots$, y con la exponencial $e^x=1+x+x^2/2+\cdots$. La figura \ref{fig:Linealizacion} compara el seno con sus dos primeras aproximaciones. Cerca del origen las tres curvas se confunden, y se separan a medida que $\theta$ crece, la recta antes que la cúbica.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.7\linewidth]{Capitulo 2/Figuras/Linealizacion}
+				\caption{El seno (negro) y sus aproximaciones de Taylor de primer orden (azul) y de tercer orden (verde discontinua) alrededor del origen.}
+				\label{fig:Linealizacion}
+			\end{figure}
+			
+			Esta aproximación es la razón por la que se puede resolver el péndulo. Para un péndulo de longitud $L$, la segunda ley de Newton en la dirección tangencial da $\ddot{\theta}=-(g/L)\sin\theta$, una ecuación que no se resuelve con funciones elementales. Pero para ángulos pequeños $\sin\theta\approx\theta$ y queda $\ddot{\theta}=-(g/L)\theta$, la ecuación del oscilador armónico, con frecuencia $\omega=\sqrt{g/L}$. ¿Qué tan buena es la aproximación? Para $\theta=0.2\,[\mathrm{rad}]\approx11^\circ$ el seno vale $0.1987$ y el error relativo es de $0.7\%$. Para $\theta=30^\circ\approx0.524\,[\mathrm{rad}]$ el seno vale exactamente $0.5$ y el error ya es de casi $5\%$. Por eso los resultados del oscilador armónico se aplican a un péndulo solamente cuando las oscilaciones son pequeñas.
+			
+
+			\begin{ejemplo}{Una raíz con la recta tangente}
+				Para estimar $\sqrt{1.02}$ sin calculadora usamos la linealización de $f(x)=\sqrt{x}$ alrededor de $a=1$, con $f'(x)=1/(2\sqrt{x})$ y $f'(1)=1/2$,
+				\begin{equation}
+					\sqrt{1.02}\approx f(1)+f'(1)(1.02-1)=1+\frac{1}{2}(0.02)=1.01,
+				\end{equation}
+				que se compara con el valor exacto $1.00995\ldots$, un error de menos de una parte en diez mil.
+			\end{ejemplo}
+
+	\subsection{Funciones vectoriales}
+		
+		Hasta aquí hemos trabajado con funciones $f:\mathbb{R}\to\mathbb{R}$, que a un número le asignan otro número. Pero la posición de una partícula no es un número, es un vector, y cambia con el tiempo. Lo natural es entonces una regla que a cada instante $t$ le asigne un vector,
+		\begin{equation}
+			\vec{r}(t)=\big(x(t),\,y(t),\,z(t)\big)=x(t)\,\hat{\imath}+y(t)\,\hat{\jmath}+z(t)\,\hat{k},
+		\end{equation}
+		que se llama una \textit{función vectorial de una variable}. No tiene nada de misterioso: son tres funciones de las que ya conocemos, empaquetadas en un solo objeto. A $t$ se le llama el \textit{parámetro} (en física casi siempre es el tiempo), y a medida que $t$ avanza la punta del vector va dibujando una curva $C$ en el espacio, que es lo que en mecánica llamaremos la \textit{trayectoria}.
+		
+		\subsubsection{Curvas parametrizadas}
+			
+			Una misma curva se puede recorrer de muchas maneras, y la función vectorial recuerda cuál. Una recta que pasa por $\vec{r}_0$ con dirección $\vec{u}$ es $\vec{r}(t)=\vec{r}_0+t\,\vec{u}$. Una circunferencia de radio $R$ en el plano es $\vec{r}(t)=(R\cos\omega t,\,R\sin\omega t)$, y una hélice es $\vec{r}(t)=(R\cos t,\,R\sin t,\,ct)$, que da vueltas en el plano $xy$ mientras sube con $z$. Si cambiamos $\omega$ por $2\omega$ la circunferencia es la misma pero se recorre al doble de rapidez. La curva es un conjunto de puntos, la parametrización es la historia de cómo se visita.
+			
+			\begin{ejemplo}{Eliminar el parámetro en un tiro parabólico}
+				Un balón sale del origen con rapidez $v_0$ formando un ángulo $\theta$ con la horizontal. Su posición es $x(t)=v_0\cos\theta\;t$ y $y(t)=v_0\sin\theta\;t-\tfrac{1}{2}gt^2$. Despejamos $t=x/(v_0\cos\theta)$ de la primera y la metemos en la segunda,
+				\begin{equation}
+					y=x\tan\theta-\frac{g}{2v_0^{2}\cos^{2}\theta}\,x^{2},
+				\end{equation}
+				que es una parábola. Con $v_0=20\,[\mathrm{m/s}]$ y $\theta=30^\circ$ el balón vuelve a la altura inicial cuando $x=v_0^2\sin(2\theta)/g\approx35\,[\mathrm{m}]$. Eliminar el parámetro nos dio la forma de la curva y se perdió la información de cuándo pasa por cada punto.
+			\end{ejemplo}
+			
+		\subsubsection{Derivada componente a componente}
+			
+			La derivada de una función vectorial se define igual que antes, como el límite del cociente incremental,
+			\begin{equation}
+				\vec{r}\,'(t)=\lim_{h\to0}\frac{\vec{r}(t+h)-\vec{r}(t)}{h}.
+			\end{equation}
+			El numerador es un vector, $\Delta\vec{r}$, el que va de la posición en $t$ a la posición en $t+h$, y el denominador es un número, así que el cociente es un vector con la misma dirección que $\Delta\vec{r}$. Cuando $h$ es pequeño ese vector apunta casi a lo largo de la curva, y en el límite lo hace exactamente (figura \ref{fig:FuncionVectorial}). Por eso $\vec{r}\,'(t)$ es un vector \textit{tangente} a la curva en $\vec{r}(t)$, y apunta en el sentido en que $t$ crece.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.75\linewidth]{Capitulo 2/Figuras/FuncionVectorial}
+				\caption{La curva $C$ con los vectores de posición en $t$ y en $t+h$ (azul). El vector $\Delta\vec{r}$ (rojo) es la secante, y al dividirlo por $h$ y hacer $h\to0$ se obtiene el vector tangente $\vec{r}\,'(t)$ (verde).}
+				\label{fig:FuncionVectorial}
+			\end{figure}
+			
+			Lo bueno es que no hay que calcular nada nuevo. Un vector tiende a un límite cuando cada una de sus componentes lo hace, porque el valor absoluto de una componente nunca supera la norma del vector y la norma nunca supera la suma de los valores absolutos de las componentes. Aplicado al cociente incremental esto dice que
+			\begin{equation}
+				\vec{r}\,'(t)=\big(x'(t),\,y'(t),\,z'(t)\big),
+			\end{equation}
+			es decir, \textbf{se deriva componente a componente}. Lo que ya sabemos de derivar funciones de una variable alcanza para todo. Las reglas también se heredan, y las que más vamos a usar son
+			\begin{align}
+				\frac{d}{dt}\left[\vec{u}+\vec{w}\right]&=\vec{u}\,'+\vec{w}\,', &
+				\frac{d}{dt}\left[f\,\vec{u}\right]&=f'\,\vec{u}+f\,\vec{u}\,',\\
+				\frac{d}{dt}\left[\vec{u}\cdot\vec{w}\right]&=\vec{u}\,'\cdot\vec{w}+\vec{u}\cdot\vec{w}\,', &
+				\frac{d}{dt}\left[\vec{u}\times\vec{w}\right]&=\vec{u}\,'\times\vec{w}+\vec{u}\times\vec{w}\,',
+			\end{align}
+			donde en el producto cruz hay que conservar el orden de los factores. Cada una se demuestra escribiendo las componentes y usando la regla del producto de siempre.
+			
+			De la regla del producto punto sale un resultado que se usa mucho. Si la norma de $\vec{r}$ es constante, entonces $\vec{r}\cdot\vec{r}=\text{cte}$, y derivando $2\,\vec{r}\cdot\vec{r}\,'=0$. O sea que \textbf{si un vector tiene norma constante, su derivada es perpendicular a él}. Es la razón por la que en un movimiento circular la velocidad es perpendicular al radio.
+			
+			\begin{ejemplo}{La hélice}
+				Para $\vec{r}(t)=(\cos t,\,\sin t,\,t)$ derivamos cada componente y obtenemos
+				\begin{equation}
+					\vec{r}\,'(t)=(-\sin t,\,\cos t,\,1),\qquad \vec{r}\,''(t)=(-\cos t,\,-\sin t,\,0).
+				\end{equation}
+				La norma del primero es $|\vec{r}\,'|=\sqrt{\sin^2t+\cos^2t+1}=\sqrt{2}$, constante, y por lo que acabamos de ver $\vec{r}\,'\cdot\vec{r}\,''$ debe ser cero. En efecto, $\sin t\cos t-\cos t\sin t+0=0$. El vector tangente unitario es $\hat{T}=\vec{r}\,'/|\vec{r}\,'|=(-\sin t,\cos t,1)/\sqrt{2}$.
+			\end{ejemplo}
+			
+		\subsubsection{Velocidad y aceleración}
+			
+			Si $\vec{r}(t)$ es la posición, la derivada es la \textit{velocidad} y la segunda derivada la \textit{aceleración},
+			\begin{equation}
+				\vec{v}(t)=\vec{r}\,'(t),\qquad \vec{a}(t)=\vec{v}\,'(t)=\vec{r}\,''(t).
+			\end{equation}
+			Esto es lo que le da sentido físico a todo lo anterior. La velocidad es un vector tangente a la trayectoria, y su norma $|\vec{v}|$ es la rapidez. La aceleración no tiene por qué ser tangente, de hecho en general no lo es. En el tiro parabólico (figura \ref{fig:Proyectil}) la aceleración es constante y apunta hacia abajo, mientras que la velocidad va cambiando de dirección a lo largo de la curva.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.85\linewidth]{Capitulo 2/Figuras/Proyectil}
+				\caption{Trayectoria de un proyectil con la velocidad (rojo) en distintos instantes. Siempre es tangente a la curva y su componente vertical va disminuyendo. La aceleración (verde) es la misma en todos los puntos.}
+				\label{fig:Proyectil}
+			\end{figure}
+			
+			\begin{ejemplo}{Velocidad y aceleración de un proyectil}
+				Con $v_0=20\,[\mathrm{m/s}]$, $\theta=30^\circ$ y $g=9.8\,[\mathrm{m/s^2}]$ la posición es $\vec{r}(t)=(17.32\,t,\;10\,t-4.9\,t^2)\,[\mathrm{m}]$. Derivando componente a componente,
+				\begin{equation}
+					\vec{v}(t)=(17.32,\;10-9.8\,t)\,[\mathrm{m/s}],\qquad \vec{a}(t)=(0,\,-9.8)\,[\mathrm{m/s^2}].
+				\end{equation}
+				En $t=2\,[\mathrm{s}]$ la velocidad es $(17.32,\,-9.6)\,[\mathrm{m/s}]$, con rapidez $\sqrt{17.32^2+9.6^2}\approx19.8\,[\mathrm{m/s}]$, y el balón ya está bajando. La componente horizontal de la velocidad no cambia porque en esa dirección no hay aceleración, y la vertical cambia $9.8\,[\mathrm{m/s}]$ cada segundo. Las dos direcciones se comportan por separado, que es lo que Galileo había observado y que nos permite tratar cada componente como un problema unidimensional.
+			\end{ejemplo}
 
 	\Needspace{22\baselineskip}
 	\subsection{Ejercicios propuestos}
@@ -1911,6 +1992,76 @@ Ambos resultados se verifican derivando. En el segundo, $(x\sin x+\cos x)'=\canc
 			\end{equation}
 			puesto que $\sin(2\omega T)=\sin(4\pi)=0$. El valor cuadrático medio $I_0/\sqrt{2}$ es la razón por la que la corriente eficaz de una red de $311\,[\mathrm{V}]$ de pico es de $220\,[\mathrm{V}]$.
 		\end{ejemplo}
+
+	\subsection{Integral de línea}
+		
+		Todo lo que hicimos con las derivadas de funciones vectoriales tiene su contraparte para la integral. Lo primero es lo mismo, que se integra componente a componente. Lo segundo es nuevo y es lo que más nos va a servir en mecánica: integrar a lo largo de una curva. Para estos temas se puede consultar \citet{marsden2012vector} o el capítulo correspondiente de \citet{stewart2015calculus}.
+		
+		\subsubsection{Integrar componente a componente}
+			
+			Una integral de una función vectorial es
+			\begin{equation}
+				\int_a^b\vec{r}(t)\,dt=\left(\int_a^bx(t)\,dt,\;\int_a^by(t)\,dt,\;\int_a^bz(t)\,dt\right),
+			\end{equation}
+			porque una suma de vectores se hace componente a componente y la integral no deja de ser el límite de una suma. Y como vale el teorema fundamental del cálculo en cada componente, vale para el vector: si $\vec{v}=\vec{r}\,'$ entonces $\int_a^b\vec{v}\,dt=\vec{r}(b)-\vec{r}(a)$, el desplazamiento. Así se pasa de la aceleración a la velocidad y de la velocidad a la posición.
+			
+			\begin{ejemplo}{De la aceleración a la posición}
+				Una partícula parte del origen con velocidad $\vec{v}_0=(v_{0x},v_{0y})$ y su aceleración es $\vec{g}=(0,-g)$. Integramos una vez,
+				\begin{equation}
+					\vec{v}(t)=\vec{v}_0+\int_0^t\vec{g}\,dt'=(v_{0x},\;v_{0y}-gt),
+				\end{equation}
+				y otra vez,
+				\begin{equation}
+					\vec{r}(t)=\int_0^t\vec{v}\,dt'=\left(v_{0x}t,\;v_{0y}t-\tfrac{1}{2}gt^2\right)=\vec{v}_0t+\tfrac{1}{2}\vec{g}\,t^2,
+				\end{equation}
+				que es el tiro parabólico de la sección de derivadas, recuperado desde la aceleración.
+			\end{ejemplo}
+			
+		\subsubsection{Longitud de arco}
+			
+			Si la curva se recorre con $\vec{r}(t)$, en un intervalo pequeño $\Delta t$ la partícula recorre una distancia $|\Delta\vec{r}|\approx|\vec{r}\,'(t)|\,\Delta t$, la rapidez por el tiempo. Sumar esas distancias y pasar al límite da la longitud de la curva,
+			\begin{equation}
+				L=\int_a^b\left|\vec{r}\,'(t)\right|dt=\int_a^b\sqrt{x'(t)^2+y'(t)^2+z'(t)^2}\;dt.
+			\end{equation}
+			Para una hélice $(\cos t,\sin t,t)$ la rapidez vale $\sqrt{2}$ de manera constante, y una vuelta completa, $t$ de $0$ a $2\pi$, mide $L=2\pi\sqrt{2}\approx8.89$. Si la rapidez no fuera constante habría que integrar de verdad, pero la idea es la misma: la longitud es la integral de la rapidez.
+			
+		\subsubsection{La integral de línea}
+			
+			En el curso de física este es el primer lugar en que aparece una integral que no es sobre un intervalo del eje, sino sobre una curva. Pensemos en el trabajo. Si una fuerza constante $\vec{F}$ empuja una partícula a lo largo de un desplazamiento recto $\Delta\vec{r}$, el trabajo es $W=\vec{F}\cdot\Delta\vec{r}$. Pero si la partícula sigue una curva $C$ y la fuerza cambia de un punto a otro, no se puede usar esa fórmula directamente. Lo que sí podemos hacer es lo mismo que con el área: partir la curva en $n$ tramos pequeños, tan pequeños que en cada uno la curva es casi recta y la fuerza casi constante, y sumar,
+			\begin{equation}
+				W\approx\sum_{i=1}^{n}\vec{F}(\vec{r}_i)\cdot\Delta\vec{r}_i,
+			\end{equation}
+			donde $\Delta\vec{r}_i$ es el vector que une los extremos del tramo $i$ y $\vec{r}_i$ es un punto de ese tramo. La figura \ref{fig:IntegralLinea} muestra esta suma con $n=4$ y $n=12$ para una curva y una fuerza concretas. Cada término es un número, la componente de la fuerza a lo largo del tramo por la longitud del tramo, y a medida que los tramos se hacen pequeños la suma se estabiliza.
+			
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=\linewidth]{Capitulo 2/Figuras/IntegralLinea}
+				\caption{Suma de Riemann para una integral de línea a lo largo de la curva $C$. En cada tramo se toma el desplazamiento $\Delta\vec{r}_i$ (azul) y la fuerza en el punto inicial (rojo), y se suma $\vec{F}\cdot\Delta\vec{r}_i$. Con más tramos la suma se acerca a la integral.}
+				\label{fig:IntegralLinea}
+			\end{figure}
+			
+			\begin{myDef}\label{def:IntegralLinea}
+				Sea $C$ una curva parametrizada por $\vec{r}(t)$ con $a\leq t\leq b$ y $\vec{F}$ un campo vectorial. La \textbf{integral de línea} de $\vec{F}$ a lo largo de $C$ es
+				\begin{equation}
+					\int_C\vec{F}\cdot d\vec{r}=\lim_{n\to\infty}\sum_{i=1}^{n}\vec{F}(\vec{r}_i)\cdot\Delta\vec{r}_i=\int_a^b\vec{F}\big(\vec{r}(t)\big)\cdot\vec{r}\,'(t)\,dt.
+				\end{equation}
+			\end{myDef}
+			
+			La segunda igualdad sale de escribir $\Delta\vec{r}_i\approx\vec{r}\,'(t_i)\,\Delta t$, y convierte el problema en una integral ordinaria en $t$: se evalúa el campo sobre la curva, se hace el producto punto con la velocidad y se integra. Hay tres cosas que hay que tener claras. Si $C$ es un segmento del eje $x$, la integral se reduce a $\int F_x\,dx$, el trabajo de una fuerza unidimensional que ya conocemos. Si se recorre la curva al revés, la integral cambia de signo, porque cada $\Delta\vec{r}_i$ cambia de sentido. Y el resultado no depende de cómo se parametrice la curva, siempre que se recorra en el mismo sentido, solo del camino.
+			
+			\begin{ejemplo}{El trabajo depende del camino}
+				Sea $\vec{F}=k(-y,\;x)$ con $k=1\,[\mathrm{N/m}]$ y las coordenadas en $[\mathrm{m}]$. Queremos el trabajo para ir de $(0,0)$ a $(1,1)$ por dos caminos. Por la parábola $\vec{r}(t)=(t,t^2)$, con $t\in[0,1]$, tenemos $\vec{r}\,'=(1,2t)$ y $\vec{F}(\vec{r}(t))=k(-t^2,\,t)$, así que
+				\begin{equation}
+					W_1=\int_0^1k\left(-t^2+2t^2\right)dt=k\int_0^1t^2\,dt=\frac{k}{3}\approx0.33\,[\mathrm{J}].
+				\end{equation}
+				Por la recta $\vec{r}(t)=(t,t)$ tenemos $\vec{r}\,'=(1,1)$ y $\vec{F}(\vec{r}(t))=k(-t,t)$, y entonces
+				\begin{equation}
+					W_2=\int_0^1k\left(-t+t\right)dt=0.
+				\end{equation}
+				Los dos caminos unen los mismos puntos y dan trabajos distintos. Una fuerza así no se puede describir con una energía potencial, y la que sí se puede, como la gravedad o la de un resorte, da un trabajo que solo depende de los extremos. Esa diferencia es central en la dinámica y volveremos a ella.
+			\end{ejemplo}
+			
+			Hay otra versión que no usa vectores sino un escalar. Si $\lambda(\vec{r})$ es la densidad de masa por unidad de longitud de un alambre con forma de curva $C$, la masa total es $\int_C\lambda\,ds=\int_a^b\lambda\big(\vec{r}(t)\big)\,|\vec{r}\,'(t)|\,dt$, la suma de la densidad por el pedacito de longitud $ds$. Cuando la curva es cerrada y se integra $\vec{F}\cdot d\vec{r}$ sobre ella, el resultado se llama \textit{circulación} y se escribe $\oint_C\vec{F}\cdot d\vec{r}$.
 
 	\Needspace{22\baselineskip}
 	\subsection{Ejercicios propuestos}

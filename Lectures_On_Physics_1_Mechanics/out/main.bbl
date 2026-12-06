@@ -87,6 +87,12 @@ Clagett, M., editor (1968).
   Motions}.
 \newblock University of Wisconsin Press.
 
+\bibitem[Corry, 2004]{corry2004hilbert}
+Corry, L. (2004).
+\newblock {\em David Hilbert and the Axiomatization of Physics (1898--1918):
+  From Grundlagen der Geometrie to Grundlagen der Physik}.
+\newblock Kluwer Academic Publishers, Dordrecht.
+
 \bibitem[Denavit and Hartenberg, 1955]{denavit1955kinematic}
 Denavit, J. and Hartenberg, R.~S. (1955).
 \newblock A kinematic notation for lower-pair mechanisms based on matrices.
@@ -138,6 +144,11 @@ Galilei, G. (1623).
 \newblock {\em Il Saggiatore}.
 \newblock Giacomo Mascardi.
 
+\bibitem[Galilei, 1632]{galilei1632dialogo}
+Galilei, G. (1632).
+\newblock {\em Dialogo sopra i due massimi sistemi del mondo}.
+\newblock Giovanni Battista Landini, Firenze.
+
 \bibitem[Galilei, 1638]{galilei1638discorsi}
 Galilei, G. (1638).
 \newblock {\em Discorsi e dimostrazioni matematiche intorno a due nuove
@@ -168,6 +179,11 @@ Guicciardini, N. (1999).
 \newblock {\em Reading the Principia: The Debate on Newton's Mathematical
   Methods for Natural Philosophy from 1687 to 1736}.
 \newblock Cambridge University Press.
+
+\bibitem[Hamel, 1908]{hamel1908grundlagen}
+Hamel, G. (1908).
+\newblock {\"U}ber die grundlagen der mechanik.
+\newblock {\em Mathematische Annalen}, 66:350--397.
 
 \bibitem[Hamilton, 1834]{hamilton1834general}
 Hamilton, W.~R. (1834).
@@ -203,10 +219,31 @@ Heisenberg, W. (1925).
   beziehungen.
 \newblock {\em Zeitschrift f{\"u}r Physik}, 33:879--893.
 
+\bibitem[Hertz, 1894]{hertz1894prinzipien}
+Hertz, H. (1894).
+\newblock {\em Die Prinzipien der Mechanik in neuem Zusammenhange dargestellt}.
+\newblock Johann Ambrosius Barth, Leipzig.
+
+\bibitem[Hilbert, 1899]{hilbert1899grundlagen}
+Hilbert, D. (1899).
+\newblock {\em Grundlagen der Geometrie}.
+\newblock B. G. Teubner, Leipzig.
+
+\bibitem[Hilbert, 1900]{hilbert1900mathematische}
+Hilbert, D. (1900).
+\newblock Mathematische probleme.
+\newblock {\em Nachrichten von der Gesellschaft der Wissenschaften zu
+  G{\"o}ttingen, Mathematisch-Physikalische Klasse}, pages 253--297.
+
 \bibitem[Hoffman and Kunze, 1971]{hoffman1971linear}
 Hoffman, K. and Kunze, R. (1971).
 \newblock {\em Linear Algebra}.
 \newblock Prentice-Hall, 2 edition.
+
+\bibitem[Hooke, 1678]{hooke1678potentia}
+Hooke, R. (1678).
+\newblock {\em Lectures de Potentia Restitutiva, or of Spring}.
+\newblock John Martyn, London.
 
 \bibitem[Huygens, 1673]{huygens1673horologium}
 Huygens, C. (1673).
@@ -246,6 +283,11 @@ Leibniz, G.~W. (1684).
   calculi genus.
 \newblock {\em Acta Eruditorum}, pages 467--473.
 
+\bibitem[Marsden and Tromba, 2012]{marsden2012vector}
+Marsden, J.~E. and Tromba, A.~J. (2012).
+\newblock {\em Vector Calculus}.
+\newblock W. H. Freeman, New York, 6 edition.
+
 \bibitem[{NASA}, 1999]{nasa1999mco}
 {NASA} (1999).
 \newblock Mars climate orbiter mishap investigation board phase i report.
@@ -261,6 +303,12 @@ Newell, D.~B. et~al. (2018).
 Newton, I. (1687).
 \newblock {\em Philosophi{\ae} Naturalis Principia Mathematica}.
 \newblock Jussu Societatis Regi{\ae} ac typis Josephi Streater.
+
+\bibitem[Noether, 1918]{noether1918invariante}
+Noether, E. (1918).
+\newblock Invariante variationsprobleme.
+\newblock {\em Nachrichten von der Gesellschaft der Wissenschaften zu
+  G{\"o}ttingen, Mathematisch-Physikalische Klasse}, pages 235--257.
 
 \bibitem[Peano, 1888]{peano1888calcolo}
 Peano, G. (1888).

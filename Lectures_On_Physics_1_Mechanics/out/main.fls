@@ -336,6 +336,8 @@ OUTPUT out/main.pdf
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbposter.code.tex
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
+INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 INPUT out/main.aux
@@ -424,8 +426,8 @@ INPUT out/main.toc
 INPUT out/main.toc
 INPUT out/main.toc
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/eccc1095.tfm
-OUTPUT out/main.toc
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecxc1095.tfm
+OUTPUT out/main.toc
 INPUT out/main.lof
 INPUT out/main.lof
 INPUT out/main.lof
@@ -567,6 +569,14 @@ INPUT ./Capitulo 2/Figuras/Linealizacion.pdf
 INPUT ./Capitulo 2/Figuras/Linealizacion.pdf
 INPUT ./Capitulo 2/Figuras/Linealizacion.pdf
 INPUT ./Capitulo 2/Figuras/Linealizacion.pdf
+INPUT ./Capitulo 2/Figuras/FuncionVectorial.pdf
+INPUT ./Capitulo 2/Figuras/FuncionVectorial.pdf
+INPUT ./Capitulo 2/Figuras/FuncionVectorial.pdf
+INPUT ./Capitulo 2/Figuras/FuncionVectorial.pdf
+INPUT ./Capitulo 2/Figuras/Proyectil.pdf
+INPUT ./Capitulo 2/Figuras/Proyectil.pdf
+INPUT ./Capitulo 2/Figuras/Proyectil.pdf
+INPUT ./Capitulo 2/Figuras/Proyectil.pdf
 INPUT ./Capitulo 2/Figuras/SumasRiemann.pdf
 INPUT ./Capitulo 2/Figuras/SumasRiemann.pdf
 INPUT ./Capitulo 2/Figuras/SumasRiemann.pdf
@@ -579,6 +589,10 @@ INPUT ./Capitulo 2/Figuras/TrabajoResorte.pdf
 INPUT ./Capitulo 2/Figuras/TrabajoResorte.pdf
 INPUT ./Capitulo 2/Figuras/TrabajoResorte.pdf
 INPUT ./Capitulo 2/Figuras/TrabajoResorte.pdf
+INPUT ./Capitulo 2/Figuras/IntegralLinea.pdf
+INPUT ./Capitulo 2/Figuras/IntegralLinea.pdf
+INPUT ./Capitulo 2/Figuras/IntegralLinea.pdf
+INPUT ./Capitulo 2/Figuras/IntegralLinea.pdf
 INPUT ./Capitulo 3/cap3.tex
 INPUT ./Capitulo 3/cap3.tex
 INPUT Capitulo 3/cap3.tex

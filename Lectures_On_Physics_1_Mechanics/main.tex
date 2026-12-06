@@ -6,6 +6,9 @@
 \usepackage{geometry}
 \geometry{letterpaper,textheight=8.0in,textwidth=6.5in,headheight=23pt}
 
+% Espacio entre párrafos (el valor por defecto de la clase book es casi nulo)
+\setlength{\parskip}{6pt plus 1pt}
+
 % Paquetes matemáticos y gráficos
 \usepackage{amsmath,amsfonts,amssymb,mathrsfs}
 \usepackage{bm}
@@ -94,6 +97,40 @@
 	left=8pt,right=8pt,top=6pt,bottom=6pt,
 	before skip=10pt,after skip=10pt
 }
+
+% Principios (recuadro rojo, P1, P2, ...) y leyes (recuadro verde, L1, L2, ...)
+% Uso: \begin{principio}{Nombre}\label{pri:clave} ... \end{principio}
+%      \begin{ley}{Nombre}\label{ley:clave} ... \end{ley}
+% Referencias: \ref{pri:clave} escribe P1, \ref{ley:clave} escribe L1.
+\definecolor{principioRojo}{HTML}{DF0000}
+\definecolor{leyVerde}{HTML}{007846}
+\newcounter{principio}
+\newcounter{ley}
+\renewcommand{\theprincipio}{P\arabic{principio}}
+\renewcommand{\theley}{L\arabic{ley}}
+\makeatletter
+\newtcolorbox{principio}[1]{
+	before upper={\phantomsection\def\@currentlabel{\theprincipio}},
+	enhanced,breakable,
+	colback=principioRojo!5,colframe=principioRojo,
+	coltitle=white,fonttitle=\bfseries,
+	title={\refstepcounter{principio}Principio~\theprincipio.\ #1},
+	left=8pt,right=8pt,top=6pt,bottom=6pt,
+	before skip=12pt,after skip=12pt
+}
+\newtcolorbox{ley}[1]{
+	before upper={\phantomsection\def\@currentlabel{\theley}},
+	enhanced,breakable,
+	colback=leyVerde!5,colframe=leyVerde,
+	coltitle=white,fonttitle=\bfseries,
+	title={\refstepcounter{ley}Ley~\theley.\ #1},
+	left=8pt,right=8pt,top=6pt,bottom=6pt,
+	before skip=12pt,after skip=12pt
+}
+\makeatother
+
+% Referencias inteligentes (se carga al final, después de hyperref y de los teoremas)
+\usepackage{cleveref}
 
 \begin{document}
 	

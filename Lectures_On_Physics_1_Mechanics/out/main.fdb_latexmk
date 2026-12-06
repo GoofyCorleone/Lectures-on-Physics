@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex out/main"] 1795962729.89471 "out/main.aux" "out/main.bbl" "out/main" 1795962731.88885 0
-  "./referencias.bib" 1795962723.1568 14456 bdcf8d6538f398b53febfd92e240c8ec ""
+["bibtex out/main"] 1796577909.86518 "out/main.aux" "out/main.bbl" "out/main" 1796577912.80873 0
+  "./referencias.bib" 1796576847.05065 16529 78a0f61be0da1dc2fb9ace58f6fcac39 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1795962731.603 34204 59048d97da458bde6522cc1aa01e98fa "pdflatex"
+  "out/main.aux" 1796577912.43507 43404 98e9e5d1c6f27208634704b6db98e288 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1795962729.98582 "main.tex" "out/main.pdf" "main" 1795962731.889 0
+["pdflatex"] 1796577909.96556 "main.tex" "out/main.pdf" "main" 1796577912.809 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -188,6 +188,7 @@
   "/usr/local/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty" 1696191071 72619 ee90b6612147680fd73c3b1406a74245 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/caption/subcaption.sty" 1690576852 12494 0c0cdb824278a4d51cefeb2e79901315 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/cite/chapterbib.sty" 1285887038 26179 8b0c04a31bef17eb7c0577dc065579d2 ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty" 1525128982 329481 7fc6b003158402a4c694bc0a1b729308 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/datetime/datetime-defaults.sty" 1427500626 4105 4c80eaed8cd4f9a80cc6244c0adeb81f ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/datetime/datetime.sty" 1427500626 27587 b023ffe1328fa89e7f133201d87029de ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/datetime/dt-spanish.def" 1427500626 3822 6d82bbc9be6e4499d2045c1ccd87b112 ""
@@ -293,6 +294,8 @@
   "Capitulo 2/Figuras/ExpLn.pdf" 1795959369.83413 11611 f7c7a18c69963b96fa89d178e86c538d ""
   "Capitulo 2/Figuras/Extremos.pdf" 1795959371.23821 17878 a9af894e7e3057e682737a9f3a88e872 ""
   "Capitulo 2/Figuras/FuncionMapa.pdf" 1795959381.19541 13418 b7589847139278892f8ba3f4ea6eb5bf ""
+  "Capitulo 2/Figuras/FuncionVectorial.pdf" 1796570972.0755 9898 8f69fbee53f06e4ae79f1e1ac0edd181 ""
+  "Capitulo 2/Figuras/IntegralLinea.pdf" 1796570972.68743 12768 9356bac8d0797cb03e011a987e772b69 ""
   "Capitulo 2/Figuras/LimiteEpsDelta.pdf" 1795959370.18045 7088 b84764abeb50229bf9970a217fb40d65 ""
   "Capitulo 2/Figuras/Linealizacion.pdf" 1795959371.58779 8002 dfa84470bc804fcdcfe0e6ade0f40907 ""
   "Capitulo 2/Figuras/MatrizColumnas.pdf" 1795959365.08923 17449 153acd1d16c014d435395cde5d84b236 ""
@@ -301,6 +304,7 @@
   "Capitulo 2/Figuras/PosVelAcc.pdf" 1795959370.888 10155 63a9d88d943703a9408cbffbf483f541 ""
   "Capitulo 2/Figuras/ProdCruz.pdf" 1795959367.27674 8098 fd132e1fb3842e6f4c69bd5485011315 ""
   "Capitulo 2/Figuras/ProdMatVec.pdf" 1795959365.44827 8963 46315ece3826f44a1cfe4ae4b3c1896a ""
+  "Capitulo 2/Figuras/Proyectil.pdf" 1796570972.38472 6656 be5eb0bdc334a1140fce0662eba6eda9 ""
   "Capitulo 2/Figuras/RectaNum.pdf" 1751383686.9906 3868 6f5864db9a6b1c7ef2df762ba5b1428a ""
   "Capitulo 2/Figuras/ResorteAnisotropo.pdf" 1795959368.35277 8599 fec1c400c866ded6e9cd02c4b8f006e0 ""
   "Capitulo 2/Figuras/RestaVec.pdf" 1751648001.42421 13842 8a4d630096655377ba6c4366d8d51ef8 ""
@@ -312,16 +316,16 @@
   "Capitulo 2/Figuras/TeoremaFundamental.pdf" 1795959381.53958 9771 61b604586ced351fe96d7e4e4d88f7b0 ""
   "Capitulo 2/Figuras/TrabajoResorte.pdf" 1795959372.58887 8764 60e156472b1c21a00dd3902776562af6 ""
   "Capitulo 2/Figuras/TransfBasicas.pdf" 1795959366.20528 48035 57498ec0de2586d80007258fce0d1446 ""
-  "Capitulo 2/cap2.tex" 1795961175.17513 128863 e93b9d6e2f8059371d071184f4d43b6f ""
-  "Capitulo 3/cap3.tex" 1795962723.15621 55139 b376b15c63c40f0d5c354c283d489857 ""
+  "Capitulo 2/cap2.tex" 1796571055.0895 144172 2691b48d8ef4d566559da1a5d8062143 ""
+  "Capitulo 3/cap3.tex" 1796577828.46565 62592 3d5164453c91338a0a3e796e90012fd6 ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
-  "main.tex" 1795961871.76237 5325 cbddf845d9f064dcd163c5715d63e407 ""
-  "out/main.aux" 1795962731.603 34204 59048d97da458bde6522cc1aa01e98fa "pdflatex"
-  "out/main.bbl" 1795962729.98087 13978 0af9ea98b852020534016b5f75c9ff5b "bibtex out/main"
-  "out/main.lof" 1795962731.60595 7235 14253ddbdb1196ac33e9394fad4938b8 "pdflatex"
-  "out/main.out" 1795962731.60551 9675 e79a0a9b3e232941f39baad59aaaecb9 "pdflatex"
-  "out/main.toc" 1795962731.60593 5126 6e9e52d66cdb9bb7f4203b9be3c42584 "pdflatex"
+  "main.tex" 1796577906.97573 6710 49a5a55854be1efa123fca5b39833dcc ""
+  "out/main.aux" 1796577912.43507 43404 98e9e5d1c6f27208634704b6db98e288 "pdflatex"
+  "out/main.bbl" 1796577909.96016 15709 422d04b2143184705795226b00c535e5 "bibtex out/main"
+  "out/main.lof" 1796577912.4453 8175 12890d1f45248b7d083293fc00caa6d0 "pdflatex"
+  "out/main.out" 1796577912.44495 11459 f4b4f320d3fb9b8273b9d425520d0f35 "pdflatex"
+  "out/main.toc" 1796577912.44526 6039 81886bfed09e88cf1a1bad03d7768648 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"

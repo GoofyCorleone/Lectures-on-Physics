@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  29 NOV 2026 09:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  6 DEC 2026 12:25
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1011,10 +1011,28 @@ Library (tcolorbox): 'tcbposter.code.tex' version '6.9.0'
 Package: needspace 2025/03/13 v1.3e reserve vertical space
 )
 \c@tcb@cnt@ejemplo=\count398
+\c@principio=\count399
+\c@ley=\count400
 
+(/usr/local/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
+Package: cleveref 2018/03/27 v0.21.4 Intelligent cross-referencing
+Package cleveref Info: `hyperref' support loaded on input line 2370.
+LaTeX Info: Redefining \cref on input line 2370.
+LaTeX Info: Redefining \Cref on input line 2370.
+LaTeX Info: Redefining \crefrange on input line 2370.
+LaTeX Info: Redefining \Crefrange on input line 2370.
+LaTeX Info: Redefining \cpageref on input line 2370.
+LaTeX Info: Redefining \Cpageref on input line 2370.
+LaTeX Info: Redefining \cpagerefrange on input line 2370.
+LaTeX Info: Redefining \Cpagerefrange on input line 2370.
+LaTeX Info: Redefining \labelcref on input line 2370.
+LaTeX Info: Redefining \labelcpageref on input line 2370.
+Package cleveref Info: `listings' support loaded on input line 3131.
+)
+==> First Aid for cleveref.sty applied!
 (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count399
+\l__color_backend_stack_int=\count401
 )
 (out/main.aux
 LaTeX Info: Redefining \. on input line 13.
@@ -1024,26 +1042,26 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Info: Redefining \. on input line 98.
-LaTeX Info: Redefining \% on input line 98.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 135.
+LaTeX Font Info:    ... okay on input line 135.
+LaTeX Info: Redefining \. on input line 135.
+LaTeX Info: Redefining \% on input line 135.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1081,32 +1099,32 @@ LaTeX Info: Redefining \% on input line 98.
 
 (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count400
+\scratchcounter=\count402
 \scratchdimen=\dimen307
 \scratchbox=\box84
-\nofMPsegments=\count401
-\nofMParguments=\count402
+\nofMPsegments=\count403
+\nofMParguments=\count404
 \everyMPshowfont=\toks52
-\MPscratchCnt=\count403
+\MPscratchCnt=\count405
 \MPscratchDim=\dimen308
-\MPnumerator=\count404
-\makeMPintoPDFobject=\count405
+\MPnumerator=\count406
+\makeMPintoPDFobject=\count407
 \everyMPtoPDFconversion=\toks53
 )
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Info: Redefining \microtypecontext on input line 98.
-Package microtype Info: Applying patch `item' on input line 98.
+LaTeX Info: Redefining \microtypecontext on input line 135.
+Package microtype Info: Applying patch `item' on input line 135.
 
 
-Package microtype Warning: Unable to apply patch `toc' on input line 98.
+Package microtype Warning: Unable to apply patch `toc' on input line 135.
 
-Package microtype Info: Applying patch `eqnum' on input line 98.
-Package microtype Info: Applying patch `footnote' on input line 98.
-Package microtype Info: Applying patch `verbatim' on input line 98.
-LaTeX Info: Redefining \microtypesetup on input line 98.
+Package microtype Info: Applying patch `eqnum' on input line 135.
+Package microtype Info: Applying patch `footnote' on input line 135.
+Package microtype Info: Applying patch `verbatim' on input line 135.
+LaTeX Info: Redefining \microtypesetup on input line 135.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1121,8 +1139,8 @@ Package microtype Info: No adjustment of character kerning.
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
-\c@lstlisting=\count406
-Package hyperref Info: Link coloring ON on input line 98.
+\c@lstlisting=\count408
+Package hyperref Info: Link coloring ON on input line 135.
 
 (out/main.out) (out/main.out)
 \@outlinefile=\write4
@@ -1135,12 +1153,12 @@ Package hyperref Info: Link coloring ON on input line 98.
 al/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] [2
 
 ]
-<Figures/LoGOTS.png, id=266, 668.4975pt x 376.40625pt>
+<Figures/LoGOTS.png, id=302, 668.4975pt x 376.40625pt>
 File: Figures/LoGOTS.png Graphic file (type png)
 <use Figures/LoGOTS.png>
-Package pdftex.def Info: Figures/LoGOTS.png  used on input line 118.
+Package pdftex.def Info: Figures/LoGOTS.png  used on input line 155.
 (pdftex.def)             Requested size: 187.89912pt x 105.80081pt.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 119
+LaTeX Font Info:    Trying to load font information for U+msa on input line 156
 .
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
@@ -1149,7 +1167,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 119
+LaTeX Font Info:    Trying to load font information for U+msb on input line 156
 .
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
@@ -1158,23 +1176,29 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 11
-9.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 15
+6.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-<Figures/logouis.png, id=268, 1196.47pt x 596.2275pt>
+<Figures/logouis.png, id=304, 1196.47pt x 596.2275pt>
 File: Figures/logouis.png Graphic file (type png)
 <use Figures/logouis.png>
-Package pdftex.def Info: Figures/logouis.png  used on input line 122.
+Package pdftex.def Info: Figures/logouis.png  used on input line 159.
 (pdftex.def)             Requested size: 187.89912pt x 93.63339pt.
+
+Underfull \vbox (badness 1062) has occurred while \output is active []
+
+
+Underfull \vbox (badness 1062) has occurred while \output is active []
+
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.148 	\end{titlepage}
+l.185 	\end{titlepage}
                        [1
 
  <./Figures/LoGOTS.png> <./Figures/logouis.png>]
@@ -1182,69 +1206,100 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.150 	\frontmatter
-                    [2
-
-] (out/main.toc
+l.185 	\end{titlepage}
+                       [2] (out/main.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
+Package cleveref Info: loaded `spanish' language definitions on input line 1.
  [1
 
-])
+
+]
+LaTeX Info: Redefining \. on input line 57.
+LaTeX Info: Redefining \% on input line 57.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 57.
+Package cleveref Info: loaded `spanish' language definitions on input line 57.
+ [2])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
-LaTeX Info: Redefining \. on input line 152.
-LaTeX Info: Redefining \% on input line 152.
-Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 152.
- [2] (out/main.lof
+LaTeX Info: Redefining \. on input line 189.
+LaTeX Info: Redefining \% on input line 189.
+Package cleveref Info: loaded `spanish' language definitions on input line 189.
+
+ [3]
+LaTeX Info: Redefining \. on input line 189.
+LaTeX Info: Redefining \% on input line 189.
+Package cleveref Info: loaded `spanish' language definitions on input line 189.
+
+ [4
+
+] (out/main.lof
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
- [3
+Package cleveref Info: loaded `spanish' language definitions on input line 1.
 
-])
+[5])
 \tf@lof=\write6
 \openout6 = `main.lof'.
 
-LaTeX Info: Redefining \. on input line 154.
-LaTeX Info: Redefining \% on input line 154.
- [4]
+LaTeX Info: Redefining \. on input line 190.
+LaTeX Info: Redefining \% on input line 190.
+Package cleveref Info: loaded `spanish' language definitions on input line 190.
+
+ [6]
+LaTeX Info: Redefining \. on input line 191.
+LaTeX Info: Redefining \% on input line 191.
+Package cleveref Info: loaded `spanish' language definitions on input line 191.
+
+ [7]
+LaTeX Info: Redefining \. on input line 191.
+LaTeX Info: Redefining \% on input line 191.
+Package cleveref Info: loaded `spanish' language definitions on input line 191.
+
+ [8
+
+]
 Cap\'{\i }tulo 1.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.163 	\clearpage
+l.200 	\clearpage
                   [1
 
-
 ] (./Capitulo 1/cap1.tex
-LaTeX Info: Redefining \. on input line 14.
-LaTeX Info: Redefining \% on input line 14.
+LaTeX Info: Redefining \. on input line 13.
+LaTeX Info: Redefining \% on input line 13.
+Package cleveref Info: loaded `spanish' language definitions on input line 13.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.14 	
-       [2
+l.13 	¿
+        Por qué esta saga milenaria importa hoy? Porque cada ecuación que ...
+[2
 
 ]) [3]
-LaTeX Info: Redefining \. on input line 167.
-LaTeX Info: Redefining \% on input line 167.
+LaTeX Info: Redefining \. on input line 204.
+LaTeX Info: Redefining \% on input line 204.
+Package cleveref Info: loaded `spanish' language definitions on input line 204.
+
  [4
 
 ]
 Cap\'{\i }tulo 2.
 [5] (./Capitulo 2/cap2.tex
-LaTeX Info: Redefining \. on input line 26.
-LaTeX Info: Redefining \% on input line 26.
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+Package cleveref Info: loaded `spanish' language definitions on input line 20.
  [6
 
 ]
-<Capitulo 2/Figuras/RectaNum.pdf, id=490, 470.42673pt x 96.62032pt>
+<Capitulo 2/Figuras/RectaNum.pdf, id=562, 470.42673pt x 96.62032pt>
 File: Capitulo 2/Figuras/RectaNum.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/RectaNum.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/RectaNum.pdf  used on input line 78
@@ -1254,36 +1309,42 @@ Package pdftex.def Info: Capitulo 2/Figuras/RectaNum.pdf  used on input line 78
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-<Capitulo 2/Figuras/CartesianoVec.pdf, id=491, 470.42673pt x 470.42679pt>
+LaTeX Info: Redefining \. on input line 85.
+LaTeX Info: Redefining \% on input line 85.
+Package cleveref Info: loaded `spanish' language definitions on input line 85.
+[7]
+<Capitulo 2/Figuras/CartesianoVec.pdf, id=586, 470.42673pt x 470.42679pt>
 File: Capitulo 2/Figuras/CartesianoVec.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/CartesianoVec.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/CartesianoVec.pdf  used on input li
 ne 88.
 (pdftex.def)             Requested size: 328.82706pt x 328.8371pt.
 
+
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-LaTeX Info: Redefining \. on input line 96.
-LaTeX Info: Redefining \% on input line 96.
-[7]
-LaTeX Info: Redefining \. on input line 140.
-LaTeX Info: Redefining \% on input line 140.
- [8 <./Capitulo 2/Figuras/RectaNum.pdf>]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+LaTeX Info: Redefining \. on input line 113.
+LaTeX Info: Redefining \% on input line 113.
+Package cleveref Info: loaded `spanish' language definitions on input line 113.
 
+[8 <./Capitulo 2/Figuras/RectaNum.pdf>]
+LaTeX Info: Redefining \. on input line 143.
+LaTeX Info: Redefining \% on input line 143.
+Package cleveref Info: loaded `spanish' language definitions on input line 143.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 159.
-LaTeX Info: Redefining \% on input line 159.
  [9 <./Capitulo 2/Figuras/CartesianoVec.pdf>]
-<Capitulo 2/Figuras/SumaVec.pdf, id=538, 470.42673pt x 470.42673pt>
+LaTeX Info: Redefining \. on input line 194.
+LaTeX Info: Redefining \% on input line 194.
+Package cleveref Info: loaded `spanish' language definitions on input line 194.
+
+ [10]
+<Capitulo 2/Figuras/SumaVec.pdf, id=621, 470.42673pt x 470.42673pt>
 File: Capitulo 2/Figuras/SumaVec.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/SumaVec.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/SumaVec.pdf  used on input line 199
 .
 (pdftex.def)             Requested size: 211.3883pt x 211.38858pt.
-<Capitulo 2/Figuras/RestaVec.pdf, id=539, 470.42673pt x 470.42673pt>
+<Capitulo 2/Figuras/RestaVec.pdf, id=622, 470.42673pt x 470.42673pt>
 File: Capitulo 2/Figuras/RestaVec.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/RestaVec.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/RestaVec.pdf  used on input line 20
@@ -1300,34 +1361,51 @@ Underfull \hbox (badness 3323) in paragraph at lines 207--207
  []
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 217.
-LaTeX Info: Redefining \% on input line 217.
-[10]
-LaTeX Info: Redefining \. on input line 276.
-LaTeX Info: Redefining \% on input line 276.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 239.
+LaTeX Info: Redefining \% on input line 239.
+Package cleveref Info: loaded `spanish' language definitions on input line 239.
+
  [11 <./Capitulo 2/Figuras/SumaVec.pdf> <./Capitulo 2/Figuras/RestaVec.pdf
 
 pdfTeX warning: pdflatex (file ./Capitulo 2/Figuras/RestaVec.pdf): PDF inclusio
 n: multiple pdfs with page group included in a single page
 >]
-LaTeX Info: Redefining \. on input line 304.
-LaTeX Info: Redefining \% on input line 304.
+LaTeX Info: Redefining \. on input line 286.
+LaTeX Info: Redefining \% on input line 286.
+Package cleveref Info: loaded `spanish' language definitions on input line 286.
+
  [12]
-<Capitulo 2/Figuras/DotProd.pdf, id=575, 470.42673pt x 470.42673pt>
+<Capitulo 2/Figuras/DotProd.pdf, id=645, 470.42673pt x 470.42673pt>
 File: Capitulo 2/Figuras/DotProd.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/DotProd.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/DotProd.pdf  used on input line 319
 .
 (pdftex.def)             Requested size: 328.82706pt x 328.83705pt.
-LaTeX Info: Redefining \. on input line 326.
-LaTeX Info: Redefining \% on input line 326.
- [13 <./Capitulo 2/Figuras/DotProd.pdf>]
-LaTeX Info: Redefining \. on input line 370.
-LaTeX Info: Redefining \% on input line 370.
- [14]
-<Capitulo 2/Figuras/ProdCruz.pdf, id=608, 406.51875pt x 353.82187pt>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 334.
+LaTeX Info: Redefining \% on input line 334.
+Package cleveref Info: loaded `spanish' language definitions on input line 334.
+
+[13]
+LaTeX Info: Redefining \. on input line 346.
+LaTeX Info: Redefining \% on input line 346.
+Package cleveref Info: loaded `spanish' language definitions on input line 346.
+
+ [14 <./Capitulo 2/Figuras/DotProd.pdf>]
+LaTeX Info: Redefining \. on input line 375.
+LaTeX Info: Redefining \% on input line 375.
+Package cleveref Info: loaded `spanish' language definitions on input line 375.
+
+ [15]
+<Capitulo 2/Figuras/ProdCruz.pdf, id=688, 406.51875pt x 353.82187pt>
 File: Capitulo 2/Figuras/ProdCruz.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/ProdCruz.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/ProdCruz.pdf  used on input line 40
@@ -1337,47 +1415,69 @@ Package pdftex.def Info: Capitulo 2/Figuras/ProdCruz.pdf  used on input line 40
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-LaTeX Info: Redefining \. on input line 419.
-LaTeX Info: Redefining \% on input line 419.
-[15]
-LaTeX Info: Redefining \. on input line 433.
-LaTeX Info: Redefining \% on input line 433.
- [16 <./Capitulo 2/Figuras/ProdCruz.pdf>]
-LaTeX Info: Redefining \. on input line 501.
-LaTeX Info: Redefining \% on input line 501.
- [17]
-LaTeX Info: Redefining \. on input line 528.
-LaTeX Info: Redefining \% on input line 528.
+LaTeX Info: Redefining \. on input line 431.
+LaTeX Info: Redefining \% on input line 431.
+Package cleveref Info: loaded `spanish' language definitions on input line 431.
+
+[16]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 458.
+LaTeX Info: Redefining \% on input line 458.
+Package cleveref Info: loaded `spanish' language definitions on input line 458.
+
+ [17 <./Capitulo 2/Figuras/ProdCruz.pdf>]
+LaTeX Info: Redefining \. on input line 506.
+LaTeX Info: Redefining \% on input line 506.
+Package cleveref Info: loaded `spanish' language definitions on input line 506.
+
  [18]
-<Capitulo 2/Figuras/MatrizColumnas.pdf, id=676, 587.19376pt x 353.82187pt>
+Underfull \vbox (badness 3179) has occurred while \output is active []
+
+
+Underfull \vbox (badness 3179) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 552.
+LaTeX Info: Redefining \% on input line 552.
+Package cleveref Info: loaded `spanish' language definitions on input line 552.
+
+ [19]
+<Capitulo 2/Figuras/MatrizColumnas.pdf, id=753, 587.19376pt x 353.82187pt>
 File: Capitulo 2/Figuras/MatrizColumnas.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/MatrizColumnas.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/MatrizColumnas.pdf  used on input l
 ine 565.
 (pdftex.def)             Requested size: 469.75499pt x 283.05788pt.
+LaTeX Info: Redefining \. on input line 571.
+LaTeX Info: Redefining \% on input line 571.
+Package cleveref Info: loaded `spanish' language definitions on input line 571.
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-<Capitulo 2/Figuras/ProdMatVec.pdf, id=680, 406.51875pt x 323.70938pt>
+[20 <./Capitulo 2/Figuras/MatrizColumnas.pdf>]
+<Capitulo 2/Figuras/ProdMatVec.pdf, id=772, 406.51875pt x 323.70938pt>
 File: Capitulo 2/Figuras/ProdMatVec.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/ProdMatVec.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/ProdMatVec.pdf  used on input line 
 620.
 (pdftex.def)             Requested size: 352.31624pt x 280.55797pt.
 
+
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-LaTeX Info: Redefining \. on input line 639.
-LaTeX Info: Redefining \% on input line 639.
-[19]
 LaTeX Info: Redefining \. on input line 644.
 LaTeX Info: Redefining \% on input line 644.
- [20 <./Capitulo 2/Figuras/MatrizColumnas.pdf>]
-LaTeX Info: Redefining \. on input line 661.
-LaTeX Info: Redefining \% on input line 661.
- [21 <./Capitulo 2/Figuras/ProdMatVec.pdf>]
-<Capitulo 2/Figuras/ComposicionMat.pdf, id=718, 677.53125pt x 391.4625pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 644.
+
+[21]
+LaTeX Info: Redefining \. on input line 659.
+LaTeX Info: Redefining \% on input line 659.
+Package cleveref Info: loaded `spanish' language definitions on input line 659.
+
+ [22 <./Capitulo 2/Figuras/ProdMatVec.pdf>]
+<Capitulo 2/Figuras/ComposicionMat.pdf, id=796, 677.53125pt x 391.4625pt>
 File: Capitulo 2/Figuras/ComposicionMat.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/ComposicionMat.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/ComposicionMat.pdf  used on input l
@@ -1385,11 +1485,15 @@ ine 709.
 (pdftex.def)             Requested size: 469.75499pt x 271.42352pt.
 LaTeX Info: Redefining \. on input line 717.
 LaTeX Info: Redefining \% on input line 717.
- [22 <./Capitulo 2/Figuras/ComposicionMat.pdf>]
-LaTeX Info: Redefining \. on input line 778.
-LaTeX Info: Redefining \% on input line 778.
- [23]
-<Capitulo 2/Figuras/TransfBasicas.pdf, id=746, 632.3625pt x 444.15938pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 717.
+
+ [23 <./Capitulo 2/Figuras/ComposicionMat.pdf>]
+LaTeX Info: Redefining \. on input line 776.
+LaTeX Info: Redefining \% on input line 776.
+Package cleveref Info: loaded `spanish' language definitions on input line 776.
+
+ [24]
+<Capitulo 2/Figuras/TransfBasicas.pdf, id=821, 632.3625pt x 444.15938pt>
 File: Capitulo 2/Figuras/TransfBasicas.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/TransfBasicas.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/TransfBasicas.pdf  used on input li
@@ -1399,85 +1503,116 @@ ne 800.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
+LaTeX Info: Redefining \. on input line 822.
+LaTeX Info: Redefining \% on input line 822.
+Package cleveref Info: loaded `spanish' language definitions on input line 822.
+
+[25]
 LaTeX Info: Redefining \. on input line 845.
 LaTeX Info: Redefining \% on input line 845.
-[24]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Package cleveref Info: loaded `spanish' language definitions on input line 845.
 
+ [26 <./Capitulo 2/Figuras/TransfBasicas.pdf>]
+LaTeX Info: Redefining \. on input line 899.
+LaTeX Info: Redefining \% on input line 899.
+Package cleveref Info: loaded `spanish' language definitions on input line 899.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 845.
-LaTeX Info: Redefining \% on input line 845.
- [25 <./Capitulo 2/Figuras/TransfBasicas.pdf>]
-<Capitulo 2/Figuras/Rotacion.pdf, id=784, 421.575pt x 361.35pt>
+ [27]
+<Capitulo 2/Figuras/Rotacion.pdf, id=869, 421.575pt x 361.35pt>
 File: Capitulo 2/Figuras/Rotacion.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/Rotacion.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/Rotacion.pdf  used on input line 92
 4.
 (pdftex.def)             Requested size: 328.82706pt x 281.85738pt.
 
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 LaTeX Info: Redefining \. on input line 958.
 LaTeX Info: Redefining \% on input line 958.
-[26]
-LaTeX Info: Redefining \. on input line 958.
-LaTeX Info: Redefining \% on input line 958.
- [27 <./Capitulo 2/Figuras/Rotacion.pdf>]
-<Capitulo 2/Figuras/Determinante.pdf, id=809, 587.19376pt x 240.9pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 958.
+
+ [28 <./Capitulo 2/Figuras/Rotacion.pdf>]
+<Capitulo 2/Figuras/Determinante.pdf, id=885, 587.19376pt x 240.9pt>
 File: Capitulo 2/Figuras/Determinante.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/Determinante.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/Determinante.pdf  used on input lin
 e 977.
 (pdftex.def)             Requested size: 469.75499pt x 192.72025pt.
-LaTeX Info: Redefining \. on input line 983.
-LaTeX Info: Redefining \% on input line 983.
- [28 <./Capitulo 2/Figuras/Determinante.pdf>]
-<Capitulo 2/Figuras/Paralelepipedo.pdf, id=827, 421.575pt x 353.82187pt>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 994.
+LaTeX Info: Redefining \% on input line 994.
+Package cleveref Info: loaded `spanish' language definitions on input line 994.
+
+[29]
+<Capitulo 2/Figuras/Paralelepipedo.pdf, id=898, 421.575pt x 353.82187pt>
 File: Capitulo 2/Figuras/Paralelepipedo.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/Paralelepipedo.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/Paralelepipedo.pdf  used on input l
 ine 999.
 (pdftex.def)             Requested size: 258.36667pt x 216.84601pt.
-LaTeX Info: Redefining \. on input line 1016.
-LaTeX Info: Redefining \% on input line 1016.
- [29 <./Capitulo 2/Figuras/Paralelepipedo.pdf>]
-<Capitulo 2/Figuras/SistemaLineal.pdf, id=841, 677.53125pt x 248.42813pt>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 1021.
+LaTeX Info: Redefining \% on input line 1021.
+Package cleveref Info: loaded `spanish' language definitions on input line 1021
+.
+ [30 <./Capitulo 2/Figuras/Determinante.pdf>]
+LaTeX Info: Redefining \. on input line 1066.
+LaTeX Info: Redefining \% on input line 1066.
+Package cleveref Info: loaded `spanish' language definitions on input line 1066
+.
+ [31 <./Capitulo 2/Figuras/Paralelepipedo.pdf>]
+<Capitulo 2/Figuras/SistemaLineal.pdf, id=926, 677.53125pt x 248.42813pt>
 File: Capitulo 2/Figuras/SistemaLineal.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/SistemaLineal.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/SistemaLineal.pdf  used on input li
 ne 1071.
 (pdftex.def)             Requested size: 469.75499pt x 172.24954pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
 LaTeX Info: Redefining \. on input line 1155.
 LaTeX Info: Redefining \% on input line 1155.
-[30]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 1160.
-LaTeX Info: Redefining \% on input line 1160.
- [31 <./Capitulo 2/Figuras/SistemaLineal.pdf>]
-<Capitulo 2/Figuras/ResorteAnisotropo.pdf, id=892, 376.40625pt x 301.125pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 1155
+.
+ [32 <./Capitulo 2/Figuras/SistemaLineal.pdf>]
+<Capitulo 2/Figuras/ResorteAnisotropo.pdf, id=967, 376.40625pt x 301.125pt>
 File: Capitulo 2/Figuras/ResorteAnisotropo.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/ResorteAnisotropo.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/ResorteAnisotropo.pdf  used on inpu
 t line 1181.
 (pdftex.def)             Requested size: 281.85585pt x 225.49857pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
 LaTeX Info: Redefining \. on input line 1209.
 LaTeX Info: Redefining \% on input line 1209.
- [32 <./Capitulo 2/Figuras/ResorteAnisotropo.pdf>]
-LaTeX Info: Redefining \. on input line 1236.
-LaTeX Info: Redefining \% on input line 1236.
- [33]
-<Capitulo 2/Figuras/NucleoImagen.pdf, id=914, 632.3625pt x 331.2375pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 1209
+.
+[33]
+LaTeX Info: Redefining \. on input line 1223.
+LaTeX Info: Redefining \% on input line 1223.
+Package cleveref Info: loaded `spanish' language definitions on input line 1223
+.
+ [34 <./Capitulo 2/Figuras/ResorteAnisotropo.pdf>]
+LaTeX Info: Redefining \. on input line 1250.
+LaTeX Info: Redefining \% on input line 1250.
+Package cleveref Info: loaded `spanish' language definitions on input line 1250
+.
+ [35]
+<Capitulo 2/Figuras/NucleoImagen.pdf, id=999, 632.3625pt x 331.2375pt>
 File: Capitulo 2/Figuras/NucleoImagen.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/NucleoImagen.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/NucleoImagen.pdf  used on input lin
@@ -1487,94 +1622,101 @@ e 1277.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-LaTeX Info: Redefining \. on input line 1285.
-LaTeX Info: Redefining \% on input line 1285.
-[34]
 LaTeX Info: Redefining \. on input line 1296.
 LaTeX Info: Redefining \% on input line 1296.
- [35 <./Capitulo 2/Figuras/NucleoImagen.pdf>]
-LaTeX Info: Redefining \. on input line 1339.
-LaTeX Info: Redefining \% on input line 1339.
- [36]
-<Capitulo 2/Figuras/AutoVectores.pdf, id=959, 602.25pt x 286.06876pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 1296
+.
+[36]
+LaTeX Info: Redefining \. on input line 1330.
+LaTeX Info: Redefining \% on input line 1330.
+Package cleveref Info: loaded `spanish' language definitions on input line 1330
+.
+ [37 <./Capitulo 2/Figuras/NucleoImagen.pdf>]
+LaTeX Info: Redefining \. on input line 1363.
+LaTeX Info: Redefining \% on input line 1363.
+Package cleveref Info: loaded `spanish' language definitions on input line 1363
+.
+ [38]
+<Capitulo 2/Figuras/AutoVectores.pdf, id=1044, 602.25pt x 286.06876pt>
 File: Capitulo 2/Figuras/AutoVectores.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/AutoVectores.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/AutoVectores.pdf  used on input lin
 e 1368.
 (pdftex.def)             Requested size: 469.75499pt x 223.14145pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-LaTeX Info: Redefining \. on input line 1388.
-LaTeX Info: Redefining \% on input line 1388.
-[37]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 1418.
-LaTeX Info: Redefining \% on input line 1418.
- [38 <./Capitulo 2/Figuras/AutoVectores.pdf>]
-LaTeX Info: Redefining \. on input line 1441.
-LaTeX Info: Redefining \% on input line 1441.
- [39]
-<Capitulo 2/Figuras/FuncionMapa.pdf, id=1017, 481.8pt x 248.42813pt>
+LaTeX Info: Redefining \. on input line 1386.
+LaTeX Info: Redefining \% on input line 1386.
+Package cleveref Info: loaded `spanish' language definitions on input line 1386
+.
+ [39 <./Capitulo 2/Figuras/AutoVectores.pdf>]
+LaTeX Info: Redefining \. on input line 1420.
+LaTeX Info: Redefining \% on input line 1420.
+Package cleveref Info: loaded `spanish' language definitions on input line 1420
+.
+ [40]
+LaTeX Info: Redefining \. on input line 1453.
+LaTeX Info: Redefining \% on input line 1453.
+Package cleveref Info: loaded `spanish' language definitions on input line 1453
+.
+ [41]
+<Capitulo 2/Figuras/FuncionMapa.pdf, id=1103, 481.8pt x 248.42813pt>
 File: Capitulo 2/Figuras/FuncionMapa.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/FuncionMapa.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/FuncionMapa.pdf  used on input line
  1461.
 (pdftex.def)             Requested size: 375.80542pt x 193.78073pt.
-LaTeX Info: Redefining \. on input line 1467.
-LaTeX Info: Redefining \% on input line 1467.
- [40 <./Capitulo 2/Figuras/FuncionMapa.pdf>]
-<Capitulo 2/Figuras/ExpLn.pdf, id=1032, 376.40625pt x 338.76563pt>
+<Capitulo 2/Figuras/ExpLn.pdf, id=1106, 376.40625pt x 338.76563pt>
 File: Capitulo 2/Figuras/ExpLn.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/ExpLn.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/ExpLn.pdf  used on input line 1472.
 
 (pdftex.def)             Requested size: 305.33788pt x 274.82251pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
 LaTeX Info: Redefining \. on input line 1480.
 LaTeX Info: Redefining \% on input line 1480.
- [41 <./Capitulo 2/Figuras/ExpLn.pdf>]
-<Capitulo 2/Figuras/LimiteEpsDelta.pdf, id=1050, 406.51875pt x 331.2375pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 1480
+.
+[42 <./Capitulo 2/Figuras/FuncionMapa.pdf>]
+LaTeX Info: Redefining \. on input line 1490.
+LaTeX Info: Redefining \% on input line 1490.
+Package cleveref Info: loaded `spanish' language definitions on input line 1490
+.
+ [43 <./Capitulo 2/Figuras/ExpLn.pdf>]
+<Capitulo 2/Figuras/LimiteEpsDelta.pdf, id=1133, 406.51875pt x 331.2375pt>
 File: Capitulo 2/Figuras/LimiteEpsDelta.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/LimiteEpsDelta.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/LimiteEpsDelta.pdf  used on input l
 ine 1497.
 (pdftex.def)             Requested size: 328.82706pt x 267.94205pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-LaTeX Info: Redefining \. on input line 1525.
-LaTeX Info: Redefining \% on input line 1525.
-[42]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 1530.
-LaTeX Info: Redefining \% on input line 1530.
- [43 <./Capitulo 2/Figuras/LimiteEpsDelta.pdf>]
-<Capitulo 2/Figuras/SecanteTangente.pdf, id=1078, 534.49687pt x 353.82187pt>
+LaTeX Info: Redefining \. on input line 1509.
+LaTeX Info: Redefining \% on input line 1509.
+Package cleveref Info: loaded `spanish' language definitions on input line 1509
+.
+ [44 <./Capitulo 2/Figuras/LimiteEpsDelta.pdf>]
+LaTeX Info: Redefining \. on input line 1534.
+LaTeX Info: Redefining \% on input line 1534.
+Package cleveref Info: loaded `spanish' language definitions on input line 1534
+.
+ [45]
+<Capitulo 2/Figuras/SecanteTangente.pdf, id=1163, 534.49687pt x 353.82187pt>
 File: Capitulo 2/Figuras/SecanteTangente.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/SecanteTangente.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/SecanteTangente.pdf  used on input 
 line 1539.
 (pdftex.def)             Requested size: 375.80542pt x 248.78038pt.
-LaTeX Info: Redefining \. on input line 1548.
-LaTeX Info: Redefining \% on input line 1548.
- [44 <./Capitulo 2/Figuras/SecanteTangente.pdf>]
-LaTeX Info: Redefining \. on input line 1584.
-LaTeX Info: Redefining \% on input line 1584.
- [45]
-LaTeX Info: Redefining \. on input line 1612.
-LaTeX Info: Redefining \% on input line 1612.
- [46]
-<Capitulo 2/Figuras/PosVelAcc.pdf, id=1130, 331.2375pt x 466.74374pt>
+LaTeX Info: Redefining \. on input line 1561.
+LaTeX Info: Redefining \% on input line 1561.
+Package cleveref Info: loaded `spanish' language definitions on input line 1561
+.
+ [46 <./Capitulo 2/Figuras/SecanteTangente.pdf>]
+LaTeX Info: Redefining \. on input line 1592.
+LaTeX Info: Redefining \% on input line 1592.
+Package cleveref Info: loaded `spanish' language definitions on input line 1592
+.
+ [47]
+<Capitulo 2/Figuras/PosVelAcc.pdf, id=1203, 331.2375pt x 466.74374pt>
 File: Capitulo 2/Figuras/PosVelAcc.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/PosVelAcc.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/PosVelAcc.pdf  used on input line 1
@@ -1584,202 +1726,353 @@ Package pdftex.def Info: Capitulo 2/Figuras/PosVelAcc.pdf  used on input line 1
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-LaTeX Info: Redefining \. on input line 1646.
-LaTeX Info: Redefining \% on input line 1646.
-[47]
-LaTeX Info: Redefining \. on input line 1653.
-LaTeX Info: Redefining \% on input line 1653.
- [48 <./Capitulo 2/Figuras/PosVelAcc.pdf>]
-<Capitulo 2/Figuras/Extremos.pdf, id=1148, 421.575pt x 338.76563pt>
+LaTeX Info: Redefining \. on input line 1642.
+LaTeX Info: Redefining \% on input line 1642.
+Package cleveref Info: loaded `spanish' language definitions on input line 1642
+.
+[48]
+Underfull \vbox (badness 3735) has occurred while \output is active []
+
+
+Underfull \vbox (badness 3735) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 1642.
+LaTeX Info: Redefining \% on input line 1642.
+Package cleveref Info: loaded `spanish' language definitions on input line 1642
+.
+ [49 <./Capitulo 2/Figuras/PosVelAcc.pdf>]
+<Capitulo 2/Figuras/Extremos.pdf, id=1225, 421.575pt x 338.76563pt>
 File: Capitulo 2/Figuras/Extremos.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/Extremos.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/Extremos.pdf  used on input line 16
 56.
 (pdftex.def)             Requested size: 328.82706pt x 264.24129pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
 LaTeX Info: Redefining \. on input line 1673.
 LaTeX Info: Redefining \% on input line 1673.
- [49 <./Capitulo 2/Figuras/Extremos.pdf>]
-<Capitulo 2/Figuras/Linealizacion.pdf, id=1164, 436.63126pt x 323.70938pt>
+Package cleveref Info: loaded `spanish' language definitions on input line 1673
+.
+[50]
+LaTeX Info: Redefining \. on input line 1681.
+LaTeX Info: Redefining \% on input line 1681.
+Package cleveref Info: loaded `spanish' language definitions on input line 1681
+.
+ [51 <./Capitulo 2/Figuras/Extremos.pdf>]
+<Capitulo 2/Figuras/Linealizacion.pdf, id=1250, 436.63126pt x 323.70938pt>
 File: Capitulo 2/Figuras/Linealizacion.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/Linealizacion.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/Linealizacion.pdf  used on input li
 ne 1697.
 (pdftex.def)             Requested size: 328.82706pt x 243.78413pt.
+LaTeX Info: Redefining \. on input line 1703.
+LaTeX Info: Redefining \% on input line 1703.
+Package cleveref Info: loaded `spanish' language definitions on input line 1703
+.
+ [52 <./Capitulo 2/Figuras/Linealizacion.pdf>]
+Underfull \vbox (badness 1147) has occurred while \output is active []
+
+
+Underfull \vbox (badness 1147) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 1731.
+LaTeX Info: Redefining \% on input line 1731.
+Package cleveref Info: loaded `spanish' language definitions on input line 1731
+.
+ [53]
+<Capitulo 2/Figuras/FuncionVectorial.pdf, id=1271, 466.74374pt x 323.70938pt>
+File: Capitulo 2/Figuras/FuncionVectorial.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/FuncionVectorial.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/FuncionVectorial.pdf  used on input
+ line 1743.
+(pdftex.def)             Requested size: 352.31624pt x 244.3571pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-LaTeX Info: Redefining \. on input line 1711.
-LaTeX Info: Redefining \% on input line 1711.
-[50]
-LaTeX Info: Redefining \. on input line 1713.
-LaTeX Info: Redefining \% on input line 1713.
- [51 <./Capitulo 2/Figuras/Linealizacion.pdf>]
-LaTeX Info: Redefining \. on input line 1742.
-LaTeX Info: Redefining \% on input line 1742.
- [52]
-<Capitulo 2/Figuras/SumasRiemann.pdf, id=1205, 617.30624pt x 286.06876pt>
+LaTeX Info: Redefining \. on input line 1769.
+LaTeX Info: Redefining \% on input line 1769.
+Package cleveref Info: loaded `spanish' language definitions on input line 1769
+.
+[54]
+<Capitulo 2/Figuras/Proyectil.pdf, id=1283, 526.96875pt x 293.59688pt>
+File: Capitulo 2/Figuras/Proyectil.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/Proyectil.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/Proyectil.pdf  used on input line 1
+781.
+(pdftex.def)             Requested size: 399.2946pt x 222.4729pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 1792.
+LaTeX Info: Redefining \% on input line 1792.
+Package cleveref Info: loaded `spanish' language definitions on input line 1792
+.
+[55 <./Capitulo 2/Figuras/FuncionVectorial.pdf>]
+LaTeX Info: Redefining \. on input line 1794.
+LaTeX Info: Redefining \% on input line 1794.
+Package cleveref Info: loaded `spanish' language definitions on input line 1794
+.
+ [56 <./Capitulo 2/Figuras/Proyectil.pdf>]
+LaTeX Info: Redefining \. on input line 1821.
+LaTeX Info: Redefining \% on input line 1821.
+Package cleveref Info: loaded `spanish' language definitions on input line 1821
+.
+ [57]
+<Capitulo 2/Figuras/SumasRiemann.pdf, id=1319, 617.30624pt x 286.06876pt>
 File: Capitulo 2/Figuras/SumasRiemann.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/SumasRiemann.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/SumasRiemann.pdf  used on input lin
-e 1754.
+e 1835.
 (pdftex.def)             Requested size: 469.75499pt x 217.69824pt.
-LaTeX Info: Redefining \. on input line 1766.
-LaTeX Info: Redefining \% on input line 1766.
- [53 <./Capitulo 2/Figuras/SumasRiemann.pdf>]
-LaTeX Info: Redefining \. on input line 1803.
-LaTeX Info: Redefining \% on input line 1803.
- [54]
-LaTeX Info: Redefining \. on input line 1840.
-LaTeX Info: Redefining \% on input line 1840.
- [55]
-<Capitulo 2/Figuras/TeoremaFundamental.pdf, id=1242, 481.8pt x 301.125pt>
+LaTeX Info: Redefining \. on input line 1847.
+LaTeX Info: Redefining \% on input line 1847.
+Package cleveref Info: loaded `spanish' language definitions on input line 1847
+.
+ [58 <./Capitulo 2/Figuras/SumasRiemann.pdf>]
+LaTeX Info: Redefining \. on input line 1882.
+LaTeX Info: Redefining \% on input line 1882.
+Package cleveref Info: loaded `spanish' language definitions on input line 1882
+.
+ [59]
+LaTeX Info: Redefining \. on input line 1921.
+LaTeX Info: Redefining \% on input line 1921.
+Package cleveref Info: loaded `spanish' language definitions on input line 1921
+.
+ [60]
+<Capitulo 2/Figuras/TeoremaFundamental.pdf, id=1355, 481.8pt x 301.125pt>
 File: Capitulo 2/Figuras/TeoremaFundamental.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/TeoremaFundamental.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/TeoremaFundamental.pdf  used on inp
-ut line 1855.
+ut line 1936.
 (pdftex.def)             Requested size: 375.80542pt x 234.88573pt.
-LaTeX Info: Redefining \. on input line 1865.
-LaTeX Info: Redefining \% on input line 1865.
- [56 <./Capitulo 2/Figuras/TeoremaFundamental.pdf>]
-<Capitulo 2/Figuras/TrabajoResorte.pdf, id=1255, 391.4625pt x 286.06876pt>
+LaTeX Info: Redefining \. on input line 1944.
+LaTeX Info: Redefining \% on input line 1944.
+Package cleveref Info: loaded `spanish' language definitions on input line 1944
+.
+
+[61 <./Capitulo 2/Figuras/TeoremaFundamental.pdf>]
+<Capitulo 2/Figuras/TrabajoResorte.pdf, id=1369, 391.4625pt x 286.06876pt>
 File: Capitulo 2/Figuras/TrabajoResorte.pdf Graphic file (type pdf)
 <use Capitulo 2/Figuras/TrabajoResorte.pdf>
 Package pdftex.def Info: Capitulo 2/Figuras/TrabajoResorte.pdf  used on input l
-ine 1894.
+ine 1975.
 (pdftex.def)             Requested size: 281.85585pt x 205.98244pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
+LaTeX Info: Redefining \. on input line 1986.
+LaTeX Info: Redefining \% on input line 1986.
+Package cleveref Info: loaded `spanish' language definitions on input line 1986
+.
+[62]
+LaTeX Info: Redefining \. on input line 1994.
+LaTeX Info: Redefining \% on input line 1994.
+Package cleveref Info: loaded `spanish' language definitions on input line 1994
+.
+ [63 <./Capitulo 2/Figuras/TrabajoResorte.pdf>]
+LaTeX Info: Redefining \. on input line 2027.
+LaTeX Info: Redefining \% on input line 2027.
+Package cleveref Info: loaded `spanish' language definitions on input line 2027
+.
+ [64]
+<Capitulo 2/Figuras/IntegralLinea.pdf, id=1406, 632.3625pt x 301.125pt>
+File: Capitulo 2/Figuras/IntegralLinea.pdf Graphic file (type pdf)
+<use Capitulo 2/Figuras/IntegralLinea.pdf>
+Package pdftex.def Info: Capitulo 2/Figuras/IntegralLinea.pdf  used on input li
+ne 2038.
+(pdftex.def)             Requested size: 469.75499pt x 223.69742pt.
+LaTeX Info: Redefining \. on input line 2047.
+LaTeX Info: Redefining \% on input line 2047.
+Package cleveref Info: loaded `spanish' language definitions on input line 2047
+.
+ [65 <./Capitulo 2/Figuras/IntegralLinea.pdf>]
+LaTeX Info: Redefining \. on input line 2066.
+LaTeX Info: Redefining \% on input line 2066.
+Package cleveref Info: loaded `spanish' language definitions on input line 2066
+.
+ [66])
+LaTeX Info: Redefining \. on input line 216.
+LaTeX Info: Redefining \% on input line 216.
+Package cleveref Info: loaded `spanish' language definitions on input line 216.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [67]
+LaTeX Info: Redefining \. on input line 216.
+LaTeX Info: Redefining \% on input line 216.
+Package cleveref Info: loaded `spanish' language definitions on input line 216.
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 1905.
-LaTeX Info: Redefining \% on input line 1905.
- [57]
-LaTeX Info: Redefining \. on input line 1915.
-LaTeX Info: Redefining \% on input line 1915.
-
-[58 <./Capitulo 2/Figuras/TrabajoResorte.pdf>])
-LaTeX Info: Redefining \. on input line 179.
-LaTeX Info: Redefining \% on input line 179.
- [59]
-LaTeX Info: Redefining \. on input line 179.
-LaTeX Info: Redefining \% on input line 179.
- [60
+ [68
 
 ]
 Cap\'{\i }tulo 3.
-[61] (./Capitulo 3/cap3.tex
+[69] (./Capitulo 3/cap3.tex
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
- [62
+Package cleveref Info: loaded `spanish' language definitions on input line 12.
+ [70
 
 ]
-Underfull \vbox (badness 3229) has occurred while \output is active []
-
-
-Underfull \vbox (badness 3229) has occurred while \output is active []
-
 LaTeX Info: Redefining \. on input line 18.
 LaTeX Info: Redefining \% on input line 18.
- [63]
-Underfull \vbox (badness 3229) has occurred while \output is active []
-
-
-Underfull \vbox (badness 3229) has occurred while \output is active []
-
+Package cleveref Info: loaded `spanish' language definitions on input line 18.
+ [71]
 LaTeX Info: Redefining \. on input line 24.
 LaTeX Info: Redefining \% on input line 24.
- [64]
-LaTeX Info: Redefining \. on input line 38.
-LaTeX Info: Redefining \% on input line 38.
+Package cleveref Info: loaded `spanish' language definitions on input line 24.
+ [72]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[65]
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 36.
+LaTeX Info: Redefining \% on input line 36.
+Package cleveref Info: loaded `spanish' language definitions on input line 36.
+ [73]
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
 LaTeX Info: Redefining \. on input line 72.
 LaTeX Info: Redefining \% on input line 72.
- [66]
-LaTeX Info: Redefining \. on input line 85.
-LaTeX Info: Redefining \% on input line 85.
- [67]
+Package cleveref Info: loaded `spanish' language definitions on input line 72.
+[74]
+Underfull \vbox (badness 3557) has occurred while \output is active []
+
+
+Underfull \vbox (badness 3557) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 83.
+LaTeX Info: Redefining \% on input line 83.
+Package cleveref Info: loaded `spanish' language definitions on input line 83.
+ [75]
+Underfull \vbox (badness 2903) has occurred while \output is active []
+
+
+Underfull \vbox (badness 2903) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 102.
+LaTeX Info: Redefining \% on input line 102.
+Package cleveref Info: loaded `spanish' language definitions on input line 102.
+
+ [76]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 107.
-LaTeX Info: Redefining \% on input line 107.
- [68]
-Underfull \vbox (badness 1888) has occurred while \output is active []
+LaTeX Info: Redefining \. on input line 116.
+LaTeX Info: Redefining \% on input line 116.
+Package cleveref Info: loaded `spanish' language definitions on input line 116.
+
+ [77]
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Info: Redefining \. on input line 147.
+LaTeX Info: Redefining \% on input line 147.
+Package cleveref Info: loaded `spanish' language definitions on input line 147.
+
+[78]
+LaTeX Info: Redefining \. on input line 167.
+LaTeX Info: Redefining \% on input line 167.
+Package cleveref Info: loaded `spanish' language definitions on input line 167.
+
+ [79]
+LaTeX Info: Redefining \. on input line 189.
+LaTeX Info: Redefining \% on input line 189.
+Package cleveref Info: loaded `spanish' language definitions on input line 189.
+
+ [80]
+LaTeX Info: Redefining \. on input line 234.
+LaTeX Info: Redefining \% on input line 234.
+Package cleveref Info: loaded `spanish' language definitions on input line 234.
+
+ [81]
+LaTeX Info: Redefining \. on input line 256.
+LaTeX Info: Redefining \% on input line 256.
+Package cleveref Info: loaded `spanish' language definitions on input line 256.
+
+ [82]
+LaTeX Info: Redefining \. on input line 280.
+LaTeX Info: Redefining \% on input line 280.
+Package cleveref Info: loaded `spanish' language definitions on input line 280.
+
+ [83]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
-Underfull \vbox (badness 1888) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 121.
-LaTeX Info: Redefining \% on input line 121.
- [69]
-LaTeX Info: Redefining \. on input line 151.
-LaTeX Info: Redefining \% on input line 151.
-
-[70]
-LaTeX Info: Redefining \. on input line 187.
-LaTeX Info: Redefining \% on input line 187.
- [71]
-LaTeX Info: Redefining \. on input line 229.
-LaTeX Info: Redefining \% on input line 229.
- [72]
-LaTeX Info: Redefining \. on input line 248.
-LaTeX Info: Redefining \% on input line 248.
- [73]
-LaTeX Info: Redefining \. on input line 272.
-LaTeX Info: Redefining \% on input line 272.
- [74]
 LaTeX Info: Redefining \. on input line 310.
 LaTeX Info: Redefining \% on input line 310.
- [75]
-LaTeX Info: Redefining \. on input line 323.
-LaTeX Info: Redefining \% on input line 323.
- [76]) (out/main.bbl
+Package cleveref Info: loaded `spanish' language definitions on input line 310.
+
+ [84]
+LaTeX Info: Redefining \. on input line 325.
+LaTeX Info: Redefining \% on input line 325.
+Package cleveref Info: loaded `spanish' language definitions on input line 325.
+
+
+[85]
+LaTeX Info: Redefining \. on input line 335.
+LaTeX Info: Redefining \% on input line 335.
+Package cleveref Info: loaded `spanish' language definitions on input line 335.
+
+ [86]
+LaTeX Info: Redefining \. on input line 347.
+LaTeX Info: Redefining \% on input line 347.
+Package cleveref Info: loaded `spanish' language definitions on input line 347.
+
+ [87]) (out/main.bbl
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
- [77]
-LaTeX Info: Redefining \. on input line 1.
-LaTeX Info: Redefining \% on input line 1.
- [78
+Package cleveref Info: loaded `spanish' language definitions on input line 1.
+ [88] [89
 
-] [79]
-LaTeX Info: Redefining \. on input line 216.
-LaTeX Info: Redefining \% on input line 216.
- [80]
-LaTeX Info: Redefining \. on input line 320.
-LaTeX Info: Redefining \% on input line 320.
- [81])
-LaTeX Info: Redefining \. on input line 194.
-LaTeX Info: Redefining \% on input line 194.
+]
+LaTeX Info: Redefining \. on input line 210.
+LaTeX Info: Redefining \% on input line 210.
+Package cleveref Info: loaded `spanish' language definitions on input line 210.
 
-[82] (out/main.aux
+ [90]
+LaTeX Info: Redefining \. on input line 306.
+LaTeX Info: Redefining \% on input line 306.
+Package cleveref Info: loaded `spanish' language definitions on input line 306.
+
+ [91]
+LaTeX Info: Redefining \. on input line 412.
+LaTeX Info: Redefining \% on input line 412.
+Package cleveref Info: loaded `spanish' language definitions on input line 412.
+
+ [92])
+LaTeX Info: Redefining \. on input line 231.
+LaTeX Info: Redefining \% on input line 231.
+Package cleveref Info: loaded `spanish' language definitions on input line 231.
+
+ [93] (out/main.aux
 LaTeX Info: Redefining \. on input line 13.
 LaTeX Info: Redefining \% on input line 13.
+Package cleveref Info: loaded `spanish' language definitions on input line 13.
 )
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: E79A0A9B3E232941F39BAAD59AAAECB9;9675.
+(rerunfilecheck)             Checksum: F4B4F320D3FB9B8273B9D425520D0F35;11459.
  ) 
 Here is how much of TeX's memory you used:
- 36764 strings out of 467525
- 720171 string characters out of 5418982
- 1205285 words of memory out of 5000000
- 64219 multiletter control sequences out of 15000+600000
- 668343 words of font info for 289 fonts, out of 8000000 for 9000
+ 38584 strings out of 467525
+ 762674 string characters out of 5418982
+ 1278852 words of memory out of 5000000
+ 65970 multiletter control sequences out of 15000+600000
+ 668497 words of font info for 291 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 98i,24n,108p,1943b,1053s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 98i,24n,108p,1943b,1442s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 ></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb>
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><
@@ -1807,10 +2100,10 @@ ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive
 texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb></usr/local/texlive/2026/te
 xmf-dist/fonts/type1/public/cm-super/sfti2488.pfb></usr/local/texlive/2026/texm
 f-dist/fonts/type1/public/cm-super/sfxc1095.pfb>
-Output written on out/main.pdf (90 pages, 1201080 bytes).
+Output written on out/main.pdf (105 pages, 1271381 bytes).
 PDF statistics:
- 1779 PDF objects out of 2073 (max. 8388607)
- 1527 compressed objects within 16 object streams
- 494 named destinations out of 1000 (max. 500000)
- 64206 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 1987 PDF objects out of 2073 (max. 8388607)
+ 1715 compressed objects within 18 object streams
+ 555 named destinations out of 1000 (max. 500000)
+ 64293 words of extra memory for PDF output out of 74296 (max. 10000000)
 
