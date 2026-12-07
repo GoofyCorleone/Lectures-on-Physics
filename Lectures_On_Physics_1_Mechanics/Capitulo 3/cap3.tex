@@ -465,5 +465,329 @@
 	Esta definición es la que sirve para el primer enunciado de la dinámica, y se puede reformular de una manera muy útil. Si un marco $S$ es inercial, cualquier otro marco $S'$ que se mueva respecto a $S$ con velocidad constante $\vec{V}$ también lo es (esto lo demostraremos más adelante).
 	
 	\subsection{Movimiento rectilíneo a velocidad constante}
+		
+		Para analizar el movimiento de aquí en adelante vamos a apoyarnos en gráficos $2D$ del tipo $x$-$t$, $v$-$t$, $a$-$t$, $v$-$x$ y $a$-$x$. En esta subsección y en la siguiente la partícula se mueve sobre una recta, que tomamos como el eje $x$, de modo que la posición, la velocidad y la aceleración son números con signo y cada vector se describe con su única componente.
+		
+		\begin{figure}[h]
+			\centering
+			\includegraphics[width=\linewidth]{Capitulo 3/Figuras/MRU}
+			\caption{Movimiento rectilíneo a velocidad constante. A la izquierda, el diagrama $v$-$t$ es una recta horizontal y el área bajo ella entre $t_1$ y $t_2$ es el desplazamiento $\Delta x=v_0\,\Delta t$. A la derecha, el diagrama $x$-$t$ es una recta cuya pendiente $\Delta x/\Delta t$ es la velocidad $v_0$, y que corta el eje vertical en la posición inicial $x_0$.}
+			\label{fig:MRU}
+		\end{figure}
+		
+		Con esto en mente, partimos de la \cref{fig:MRU}. Al ser la velocidad constante la aceleración es cero (\cref{def:Aceleracion}), así que solo tenemos dos gráficos, el de la velocidad y el de la posición. Sin aceleración no hay cambio de velocidad, y por eso el diagrama $v$-$t$ es una línea recta horizontal. La pregunta es entonces cómo cambia la posición. La vamos a contestar primero desde el punto de vista geométrico y luego con cálculo.
+		
+		El desplazamiento entre un instante inicial $t_0$ y un instante $t$ es el área bajo la curva $v$-$t$ en ese intervalo. Aquí la región es un rectángulo de base $t-t_0$ y altura $v_0$, y su área es $v_0(t-t_0)$. El área cuenta con signo: si $v_0<0$ el rectángulo está debajo del eje, el área es negativa y el desplazamiento es hacia $-x$. Si llamamos $x_0=x(t_0)$ a la posición inicial, entonces $x(t)-x_0=v_0(t-t_0)$ y
+		\begin{equation}\label{eq:MRUx}
+			x(t)=x_0+v_0\,(t-t_0)\;[\mathrm{m}],
+		\end{equation}
+		que con $t_0=0$, que es lo habitual, se escribe $x(t)=x_0+v_0t$. Es la recta de la derecha de la \cref{fig:MRU}, y su pendiente es $v_0$, como debe ser.
+		
+		La otra forma es usar el teorema fundamental del cálculo (\cref{teo:TFC}), que nos dice que
+		\begin{equation}
+			v(t)=\frac{dx(t)}{dt}\quad\Longrightarrow\quad x(t)-x(t_0)=\int_{t_0}^{t}v(t')\,dt',
+		\end{equation}
+		en donde aparece un tiempo primado $t'$ porque es la variable de integración y no la queremos confundir con el tiempo del sistema $t$, que es el límite superior. Dicho esto, la posición es la integral de una función constante,
+		\begin{equation}
+			x(t)=x_0+\int_{t_0}^{t}v_0\,dt'=x_0+v_0\,(t-t_0)\;[\mathrm{m}],
+		\end{equation}
+		que coincide con \eqref{eq:MRUx}. Obsérvese que el límite inferior da $-v_0t_0$ y no $+v_0t_0$, y que la constante $x_0$ no sale de la integral sino de la condición inicial, porque la integral solo calcula cambios de posición.
+		
+		No hay que confundir que la posición esté descrita por una línea recta en el diagrama $x$-$t$ con que el movimiento sea rectilíneo. Tienen que ver, pero son cosas distintas. En esta sección suponemos que el vector posición de la partícula es
+		\begin{equation*}
+			\vec{r}(t)=x(t)\,\hat{\imath}+0\,\hat{\jmath}+0\,\hat{k}\;[\mathrm{m}],
+		\end{equation*}
+		por lo que el movimiento está confinado al eje $x$, es decir, a la recta real, y no importa la forma explícita de $x(t)$: el movimiento siempre es rectilíneo. Que en este caso el diagrama $x$-$t$ sea una recta es consecuencia de que la velocidad es constante. Perfectamente podría ser una cúbica, $x(t)=ct^3$, con $v=3ct^2$ y $a=6ct$, y el movimiento seguiría siendo rectilíneo.
+		
+		\begin{ejemplo}{Un tren a velocidad constante}
+			Un tren pasa por $x_0=200\,[\mathrm{m}]$ con $v_0=30\,[\mathrm{m/s}]$ en el instante $t_0=0$. A los $12\,[\mathrm{s}]$ su posición es $x=200+30\cdot12=560\,[\mathrm{m}]$, y llega a $x=1000\,[\mathrm{m}]$ cuando $t=(1000-200)/30\approx26.7\,[\mathrm{s}]$. Si el mismo tren fuera en sentido contrario, con $v_0=-30\,[\mathrm{m/s}]$, a los $12\,[\mathrm{s}]$ estaría en $x=200-360=-160\,[\mathrm{m}]$, al otro lado del origen. El signo de $v_0$ solo dice hacia dónde se va.
+		\end{ejemplo}
+		
+	\subsection{Movimiento rectilíneo con aceleración constante}
+		
+		Ahora la aceleración es una constante $a_0\neq0$, y el diagrama $a$-$t$ es una recta horizontal (\cref{fig:MUA}, izquierda). Seguimos la misma lógica de antes, pero en dos pasos: de la aceleración a la velocidad, y de la velocidad a la posición. En cada uno miramos primero la geometría y después el cálculo.
+		
+		\begin{figure}[h]
+			\centering
+			\includegraphics[width=\linewidth]{Capitulo 3/Figuras/MUA}
+			\caption{Movimiento rectilíneo con aceleración constante. En el diagrama $a$-$t$ (izquierda) el área bajo la recta entre $t_1$ y $t_2$ es el cambio de velocidad $\Delta v$. En el diagrama $v$-$t$ (centro) la pendiente es la aceleración $a_0$ y el área es el desplazamiento $\Delta x$. En el diagrama $x$-$t$ (derecha) la curva es una parábola, y la pendiente de su tangente en cada instante es la velocidad $v(t)$.}
+			\label{fig:MUA}
+		\end{figure}
+		
+		Para la velocidad, el cambio $v(t)-v(t_0)$ es el área bajo la curva $a$-$t$, que es de nuevo un rectángulo de base $t-t_0$ y altura $a_0$. Con $v_0=v(t_0)$,
+		\begin{equation}\label{eq:MRUAv}
+			v(t)=v_0+a_0\,(t-t_0)\;\left[\frac{m}{s}\right].
+		\end{equation}
+		Con cálculo es lo mismo que hicimos con la posición. Como $a=dv/dt$, el teorema fundamental da
+		\begin{equation}
+			v(t)=v_0+\int_{t_0}^{t}a_0\,dt'=v_0+a_0\,(t-t_0)\; \left[\frac{m}{s}\right].
+		\end{equation}
+		Es una recta de pendiente $a_0$ y ordenada $v_0$ en $t_0$, que es el diagrama $v$-$t$ del centro de la \cref{fig:MUA}. De aquí en adelante tomamos $t_0=0$ para no cargar la notación, con lo cual $v(t)=v_0+a_0t$.
+		
+		Para la posición, el desplazamiento es el área bajo esa recta entre $0$ y $t$. La región es un trapecio con alturas $v_0$ y $v_0+a_0t$ y base $t$, y su área se puede ver de dos maneras. Como el trapecio es un rectángulo de altura $v_0$ más un triángulo de base $t$ y altura $a_0t$,
+		\begin{equation}
+			\Delta x=v_0t+\tfrac{1}{2}\,t\,(a_0t)=v_0t+\tfrac{1}{2}a_0t^2,
+		\end{equation}
+		o como el promedio de las dos alturas por la base, $\Delta x=\tfrac{1}{2}(v_0+v)\,t$, que da lo mismo. Con $x_0=x(0)$,
+		\begin{equation}\label{eq:MRUAx}
+			x(t)=x_0+v_0t+\tfrac{1}{2}a_0t^2\;[\mathrm{m}].
+		\end{equation}
+		Con cálculo, la posición es la integral de la velocidad, que ahora sí depende de $t'$,
+		\begin{equation}
+			x(t)=x_0+\int_0^{t}\left(v_0+a_0t'\right)dt'=x_0+v_0t+\tfrac{1}{2}a_0t^2 \; [m],
+		\end{equation}
+		y el factor $1/2$ que en la geometría era el área de un triángulo aparece aquí al integrar $t'$. La curva es una parábola, la de la derecha en la \cref{fig:MUA}, y su pendiente en cada instante, $dx/dt=v_0+a_0t$, es la velocidad de la ecuación \eqref{eq:MRUAv}, que es lo que dibuja la tangente de la figura. Si la partícula parte del reposo desde el origen, $x=\tfrac{1}{2}a_0t^2$, que es la relación de Galileo del cuadrado del tiempo con la que ya nos encontramos.
+		
+		A veces no nos interesa el tiempo. Se puede eliminar entre \eqref{eq:MRUAv} y \eqref{eq:MRUAx}. Con geometría, el desplazamiento es el área del trapecio, $\Delta x=\tfrac{1}{2}(v_0+v)\,t$, y de \eqref{eq:MRUAv} se tiene $t=(v-v_0)/a_0$, de modo que
+		\begin{equation}
+			\Delta x=\frac{(v+v_0)(v-v_0)}{2a_0}\quad\Longrightarrow\quad v^2=v_0^2+2a_0\,(x-x_0).\label{eq:MRUAvx}
+		\end{equation}
+		Con cálculo se llega usando la regla de la cadena, $a=\dfrac{dv}{dt}=\dfrac{dv}{dx}\dfrac{dx}{dt}=v\dfrac{dv}{dx}$, con lo que $a_0\,dx=v\,dv$ y, al integrar a ambos lados,
+		\begin{equation}
+			a_0\int_{x_0}^{x}dx'=\int_{v_0}^{v}v'\,dv'\quad\Longrightarrow\quad a_0\,(x-x_0)=\tfrac{1}{2}\left(v^2-v_0^2\right),
+		\end{equation}
+		que es lo mismo. Las ecuaciones \eqref{eq:MRUAv}, \eqref{eq:MRUAx} y \eqref{eq:MRUAvx} son las ecuaciones del movimiento rectilíneo con aceleración constante. Sirven siempre que $a_0$ sea realmente constante, y no valen, por ejemplo, para un resorte, cuya aceleración depende de la posición.
+		
+		\begin{ejemplo}{Newton y el coco}
+			Isaac Newton está sentado en el origen, con la cabeza a $h_p=1.7\,[\mathrm{m}]$ del suelo, y se da cuenta de que un coco se acaba de soltar de una rama a $y_0=6\,[\mathrm{m}]$ de altura. Como el genio que es, quiere saber cuándo le cae. Asume que la aceleración de la gravedad es constante y que el aire está tan calmado que el coco cae como en el vacío, de modo que $\vec{a}=(0,-g)$ y, con $v_{0y}=0$, las ecuaciones del movimiento rectilíneo con aceleración constante dan
+			\begin{equation}
+				v_y(t)=-gt\;[\mathrm{m/s}],\qquad y(t)=y_0-\tfrac{1}{2}gt^2\;[\mathrm{m}].
+			\end{equation}
+			El coco le pega en la cabeza cuando $y(t)=h_p$, es decir
+			\begin{equation}
+				t=\sqrt{\frac{2\,(y_0-h_p)}{g}}=\sqrt{\frac{2\,(4.3)}{9.8}}\approx0.94\,[\mathrm{s}],
+			\end{equation}
+			y en ese instante su velocidad es $v_y=-g\,t\approx-9.2\,[\mathrm{m/s}]$, o sea que llega a unos $33\,[\mathrm{km/h}]$. Con la \cref{eq:MRUAvx} se llega a lo mismo sin pasar por el tiempo: $v_y^2=2g\,(y_0-h_p)=84.3\,[\mathrm{m^2/s^2}]$. Como siempre, el signo negativo solo dice que el coco va hacia abajo.
+		\end{ejemplo}
+	
+	\subsection{Movimiento en dos dimensiones con aceleración constante}
 
-		Para analizar movimiento de aquí en adelante, vamos a apoyarnos de gráficos $2D$ del tipo $x-t$, $v-t$, $a-t$, $v-x$, $a-x$. 
+		Pasemos ahora al plano. La partícula se mueve en un plano $(x,y)$ y su posición es $\vec{r}(t)=x(t)\,\hat{\imath}+y(t)\,\hat{\jmath}$. Supongamos que existe una aceleración en ambas componentes y que las dos son constantes,
+		\begin{equation}
+			\vec{a}=a_x\,\hat{\imath}+a_y\,\hat{\jmath}=\text{cte}\;[\mathrm{m/s^2}].
+		\end{equation}
+		Lo primero es darnos cuenta de que no hay nada nuevo que inventar. Como derivar e integrar se hace componente a componente (\cref{def:Velocidad,def:Aceleracion}), la ecuación vectorial $\vec{a}=d\vec{v}/dt$ es en realidad dos ecuaciones independientes, una por cada eje,
+		\begin{equation}
+			\frac{dv_x}{dt}=a_x,\qquad \frac{dv_y}{dt}=a_y,
+		\end{equation}
+		y lo mismo para $v_x=dx/dt$ y $v_y=dy/dt$. Cada componente es entonces un movimiento rectilíneo con aceleración constante, de los que acabamos de resolver, y lo único que las conecta es que transcurren en el mismo tiempo $t$. Aplicando \eqref{eq:MRUAv} y \eqref{eq:MRUAx} a cada eje con $t_0=0$,
+		\begin{align}
+			v_x(t)&=v_{0x}+a_xt, & x(t)&=x_0+v_{0x}t+\tfrac{1}{2}a_xt^2,\\
+			v_y(t)&=v_{0y}+a_yt, & y(t)&=y_0+v_{0y}t+\tfrac{1}{2}a_yt^2,
+		\end{align}
+		que se pueden empaquetar en una sola expresión vectorial,
+		\begin{equation}\label{eq:MUA2D}
+			\vec{v}(t)=\vec{v}_0+\vec{a}\,t,\qquad \vec{r}(t)=\vec{r}_0+\vec{v}_0\,t+\tfrac{1}{2}\,\vec{a}\,t^2.
+		\end{equation}
+		Son las mismas ecuaciones de una dimensión, solo que ahora las letras son vectores. Esto es lo que Galileo entendió al descomponer un movimiento en dos que no se estorban, y que se conoce como \textit{independencia de los movimientos}. Hay que tener claro que no es un principio nuevo sino una consecuencia de que la derivada y la integral actúan componente a componente.
+
+		El análogo de la \cref{eq:MRUAvx}, que no involucra el tiempo, también se escribe vectorialmente. Si derivamos $\vec{v}\cdot\vec{v}$ respecto al tiempo, $d(v^2)/dt=2\,\vec{v}\cdot\vec{a}=2\,\vec{a}\cdot\dfrac{d\vec{r}}{dt}$, y como $\vec{a}$ es constante se integra directamente,
+		\begin{equation}
+			v^2=v_0^2+2\,\vec{a}\cdot(\vec{r}-\vec{r}_0).
+		\end{equation}
+
+		Respecto a la forma de la trayectoria, si $\vec{v}_0$ y $\vec{a}$ son paralelos el movimiento es rectilíneo, y es el caso que vimos antes. Si no lo son, la trayectoria se curva. Eliminando $t$ entre las dos componentes aparece una parábola, cuyo eje es paralelo a $\vec{a}$, y sobre este caso volveremos más adelante cuando $\vec{a}$ sea la aceleración de la gravedad. Por ahora basta con quedarnos con las ecuaciones \eqref{eq:MUA2D}.
+
+		\begin{ejemplo}{Una partícula con aceleración en ambos ejes}
+			Una partícula sale del origen con velocidad $\vec{v}_0=(1,\,3)\,[\mathrm{m/s}]$ y tiene una aceleración constante $\vec{a}=(2,\,-1)\,[\mathrm{m/s^2}]$, que es de magnitud $|\vec{a}|=\sqrt{5}\approx2.24\,[\mathrm{m/s^2}]$ y no es paralela a $\vec{v}_0$. De \eqref{eq:MUA2D},
+			\begin{equation}
+				\vec{v}(t)=(1+2t,\;3-t)\,[\mathrm{m/s}],\qquad \vec{r}(t)=\left(t+t^2,\;3t-\tfrac{1}{2}t^2\right)[\mathrm{m}].
+			\end{equation}
+			En $t=3\,[\mathrm{s}]$ la velocidad es $\vec{v}=(7,\,0)\,[\mathrm{m/s}]$ y la posición $\vec{r}=(12,\,4.5)\,[\mathrm{m}]$. La componente $y$ de la velocidad se anuló en ese instante, es decir, es donde la partícula alcanza su máxima altura, $y_{\max}=4.5\,[\mathrm{m}]$, pero la partícula no se detiene, porque $v_x$ sigue creciendo y su rapidez en ese instante es $7\,[\mathrm{m/s}]$. A partir de ahí $v_y$ se vuelve negativa y la partícula empieza a bajar mientras sigue avanzando hacia $+x$.
+		\end{ejemplo}
+
+		\subsection{Cinemática del tiro parabólico}
+		
+			\begin{figure}[h]
+				\centering
+				\includegraphics[width=0.8\linewidth]{Capitulo 3/Figuras/TiroParabolico}
+				\caption{Un cuerpo sale del punto $(x_0,y_0)$, en azul, con una velocidad inicial $\vec{v}_0$ que forma un ángulo $\theta$ con la horizontal, y describe una parábola hasta tocar el eje $x$.}
+				\label{fig:TiroParabolico}
+			\end{figure}
+			
+
+			Vamos a partir de una observación ¿cuál es la trayectoria que sigue una bala al ser disparada, un balón de fútbol al ser pateado? Lo que podemos ver en películas y en partidos es que, estas tienden a seguir una curva semejante a una parábola, claro está, no es una parábola perfecta, entre otras cosas por la resistencia del aire y por el efecto Magnus.\footnote{Cuando un cuerpo que gira sobre sí mismo se mueve a través de un fluido, aparece una fuerza perpendicular tanto a su velocidad como a su eje de giro, que es lo que se conoce como \textit{efecto Magnus}. El giro arrastra consigo el aire que está pegado a la superficie, de modo que la estela que deja el cuerpo se desvía hacia un lado y, por reacción, el cuerpo recibe una fuerza en sentido contrario. Por eso un balón pateado con efecto se curva hacia un lado, y una bola de golf con \textit{backspin} se sostiene más tiempo en el aire y llega más lejos de lo que predice la parábola ideal. Para una esfera la fuerza es aproximadamente proporcional a $\vec{\omega}\times\vec{v}$, con $\vec{\omega}$ la velocidad angular. Ya había sido observado por Newton en pelotas de tenis y por Benjamin Robins en balas de mosquete, y recibe su nombre de Heinrich Gustav Magnus, que lo estudió en 1852 \citep{magnus1853abweichung}. En estos apuntes lo vamos a ignorar.}
+
+			Con base en la \ref{fig:TiroParabolico} vamos a escribir todas las ecuaciones de movimiento, tanto en $x$ como en $y$ y vamos a suponer algo importante, lo cual nos va a cambiar todo el panorama y servirá para mostrar que \textbf{usar fórmulas está mal y ninguna fórmula es siempre correcta}, vamos a suponer que $x_0=0 , y_0=0$. Dicho esto, podemos descomponer la velocidad inicial $\vec{v}_0$ en sus componentes transversales como
+			\begin{align}
+				& v_{0x} = ||\vec{v}_0||\cos\theta\; \left[\frac{m}{s}\right],\\
+				& v_{0y} = ||\vec{v}_0||\sen\theta\; \left[\frac{m}{s}\right],
+			\end{align}
+			y las ecuaciones de movimiento son
+			\begin{align}
+				& x(t) =x_0 +  ||\vec{v}_0||t\cos\theta \; [m],\label{eq:xParab}\\
+				& y(t) = y_0 + ||\vec{v}_0||t\sen\theta - \frac{g}{2}t^2\; [m] \label{eq:yParab}.
+			\end{align}
+
+			Hasta el momento, la \Cref{eq:xParab} y \Cref{eq:yParab} no son más que casos particulares de lo que ya vimos del movimiento $2D$, y estamos tentados a pensar que la ecuación \ref{eq:yParab}  es la razón por la cual se le dice movimiento parabólico pero eso es falso, ya que esta ecuación es una parábola temporal, más no una espacial \textbf{no describe la parábola real de la partícula}. Tomando la hipótesis inicial podemso despejar de \ref{eq:xParab} el tiempo, como
+			\begin{equation*}
+				t = \frac{x}{||\vec{v}_0||\cos\theta}\;[s],
+			\end{equation*}
+			e introduciendo esto en la \Cref{eq:yParab} tenemos
+			\begin{equation}
+				\boxed{y(x) = x\tan\theta - \frac{g}{2||\vec{v}_0||^2\cos^2\theta}x^2\; [m],}
+			\end{equation}
+			la cual sí corresponde con la ecuación de una parábola espacial la cual podemos caracterizar completamente.
+
+				Para manejarla con más comodidad, escribamos $v_0\equiv\|\vec{v}_0\|$ y definamos las constantes
+				\begin{equation}
+					B=\tan\theta,\qquad A=\frac{g}{2v_0^2\cos^2\theta}>0,
+				\end{equation}
+				de modo que la trayectoria es $y(x)=Bx-Ax^2$. Mientras $v_0$ y $\theta$ no cambien, $A$ y $B$ son números fijos. Como $A>0$, el coeficiente de $x^2$ es negativo y la parábola abre hacia abajo, y como no hay término independiente, pasa por el origen, que es el punto de lanzamiento.
+
+				\begin{itemize}
+				\item El punto más alto de la trayectoria es donde la pendiente se anula. Derivamos respecto a $x$,
+				\begin{equation}
+					\frac{dy}{dx}=B-2Ax=0\quad\Longrightarrow\quad x_v=\frac{B}{2A}.
+				\end{equation}
+				Para saber si es un máximo o un mínimo miramos la segunda derivada,
+				\begin{equation}
+					\frac{d^2y}{dx^2}=-2A<0,
+				\end{equation}
+				que es negativa, así que es un máximo, como esperábamos de una parábola que abre hacia abajo. La altura en ese punto se obtiene reemplazando $x_v$ en $y(x)$,
+				\begin{equation}
+					y_v=B\,\frac{B}{2A}-A\left(\frac{B}{2A}\right)^2=\frac{B^2}{2A}-\frac{B^2}{4A}=\frac{B^2}{4A}.
+				\end{equation}
+				Si completamos el cuadrado se llega a lo mismo y queda la parábola escrita desde su vértice,
+				\begin{equation}\label{eq:ParabVertice}
+					y=-A\left(x^2-\frac{B}{A}x\right)=-A\left[\left(x-\frac{B}{2A}\right)^2-\frac{B^2}{4A^2}\right]=\frac{B^2}{4A}-A\left(x-\frac{B}{2A}\right)^2.
+				\end{equation}
+
+				\item Imponemos $y=0$ y factorizamos $x$,
+				\begin{equation}
+					Bx-Ax^2=x\,(B-Ax)=0\quad\Longrightarrow\quad x=0\quad\text{o}\quad x=\frac{B}{A}.
+				\end{equation}
+				La primera raíz es el lanzamiento y la segunda es el punto de caída. A esa distancia la llamamos alcance horizontal, $R=B/A$. Fijémonos en que $x_v=B/2A=R/2$, es decir, el punto más alto está justo a mitad del alcance, que es la simetría de la parábola.
+
+				\item Reemplazamos $A$ y $B$ en $R=B/A$. Dividir entre $A$ es multiplicar por su inverso,
+				\begin{equation}
+					R=\tan\theta\cdot\frac{2v_0^2\cos^2\theta}{g}.
+				\end{equation}
+				Escribimos $\tan\theta=\sen\theta/\cos\theta$ y simplificamos un $\cos\theta$,
+				\begin{equation}
+					R=\frac{\sen\theta}{\cos\theta}\cdot\frac{2v_0^2\cos^2\theta}{g}=\frac{2v_0^2}{g}\,\sen\theta\cos\theta.
+				\end{equation}
+				Con la identidad $\sen2\theta=2\sen\theta\cos\theta$,
+				\begin{equation}\boxed{R=\frac{v_0^2\sen2\theta}{g}\;[\mathrm{m}].}\end{equation}
+
+				\item Reemplazamos $A$ y $B$ en $H=y_v=B^2/4A$,
+				\begin{equation}
+					H=\tan^2\theta\cdot\frac{1}{4}\cdot\frac{2v_0^2\cos^2\theta}{g}=\frac{v_0^2}{2g}\,\tan^2\theta\cos^2\theta.
+				\end{equation}
+				Como $\tan^2\theta\cos^2\theta=\sen^2\theta$,
+				\begin{equation}\boxed{H=\frac{v_0^2\sen^2\theta}{2g}\;[\mathrm{m}].}\end{equation}
+
+				\item Usamos ahora las ecuaciones en el tiempo. En $x$ el movimiento es uniforme, así que la partícula recorre $R$ en un tiempo $T$ que cumple $R=v_0\cos\theta\;T$. Despejamos y reemplazamos $R$,
+				\begin{equation}
+					T=\frac{R}{v_0\cos\theta}=\frac{2v_0^2\sen\theta\cos\theta}{g\,v_0\cos\theta}=\frac{2v_0\sen\theta}{g},
+				\end{equation}
+				\begin{equation}\boxed{T=\frac{2\,v_0\sen\theta}{g}\;[\mathrm{s}].}\end{equation}
+				Lo podemos verificar por otro camino. Imponemos $y=0$ en la \cref{eq:yParab} con $y_0=0$ y factorizamos $t$,
+				\begin{equation}
+					v_0t\sen\theta-\frac{g}{2}t^2=t\left(v_0\sen\theta-\frac{g}{2}t\right)=0\quad\Longrightarrow\quad t=0\quad\text{o}\quad t=\frac{2v_0\sen\theta}{g},
+				\end{equation}
+				y obtenemos el mismo $T$. Ahora bien, el punto más alto también se puede hallar en el tiempo, derivando $y(t)$ e igualando a cero, lo cual equivale a decir que $v_y=0$,
+				\begin{equation}
+					\frac{dy}{dt}=v_0\sen\theta-gt=0\quad\Longrightarrow\quad t_s=\frac{v_0\sen\theta}{g}=\frac{T}{2},
+				\end{equation}
+				con $d^2y/dt^2=-g<0$, es decir, un máximo. El tiempo de subida es la mitad del de vuelo. Reemplazando $t_s$ en $y(t)$ comprobamos la altura,
+				\begin{equation}
+					y(t_s)=v_0\sen\theta\cdot\frac{v_0\sen\theta}{g}-\frac{g}{2}\left(\frac{v_0\sen\theta}{g}\right)^2=\frac{v_0^2\sen^2\theta}{g}-\frac{v_0^2\sen^2\theta}{2g}=\frac{v_0^2\sen^2\theta}{2g},
+				\end{equation}
+				que coincide con $H$. Notemos que $T$ solo depende de la componente vertical de la velocidad, que es lo que dice la independencia de los movimientos.
+
+				\item Ahora fijamos la rapidez $v_0$ y dejamos que el ángulo varíe. El alcance $R(\theta)=(v_0^2/g)\sen2\theta$ es una función de $\theta$ en el intervalo $0<\theta<90^\circ$, y para hallar su máximo la derivamos. Por la regla de la cadena, la derivada de $\sen2\theta$ es $2\cos2\theta$,
+				\begin{equation}
+					\frac{dR}{d\theta}=\frac{2v_0^2}{g}\cos2\theta=0\quad\Longrightarrow\quad\cos2\theta=0.
+				\end{equation}
+				Como $2\theta$ está entre $0$ y $180^\circ$, el coseno solo se anula en $2\theta=90^\circ$, es decir, $\theta=45^\circ$. Para confirmar que es un máximo derivamos otra vez,
+				\begin{equation}
+					\frac{d^2R}{d\theta^2}=-\frac{4v_0^2}{g}\sen2\theta,\qquad \left.\frac{d^2R}{d\theta^2}\right|_{45^\circ}=-\frac{4v_0^2}{g}<0,
+				\end{equation}
+				que es negativa, y por lo tanto
+				\begin{equation}\boxed{\theta_R=45^\circ,\qquad R_{\max}=\frac{v_0^2}{g}\sen90^\circ=\frac{v_0^2}{g}.}\end{equation}
+				Además, como $\sen2\theta=\sen(180^\circ-2\theta)$ y $180^\circ-2\theta=2\,(90^\circ-\theta)$, dos ángulos complementarios, $\theta$ y $90^\circ-\theta$, dan el mismo alcance, aunque no la misma altura ni el mismo tiempo de vuelo, y el más alto tarda más en caer.
+
+				\item Hacemos lo mismo con $H(\theta)=(v_0^2/2g)\sen^2\theta$. La derivada de $\sen^2\theta$ es $2\sen\theta\cos\theta=\sen2\theta$,
+				\begin{equation}
+					\frac{dH}{d\theta}=\frac{v_0^2}{2g}\,2\sen\theta\cos\theta=\frac{v_0^2}{2g}\sen2\theta=0\quad\Longrightarrow\quad\sen2\theta=0,
+				\end{equation}
+				que en $[0,\,90^\circ]$ se cumple en $\theta=0$ y en $\theta=90^\circ$. La segunda derivada es
+				\begin{equation}
+					\frac{d^2H}{d\theta^2}=\frac{v_0^2}{g}\cos2\theta,
+				\end{equation}
+				que en $\theta=0$ vale $v_0^2/g>0$, un mínimo, y en $\theta=90^\circ$ vale $-v_0^2/g<0$, un máximo. Entonces
+				\begin{equation}\boxed{\theta_H=90^\circ,\qquad H_{\max}=\frac{v_0^2}{2g}.}\end{equation}
+				Es el lanzamiento vertical, para el cual el alcance es nulo, y el tiempo de vuelo también es el mayor posible, pues $dT/d\theta=2v_0\cos\theta/g>0$ en todo el intervalo, de modo que $T$ crece hasta $\theta=90^\circ$, donde $T=2v_0/g$. No existe entonces un ángulo que maximice todo a la vez, y hay que escoger qué se quiere. Con $\theta=45^\circ$, $\sen^245^\circ=1/2$ y por eso $H=v_0^2/4g=R_{\max}/4$.
+
+				\item De la \cref{eq:ParabVertice}, pasando $A$ a dividir, $\left(x-R/2\right)^2=-\tfrac{1}{A}\,(y-H)$. Comparando con la forma estándar de una parábola que abre hacia abajo, $(x-x_v)^2=-4p\,(y-y_v)$, se lee $4p=1/A$, es decir, $p=1/4A=v_0^2\cos^2\theta/2g$. El foco está en $(R/2,\,H-p)$ y la directriz es la recta $y=H+p$.
+
+				\item Como la componente horizontal no cambia, $v_x=v_0\cos\theta$, y la vertical en $t=T$ es $v_y=v_0\sen\theta-g\,\dfrac{2v_0\sen\theta}{g}=-v_0\sen\theta$. La rapidez es $\sqrt{v_0^2\cos^2\theta+v_0^2\sen^2\theta}=v_0$, la misma con que salió, y el ángulo es $-\theta$ respecto a la horizontal.
+				\end{itemize}
+
+				\begin{ejemplo}{Dos ángulos, el mismo alcance}
+					Una piedra sale del suelo con $v_0=20\,[\mathrm{m/s}]$ y tomamos $g=9.8\,[\mathrm{m/s^2}]$. Para $\theta=30^\circ$,
+					\begin{equation}
+						T=\frac{2(20)\sen30^\circ}{9.8}\approx2.04\,[\mathrm{s}],\quad R=\frac{20^2\sen60^\circ}{9.8}\approx35.3\,[\mathrm{m}],\quad H=\frac{20^2\sen^2 30^\circ}{2(9.8)}\approx5.10\,[\mathrm{m}].
+					\end{equation}
+					Para el ángulo complementario $\theta=60^\circ$ el alcance es el mismo, $R\approx35.3\,[\mathrm{m}]$, pero $T\approx3.54\,[\mathrm{s}]$ y $H\approx15.3\,[\mathrm{m}]$, es decir, llega al mismo punto pero por una trayectoria mucho más alta. El alcance máximo con esa rapidez sería $R_{\max}=20^2/9.8\approx40.8\,[\mathrm{m}]$, con $\theta=45^\circ$.
+				\end{ejemplo}
+
+				Todo lo anterior supone $x_0=y_0=0$, y la pregunta natural es qué cambia cuando el cuerpo no sale del origen, como en la \cref{fig:TiroParabolico}. Volvemos a las ecuaciones de movimiento completas, con $x_0$ y $y_0$ arbitrarios,
+				\begin{align}
+					x(t)&=x_0+v_0\cos\theta\;t,\\
+					y(t)&=y_0+v_0\sen\theta\;t-\frac{g}{2}t^2,
+				\end{align}
+				y suponemos que el suelo sigue siendo $y=0$. Lo primero es la trayectoria. Despejamos $t=(x-x_0)/(v_0\cos\theta)$ de la primera y la reemplazamos en la segunda,
+				\begin{equation}
+					y(x)=y_0+(x-x_0)\tan\theta-\frac{g}{2v_0^2\cos^2\theta}\,(x-x_0)^2.
+				\end{equation}
+				Es la misma parábola de antes, solo que desplazada: basta cambiar $x$ por $x-x_0$ y $y$ por $y-y_0$. Por eso el vértice, la concavidad y el eje de simetría se conservan, y las cantidades que miden respecto al punto de salida no cambian. El vértice queda en
+				\begin{equation}
+					x_v=x_0+\frac{v_0^2\sen\theta\cos\theta}{g}=x_0+\frac{v_0^2\sen2\theta}{2g},\qquad y_{\max}=y_0+\frac{v_0^2\sen^2\theta}{2g},
+				\end{equation}
+				y el tiempo de subida sigue siendo $t_s=v_0\sen\theta/g$, porque sale de $v_y=v_0\sen\theta-gt=0$, que no depende de $y_0$. Es decir, la altura que sube sobre el punto de lanzamiento es la misma, y lo único que hay que sumar es $y_0$.
+
+				Lo que sí cambia es la caída, porque ahora el cuerpo tiene que bajar $y_0$ más. Imponemos $y(t)=0$,
+				\begin{equation}
+					-\frac{g}{2}t^2+v_0\sen\theta\;t+y_0=0.
+				\end{equation}
+				Multiplicamos por $-2/g$ para que quede $t^2-\dfrac{2v_0\sen\theta}{g}\,t-\dfrac{2y_0}{g}=0$ y usamos la fórmula cuadrática,
+				\begin{equation}
+					t=\frac{1}{2}\left[\frac{2v_0\sen\theta}{g}\pm\sqrt{\frac{4v_0^2\sen^2\theta}{g^2}+\frac{8y_0}{g}}\right]=\frac{v_0\sen\theta\pm\sqrt{v_0^2\sen^2\theta+2gy_0}}{g}.
+				\end{equation}
+				Si $y_0>0$ la raíz es mayor que $v_0\sen\theta$ con el signo $+$ y es negativa con el signo $-$, que corresponde a un tiempo anterior al lanzamiento y se descarta. Entonces
+				\begin{equation}\boxed{T=\frac{v_0\sen\theta+\sqrt{v_0^2\sen^2\theta+2gy_0}}{g}\;[\mathrm{s}],}\end{equation}
+				que para $y_0=0$ se reduce a $2v_0\sen\theta/g$, como debe ser. El alcance, medido desde $x_0$, es $R=v_0\cos\theta\;T$, es decir,
+				\begin{equation}\boxed{R=\frac{v_0\cos\theta}{g}\left(v_0\sen\theta+\sqrt{v_0^2\sen^2\theta+2gy_0}\right)\;[\mathrm{m}],}\end{equation}
+				y el cuerpo cae en $x=x_0+R$. Desaparece la simetría, porque la rama descendente es más larga que la ascendente, y la rapidez de llegada ya no es $v_0$, sino que por la \cref{eq:MRUAvx} aplicada al eje $y$, $v_y^2=v_0^2\sen^2\theta+2gy_0$ y $v^2=v_0^2+2gy_0$.
+
+				Veamos ahora cuál es el ángulo de máximo alcance. Derivar directamente $R(\theta)$ es posible, pero la raíz hace el álgebra muy larga. Es más sencillo usar la condición de caída como una ecuación que relaciona $R$ y $\theta$ y derivarla implícitamente. Un cuerpo que cae en $x=x_0+R$ cumple $y(R)=0$, y con $1/\cos^2\theta=1+\tan^2\theta$,
+				\begin{equation}
+					F(R,\theta)\equiv y_0+R\tan\theta-\frac{gR^2}{2v_0^2\cos^2\theta}=0.
+				\end{equation}
+				Esta ecuación define $R$ como función de $\theta$. Derivamos respecto a $\theta$ con la regla de la cadena, recordando que $R$ depende de $\theta$,
+				\begin{equation}
+					\frac{\partial F}{\partial R}\frac{dR}{d\theta}+\frac{\partial F}{\partial\theta}=0\quad\Longrightarrow\quad\frac{dR}{d\theta}=-\frac{\partial F/\partial\theta}{\partial F/\partial R}.
+				\end{equation}
+				El alcance es máximo cuando $dR/d\theta=0$, es decir cuando $\partial F/\partial\theta=0$ (con $\partial F/\partial R\neq0$). Como $d(\tan\theta)/d\theta=1/\cos^2\theta$ y $d(1/\cos^2\theta)/d\theta=2\sen\theta/\cos^3\theta$,
+				\begin{equation}
+					\frac{\partial F}{\partial\theta}=\frac{R}{\cos^2\theta}-\frac{gR^2\sen\theta}{v_0^2\cos^3\theta}=0\quad\Longrightarrow\quad 1=\frac{gR\tan\theta}{v_0^2}\quad\Longrightarrow\quad R=\frac{v_0^2}{g\tan\theta}.
+				\end{equation}
+				Esto nos da $R$ en el máximo, y ahora lo reemplazamos en $F=0$. El tercer término se vuelve $\dfrac{g}{2v_0^2\cos^2\theta}\cdot\dfrac{v_0^4}{g^2\tan^2\theta}=\dfrac{v_0^2}{2g\sen^2\theta}$, usando $\cos^2\theta\tan^2\theta=\sen^2\theta$, y el segundo es $v_0^2/g$, de modo que
+				\begin{equation}
+					y_0+\frac{v_0^2}{g}-\frac{v_0^2}{2g\sen^2\theta}=0\quad\Longrightarrow\quad\sen^2\theta=\frac{v_0^2}{2\,(v_0^2+gy_0)}.
+				\end{equation}
+				Con $\tan^2\theta=\sen^2\theta/(1-\sen^2\theta)$ se puede escribir también como
+				\begin{equation}\boxed{\tan\theta_R=\frac{v_0}{\sqrt{v_0^2+2gy_0}},\qquad R_{\max}=\frac{v_0^2}{g\tan\theta_R}=\frac{v_0}{g}\sqrt{v_0^2+2gy_0}.}\end{equation}
+				Si $y_0=0$ se tiene $\tan\theta_R=1$, es decir $45^\circ$, y $R_{\max}=v_0^2/g$, que es lo que obtuvimos. Pero apenas $y_0>0$ el denominador es mayor que el numerador y $\tan\theta_R<1$, así que $\theta_R<45^\circ$, y el ángulo óptimo es cada vez menor cuanto más alto se lance, de modo que $\theta_R\to0$ cuando $y_0\to\infty$. La intuición es que, como el cuerpo cae más tiempo, le sirve más una trayectoria tendida, que aprovecha esa caída extra. Si en cambio el cuerpo aterriza en un punto más alto que el de salida, lo que en las fórmulas equivale a $y_0<0$ con $v_0^2+2gy_0>0$, el ángulo óptimo es mayor que $45^\circ$. Así que $45^\circ$ es un caso particular, el de salir y llegar a la misma altura, y no una regla general.
+
+				Para la altura máxima respecto al suelo, $y_{\max}=y_0+v_0^2\sen^2\theta/2g$ sigue creciendo con $\theta$, y sigue siendo máxima en $\theta_H=90^\circ$, con $y_{\max}=y_0+v_0^2/2g$.
+
+				\begin{ejemplo}{Lanzar desde una altura}
+					Una piedra sale de $y_0=10\,[\mathrm{m}]$ con $v_0=20\,[\mathrm{m/s}]$, y $g=9.8\,[\mathrm{m/s^2}]$. Entonces $v_0^2+2gy_0=400+196=596\,[\mathrm{m^2/s^2}]$, y
+					\begin{equation}
+						\tan\theta_R=\frac{20}{\sqrt{596}}\approx0.819\quad\Longrightarrow\quad\theta_R\approx39.3^\circ,\qquad R_{\max}=\frac{20}{9.8}\sqrt{596}\approx49.8\,[\mathrm{m}].
+					\end{equation}
+					Con $45^\circ$, el tiempo de vuelo es $T=\left(14.14+\sqrt{200+196}\right)/9.8\approx3.47\,[\mathrm{s}]$ y el alcance es $R=14.14\,(3.47)\approx49.1\,[\mathrm{m}]$, menor que el máximo. La diferencia es pequeña, porque cerca del máximo $R$ varía poco con $\theta$, pero existe, y crece con $y_0$.
+				\end{ejemplo}
