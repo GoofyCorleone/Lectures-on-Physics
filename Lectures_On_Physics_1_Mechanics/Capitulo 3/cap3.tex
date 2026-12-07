@@ -606,188 +606,299 @@
 			\end{figure}
 			
 
-			Vamos a partir de una observación ¿cuál es la trayectoria que sigue una bala al ser disparada, un balón de fútbol al ser pateado? Lo que podemos ver en películas y en partidos es que, estas tienden a seguir una curva semejante a una parábola, claro está, no es una parábola perfecta, entre otras cosas por la resistencia del aire y por el efecto Magnus.\footnote{Cuando un cuerpo que gira sobre sí mismo se mueve a través de un fluido, aparece una fuerza perpendicular tanto a su velocidad como a su eje de giro, que es lo que se conoce como \textit{efecto Magnus}. El giro arrastra consigo el aire que está pegado a la superficie, de modo que la estela que deja el cuerpo se desvía hacia un lado y, por reacción, el cuerpo recibe una fuerza en sentido contrario. Por eso un balón pateado con efecto se curva hacia un lado, y una bola de golf con \textit{backspin} se sostiene más tiempo en el aire y llega más lejos de lo que predice la parábola ideal. Para una esfera la fuerza es aproximadamente proporcional a $\vec{\omega}\times\vec{v}$, con $\vec{\omega}$ la velocidad angular. Ya había sido observado por Newton en pelotas de tenis y por Benjamin Robins en balas de mosquete, y recibe su nombre de Heinrich Gustav Magnus, que lo estudió en 1852 \citep{magnus1853abweichung}. En estos apuntes lo vamos a ignorar.}
+			Partamos de una observación: ¿cuál es la trayectoria que sigue una bala al ser disparada o un balón de fútbol al ser pateado? Lo que vemos en películas y en partidos es que estos tienden a seguir una curva semejante a una parábola. Claro está, no es una parábola perfecta, entre otras cosas por la resistencia del aire y por el efecto Magnus.\footnote{Cuando un cuerpo que gira sobre sí mismo se mueve a través de un fluido, aparece una fuerza perpendicular tanto a su velocidad como a su eje de giro, que es lo que se conoce como \textit{efecto Magnus}. El giro arrastra consigo el aire que está pegado a la superficie, de modo que la estela que deja el cuerpo se desvía hacia un lado y, por reacción, el cuerpo recibe una fuerza en sentido contrario. Por eso un balón pateado con efecto se curva hacia un lado, y una bola de golf con \textit{backspin} se sostiene más tiempo en el aire y llega más lejos de lo que predice la parábola ideal. Para una esfera la fuerza es aproximadamente proporcional a $\vec{\omega}\times\vec{v}$, con $\vec{\omega}$ la velocidad angular. Ya había sido observado por Newton en pelotas de tenis y por Benjamin Robins en balas de mosquete, y recibe su nombre de Heinrich Gustav Magnus, que lo estudió en 1852 \citep{magnus1853abweichung}. En estos apuntes lo vamos a ignorar.}
 
-			Con base en la \ref{fig:TiroParabolico} vamos a escribir todas las ecuaciones de movimiento, tanto en $x$ como en $y$ y vamos a suponer algo importante, lo cual nos va a cambiar todo el panorama y servirá para mostrar que \textbf{usar fórmulas está mal y ninguna fórmula es siempre correcta}, vamos a suponer que $x_0=0 , y_0=0$. Dicho esto, podemos descomponer la velocidad inicial $\vec{v}_0$ en sus componentes transversales como
+			Con base en la \cref{fig:TiroParabolico} vamos a escribir las ecuaciones de movimiento, tanto en $x$ como en $y$, suponiendo que la única aceleración es la de la gravedad, $\vec{a}=-g\,\hat{\jmath}$ con $g\approx9.8\,[\mathrm{m/s^2}]$. Además vamos a suponer algo importante, que nos cambia todo el panorama y que servirá para mostrar que \textbf{usar fórmulas sin saber de dónde salen está mal, porque ninguna fórmula es siempre correcta}: vamos a suponer que $x_0=0$ y $y_0=0$. Dicho esto, podemos descomponer la velocidad inicial $\vec{v}_0$ en sus componentes rectangulares como
 			\begin{align}
-				& v_{0x} = ||\vec{v}_0||\cos\theta\; \left[\frac{m}{s}\right],\\
-				& v_{0y} = ||\vec{v}_0||\sen\theta\; \left[\frac{m}{s}\right],
+				& v_{0x} = \|\vec{v}_0\|\cos\theta\;[\mathrm{m/s}],\\
+				& v_{0y} = \|\vec{v}_0\|\sen\theta\;[\mathrm{m/s}],
 			\end{align}
-			y las ecuaciones de movimiento son
+			y las ecuaciones de movimiento, que por ahora escribimos en general, son
 			\begin{align}
-				& x(t) =x_0 +  ||\vec{v}_0||t\cos\theta \; [m],\label{eq:xParab}\\
-				& y(t) = y_0 + ||\vec{v}_0||t\sen\theta - \frac{g}{2}t^2\; [m] \label{eq:yParab}.
+				& x(t) =x_0 + \|\vec{v}_0\|\,t\cos\theta\;[\mathrm{m}],\label{eq:xParab}\\
+				& y(t) = y_0 + \|\vec{v}_0\|\,t\sen\theta - \frac{g}{2}t^2\;[\mathrm{m}].\label{eq:yParab}
 			\end{align}
 
-			Hasta el momento, la \Cref{eq:xParab} y \Cref{eq:yParab} no son más que casos particulares de lo que ya vimos del movimiento $2D$, y estamos tentados a pensar que la ecuación \ref{eq:yParab}  es la razón por la cual se le dice movimiento parabólico pero eso es falso, ya que esta ecuación es una parábola temporal, más no una espacial \textbf{no describe la parábola real de la partícula}. Tomando la hipótesis inicial podemso despejar de \ref{eq:xParab} el tiempo, como
+			Hasta el momento, las \cref{eq:xParab,eq:yParab} no son más que un caso particular del movimiento en dos dimensiones con aceleración constante que ya vimos, con $a_x=0$ y $a_y=-g$, y estamos tentados a pensar que la \cref{eq:yParab} es la razón por la cual se le dice movimiento parabólico. Eso es falso, ya que esta ecuación es una parábola temporal, mas no espacial, es decir, \textbf{no describe la trayectoria real de la partícula}, sino cómo cambia su altura con el tiempo. Tomando la hipótesis inicial, $x_0=0$, podemos despejar el tiempo de la \cref{eq:xParab} como
 			\begin{equation*}
-				t = \frac{x}{||\vec{v}_0||\cos\theta}\;[s],
+				t = \frac{x}{\|\vec{v}_0\|\cos\theta}\;[\mathrm{s}],
 			\end{equation*}
-			e introduciendo esto en la \Cref{eq:yParab} tenemos
+			e introduciéndolo en la \cref{eq:yParab}, con $y_0=0$, tenemos
 			\begin{equation}
-				\boxed{y(x) = x\tan\theta - \frac{g}{2||\vec{v}_0||^2\cos^2\theta}x^2\; [m],}
+				\boxed{y(x) = x\tan\theta - \frac{g}{2\|\vec{v}_0\|^2\cos^2\theta}\,x^2\;[\mathrm{m}],}
 			\end{equation}
-			la cual sí corresponde con la ecuación de una parábola espacial la cual podemos caracterizar completamente.
+			que sí es una parábola en el plano $xy$, la trayectoria que de verdad recorre la partícula, y que podemos caracterizar completamente.
 
-				Para manejarla con más comodidad, escribamos $v_0\equiv\|\vec{v}_0\|$ y definamos las constantes
+			Para manejarla con más comodidad, escribamos $v_0\equiv\|\vec{v}_0\|$ y definamos las constantes
+			\begin{equation}
+				B=\tan\theta,\qquad A=\frac{g}{2v_0^2\cos^2\theta}>0,
+			\end{equation}
+			de modo que la trayectoria es $y(x)=Bx-Ax^2$. Mientras $v_0$ y $\theta$ no cambien, $A$ y $B$ son números fijos. Como $A>0$, el coeficiente de $x^2$ es negativo y la parábola abre hacia abajo, y como no hay término independiente, pasa por el origen, que es el punto de lanzamiento.
+
+			\begin{itemize}
+			\item El punto más alto de la trayectoria es donde la pendiente se anula. Derivamos respecto a $x$,
+			\begin{equation}
+				\frac{dy}{dx}=B-2Ax=0\quad\Longrightarrow\quad x_v=\frac{B}{2A}.
+			\end{equation}
+			Para saber si es un máximo o un mínimo miramos la segunda derivada,
+			\begin{equation}
+				\frac{d^2y}{dx^2}=-2A<0,
+			\end{equation}
+			que es negativa, así que es un máximo, como esperábamos de una parábola que abre hacia abajo. La altura en ese punto se obtiene reemplazando $x_v$ en $y(x)$,
+			\begin{equation}
+				y_v=B\,\frac{B}{2A}-A\left(\frac{B}{2A}\right)^2=\frac{B^2}{2A}-\frac{B^2}{4A}=\frac{B^2}{4A}.
+			\end{equation}
+			Si completamos el cuadrado se llega a lo mismo y queda la parábola escrita desde su vértice,
+			\begin{equation}\label{eq:ParabVertice}
+				y=-A\left(x^2-\frac{B}{A}x\right)=-A\left[\left(x-\frac{B}{2A}\right)^2-\frac{B^2}{4A^2}\right]=\frac{B^2}{4A}-A\left(x-\frac{B}{2A}\right)^2.
+			\end{equation}
+
+			\item Imponemos $y=0$ y factorizamos $x$,
+			\begin{equation}
+				Bx-Ax^2=x\,(B-Ax)=0\quad\Longrightarrow\quad x=0\quad\text{o}\quad x=\frac{B}{A}.
+			\end{equation}
+			La primera raíz es el lanzamiento y la segunda es el punto de caída. A esa distancia la llamamos alcance horizontal, $R=B/A$. Fijémonos en que $x_v=B/2A=R/2$, es decir, el punto más alto está justo a mitad del alcance, que es la simetría de la parábola.
+
+			\item Reemplazamos $A$ y $B$ en $R=B/A$. Dividir entre $A$ es multiplicar por su inverso,
+			\begin{equation}
+				R=\tan\theta\cdot\frac{2v_0^2\cos^2\theta}{g}.
+			\end{equation}
+			Escribimos $\tan\theta=\sen\theta/\cos\theta$ y simplificamos un $\cos\theta$,
+			\begin{equation}
+				R=\frac{\sen\theta}{\cos\theta}\cdot\frac{2v_0^2\cos^2\theta}{g}=\frac{2v_0^2}{g}\,\sen\theta\cos\theta.
+			\end{equation}
+			Con la identidad $\sen2\theta=2\sen\theta\cos\theta$,
+			\begin{equation}\boxed{R=\frac{v_0^2\sen2\theta}{g}\;[\mathrm{m}].}\end{equation}
+
+			\item Reemplazamos $A$ y $B$ en $H=y_v=B^2/4A$,
+			\begin{equation}
+				H=\tan^2\theta\cdot\frac{1}{4}\cdot\frac{2v_0^2\cos^2\theta}{g}=\frac{v_0^2}{2g}\,\tan^2\theta\cos^2\theta.
+			\end{equation}
+			Como $\tan^2\theta\cos^2\theta=\sen^2\theta$,
+			\begin{equation}\boxed{H=\frac{v_0^2\sen^2\theta}{2g}\;[\mathrm{m}].}\end{equation}
+
+			\item Usamos ahora las ecuaciones en el tiempo. En $x$ el movimiento es uniforme, así que la partícula recorre $R$ en un tiempo $T$ que cumple $R=v_0\cos\theta\;T$. Despejamos y reemplazamos $R$,
+			\begin{equation}
+				T=\frac{R}{v_0\cos\theta}=\frac{2v_0^2\sen\theta\cos\theta}{g\,v_0\cos\theta}=\frac{2v_0\sen\theta}{g},
+			\end{equation}
+			\begin{equation}\boxed{T=\frac{2\,v_0\sen\theta}{g}\;[\mathrm{s}].}\end{equation}
+			Lo podemos verificar por otro camino. Imponemos $y=0$ en la \cref{eq:yParab} con $y_0=0$ y factorizamos $t$,
+			\begin{equation}
+				v_0t\sen\theta-\frac{g}{2}t^2=t\left(v_0\sen\theta-\frac{g}{2}t\right)=0\quad\Longrightarrow\quad t=0\quad\text{o}\quad t=\frac{2v_0\sen\theta}{g},
+			\end{equation}
+			y obtenemos el mismo $T$. Ahora bien, el punto más alto también se puede hallar en el tiempo, derivando $y(t)$ e igualando a cero, lo cual equivale a decir que $v_y=0$,
+			\begin{equation}
+				\frac{dy}{dt}=v_0\sen\theta-gt=0\quad\Longrightarrow\quad t_s=\frac{v_0\sen\theta}{g}=\frac{T}{2},
+			\end{equation}
+			con $d^2y/dt^2=-g<0$, es decir, un máximo. El tiempo de subida es la mitad del de vuelo. Reemplazando $t_s$ en $y(t)$ comprobamos la altura,
+			\begin{equation}
+				y(t_s)=v_0\sen\theta\cdot\frac{v_0\sen\theta}{g}-\frac{g}{2}\left(\frac{v_0\sen\theta}{g}\right)^2=\frac{v_0^2\sen^2\theta}{g}-\frac{v_0^2\sen^2\theta}{2g}=\frac{v_0^2\sen^2\theta}{2g},
+			\end{equation}
+			que coincide con $H$. Notemos que $T$ solo depende de la componente vertical de la velocidad, que es lo que dice la independencia de los movimientos.
+
+			\item Ahora fijamos la rapidez $v_0$ y dejamos que el ángulo varíe. El alcance $R(\theta)=(v_0^2/g)\sen2\theta$ es una función de $\theta$ en el intervalo $0<\theta<90^\circ$, y para hallar su máximo la derivamos. Por la regla de la cadena, la derivada de $\sen2\theta$ es $2\cos2\theta$,
+			\begin{equation}
+				\frac{dR}{d\theta}=\frac{2v_0^2}{g}\cos2\theta=0\quad\Longrightarrow\quad\cos2\theta=0.
+			\end{equation}
+			Como $2\theta$ está entre $0$ y $180^\circ$, el coseno solo se anula en $2\theta=90^\circ$, es decir, $\theta=45^\circ$. Para confirmar que es un máximo derivamos otra vez,
+			\begin{equation}
+				\frac{d^2R}{d\theta^2}=-\frac{4v_0^2}{g}\sen2\theta,\qquad \left.\frac{d^2R}{d\theta^2}\right|_{45^\circ}=-\frac{4v_0^2}{g}<0,
+			\end{equation}
+			que es negativa, y por lo tanto
+			\begin{equation}\boxed{\theta_R=45^\circ,\qquad R_{\max}=\frac{v_0^2}{g}\sen90^\circ=\frac{v_0^2}{g}.}\end{equation}
+			Además, como $\sen2\theta=\sen(180^\circ-2\theta)$ y $180^\circ-2\theta=2\,(90^\circ-\theta)$, dos ángulos complementarios, $\theta$ y $90^\circ-\theta$, dan el mismo alcance, aunque no la misma altura ni el mismo tiempo de vuelo, y el más alto tarda más en caer.
+
+			\item Hacemos lo mismo con $H(\theta)=(v_0^2/2g)\sen^2\theta$. La derivada de $\sen^2\theta$ es $2\sen\theta\cos\theta=\sen2\theta$,
+			\begin{equation}
+				\frac{dH}{d\theta}=\frac{v_0^2}{2g}\,2\sen\theta\cos\theta=\frac{v_0^2}{2g}\sen2\theta=0\quad\Longrightarrow\quad\sen2\theta=0,
+			\end{equation}
+			que en $[0,\,90^\circ]$ se cumple en $\theta=0$ y en $\theta=90^\circ$. La segunda derivada es
+			\begin{equation}
+				\frac{d^2H}{d\theta^2}=\frac{v_0^2}{g}\cos2\theta,
+			\end{equation}
+			que en $\theta=0$ vale $v_0^2/g>0$, un mínimo, y en $\theta=90^\circ$ vale $-v_0^2/g<0$, un máximo. Entonces
+			\begin{equation}\boxed{\theta_H=90^\circ,\qquad H_{\max}=\frac{v_0^2}{2g}.}\end{equation}
+			Es el lanzamiento vertical, para el cual el alcance es nulo, y el tiempo de vuelo también es el mayor posible, pues $dT/d\theta=2v_0\cos\theta/g>0$ en todo el intervalo, de modo que $T$ crece hasta $\theta=90^\circ$, donde $T=2v_0/g$. No existe entonces un ángulo que maximice todo a la vez, y hay que escoger qué se quiere. Con $\theta=45^\circ$, $\sen^245^\circ=1/2$ y por eso $H=v_0^2/4g=R_{\max}/4$.
+
+			\item De la \cref{eq:ParabVertice}, pasando $A$ a dividir, $\left(x-R/2\right)^2=-\tfrac{1}{A}\,(y-H)$. Comparando con la forma estándar de una parábola que abre hacia abajo, $(x-x_v)^2=-4p\,(y-y_v)$, se lee $4p=1/A$, es decir, $p=1/4A=v_0^2\cos^2\theta/2g$. El foco está en $(R/2,\,H-p)$ y la directriz es la recta $y=H+p$.
+
+			\item Como la componente horizontal no cambia, $v_x=v_0\cos\theta$, y la vertical en $t=T$ es $v_y=v_0\sen\theta-g\,\dfrac{2v_0\sen\theta}{g}=-v_0\sen\theta$. La rapidez es $\sqrt{v_0^2\cos^2\theta+v_0^2\sen^2\theta}=v_0$, la misma con que salió, y el ángulo es $-\theta$ respecto a la horizontal.
+			\end{itemize}
+
+			\begin{ejemplo}{Dos ángulos, el mismo alcance}
+				Una piedra sale del suelo con $v_0=20\,[\mathrm{m/s}]$ y tomamos $g=9.8\,[\mathrm{m/s^2}]$. Para $\theta=30^\circ$,
 				\begin{equation}
-					B=\tan\theta,\qquad A=\frac{g}{2v_0^2\cos^2\theta}>0,
+					T=\frac{2(20)\sen30^\circ}{9.8}\approx2.04\,[\mathrm{s}],\quad R=\frac{20^2\sen60^\circ}{9.8}\approx35.3\,[\mathrm{m}],\quad H=\frac{20^2\sen^2 30^\circ}{2(9.8)}\approx5.10\,[\mathrm{m}].
 				\end{equation}
-				de modo que la trayectoria es $y(x)=Bx-Ax^2$. Mientras $v_0$ y $\theta$ no cambien, $A$ y $B$ son números fijos. Como $A>0$, el coeficiente de $x^2$ es negativo y la parábola abre hacia abajo, y como no hay término independiente, pasa por el origen, que es el punto de lanzamiento.
+				Para el ángulo complementario $\theta=60^\circ$ el alcance es el mismo, $R\approx35.3\,[\mathrm{m}]$, pero $T\approx3.54\,[\mathrm{s}]$ y $H\approx15.3\,[\mathrm{m}]$, es decir, llega al mismo punto pero por una trayectoria mucho más alta. El alcance máximo con esa rapidez sería $R_{\max}=20^2/9.8\approx40.8\,[\mathrm{m}]$, con $\theta=45^\circ$.
+			\end{ejemplo}
+
+			Todo lo anterior supone $x_0=y_0=0$, y la pregunta natural es qué cambia cuando el cuerpo no sale del origen, como en la \cref{fig:TiroParabolico}. Volvemos a las ecuaciones de movimiento completas, con $x_0$ y $y_0$ arbitrarios,
+			\begin{align}
+				x(t)&=x_0+v_0\cos\theta\;t,\\
+				y(t)&=y_0+v_0\sen\theta\;t-\frac{g}{2}t^2,
+			\end{align}
+			y suponemos que el suelo sigue siendo $y=0$. Lo primero es la trayectoria. Despejamos $t=(x-x_0)/(v_0\cos\theta)$ de la primera y la reemplazamos en la segunda,
+			\begin{equation}\label{eq:YdeXGen}
+				y(x)=y_0+(x-x_0)\tan\theta-\frac{g}{2v_0^2\cos^2\theta}\,(x-x_0)^2.
+			\end{equation}
+			Es la misma parábola de antes, solo que desplazada: basta cambiar $x$ por $x-x_0$ y $y$ por $y-y_0$. Por eso el vértice, la concavidad y el eje de simetría se conservan, y las cantidades que miden respecto al punto de salida no cambian. El vértice queda en
+			\begin{equation}
+				x_v=x_0+\frac{v_0^2\sen\theta\cos\theta}{g}=x_0+\frac{v_0^2\sen2\theta}{2g},\qquad y_{\max}=y_0+\frac{v_0^2\sen^2\theta}{2g},
+			\end{equation}
+			y el tiempo de subida sigue siendo $t_s=v_0\sen\theta/g$, porque sale de $v_y=v_0\sen\theta-gt=0$, que no depende de $y_0$. Es decir, la altura que sube sobre el punto de lanzamiento es la misma, y lo único que hay que sumar es $y_0$.
+
+			Lo que sí cambia es la caída, porque ahora el cuerpo tiene que bajar $y_0$ más. Imponemos $y(t)=0$,
+			\begin{equation}
+				-\frac{g}{2}t^2+v_0\sen\theta\;t+y_0=0.
+			\end{equation}
+			Multiplicamos por $-2/g$ para que quede $t^2-\dfrac{2v_0\sen\theta}{g}\,t-\dfrac{2y_0}{g}=0$ y usamos la fórmula cuadrática,
+			\begin{equation}
+				t=\frac{1}{2}\left[\frac{2v_0\sen\theta}{g}\pm\sqrt{\frac{4v_0^2\sen^2\theta}{g^2}+\frac{8y_0}{g}}\right]=\frac{v_0\sen\theta\pm\sqrt{v_0^2\sen^2\theta+2gy_0}}{g}.
+			\end{equation}
+			Si $y_0>0$ la raíz es mayor que $v_0\sen\theta$ con el signo $+$ y es negativa con el signo $-$, que corresponde a un tiempo anterior al lanzamiento y se descarta. Entonces
+			\begin{equation}\boxed{T=\frac{v_0\sen\theta+\sqrt{v_0^2\sen^2\theta+2gy_0}}{g}\;[\mathrm{s}],}\end{equation}
+			que para $y_0=0$ se reduce a $2v_0\sen\theta/g$, como debe ser. El alcance, medido desde $x_0$, es $R=v_0\cos\theta\;T$, es decir,
+			\begin{equation}\boxed{R=\frac{v_0\cos\theta}{g}\left(v_0\sen\theta+\sqrt{v_0^2\sen^2\theta+2gy_0}\right)\;[\mathrm{m}],}\end{equation}
+			y el cuerpo cae en $x=x_0+R$. Desaparece la simetría, porque la rama descendente es más larga que la ascendente, y la rapidez de llegada ya no es $v_0$, sino que por la \cref{eq:MRUAvx} aplicada al eje $y$, $v_y^2=v_0^2\sen^2\theta+2gy_0$ y $v^2=v_0^2+2gy_0$.
+
+
+			Para calcular el ángulo óptimo vamos a partir de la \cref{eq:YdeXGen}. En el punto de caída se cumple $y=0$, y si llamamos $\Delta x=x-x_0$ a la distancia horizontal recorrida tenemos la ecuación
+			\begin{equation}
+				y_0+\Delta x\tan\theta-\frac{g}{2v_0^2\cos^2\theta}\,\Delta x^2=0.
+			\end{equation}
+			Hacemos el cambio de variable $u=\tan\theta$ y usamos la identidad trigonométrica
+			\begin{equation}
+				1+u^2=1+\tan^2\theta=\frac{1}{\cos^2\theta},
+			\end{equation}
+			con lo que logramos escribir la ecuación como una cuadrática en $u$,
+			\begin{align}
+				& y_0+\Delta x\,u-\frac{g\,\Delta x^2}{2v_0^2}\left(1+u^2\right)=0,\nonumber\\
+				& \frac{g\,\Delta x^2}{2v_0^2}\,u^2-\Delta x\,u+\left(\frac{g\,\Delta x^2}{2v_0^2}-y_0\right)=0.\label{eq:CuadraticaU}
+			\end{align}
+			Leamos esta ecuación al revés de como solemos hacerlo. En lugar de dar el ángulo y preguntar dónde cae el cuerpo, fijamos el punto de caída $\Delta x$ y preguntamos con qué ángulo hay que lanzar para llegar a él. La \cref{eq:CuadraticaU} tiene solución real solo si su discriminante es mayor o igual que cero. Si es positivo, hay dos ángulos que llevan al mismo punto, uno alto y uno bajo, como ya vimos con los ángulos complementarios, y si es negativo, el punto está fuera del alcance para esa rapidez, sin importar el ángulo. El alcance máximo es entonces el $\Delta x$ más grande para el que todavía existe algún ángulo, y la condición es
+			\begin{equation}
+				\Delta x^2-4\left(\frac{g\,\Delta x^2}{2v_0^2}\right)\left(\frac{g\,\Delta x^2}{2v_0^2}-y_0\right)\geq0.
+			\end{equation}
+			Resolvamos la desigualdad para $\Delta x$. Primero desarrollamos el producto, $4\cdot\dfrac{g\,\Delta x^2}{2v_0^2}\cdot\dfrac{g\,\Delta x^2}{2v_0^2}=\dfrac{g^2\Delta x^4}{v_0^4}$ y $4\cdot\dfrac{g\,\Delta x^2}{2v_0^2}\cdot y_0=\dfrac{2g\,y_0\,\Delta x^2}{v_0^2}$, de modo que
+			\begin{equation*}
+				\Delta x^2-\frac{g^2\Delta x^4}{v_0^4}+\frac{2g\,y_0\,\Delta x^2}{v_0^2}\geq0.
+			\end{equation*}
+			Como $\Delta x^2>0$, podemos dividir entre él sin cambiar el sentido de la desigualdad, y luego multiplicamos por $v_0^4>0$,
+			\begin{align*}
+				& 1-\frac{g^2\Delta x^2}{v_0^4}+\frac{2g\,y_0}{v_0^2}\geq0,\\
+				& v_0^4+2g\,y_0\,v_0^2\geq g^2\Delta x^2,\\
+				& \frac{v_0^2}{g^2}\left(v_0^2+2g\,y_0\right)\geq\Delta x^2.
+			\end{align*}
+			Tomando la raíz cuadrada a ambos lados, que son positivos,
+			\begin{equation}
+				\Delta x\leq\frac{v_0}{g}\sqrt{v_0^2+2g\,y_0}\;[\mathrm{m}].
+			\end{equation}
+			Vemos entonces que, en términos de la rapidez inicial, la gravedad y la altura inicial $y_0$, el máximo valor que puede tomar el desplazamiento horizontal se da cuando se cumple la igualdad,
+			\begin{equation}\label{eq:AlcanceMaxGen}
+				\boxed{\Delta x_{\max}=\frac{v_0}{g}\sqrt{v_0^2+2g\,y_0}\;[\mathrm{m}].}
+			\end{equation}
+			Cuando se cumple esta igualdad el discriminante es cero, y la \cref{eq:CuadraticaU} tiene una única solución real, $u=-b/2a$ con $a=g\,\Delta x^2/2v_0^2$ y $b=-\Delta x$,
+			\begin{equation}
+				u=\frac{\Delta x}{2\,\dfrac{g\,\Delta x^2}{2v_0^2}}=\frac{v_0^2}{g\,\Delta x_{\max}}=\frac{v_0^2}{g}\cdot\frac{g}{v_0\sqrt{v_0^2+2g\,y_0}}=\frac{v_0}{\sqrt{v_0^2+2g\,y_0}},
+			\end{equation}
+			y así
+			\begin{equation}\label{eq:AnguloMaxGen}
+				\boxed{\tan\theta_{\max}=\frac{v_0}{\sqrt{v_0^2+2g\,y_0}}.}
+			\end{equation}
+			El valor de $\theta$ que resuelve esta ecuación es el ángulo que da el máximo alcance horizontal. Si $y_0=0$ recuperamos $\tan\theta=1$, es decir $\theta=\pi/4=45^\circ$, y $\Delta x_{\max}=v_0^2/g$, que es lo que habíamos obtenido. Pero apenas $y_0>0$ el denominador es mayor que el numerador, $\tan\theta_{\max}<1$ y $\theta_{\max}<45^\circ$. Cuanto más alto se lance, menor es el ángulo óptimo, y $\theta_{\max}\to0$ cuando $y_0\to\infty$. Y si el cuerpo aterriza en un punto más alto que el de salida, que en las fórmulas es $y_0<0$ (con $v_0^2+2g\,y_0>0$ para que pueda llegar), el ángulo óptimo es mayor que $45^\circ$.
+
+			Desde un punto de vista geométrico tiene sentido que $45^\circ$ no sea siempre el ángulo óptimo. Lanzar más alto da más tiempo de vuelo pero menos velocidad horizontal, $v_0\cos\theta$, y lanzar más bajo hace lo contrario, de modo que el óptimo es un equilibrio entre las dos cosas. Cuando se sale y se llega a la misma altura, la parábola es simétrica respecto a la recta vertical que pasa por su vértice, y ese equilibrio cae justo en $45^\circ$. Cuando $y_0>0$ se rompe la simetría: al volver a la altura de salida el cuerpo todavía tiene que caer $y_0$, y ese tramo le regala tiempo de vuelo sin necesidad de levantar el tiro. Sale mejor entonces bajar un poco el ángulo y ganar velocidad horizontal.
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=0.95\linewidth]{Capitulo 3/Figuras/AmigosBola}
+				\caption{Un amigo lanza la bola desde el techo, a $5\,[\mathrm{m}]$ de altura, con el ángulo de máximo alcance. El otro sale corriendo desde la pared de la casa y la atrapa con el brazo extendido a $1.65\,[\mathrm{m}]$ del suelo.}
+				\label{fig:AmigosBola}
+			\end{figure}
+
+			\begin{ejemplo}{Atrapar la bola}
+				Un par de amigos juegan a atrapar la bola. Uno de ellos está castigado y lanza la bola desde el techo de su casa, a una altura de $5\,[\mathrm{m}]$, y reta a su amigo a alcanzarla, porque la va a lanzar de modo que logre su máxima distancia horizontal. Si la lanza con una rapidez inicial $v_0=20\,[\mathrm{m/s}]$, ¿cuál debe ser la velocidad de su amigo para que pueda alcanzar la bola, sabiendo que con el brazo extendido mide $1.65\,[\mathrm{m}]$?
+
+				Antes de resolver hay que precisar el enunciado, porque le falta un dato: desde dónde y cuándo sale corriendo el amigo. Vamos a suponer que sale desde la pared de la casa, justo debajo del punto de lanzamiento, en el mismo instante en que se lanza la bola, y que corre con velocidad constante $\vec{v}_a=v_a\,\hat{\imath}$, como en la \cref{fig:AmigosBola}. Ponemos el origen en el pie de la pared, de modo que $x_0=0$ y $y_0=5\,[\mathrm{m}]$, y tomamos $g=9.8\,[\mathrm{m/s^2}]$.
 
 				\begin{itemize}
-				\item El punto más alto de la trayectoria es donde la pendiente se anula. Derivamos respecto a $x$,
-				\begin{equation}
-					\frac{dy}{dx}=B-2Ax=0\quad\Longrightarrow\quad x_v=\frac{B}{2A}.
-				\end{equation}
-				Para saber si es un máximo o un mínimo miramos la segunda derivada,
-				\begin{equation}
-					\frac{d^2y}{dx^2}=-2A<0,
-				\end{equation}
-				que es negativa, así que es un máximo, como esperábamos de una parábola que abre hacia abajo. La altura en ese punto se obtiene reemplazando $x_v$ en $y(x)$,
-				\begin{equation}
-					y_v=B\,\frac{B}{2A}-A\left(\frac{B}{2A}\right)^2=\frac{B^2}{2A}-\frac{B^2}{4A}=\frac{B^2}{4A}.
-				\end{equation}
-				Si completamos el cuadrado se llega a lo mismo y queda la parábola escrita desde su vértice,
-				\begin{equation}\label{eq:ParabVertice}
-					y=-A\left(x^2-\frac{B}{A}x\right)=-A\left[\left(x-\frac{B}{2A}\right)^2-\frac{B^2}{4A^2}\right]=\frac{B^2}{4A}-A\left(x-\frac{B}{2A}\right)^2.
-				\end{equation}
+					\item Lo primero es el ángulo. El que lanza quiere el máximo alcance horizontal, y como no sale desde el suelo no es $45^\circ$, sino el de la \cref{eq:AnguloMaxGen}. Calculamos primero
+					\begin{equation*}
+						v_0^2+2g\,y_0=(20)^2+2(9.8)(5)=400+98=498\,[\mathrm{m^2/s^2}],\qquad \sqrt{498}\approx22.32\,[\mathrm{m/s}],
+					\end{equation*}
+					y entonces
+					\begin{equation*}
+						\tan\theta_{\max}=\frac{20}{22.32}\approx0.896\quad\Longrightarrow\quad\theta_{\max}=\arctan(0.896)\approx41.9^\circ.
+					\end{equation*}
+					Con este ángulo, $\sen\theta_{\max}\approx0.667$ y $\cos\theta_{\max}\approx0.745$, así que las componentes de la velocidad inicial son
+					\begin{equation*}
+						v_{0x}=20\,(0.745)\approx14.89\,[\mathrm{m/s}],\qquad v_{0y}=20\,(0.667)\approx13.35\,[\mathrm{m/s}].
+					\end{equation*}
 
-				\item Imponemos $y=0$ y factorizamos $x$,
-				\begin{equation}
-					Bx-Ax^2=x\,(B-Ax)=0\quad\Longrightarrow\quad x=0\quad\text{o}\quad x=\frac{B}{A}.
-				\end{equation}
-				La primera raíz es el lanzamiento y la segunda es el punto de caída. A esa distancia la llamamos alcance horizontal, $R=B/A$. Fijémonos en que $x_v=B/2A=R/2$, es decir, el punto más alto está justo a mitad del alcance, que es la simetría de la parábola.
+					\item Escribimos las ecuaciones de movimiento de la bola,
+					\begin{equation*}
+						x_b(t)=14.89\,t\;[\mathrm{m}],\qquad y_b(t)=5+13.35\,t-4.9\,t^2\;[\mathrm{m}],
+					\end{equation*}
+					y la del amigo, que se mueve con velocidad constante desde el origen,
+					\begin{equation*}
+						x_a(t)=v_a\,t\;[\mathrm{m}].
+					\end{equation*}
 
-				\item Reemplazamos $A$ y $B$ en $R=B/A$. Dividir entre $A$ es multiplicar por su inverso,
-				\begin{equation}
-					R=\tan\theta\cdot\frac{2v_0^2\cos^2\theta}{g}.
-				\end{equation}
-				Escribimos $\tan\theta=\sen\theta/\cos\theta$ y simplificamos un $\cos\theta$,
-				\begin{equation}
-					R=\frac{\sen\theta}{\cos\theta}\cdot\frac{2v_0^2\cos^2\theta}{g}=\frac{2v_0^2}{g}\,\sen\theta\cos\theta.
-				\end{equation}
-				Con la identidad $\sen2\theta=2\sen\theta\cos\theta$,
-				\begin{equation}\boxed{R=\frac{v_0^2\sen2\theta}{g}\;[\mathrm{m}].}\end{equation}
+					\item El amigo atrapa la bola cuando esta baja hasta la altura de su mano, $y_b=1.65\,[\mathrm{m}]$. Imponemos esa condición,
+					\begin{equation*}
+						5+13.35\,t-4.9\,t^2=1.65\quad\Longrightarrow\quad4.9\,t^2-13.35\,t-3.35=0,
+					\end{equation*}
+					y con la fórmula cuadrática,
+					\begin{equation*}
+						t=\frac{13.35\pm\sqrt{(13.35)^2+4(4.9)(3.35)}}{2(4.9)}=\frac{13.35\pm\sqrt{178.2+65.7}}{9.8}=\frac{13.35\pm15.62}{9.8}.
+					\end{equation*}
+					La raíz con el signo $-$ es negativa y se descarta, así que la bola pasa a $1.65\,[\mathrm{m}]$ de altura, bajando, en
+					\begin{equation*}
+						t_c=\frac{28.97}{9.8}\approx2.96\,[\mathrm{s}].
+					\end{equation*}
 
-				\item Reemplazamos $A$ y $B$ en $H=y_v=B^2/4A$,
-				\begin{equation}
-					H=\tan^2\theta\cdot\frac{1}{4}\cdot\frac{2v_0^2\cos^2\theta}{g}=\frac{v_0^2}{2g}\,\tan^2\theta\cos^2\theta.
-				\end{equation}
-				Como $\tan^2\theta\cos^2\theta=\sen^2\theta$,
-				\begin{equation}\boxed{H=\frac{v_0^2\sen^2\theta}{2g}\;[\mathrm{m}].}\end{equation}
+					\item En ese instante la bola está en
+					\begin{equation*}
+						x_b(t_c)=14.89\,(2.96)\approx44.0\,[\mathrm{m}],
+					\end{equation*}
+					que es un poco antes de donde tocaría el suelo, $\Delta x_{\max}=(20/9.8)\sqrt{498}\approx45.5\,[\mathrm{m}]$ por la \cref{eq:AlcanceMaxGen}.
 
-				\item Usamos ahora las ecuaciones en el tiempo. En $x$ el movimiento es uniforme, así que la partícula recorre $R$ en un tiempo $T$ que cumple $R=v_0\cos\theta\;T$. Despejamos y reemplazamos $R$,
-				\begin{equation}
-					T=\frac{R}{v_0\cos\theta}=\frac{2v_0^2\sen\theta\cos\theta}{g\,v_0\cos\theta}=\frac{2v_0\sen\theta}{g},
-				\end{equation}
-				\begin{equation}\boxed{T=\frac{2\,v_0\sen\theta}{g}\;[\mathrm{s}].}\end{equation}
-				Lo podemos verificar por otro camino. Imponemos $y=0$ en la \cref{eq:yParab} con $y_0=0$ y factorizamos $t$,
-				\begin{equation}
-					v_0t\sen\theta-\frac{g}{2}t^2=t\left(v_0\sen\theta-\frac{g}{2}t\right)=0\quad\Longrightarrow\quad t=0\quad\text{o}\quad t=\frac{2v_0\sen\theta}{g},
-				\end{equation}
-				y obtenemos el mismo $T$. Ahora bien, el punto más alto también se puede hallar en el tiempo, derivando $y(t)$ e igualando a cero, lo cual equivale a decir que $v_y=0$,
-				\begin{equation}
-					\frac{dy}{dt}=v_0\sen\theta-gt=0\quad\Longrightarrow\quad t_s=\frac{v_0\sen\theta}{g}=\frac{T}{2},
-				\end{equation}
-				con $d^2y/dt^2=-g<0$, es decir, un máximo. El tiempo de subida es la mitad del de vuelo. Reemplazando $t_s$ en $y(t)$ comprobamos la altura,
-				\begin{equation}
-					y(t_s)=v_0\sen\theta\cdot\frac{v_0\sen\theta}{g}-\frac{g}{2}\left(\frac{v_0\sen\theta}{g}\right)^2=\frac{v_0^2\sen^2\theta}{g}-\frac{v_0^2\sen^2\theta}{2g}=\frac{v_0^2\sen^2\theta}{2g},
-				\end{equation}
-				que coincide con $H$. Notemos que $T$ solo depende de la componente vertical de la velocidad, que es lo que dice la independencia de los movimientos.
-
-				\item Ahora fijamos la rapidez $v_0$ y dejamos que el ángulo varíe. El alcance $R(\theta)=(v_0^2/g)\sen2\theta$ es una función de $\theta$ en el intervalo $0<\theta<90^\circ$, y para hallar su máximo la derivamos. Por la regla de la cadena, la derivada de $\sen2\theta$ es $2\cos2\theta$,
-				\begin{equation}
-					\frac{dR}{d\theta}=\frac{2v_0^2}{g}\cos2\theta=0\quad\Longrightarrow\quad\cos2\theta=0.
-				\end{equation}
-				Como $2\theta$ está entre $0$ y $180^\circ$, el coseno solo se anula en $2\theta=90^\circ$, es decir, $\theta=45^\circ$. Para confirmar que es un máximo derivamos otra vez,
-				\begin{equation}
-					\frac{d^2R}{d\theta^2}=-\frac{4v_0^2}{g}\sen2\theta,\qquad \left.\frac{d^2R}{d\theta^2}\right|_{45^\circ}=-\frac{4v_0^2}{g}<0,
-				\end{equation}
-				que es negativa, y por lo tanto
-				\begin{equation}\boxed{\theta_R=45^\circ,\qquad R_{\max}=\frac{v_0^2}{g}\sen90^\circ=\frac{v_0^2}{g}.}\end{equation}
-				Además, como $\sen2\theta=\sen(180^\circ-2\theta)$ y $180^\circ-2\theta=2\,(90^\circ-\theta)$, dos ángulos complementarios, $\theta$ y $90^\circ-\theta$, dan el mismo alcance, aunque no la misma altura ni el mismo tiempo de vuelo, y el más alto tarda más en caer.
-
-				\item Hacemos lo mismo con $H(\theta)=(v_0^2/2g)\sen^2\theta$. La derivada de $\sen^2\theta$ es $2\sen\theta\cos\theta=\sen2\theta$,
-				\begin{equation}
-					\frac{dH}{d\theta}=\frac{v_0^2}{2g}\,2\sen\theta\cos\theta=\frac{v_0^2}{2g}\sen2\theta=0\quad\Longrightarrow\quad\sen2\theta=0,
-				\end{equation}
-				que en $[0,\,90^\circ]$ se cumple en $\theta=0$ y en $\theta=90^\circ$. La segunda derivada es
-				\begin{equation}
-					\frac{d^2H}{d\theta^2}=\frac{v_0^2}{g}\cos2\theta,
-				\end{equation}
-				que en $\theta=0$ vale $v_0^2/g>0$, un mínimo, y en $\theta=90^\circ$ vale $-v_0^2/g<0$, un máximo. Entonces
-				\begin{equation}\boxed{\theta_H=90^\circ,\qquad H_{\max}=\frac{v_0^2}{2g}.}\end{equation}
-				Es el lanzamiento vertical, para el cual el alcance es nulo, y el tiempo de vuelo también es el mayor posible, pues $dT/d\theta=2v_0\cos\theta/g>0$ en todo el intervalo, de modo que $T$ crece hasta $\theta=90^\circ$, donde $T=2v_0/g$. No existe entonces un ángulo que maximice todo a la vez, y hay que escoger qué se quiere. Con $\theta=45^\circ$, $\sen^245^\circ=1/2$ y por eso $H=v_0^2/4g=R_{\max}/4$.
-
-				\item De la \cref{eq:ParabVertice}, pasando $A$ a dividir, $\left(x-R/2\right)^2=-\tfrac{1}{A}\,(y-H)$. Comparando con la forma estándar de una parábola que abre hacia abajo, $(x-x_v)^2=-4p\,(y-y_v)$, se lee $4p=1/A$, es decir, $p=1/4A=v_0^2\cos^2\theta/2g$. El foco está en $(R/2,\,H-p)$ y la directriz es la recta $y=H+p$.
-
-				\item Como la componente horizontal no cambia, $v_x=v_0\cos\theta$, y la vertical en $t=T$ es $v_y=v_0\sen\theta-g\,\dfrac{2v_0\sen\theta}{g}=-v_0\sen\theta$. La rapidez es $\sqrt{v_0^2\cos^2\theta+v_0^2\sen^2\theta}=v_0$, la misma con que salió, y el ángulo es $-\theta$ respecto a la horizontal.
+					\item Para atraparla, el amigo tiene que estar en el mismo lugar en el mismo instante, $x_a(t_c)=x_b(t_c)$,
+					\begin{equation*}
+						v_a\,t_c=14.89\,t_c\quad\Longrightarrow\quad v_a=14.89\,[\mathrm{m/s}]\approx53.6\,[\mathrm{km/h}].
+					\end{equation*}
 				\end{itemize}
 
-				\begin{ejemplo}{Dos ángulos, el mismo alcance}
-					Una piedra sale del suelo con $v_0=20\,[\mathrm{m/s}]$ y tomamos $g=9.8\,[\mathrm{m/s^2}]$. Para $\theta=30^\circ$,
-					\begin{equation}
-						T=\frac{2(20)\sen30^\circ}{9.8}\approx2.04\,[\mathrm{s}],\quad R=\frac{20^2\sen60^\circ}{9.8}\approx35.3\,[\mathrm{m}],\quad H=\frac{20^2\sen^2 30^\circ}{2(9.8)}\approx5.10\,[\mathrm{m}].
-					\end{equation}
-					Para el ángulo complementario $\theta=60^\circ$ el alcance es el mismo, $R\approx35.3\,[\mathrm{m}]$, pero $T\approx3.54\,[\mathrm{s}]$ y $H\approx15.3\,[\mathrm{m}]$, es decir, llega al mismo punto pero por una trayectoria mucho más alta. El alcance máximo con esa rapidez sería $R_{\max}=20^2/9.8\approx40.8\,[\mathrm{m}]$, con $\theta=45^\circ$.
-				\end{ejemplo}
+				Fijémonos en que $t_c$ se canceló. Como los dos salen de $x=0$ en $t=0$ y los dos se mueven con velocidad horizontal constante, para coincidir en algún momento tienen que tener la misma velocidad horizontal, $v_a=v_0\cos\theta_{\max}$, y el amigo tiene que correr todo el tiempo justo debajo de la bola. La altura de $1.65\,[\mathrm{m}]$ no cambia la respuesta, solo dice cuándo y dónde la atrapa. Por otro lado, $53.6\,[\mathrm{km/h}]$ es bastante más de lo que ha corrido cualquier persona, pues los velocistas más rápidos apenas pasan de unos $12\,[\mathrm{m/s}]$, así que el castigado gana el reto. Si el amigo quisiera tener una oportunidad, tendría que salir desde un punto más adelante.
+			\end{ejemplo}
 
-				Todo lo anterior supone $x_0=y_0=0$, y la pregunta natural es qué cambia cuando el cuerpo no sale del origen, como en la \cref{fig:TiroParabolico}. Volvemos a las ecuaciones de movimiento completas, con $x_0$ y $y_0$ arbitrarios,
-				\begin{align}
-					x(t)&=x_0+v_0\cos\theta\;t,\\
-					y(t)&=y_0+v_0\sen\theta\;t-\frac{g}{2}t^2,
-				\end{align}
-				y suponemos que el suelo sigue siendo $y=0$. Lo primero es la trayectoria. Despejamos $t=(x-x_0)/(v_0\cos\theta)$ de la primera y la reemplazamos en la segunda,
-				\begin{equation}
-					y(x)=y_0+(x-x_0)\tan\theta-\frac{g}{2v_0^2\cos^2\theta}\,(x-x_0)^2.
-				\end{equation}
-				Es la misma parábola de antes, solo que desplazada: basta cambiar $x$ por $x-x_0$ y $y$ por $y-y_0$. Por eso el vértice, la concavidad y el eje de simetría se conservan, y las cantidades que miden respecto al punto de salida no cambian. El vértice queda en
-				\begin{equation}
-					x_v=x_0+\frac{v_0^2\sen\theta\cos\theta}{g}=x_0+\frac{v_0^2\sen2\theta}{2g},\qquad y_{\max}=y_0+\frac{v_0^2\sen^2\theta}{2g},
-				\end{equation}
-				y el tiempo de subida sigue siendo $t_s=v_0\sen\theta/g$, porque sale de $v_y=v_0\sen\theta-gt=0$, que no depende de $y_0$. Es decir, la altura que sube sobre el punto de lanzamiento es la misma, y lo único que hay que sumar es $y_0$.
+		\subsection{Ejercicios propuestos}
 
-				Lo que sí cambia es la caída, porque ahora el cuerpo tiene que bajar $y_0$ más. Imponemos $y(t)=0$,
-				\begin{equation}
-					-\frac{g}{2}t^2+v_0\sen\theta\;t+y_0=0.
-				\end{equation}
-				Multiplicamos por $-2/g$ para que quede $t^2-\dfrac{2v_0\sen\theta}{g}\,t-\dfrac{2y_0}{g}=0$ y usamos la fórmula cuadrática,
-				\begin{equation}
-					t=\frac{1}{2}\left[\frac{2v_0\sen\theta}{g}\pm\sqrt{\frac{4v_0^2\sen^2\theta}{g^2}+\frac{8y_0}{g}}\right]=\frac{v_0\sen\theta\pm\sqrt{v_0^2\sen^2\theta+2gy_0}}{g}.
-				\end{equation}
-				Si $y_0>0$ la raíz es mayor que $v_0\sen\theta$ con el signo $+$ y es negativa con el signo $-$, que corresponde a un tiempo anterior al lanzamiento y se descarta. Entonces
-				\begin{equation}\boxed{T=\frac{v_0\sen\theta+\sqrt{v_0^2\sen^2\theta+2gy_0}}{g}\;[\mathrm{s}],}\end{equation}
-				que para $y_0=0$ se reduce a $2v_0\sen\theta/g$, como debe ser. El alcance, medido desde $x_0$, es $R=v_0\cos\theta\;T$, es decir,
-				\begin{equation}\boxed{R=\frac{v_0\cos\theta}{g}\left(v_0\sen\theta+\sqrt{v_0^2\sen^2\theta+2gy_0}\right)\;[\mathrm{m}],}\end{equation}
-				y el cuerpo cae en $x=x_0+R$. Desaparece la simetría, porque la rama descendente es más larga que la ascendente, y la rapidez de llegada ya no es $v_0$, sino que por la \cref{eq:MRUAvx} aplicada al eje $y$, $v_y^2=v_0^2\sen^2\theta+2gy_0$ y $v^2=v_0^2+2gy_0$.
+			\begin{ejercicios}
+				\begin{enumerate}
+					\item Dos personas caminan por un andén en sentidos opuestos. La persona $A$ está a $10\,[\mathrm{m}]$ de una esquina y camina alejándose de ella a $1.2\,[\mathrm{m/s}]$, y la persona $B$ está a $85\,[\mathrm{m}]$ de la esquina y camina hacia ella a $1.8\,[\mathrm{m/s}]$. ¿En qué instante y a qué distancia de la esquina se encuentran? Dibuje las gráficas $x$ contra $t$ de las dos y señale el encuentro.
 
-				Veamos ahora cuál es el ángulo de máximo alcance. Derivar directamente $R(\theta)$ es posible, pero la raíz hace el álgebra muy larga. Es más sencillo usar la condición de caída como una ecuación que relaciona $R$ y $\theta$ y derivarla implícitamente. Un cuerpo que cae en $x=x_0+R$ cumple $y(R)=0$, y con $1/\cos^2\theta=1+\tan^2\theta$,
-				\begin{equation}
-					F(R,\theta)\equiv y_0+R\tan\theta-\frac{gR^2}{2v_0^2\cos^2\theta}=0.
-				\end{equation}
-				Esta ecuación define $R$ como función de $\theta$. Derivamos respecto a $\theta$ con la regla de la cadena, recordando que $R$ depende de $\theta$,
-				\begin{equation}
-					\frac{\partial F}{\partial R}\frac{dR}{d\theta}+\frac{\partial F}{\partial\theta}=0\quad\Longrightarrow\quad\frac{dR}{d\theta}=-\frac{\partial F/\partial\theta}{\partial F/\partial R}.
-				\end{equation}
-				El alcance es máximo cuando $dR/d\theta=0$, es decir cuando $\partial F/\partial\theta=0$ (con $\partial F/\partial R\neq0$). Como $d(\tan\theta)/d\theta=1/\cos^2\theta$ y $d(1/\cos^2\theta)/d\theta=2\sen\theta/\cos^3\theta$,
-				\begin{equation}
-					\frac{\partial F}{\partial\theta}=\frac{R}{\cos^2\theta}-\frac{gR^2\sen\theta}{v_0^2\cos^3\theta}=0\quad\Longrightarrow\quad 1=\frac{gR\tan\theta}{v_0^2}\quad\Longrightarrow\quad R=\frac{v_0^2}{g\tan\theta}.
-				\end{equation}
-				Esto nos da $R$ en el máximo, y ahora lo reemplazamos en $F=0$. El tercer término se vuelve $\dfrac{g}{2v_0^2\cos^2\theta}\cdot\dfrac{v_0^4}{g^2\tan^2\theta}=\dfrac{v_0^2}{2g\sen^2\theta}$, usando $\cos^2\theta\tan^2\theta=\sen^2\theta$, y el segundo es $v_0^2/g$, de modo que
-				\begin{equation}
-					y_0+\frac{v_0^2}{g}-\frac{v_0^2}{2g\sen^2\theta}=0\quad\Longrightarrow\quad\sen^2\theta=\frac{v_0^2}{2\,(v_0^2+gy_0)}.
-				\end{equation}
-				Con $\tan^2\theta=\sen^2\theta/(1-\sen^2\theta)$ se puede escribir también como
-				\begin{equation}\boxed{\tan\theta_R=\frac{v_0}{\sqrt{v_0^2+2gy_0}},\qquad R_{\max}=\frac{v_0^2}{g\tan\theta_R}=\frac{v_0}{g}\sqrt{v_0^2+2gy_0}.}\end{equation}
-				Si $y_0=0$ se tiene $\tan\theta_R=1$, es decir $45^\circ$, y $R_{\max}=v_0^2/g$, que es lo que obtuvimos. Pero apenas $y_0>0$ el denominador es mayor que el numerador y $\tan\theta_R<1$, así que $\theta_R<45^\circ$, y el ángulo óptimo es cada vez menor cuanto más alto se lance, de modo que $\theta_R\to0$ cuando $y_0\to\infty$. La intuición es que, como el cuerpo cae más tiempo, le sirve más una trayectoria tendida, que aprovecha esa caída extra. Si en cambio el cuerpo aterriza en un punto más alto que el de salida, lo que en las fórmulas equivale a $y_0<0$ con $v_0^2+2gy_0>0$, el ángulo óptimo es mayor que $45^\circ$. Así que $45^\circ$ es un caso particular, el de salir y llegar a la misma altura, y no una regla general.
+					\item Un carro va a $72\,[\mathrm{km/h}]$ cuando el conductor ve un semáforo en rojo. Tarda $0.8\,[\mathrm{s}]$ en reaccionar y luego frena con una aceleración constante de magnitud $5\,[\mathrm{m/s^2}]$. Dibuje la gráfica $v$ contra $t$ y calcule, con el área bajo la curva, la distancia total que recorre desde que ve el semáforo hasta detenerse.
 
-				Para la altura máxima respecto al suelo, $y_{\max}=y_0+v_0^2\sen^2\theta/2g$ sigue creciendo con $\theta$, y sigue siendo máxima en $\theta_H=90^\circ$, con $y_{\max}=y_0+v_0^2/2g$.
+					\item Dos móviles $A$ y $B$ parten del origen en $t=0$ y se mueven sobre el eje $x$. La velocidad de $A$ es $v_A(t)=5t-10\,[\mathrm{m/s}]$, y la de $B$ es constante e igual al valor que tiene $v_A$ en $t=6\,[\mathrm{s}]$. Encuentre $x_A(t)$ y $x_B(t)$, el instante en que $A$ se detiene, y el instante y la posición en que se vuelven a encontrar.
 
-				\begin{ejemplo}{Lanzar desde una altura}
-					Una piedra sale de $y_0=10\,[\mathrm{m}]$ con $v_0=20\,[\mathrm{m/s}]$, y $g=9.8\,[\mathrm{m/s^2}]$. Entonces $v_0^2+2gy_0=400+196=596\,[\mathrm{m^2/s^2}]$, y
-					\begin{equation}
-						\tan\theta_R=\frac{20}{\sqrt{596}}\approx0.819\quad\Longrightarrow\quad\theta_R\approx39.3^\circ,\qquad R_{\max}=\frac{20}{9.8}\sqrt{596}\approx49.8\,[\mathrm{m}].
-					\end{equation}
-					Con $45^\circ$, el tiempo de vuelo es $T=\left(14.14+\sqrt{200+196}\right)/9.8\approx3.47\,[\mathrm{s}]$ y el alcance es $R=14.14\,(3.47)\approx49.1\,[\mathrm{m}]$, menor que el máximo. La diferencia es pequeña, porque cerca del máximo $R$ varía poco con $\theta$, pero existe, y crece con $y_0$.
-				\end{ejemplo}
+					\item Se deja caer una piedra a un pozo y el sonido del golpe contra el agua se escucha $2.5\,[\mathrm{s}]$ después de soltarla. Si la rapidez del sonido es $340\,[\mathrm{m/s}]$, ¿qué tan profundo es el pozo? ¿Qué error se comete si se ignora el tiempo que tarda el sonido en subir?
+
+					\item Una partícula sale del origen con $\vec{v}_0=(2,\,-3)\,[\mathrm{m/s}]$ y tiene aceleración constante $\vec{a}=(1,\,2)\,[\mathrm{m/s^2}]$. Encuentre $\vec{r}(t)$ y $\vec{v}(t)$, el instante en que la velocidad es perpendicular a la aceleración y el instante en que la partícula vuelve a cruzar el eje $x$. Eliminando el tiempo, muestre que la trayectoria es una parábola.
+
+					\item Un futbolista va a cobrar un penal y, como vio un curso de física 1, decide patear con un ángulo de $45^\circ$ respecto al pasto. Si el punto de penal está a $11\,[\mathrm{m}]$ del arco, ¿con qué rapidez debe patear para que el balón llegue al arco justo al tocar el suelo? Si con esa misma rapidez patea a $30^\circ$ en lugar de $45^\circ$, ¿llega el balón al arco? Explique por qué.
+
+					\item Una canica rueda horizontalmente con rapidez $v_0$ y cae desde una plataforma de $2.75\,[\mathrm{m}]$ de alto. Sobre el piso, a $2\,[\mathrm{m}]$ del borde de la plataforma, empieza una cavidad de $5\,[\mathrm{m}]$ de ancho. ¿Cuál es el rango de rapideces $v_0$ con las que la canica cae dentro de la cavidad?
+
+					\item Muestre que dos lanzamientos desde el suelo con la misma rapidez y ángulos complementarios, $\theta$ y $90^\circ-\theta$, cumplen que la suma de sus alturas máximas es $v_0^2/2g$ y que el producto de sus tiempos de vuelo es $2R/g$, con $R$ el alcance común. Use estos resultados para encontrar los dos ángulos con los que un proyectil lanzado a $25\,[\mathrm{m/s}]$ cae a $50\,[\mathrm{m}]$.
+
+					\item Se lanza un proyectil con rapidez $v_0$ perpendicular a un plano inclinado un ángulo $\phi$ respecto a la horizontal, desde un punto del plano, y cae sobre el mismo plano. Tomando ejes paralelo y perpendicular al plano, muestre que la distancia sobre el plano a la que cae es
+					\begin{equation*}
+						R=\frac{2v_0^2\sen\phi}{g\cos^2\phi}.
+					\end{equation*}
+					¿Hacia dónde cae el proyectil, plano arriba o plano abajo? ¿Qué pasa cuando $\phi\to0$?
+
+					\item Un espía salta desde un helicóptero a una altura $y_0$ con velocidad inicial $-v_0\,\hat{\jmath}$. Un francotirador, en el suelo y a una distancia horizontal $x_0$ del punto bajo el helicóptero, dispara en el mismo instante en que el espía salta, y la bala sale con rapidez $v_b$. Ignorando la resistencia del aire, encuentre la ecuación que debe cumplir la inclinación $\theta$ del rifle para darle al espía. \textit{Pista}: escriba la posición de la bala relativa al espía y note que la gravedad se cancela. ¿Qué pasa si $v_0=0$? ¿Qué condición deben cumplir los datos para que la bala alcance al espía antes de que este toque el suelo?
+				\end{enumerate}
+			\end{ejercicios}

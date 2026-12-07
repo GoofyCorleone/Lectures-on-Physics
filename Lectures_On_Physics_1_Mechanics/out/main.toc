@@ -65,4 +65,5 @@
 \contentsline {subsection}{\numberline {3.4.2}Movimiento rectilíneo con aceleración constante}{94}{subsection.3.4.2}%
 \contentsline {subsection}{\numberline {3.4.3}Movimiento en dos dimensiones con aceleración constante}{96}{subsection.3.4.3}%
 \contentsline {subsection}{\numberline {3.4.4}Cinemática del tiro parabólico}{97}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.5}Ejercicios propuestos}{107}{subsection.3.4.5}%
 \contentsfinish 
