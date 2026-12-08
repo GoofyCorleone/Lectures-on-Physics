@@ -2,7 +2,7 @@ PWD /Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mec
 INPUT /usr/local/texlive/2026/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT main.tex
+INPUT /Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex
 OUTPUT out/main.log
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/book.cls
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/book.cls
@@ -624,6 +624,11 @@ INPUT ./Capitulo 3/Figuras/AmigosBola.pdf
 INPUT ./Capitulo 3/Figuras/AmigosBola.pdf
 INPUT ./Capitulo 3/Figuras/AmigosBola.pdf
 INPUT ./Capitulo 3/Figuras/AmigosBola.pdf
+INPUT ./Capitulo 3/Figuras/CoordTangenciales.pdf
+INPUT ./Capitulo 3/Figuras/CoordTangenciales.pdf
+INPUT ./Capitulo 3/Figuras/CoordTangenciales.pdf
+INPUT ./Capitulo 3/Figuras/CoordTangenciales.pdf
+INPUT ./Capitulo 3/Figuras/CoordTangenciales.pdf
 INPUT out/main.bbl
 INPUT out/main.bbl
 INPUT out/main.bbl
@@ -632,6 +637,7 @@ INPUT out/main.out
 INPUT out/main.out
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb
@@ -639,6 +645,7 @@ INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pf
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb

@@ -902,3 +902,131 @@
 					\item Un espía salta desde un helicóptero a una altura $y_0$ con velocidad inicial $-v_0\,\hat{\jmath}$. Un francotirador, en el suelo y a una distancia horizontal $x_0$ del punto bajo el helicóptero, dispara en el mismo instante en que el espía salta, y la bala sale con rapidez $v_b$. Ignorando la resistencia del aire, encuentre la ecuación que debe cumplir la inclinación $\theta$ del rifle para darle al espía. \textit{Pista}: escriba la posición de la bala relativa al espía y note que la gravedad se cancela. ¿Qué pasa si $v_0=0$? ¿Qué condición deben cumplir los datos para que la bala alcance al espía antes de que este toque el suelo?
 				\end{enumerate}
 			\end{ejercicios}
+
+\section{Movimiento curvilíneo}
+
+	Hasta ahora todo lo hemos hecho en coordenadas cartesianas y ha funcionado muy bien. En el movimiento rectilíneo y en el tiro parabólico la aceleración es constante, cada componente se mueve por su lado sin enterarse de la otra, y el problema en dos dimensiones se parte en dos problemas en una dimensión. Pero eso fue un poco de suerte. La gravedad cerca de la superficie de la Tierra apunta siempre en la misma dirección, $-\hat{\jmath}$, y por eso los ejes fijos le quedan bien. La mayoría de los movimientos que vemos a diario no son así, un carro tomando una curva, una piedra amarrada a una cuerda, la Luna alrededor de la Tierra, un electrón en un campo magnético, las aspas de un ventilador. En todos ellos la trayectoria se curva y la dirección de la aceleración cambia mientras el cuerpo se mueve.
+
+	Pensemos en el caso más sencillo, una partícula que da vueltas en una circunferencia de radio $R$ con rapidez constante. En cartesianas su posición es $x=R\cos\omega t$, $y=R\sin\omega t$, y las dos componentes de la velocidad oscilan todo el tiempo, crecen, se anulan y cambian de signo. Si alguien nos mostrara solo esas dos funciones sin decirnos nada más, no sería obvio que la partícula nunca acelera ni frena, ni que su aceleración apunta siempre hacia el centro. La física está ahí, pero escondida en la forma en que se combinan $x$ y $y$. Lo que de verdad es simple en ese movimiento es que la distancia al centro no cambia y que el ángulo crece a ritmo constante, y para verlo hay que describir el movimiento con esas cantidades.
+
+	Hay una razón más profunda. La aceleración le hace dos cosas distintas a la velocidad, le cambia la magnitud y le cambia la dirección. Un conductor lo sabe sin haber estudiado física, porque pisar el acelerador o el freno es una cosa y girar el timón es otra, y en el cuerpo se sienten diferente, uno lo empuja contra el asiento y el otro hacia la puerta. Las componentes $a_x$ y $a_y$ mezclan los dos efectos y ninguna de ellas, por separado, dice cuánto está frenando el carro o qué tan cerrada es la curva. Si en cambio proyectamos la aceleración sobre la dirección de la velocidad y sobre la dirección perpendicular a ella, la primera parte mide cómo cambia la rapidez y la segunda mide qué tan rápido gira la velocidad, y esta última depende de la rapidez y de qué tan curvada es la trayectoria en ese punto. Esa es la idea detrás de las coordenadas tangenciales y normales, que viajan con la partícula y no con el laboratorio.
+
+	La otra pista viene de la simetría. Muchas fuerzas en la naturaleza apuntan hacia un punto fijo, la gravedad del Sol sobre un planeta, la tensión de una cuerda sobre una piedra que gira, la atracción eléctrica entre un núcleo y un electrón. Cuando el problema tiene un centro, lo natural es medir la posición con la distancia a ese centro y con un ángulo, que es lo que hacen las coordenadas polares en el plano y las esféricas en el espacio. Una circunferencia, que en cartesianas es la ecuación $x^2+y^2=R^2$ con las dos variables amarradas, en polares es simplemente $r=R$. Kepler encontró, mirando las observaciones de Tycho Brahe, que la línea que une al Sol con un planeta barre áreas iguales en tiempos iguales \citep{kepler1609astronomia}, y esa ley es una afirmación sobre cómo cambia el ángulo con el tiempo según la distancia al Sol. En cartesianas es casi imposible de adivinar, en polares sale casi sola. Algo parecido le pasó a Huygens con la aceleración de un cuerpo que gira, el resultado que hoy escribimos como $v^2/R$ \citep{huygens1673horologium}, y Newton lo usó después para unir la caída de una manzana con la órbita de la Luna \citep{newton1687principia}.
+
+	Hay que recordar lo que dijimos al definir los marcos de referencia. Cambiar de sistema de coordenadas no cambia la física, la partícula hace lo mismo la describamos como la describamos. Lo que cambia es qué tan fácil es leerla. Esa ventaja tiene un precio, y es que los vectores unitarios de estos nuevos sistemas ya no son fijos como $\hat{\imath}$ y $\hat{\jmath}$, sino que giran a medida que la partícula se mueve. Al derivar la posición para obtener la velocidad y la aceleración también hay que derivar esos vectores, y de ahí salen términos nuevos que no son un artificio matemático, son justamente la aceleración centrípeta y los efectos de girar que buscábamos. En esta sección construimos esas herramientas, primero las coordenadas tangenciales y normales, después las polares y las esféricas, y con ellas estudiamos el movimiento circular, uniforme y uniformemente acelerado, que es el ejemplo donde todo esto se ve con más claridad \citep{kleppner2013introduction}.
+
+	\subsection{Sistemas de coordenadas tangenciales-normales}
+
+		Como hemos visto, dado el vector de posición en dos dimensiones, $\vec{r} = x\,\hat{\imath} + y\,\hat{\jmath}$, los vectores velocidad y aceleración están dados por
+		\begin{align*}
+			& \vec{v}(t) = \dot{x}\,\hat{\imath} + \dot{y}\,\hat{\jmath}\;[\mathrm{m/s}],\\
+			& \vec{a}(t) = \ddot{x}\,\hat{\imath} + \ddot{y}\,\hat{\jmath}\;[\mathrm{m/s^2}].
+		\end{align*}
+
+		Pero, como podemos ver, lo único que leemos directamente es que, al ser la velocidad la derivada de la posición, su vector es tangente a la trayectoria en cada punto, y que la aceleración, al ser la segunda derivada, tiene que ver con cómo se dobla la trayectoria, apuntando siempre hacia el lado cóncavo de esta. Más allá de eso, estas expresiones dicen muy poco. Si alguien nos da $\ddot{x}$ y $\ddot{y}$ no sabemos a simple vista si la partícula está frenando, acelerando o simplemente girando, ni qué tan cerrada es la curva que recorre. La información está ahí, pero repartida entre las dos componentes, y no podemos interpretar ni deducir ninguna fenomenología, ¿por qué sucede esto?
+
+		\begin{figure}[htbp]
+			\centering
+			\includegraphics[width=\textwidth]{Capitulo 3/Figuras/CoordTangenciales.pdf}
+			\caption{A la izquierda, la partícula pasa por $P$ en el instante $t$ y por un punto cercano en $t+\Delta t$, recorriendo el arco $\Delta\ell$ (rojo). La circunferencia de centro $C$ y radio $\rho$ es la que mejor se ajusta a la trayectoria cerca de $P$. En cada punto el vector $\hat{\tau}$ es tangente a la trayectoria y $\hat{n}$ apunta hacia $C$, y como los radios son perpendiculares a las tangentes, el ángulo $\Delta\theta$ que barren los radios es el mismo que gira $\hat{\tau}$. A la derecha, los dos vectores tangentes llevados a un mismo origen. Sus puntas están sobre una circunferencia de radio uno, y a medida que $\Delta t\to0$ (vectores tenues) la diferencia $\Delta\hat{\tau}$ se vuelve perpendicular a $\hat{\tau}(t)$, es decir, paralela a $\hat{n}(t)$.}
+			\label{fig:CoordTangenciales}
+		\end{figure}
+
+		Uno de los problemas radica en que los vectores unitarios $\{\hat{\imath},\hat{\jmath}\}$ son fijos, son los mismos en todo punto del espacio y en todo instante, y no tienen nada que ver con la partícula. Cuando nosotros nos movemos y giramos la cabeza, lo que llamamos ``adelante'' y ``a la izquierda'' cambia con nosotros, se transforma. Así que es natural implementar un sistema coordenado que evolucione con la partícula.
+
+		Con esto en mente, vamos a construir el sistema de coordenadas que se suele denominar \textbf{tangencial-normal}, el cual toma como base la dirección del vector velocidad. Sea $\hat{\tau}(t) \in \mathbb{R}^2$ el vector unitario tangente a la trayectoria $\vec{r}(t)$ en cada instante de tiempo $t$, apuntando en el sentido del movimiento, y sea $\hat{n}(t)\in \mathbb{R}^2$ el vector unitario perpendicular a $\hat{\tau}(t)$ que apunta hacia el lado cóncavo de la trayectoria. En la \cref{fig:CoordTangenciales} la curva gira en sentido antihorario y $\hat{n}$ es $\hat{\tau}$ rotado $90^\circ$ en ese sentido. Si la curva girara en sentido horario, $\hat{n}$ sería el otro perpendicular, y todo lo que sigue vale igual. Llamamos $\theta(t)$ al ángulo que forma $\hat{\tau}(t)$ con el eje $x$, que es la dirección hacia la que se mueve la partícula.
+
+		Como la velocidad es tangente a la trayectoria, solo tiene componente en $\hat{\tau}$, y el vector velocidad está dado por
+		\begin{equation}
+			\vec{v}(t) = v(t)\,\hat{\tau}(t)\; [\mathrm{m/s}],
+		\end{equation}
+		donde $v(t)=\|\vec{v}(t)\|$ es la rapidez. Para la aceleración derivamos con la regla del producto, sin olvidar que ahora $\hat{\tau}$ también depende del tiempo,
+		\begin{equation}\label{eq:aTauSinDerivar}
+			\vec{a}(t) = \frac{d}{dt}\left[v(t)\,\hat{\tau}(t) \right] = \dot{v}(t)\,\hat{\tau}(t) + v(t)\,\frac{d\hat{\tau}}{dt}\; [\mathrm{m/s^2}].
+		\end{equation}
+
+		Podemos observar que aparece la derivada temporal del vector unitario tangente a la curva. En cartesianas este término no existe porque $\hat{\imath}$ y $\hat{\jmath}$ no cambian. Su magnitud no puede cambiar, porque $\hat{\tau}$ siempre mide uno, así que lo único que puede hacer es girar. Para calcular esta derivada vamos al recuadro de la \cref{fig:CoordTangenciales}, donde llevamos $\hat{\tau}(t)$ y $\hat{\tau}(t+\Delta t)$ a un mismo origen. Los dos miden uno y forman un ángulo $\Delta\theta$, de modo que con el vector diferencia $\Delta\hat{\tau}=\hat{\tau}(t+\Delta t)- \hat{\tau}(t)$ forman un triángulo isósceles. Partiendo ese triángulo en dos triángulos rectángulos por la bisectriz del ángulo $\Delta\theta$, cada mitad de $\Delta\hat{\tau}$ es el cateto opuesto a un ángulo $\Delta\theta/2$ con hipotenusa uno, así que
+		\begin{equation*}
+			\|\Delta\hat{\tau}\| = 2\sen\frac{\Delta\theta}{2}.
+		\end{equation*}
+		Ahora bien, cuando $\Delta t \to 0$ también $\Delta\theta\to0$ y podemos hacer la aproximación de ángulos pequeños, $\sen(\Delta\theta/2) \approx \Delta\theta/2$, con lo que $\|\Delta\hat{\tau}\|\approx\Delta\theta$. Además, en el recuadro se ve que a medida que $\Delta t$ se achica el vector diferencia queda cada vez más perpendicular a $\hat{\tau}(t)$, es decir, tiende a apuntar en la dirección de $\hat{n}(t)$. Juntando las dos cosas, $\Delta\hat{\tau}\approx\Delta\theta\,\hat{n}(t)$, y al dividir por $\Delta t$ y tomar el límite tendremos
+		\begin{align}
+			& \lim_{\Delta t \to 0} \frac{\hat{\tau}(t+\Delta t) - \hat{\tau}(t)}{\Delta t} = \lim_{\Delta t \to 0} \frac{\Delta \theta}{\Delta t}\,\hat{n}(t),\nonumber\\
+			& \frac{d\hat{\tau}}{dt} = \dot{\theta}\,\hat{n}(t).\label{eq:DerivadaTau}
+		\end{align}
+
+		Podemos verificar este resultado con las cartesianas, que para esto sí sirven. Como $\hat{\tau}$ forma un ángulo $\theta$ con el eje $x$ y $\hat{n}$ está $90^\circ$ más adelante,
+		\begin{equation*}
+			\hat{\tau}=\cos\theta\,\hat{\imath}+\sen\theta\,\hat{\jmath},\qquad \hat{n}=-\sen\theta\,\hat{\imath}+\cos\theta\,\hat{\jmath},
+		\end{equation*}
+		y derivando con la regla de la cadena,
+		\begin{equation*}
+			\frac{d\hat{\tau}}{dt}=\left(-\sen\theta\,\hat{\imath}+\cos\theta\,\hat{\jmath}\right)\dot{\theta}=\dot{\theta}\,\hat{n},
+		\end{equation*}
+		que es lo mismo que encontramos con la figura. De paso, haciendo la misma cuenta con $\hat{n}$ se obtiene $d\hat{n}/dt=-\dot{\theta}\,\hat{\tau}$, que usaremos más adelante. Así, el vector de aceleración adquiere la forma
+		\begin{equation*}
+			\vec{a}(t) = \dot{v}(t)\,\hat{\tau}(t) + v(t)\,\dot{\theta}\,\hat{n}(t)\; [\mathrm{m/s^2}].
+		\end{equation*}
+
+		Sin embargo, aún no sabemos bien qué significa la derivada temporal del ángulo. Si seguimos nuestra lógica, la podemos interpretar como una velocidad angular, es decir, la rapidez con la que gira la dirección de la velocidad en cada instante, y no hay que confundirla con qué tan rápido gira el vector posición alrededor del origen, que es otra cosa. Queremos darle una forma más cómoda, que dependa de cosas que podamos medir sobre la trayectoria. Para ello volvemos a la \cref{fig:CoordTangenciales}.
+
+		Veamos que en el punto $P$ de nuestro interés podemos dibujar una circunferencia de radio $\rho\;[\mathrm{m}]$ tangente a la trayectoria en $P$, la que mejor se ajusta a la curva cerca de ese punto. Después de un tiempo $\Delta t$ la partícula habrá recorrido una distancia igual a la longitud de arco $\Delta \ell$, y los radios que van del centro $C$ a los dos puntos barren un ángulo que es justamente $\Delta\theta$, porque cada radio es perpendicular a su tangente, así que si las tangentes giran $\Delta\theta$, los radios también. Al ser una variación muy pequeña podemos suponer que $\rho(t) \approx \rho(t+\Delta t)$, y así, desde la geometría, la longitud de arco está dada por
+		\begin{equation*}
+			\Delta\ell = \rho\, \Delta\theta.
+		\end{equation*}
+		Podemos dividir por $\Delta t$ y tomar el límite cuando tiende a cero,
+		\begin{align*}
+			& \lim_{\Delta t \to 0}\frac{\Delta \ell}{\Delta t} = \rho \lim_{\Delta t \to 0}\frac{\Delta\theta}{\Delta t},\\
+			& v(t) = \rho\, \dot{\theta},\\
+			& \dot{\theta} = \frac{v(t)}{\rho} \; [\mathrm{rad/s}],
+		\end{align*}
+		en donde hemos usado que la variación en el tiempo de la longitud de arco recorrida es la rapidez de la partícula en ese punto. Encontramos que la rapidez con la que gira la velocidad es la rapidez de la partícula dividida por el radio de curvatura $\rho$\footnote{El radio de curvatura mide qué tan cerrada es una curva en un punto. Entre todas las circunferencias que pasan por $P$ y son tangentes a la curva ahí, hay una que además se dobla igual que ella, la que se obtiene como límite de la circunferencia que pasa por $P$ y por dos puntos de la curva cada vez más cercanos a él. Se llama \textit{circunferencia osculatriz} y su radio es el radio de curvatura $\rho$. Su inverso, $\kappa=1/\rho=|d\theta/d\ell|$, es la \textit{curvatura}, cuánto gira la tangente por unidad de longitud recorrida. Una recta tiene $\kappa=0$ y $\rho\to\infty$, y una circunferencia de radio $R$ tiene $\rho=R$ en todos sus puntos. Para una curva $y=f(x)$ se demuestra que $\rho=\left[1+(f')^2\right]^{3/2}/|f''|$. Ojo que $\rho$ es una propiedad de la curva y no del movimiento, y en general cambia de punto a punto. La idea se remonta a Huygens, que la usó en su estudio de las evolutas \citep{huygens1673horologium}.}, y así la velocidad y la aceleración en nuestro sistema coordenado están dadas por
+		\begin{equation}\label{eq:VAtangNormal}
+			\boxed{
+			\begin{aligned}
+				& \vec{v}(t) = v(t)\, \hat{\tau}(t)\; [\mathrm{m/s}],\\
+				& \vec{a}(t) = \dot{v}(t)\,\hat{\tau}(t) + \frac{v^2(t)}{\rho(t)}\,\hat{n}(t)\; [\mathrm{m/s^2}].
+			\end{aligned}
+			}
+		\end{equation}
+
+		Esta es la descomposición que buscábamos en la introducción, y cada término tiene un significado físico claro.
+		\begin{itemize}
+			\item La velocidad solo tiene componente tangencial. Esto dice algo obvio pero importante: la partícula se mueve a lo largo de la curva y nunca ``hacia afuera'' de ella, así que en este sistema toda la información de la velocidad está en un solo número, la rapidez $v$.
+			\item El término $a_\tau=\dot{v}$ es la \textbf{aceleración tangencial}. Mide cómo cambia la rapidez, y solo eso. Si $a_\tau>0$ la partícula va cada vez más rápido, si $a_\tau<0$ va frenando, y si $a_\tau=0$ la rapidez es constante aunque la dirección cambie. Es el pedal del carro. Hay que fijarse en que $\dot{v}$ es la derivada de la rapidez y no la magnitud de la aceleración, en general $\dot{v}\neq\|\vec{a}\|$.
+			\item El término $a_n=v^2/\rho$ es la \textbf{aceleración normal} o \textbf{centrípeta}. Mide qué tan rápido cambia la dirección de la velocidad, y solo eso, porque al ser perpendicular a $\vec{v}$ no puede cambiarle la magnitud. Es el timón del carro. Siempre es positiva y siempre apunta hacia el centro de curvatura, de ahí su nombre, centrípeta, que busca el centro.
+			\item La aceleración centrípeta crece con el cuadrado de la rapidez y es inversamente proporcional al radio de curvatura. Si se toma la misma curva al doble de rapidez, la aceleración normal se multiplica por cuatro, y si la curva es el doble de cerrada (la mitad de $\rho$), se duplica. Un carro a $72\,[\mathrm{km/h}]=20\,[\mathrm{m/s}]$ en una curva de $\rho=50\,[\mathrm{m}]$ necesita $a_n=400/50=8\,[\mathrm{m/s^2}]$, casi $0.8\,g$, que está cerca de lo máximo que el agarre de unas llantas sobre pavimento seco puede dar. A $36\,[\mathrm{km/h}]$ serían apenas $2\,[\mathrm{m/s^2}]$. Por eso las señales de tránsito bajan la velocidad antes de una curva cerrada y no antes de una abierta.
+			\item Los dos casos extremos se leen de inmediato. En una recta $\rho\to\infty$, el término normal desaparece y volvemos al movimiento rectilíneo de las secciones anteriores. Si la rapidez es constante, $\dot{v}=0$, toda la aceleración es normal y la partícula solo gira, que es lo que pasa en el movimiento circular uniforme.
+			\item Como $\hat{\tau}$ y $\hat{n}$ son perpendiculares, la magnitud de la aceleración es $\|\vec{a}\|=\sqrt{a_\tau^2+a_n^2}$. Y como $a_n\geq0$, la aceleración nunca apunta hacia el lado convexo de la curva, que es la razón por la que la trayectoria se dobla hacia donde apunta la aceleración.
+			\item Nada de esto es una fuerza nueva. La aceleración centrípeta es pura cinemática, dice cuánto tiene que acelerar algo para seguir esa curva a esa rapidez, pero no dice quién la produce. En el carro es la fricción de las llantas, en la piedra amarrada es la tensión de la cuerda y en la Luna es la gravedad de la Tierra. Eso es dinámica y lo veremos en el próximo capítulo.
+		\end{itemize}
+
+		\begin{ejemplo}{Curvatura de un tiro parabólico}
+			Un balón se lanza con $\|\vec{v}_0\|=20\,[\mathrm{m/s}]$ a $\theta_0=60^\circ$. Vamos a encontrar las componentes tangencial y normal de la aceleración y el radio de curvatura de la trayectoria en el lanzamiento y en el punto más alto. La aceleración es siempre $\vec{a}=-g\,\hat{\jmath}$, lo que cambia de punto a punto es cómo se reparte entre $\hat{\tau}$ y $\hat{n}$.
+			\begin{itemize}
+				\item En el lanzamiento $\hat{\tau}=\cos\theta_0\,\hat{\imath}+\sen\theta_0\,\hat{\jmath}$ y, como la parábola se dobla hacia abajo, $\hat{n}=\sen\theta_0\,\hat{\imath}-\cos\theta_0\,\hat{\jmath}$. Proyectando,
+				\begin{align*}
+					& a_\tau=\vec{a}\cdot\hat{\tau}=-g\sen\theta_0=-9.8\,(0.866)\approx-8.49\,[\mathrm{m/s^2}],\\
+					& a_n=\vec{a}\cdot\hat{n}=g\cos\theta_0=9.8\,(0.5)=4.9\,[\mathrm{m/s^2}].
+				\end{align*}
+				La aceleración tangencial es negativa, el balón va frenando mientras sube.
+				\item El radio de curvatura sale de $a_n=v^2/\rho$,
+				\begin{equation*}
+					\rho_0=\frac{\|\vec{v}_0\|^2}{g\cos\theta_0}=\frac{400}{4.9}\approx81.6\,[\mathrm{m}].
+				\end{equation*}
+				\item En el punto más alto la velocidad es horizontal, $v=\|\vec{v}_0\|\cos\theta_0=10\,[\mathrm{m/s}]$, y la gravedad es perpendicular a ella. Entonces $a_\tau=0$, en ese instante el balón ni frena ni acelera, y toda la gravedad es normal, $a_n=g$. El radio de curvatura es
+				\begin{equation*}
+					\rho_H=\frac{v^2}{g}=\frac{\|\vec{v}_0\|^2\cos^2\theta_0}{g}=\frac{100}{9.8}\approx10.2\,[\mathrm{m}].
+				\end{equation*}
+			\end{itemize}
+			La trayectoria es ocho veces más cerrada arriba que en el lanzamiento, cosa que se ve en cualquier parábola, casi recta en los extremos y muy doblada en el vértice. Como verificación, en el tiro parabólico vimos que la distancia del foco a la directriz es $2p=\|\vec{v}_0\|^2\cos^2\theta_0/g$, y un resultado conocido de la geometría es que el radio de curvatura de una parábola en su vértice es justamente esa distancia, así que los dos caminos coinciden.
+		\end{ejemplo}
+
+
+	\subsection{Sistemas de coordenadas polares}
+
+	\subsection{Sistema de coordenadas esféricas}
+
+	\subsection{Movimiento circular uniforme}
+
+	\subsection{Movimiento circular uniformemente acelerado}

@@ -1,13 +1,14 @@
 # Fdb version 4
-["bibtex out/main"] 1796617105.90985 "out/main.aux" "out/main.bbl" "out/main" 1796617123.95825 0
+["bibtex out/main"] 1796753806.72986 "out/main.aux" "out/main.bbl" "out/main" 1796754139.3278 0
   "./referencias.bib" 1796594819.48673 17479 9f9a74c34c33300b2a5f566bf7667d76 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1796617123.67441 51681 707e21514254dd9afd721e8ff5f85f22 "pdflatex"
+  "out/main.aux" 1796754139.04771 55231 8be16a8d0ef5b72ceecb0bd635c1bf96 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1796617120.91124 "main.tex" "out/main.pdf" "main" 1796617123.95841 0
+["pdflatex"] 1796754136.23144 "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" "out/main.pdf" "main" 1796754139.32796 0
+  "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" 1796617102.85526 7187 83232238b217cf29a3137b2b21150db6 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -84,10 +85,12 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1248133631 35752 024fb6c41858982481f6968b5fc26508 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb" 1248133631 32734 69e00a6b65cedb993666e42eedb3d48f ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb" 1248133631 32726 0a1aea6fcd6468ee2cf64d891f5c43c8 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb" 1248133631 33993 9b89b85fd2d9df0482bd47194d1d3bf3 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb" 1248133631 32587 1788b0c1c5b39540c96f5e42ccd6dae8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb" 1248133631 32626 4f5c1b83753b1dd3a97d1b399a005b4b ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb" 1248133631 32442 c975af247b6702f7ca0c299af3616b80 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb" 1248133631 30212 b6aafa449db0097a6b9b890f66741063 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb" 1248133631 11493 4f5ed183a47d3197cf8cd322325db6de ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb" 1248133631 31764 459c573c03a4949a528c2cc7f557e217 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb" 1248133631 34694 ad62b13721ee8eda1dcc8993c8bd7041 ""
@@ -333,18 +336,19 @@
   "Capitulo 2/Figuras/TransfBasicas.pdf" 1795959366.20528 48035 57498ec0de2586d80007258fce0d1446 ""
   "Capitulo 2/cap2.tex" 1796571055.0895 144172 2691b48d8ef4d566559da1a5d8062143 ""
   "Capitulo 3/Figuras/AmigosBola.pdf" 1796616977.39884 10107 f9b8aefc0e2222bbe7ffeeb59d9fb651 ""
+  "Capitulo 3/Figuras/CoordTangenciales.pdf" 1796754123.77636 22573 3a089ca9475ad235a9cd1361aa382d6f ""
   "Capitulo 3/Figuras/MRU.pdf" 1796583890.1188 9285 d41a718af7d05eb7c621717cbb63ec86 ""
   "Capitulo 3/Figuras/MUA.pdf" 1796583890.50986 14407 4a405df0d5bbc8bf8c59c6ecc936ab3a ""
   "Capitulo 3/Figuras/TiroParabolico.pdf" 1796594803.49898 7173 074e80294f78cb6b3bd9c3957a1a4b55 ""
-  "Capitulo 3/cap3.tex" 1796617120.84891 116124 a2b93608e4dc86b52cbd16903f097081 ""
+  "Capitulo 3/cap3.tex" 1796753803.69494 135992 0935e2584a2b9583140e8468a17ce789 ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
   "main.tex" 1796617102.85526 7187 83232238b217cf29a3137b2b21150db6 ""
-  "out/main.aux" 1796617123.67441 51681 707e21514254dd9afd721e8ff5f85f22 "pdflatex"
-  "out/main.bbl" 1796617105.97857 16479 b0b62c3cd2cc91e95a3e9dbf1545b477 "bibtex out/main"
-  "out/main.lof" 1796617123.68503 9680 0ffc2af74a4ae8c7f6cee024d1c3a62b "pdflatex"
-  "out/main.out" 1796617123.68479 13066 4209d4c9924eb3d951cedcbb18ae8d81 "pdflatex"
-  "out/main.toc" 1796617123.68499 6693 8e417942d1aaee1d4673e43d36f81f16 "pdflatex"
+  "out/main.aux" 1796754139.04771 55231 8be16a8d0ef5b72ceecb0bd635c1bf96 "pdflatex"
+  "out/main.bbl" 1796753806.795 16479 b0b62c3cd2cc91e95a3e9dbf1545b477 "bibtex out/main"
+  "out/main.lof" 1796754139.06232 10545 89231dd5050aa1fc54289726f6ccab25 "pdflatex"
+  "out/main.out" 1796754139.062 14482 f7541763e3a843696e0a118003beabbf "pdflatex"
+  "out/main.toc" 1796754139.06228 7317 ac314e44b82c4d749884e61b8ffb9926 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"
