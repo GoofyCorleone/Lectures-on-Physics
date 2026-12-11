@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex out/main"] 1797016156.56308 "out/main.aux" "out/main.bbl" "out/main" 1797016159.85297 0
+["bibtex out/main"] 1797018748.02452 "out/main.aux" "out/main.bbl" "out/main" 1797018751.45701 0
   "./referencias.bib" 1796957768.15978 17780 e67544b7f04ef18de5a63c214931fa5d ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1797016159.57811 62660 781e4e0b3a9c188b62a4f08898d00885 "pdflatex"
+  "out/main.aux" 1797018751.1788 66549 ade95550a958c9a4f7e28ad275b87198 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1797016156.62895 "main.tex" "out/main.pdf" "main" 1797016159.85313 0
+["pdflatex"] 1797018748.09376 "main.tex" "out/main.pdf" "main" 1797018751.45719 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -338,20 +338,26 @@
   "Capitulo 3/Figuras/CoordEsfericas.pdf" 1796958966.55272 37105 84d158d4f725d49067877736d6faafe6 ""
   "Capitulo 3/Figuras/CoordPolares.pdf" 1796925216.10468 10375 0b47511e7ad978c79fb37e1715382c25 ""
   "Capitulo 3/Figuras/CoordTangenciales.pdf" 1796754123.77636 22573 3a089ca9475ad235a9cd1361aa382d6f ""
+  "Capitulo 3/Figuras/EjAro.pdf" 1797018557.32154 5267 e6cd2ef67b3f15d4fa088e2187328601 ""
+  "Capitulo 3/Figuras/EjPared.pdf" 1797018556.69693 5079 66a1bf4c7676b4e49fc97bf1df3c6fb9 ""
+  "Capitulo 3/Figuras/EjPlano.pdf" 1797018557.0094 5030 7b8b9ff4bc7aada2109b967401a35234 ""
+  "Capitulo 3/Figuras/EjPoleas.pdf" 1797018556.04216 5181 d18db324213e624bbc1ea3eb71cd7074 ""
+  "Capitulo 3/Figuras/EjRotor.pdf" 1797018556.36553 6838 fdf9973d7150cc4962703890e4240f68 ""
   "Capitulo 3/Figuras/MCU.pdf" 1797014668.7761 6295 67e008980d900db05af28432cfbc8e1f ""
   "Capitulo 3/Figuras/MCU3D.pdf" 1797015949.37533 13955 a2502963e9912270ceba7c6e2592a114 ""
+  "Capitulo 3/Figuras/MCUA.pdf" 1797016446.85291 10387 f56ec872bddf0f6ced4a07d50b7f7a69 ""
   "Capitulo 3/Figuras/MRU.pdf" 1796583890.1188 9285 d41a718af7d05eb7c621717cbb63ec86 ""
   "Capitulo 3/Figuras/MUA.pdf" 1796583890.50986 14407 4a405df0d5bbc8bf8c59c6ecc936ab3a ""
   "Capitulo 3/Figuras/TiroParabolico.pdf" 1796594803.49898 7173 074e80294f78cb6b3bd9c3957a1a4b55 ""
-  "Capitulo 3/cap3.tex" 1797016153.07753 173405 0b2b17c169d148c2701087aceeace0ac ""
+  "Capitulo 3/cap3.tex" 1797018744.29042 189535 bd56241f78b973413dff22585184e32a ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
   "main.tex" 1797016153.07778 7357 2828fa7525870e931ed97ff78185bce9 ""
-  "out/main.aux" 1797016159.57811 62660 781e4e0b3a9c188b62a4f08898d00885 "pdflatex"
-  "out/main.bbl" 1797016156.62443 16715 b4ceb88a02d6bd47cf82f11b10fb85bb "bibtex out/main"
-  "out/main.lof" 1797016159.59009 12362 7459fbb22b69377700e958bed555ca0d "pdflatex"
-  "out/main.out" 1797016159.58982 14729 2abdcf78f555c69d6a5adf8ec93101c3 "pdflatex"
-  "out/main.toc" 1797016159.59005 7432 9e16c74fdfb21ad45ce5577490f9ebe5 "pdflatex"
+  "out/main.aux" 1797018751.1788 66549 ade95550a958c9a4f7e28ad275b87198 "pdflatex"
+  "out/main.bbl" 1797018748.08658 16715 b4ceb88a02d6bd47cf82f11b10fb85bb "bibtex out/main"
+  "out/main.lof" 1797018751.19065 13387 c6f99e38bdc5a19401c5d3404aee4c8d "pdflatex"
+  "out/main.out" 1797018751.1904 15426 1491ba889e7e5880227ca470cc65fe84 "pdflatex"
+  "out/main.toc" 1797018751.19062 7762 c8ec33958e20a273f4abcb79d5393999 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"

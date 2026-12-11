@@ -1378,3 +1378,158 @@
 		Una advertencia sobre este vector. $\vec{\omega}$ no es un vector igual a $\vec{r}$ o $\vec{v}$. Si se refleja el sistema en un espejo, $\vec{r}$ y $\vec{v}$ se reflejan con él, pero el sentido del giro visto en el espejo se invierte y la regla de la mano derecha da un $\vec{\omega}$ que no es el reflejado. Los vectores con este comportamiento se llaman \textbf{pseudovectores} o vectores axiales, y el producto cruz siempre produce uno. Para lo que haremos en este curso se comporta como cualquier otro vector, se suma y se multiplica por escalares de la forma usual.
 
 	\subsection{Movimiento circular uniformemente acelerado}
+
+		En el movimiento circular uniforme la rapidez era constante y toda la aceleración apuntaba al centro. Si ahora la rapidez cambia, por ejemplo un ventilador que se enciende, un disco que frena o una rueda que arranca, la frecuencia angular deja de ser constante y aparece algo nuevo. Vamos a ver qué, y a deducir las ecuaciones de movimiento del caso más sencillo, aquel en que la rapidez angular cambia a un ritmo constante.
+
+		\begin{myDef}[aceleración angular]\label{def:AlphaAng}
+			La \textbf{aceleración angular} $\alpha$ es la rapidez con la que cambia la frecuencia angular,
+			\begin{equation}
+				\alpha=\frac{d\omega}{dt}=\dot{\omega}=\ddot{\theta}\;[\mathrm{rad/s^2}].
+			\end{equation}
+		\end{myDef}
+
+		Es para $\omega$ lo mismo que la aceleración es para la velocidad. Si $\alpha>0$ el giro (en sentido antihorario) se acelera, si $\alpha<0$ se frena, y si $\alpha=0$ volvemos al movimiento circular uniforme. Como $\vec{\omega}=\omega\,\hat{k}$ tiene la dirección fija del eje, su derivada también la tiene, y podemos escribir
+		\begin{equation}
+			\vec{\alpha}=\frac{d\vec{\omega}}{dt}=\alpha\,\hat{k}\;[\mathrm{rad/s^2}].
+		\end{equation}
+		Es paralelo a $\vec{\omega}$ cuando el giro se acelera y antiparalelo cuando se frena. Un movimiento circular con $\alpha$ constante se llama \textbf{movimiento circular uniformemente acelerado} (MCUA).
+
+		\begin{figure}[h]
+			\centering
+			\includegraphics[width=0.55\textwidth]{Capitulo 3/Figuras/MCUA}
+			\caption{Movimiento circular uniformemente acelerado. La aceleración total $\vec{a}$ es la suma de la tangencial $\vec{a}_\tau$, paralela a $\vec{v}$, y la normal $\vec{a}_n$, que apunta al centro. Forma un ángulo $\beta$ con la normal y no es perpendicular a $\vec{v}$. Los vectores $\vec{\alpha}$ y $\vec{\omega}$ salen del plano de la figura.}
+			\label{fig:MCUA}
+		\end{figure}
+
+		\subsubsection{Aceleración tangencial y aceleración total}
+
+		Partimos de \cref{eq:VAtangNormal}, en donde ahora $\dot{v}\neq0$. Con $\rho=R$ y $v=\omega R$ de \cref{eq:vMCU}, que sigue valiendo en cada instante, la rapidez cambia con $\omega$ y entonces
+		\begin{equation}\label{eq:atauAlpha}
+			\boxed{a_\tau=\dot{v}=R\,\dot{\omega}=R\,\alpha\;[\mathrm{m/s^2}]}
+		\end{equation}
+		que es la relación entre la aceleración tangencial y la angular. Es la misma que $v=\omega R$, derivada una vez, y también sale de la longitud de arco $s=R\theta$ derivándola dos veces. Dice que la aceleración tangencial es proporcional al radio, igual que la velocidad. Dos puntos de un disco comparten $\omega$ y $\alpha$, pero el más lejano del centro tiene mayor $v$ y mayor $a_\tau$.
+
+		La aceleración normal sigue siendo $a_n=v^2/R=\omega^2R$, solo que ahora $\omega$ depende del tiempo y entonces $a_n$ también. Así,
+		\begin{equation}\label{eq:aMCUA}
+			\boxed{\vec{a}(t)=R\,\alpha\,\hat{\tau}(t)+R\,\omega^2(t)\,\hat{n}(t)\;[\mathrm{m/s^2}]}
+		\end{equation}
+		y su magnitud es $\|\vec{a}\|=R\sqrt{\alpha^2+\omega^4}$. En forma vectorial, con el origen sobre el eje de giro y $\vec{v}=\vec{\omega}\times\vec{r}$, derivando se obtiene $\vec{a}=\vec{\alpha}\times\vec{r}+\vec{\omega}\times(\vec{\omega}\times\vec{r})$. El primer término es el tangencial y el segundo el centrípeto de \cref{eq:aMCU}.
+
+		Ahora hay una diferencia importante con el movimiento circular uniforme, y es que la aceleración total ya no apunta al centro.
+		\begin{itemize}
+			\item Como $\vec{a}$ tiene dos componentes perpendiculares, forma con la normal un ángulo $\beta$ dado por
+			\begin{equation}
+				\tan\beta=\frac{a_\tau}{a_n}=\frac{\alpha}{\omega^2}.
+			\end{equation}
+			Solo apunta al centro si $\alpha=0$, que es el caso uniforme. Cuando $\omega$ es grande, $\alpha/\omega^2$ es pequeño y $\vec{a}$ queda casi radial. Cuando el cuerpo arranca desde el reposo, $\omega\approx0$ y $\vec{a}$ es casi tangencial.
+			\item Tampoco es perpendicular a la velocidad. El producto punto es $\vec{a}\cdot\vec{v}=a_\tau v=R^2\alpha\,\omega$, que solo se anula si $\alpha=0$ o $\omega=0$. En el movimiento uniforme $\vec{a}\perp\vec{v}$ y por eso la rapidez no cambia, ahora la parte de $\vec{a}$ a lo largo de $\vec{v}$ es la que la hace cambiar.
+			\item Aun así, $\vec{a}$ siempre queda del lado cóncavo de la trayectoria, el que contiene al centro, porque $a_n=\omega^2R\geq0$. La trayectoria se sigue doblando hacia adentro, pero la aceleración apunta hacia el interior de la curva y no hacia el centro de giro. En la \cref{fig:MCUA} se ve que $\vec{a}$ queda del mismo lado de la recta tangente que el centro, inclinado hacia donde va $\vec{v}$ si el giro se acelera y hacia atrás si se frena.
+		\end{itemize}
+
+		\subsubsection{Ecuaciones de movimiento para $\theta$}
+
+		Con $\alpha$ constante la deducción es igual a la del movimiento rectilíneo con aceleración constante de \cref{eq:MRUAv,eq:MRUAx,eq:MRUAvx}, cambiando $x\to\theta$, $v\to\omega$ y $a\to\alpha$. Partimos de $\alpha=d\omega/dt$ e integramos entre $0$ y $t$,
+		\begin{equation}
+			\int_{\omega_0}^{\omega}d\omega'=\alpha\int_0^t dt'\quad\Longrightarrow\quad\omega(t)=\omega_0+\alpha\,t.
+		\end{equation}
+		Ahora, de $\omega=d\theta/dt$,
+		\begin{equation}
+			\int_{\theta_0}^{\theta}d\theta'=\int_0^t(\omega_0+\alpha\,t')\,dt'\quad\Longrightarrow\quad\theta(t)=\theta_0+\omega_0\,t+\tfrac{1}{2}\alpha\,t^2.
+		\end{equation}
+		Despejando $t=(\omega-\omega_0)/\alpha$ de la primera y reemplazando en la segunda, o equivalentemente usando $\omega\,d\omega=\alpha\,d\theta$, se elimina el tiempo,
+		\begin{equation}
+			\omega^2=\omega_0^2+2\alpha\,(\theta-\theta_0).
+		\end{equation}
+		Resumiendo,
+		\begin{equation}\label{eq:MCUA}
+			\boxed{
+			\begin{aligned}
+				& \omega(t)=\omega_0+\alpha\,t\;[\mathrm{rad/s}],\\
+				& \theta(t)=\theta_0+\omega_0\,t+\tfrac{1}{2}\alpha\,t^2\;[\mathrm{rad}],\\
+				& \omega^2=\omega_0^2+2\alpha\,(\theta-\theta_0)\;[\mathrm{rad^2/s^2}].
+			\end{aligned}
+			}
+		\end{equation}
+		Son idénticas a las del MRUA y se corresponden una a una, $x\leftrightarrow\theta$, $v\leftrightarrow\omega$, $a\leftrightarrow\alpha$. La única diferencia es que $\theta$ es un ángulo, y el número de vueltas que da el cuerpo en ese tiempo es $N=(\theta-\theta_0)/2\pi$. Para conocer el movimiento de un punto a distancia $R$ del eje basta usar $s=R\theta$, $v=R\omega$ y $a_\tau=R\alpha$, y calcular $a_n=\omega^2R$ en cada instante.
+
+		\begin{ejemplo}{El arranque de una centrífuga}
+			El rotor de una centrífuga de laboratorio arranca desde el reposo y alcanza $6000\,[\mathrm{rpm}]$ en $20\,[\mathrm{s}]$ con aceleración angular constante. Una muestra está a $R=0.10\,[\mathrm{m}]$ del eje. Convertimos, $\omega_f=6000\cdot2\pi/60=628\,[\mathrm{rad/s}]$, y de \cref{eq:MCUA},
+			\begin{align*}
+				& \alpha=\frac{\omega_f}{t}=31.4\,[\mathrm{rad/s^2}],\\
+				& \theta=\tfrac{1}{2}\alpha t^2=6.28\times10^{3}\,[\mathrm{rad}]\;\Rightarrow\;N=1000\text{ vueltas}.
+			\end{align*}
+			La aceleración tangencial de la muestra es constante, $a_\tau=R\alpha=3.14\,[\mathrm{m/s^2}]$, pero la normal crece con el tiempo. Al final, $a_n=\omega_f^2R=3.95\times10^{4}\,[\mathrm{m/s^2}]\approx4000\,g$, y entonces $\tan\beta=\alpha/\omega_f^2=8\times10^{-5}$, la aceleración es prácticamente radial. Los dos valores se igualan cuando $\omega^2=\alpha$, es decir en $t=1/\sqrt{\alpha}=0.18\,[\mathrm{s}]$, en donde $\beta=45^\circ$. Desde ahí la aceleración total se va alineando cada vez más con el radio.
+		\end{ejemplo}
+
+
+\section{Ejercicios propuestos}
+
+	Los siguientes ejercicios cierran el capítulo y recorren todo lo que vimos, desde el movimiento circular más sencillo hasta problemas que combinan varias ideas. Están ordenados por dificultad, y los últimos tres piden un poco más de trabajo propio. Salvo que se diga otra cosa, use $g=9.8\,[\mathrm{m/s^2}]$ y desprecie la resistencia del aire.
+
+	\begin{ejercicios}
+		\begin{enumerate}
+			\item El minutero de un reloj de pared mide $12\,[\mathrm{cm}]$. Encuentre su periodo, su frecuencia angular, la rapidez de la punta y su aceleración centrípeta.
+
+			\item Un disco de vinilo gira a $33\tfrac{1}{3}\,[\mathrm{rpm}]$. Encuentre el periodo, la frecuencia y la frecuencia angular. Para un punto a $15\,[\mathrm{cm}]$ del centro, calcule la rapidez y la aceleración centrípeta.
+
+			\item Dos poleas de radios $R_1=10\,[\mathrm{cm}]$ y $R_2=25\,[\mathrm{cm}]$ están unidas por una correa que no desliza (ver \Cref{fig:EjPoleas}). La polea pequeña gira a $600\,[\mathrm{rpm}]$. Encuentre la rapidez de la correa, la frecuencia angular de la polea grande en $[\mathrm{rpm}]$ y la aceleración centrípeta de un punto del borde de cada polea.
+			\begin{center}
+				\includegraphics[width=0.62\textwidth]{Capitulo 3/Figuras/EjPoleas}
+				\captionof{figure}{Dos poleas unidas por una correa.}\label{fig:EjPoleas}
+			\end{center}
+
+			\item La Luna da una vuelta alrededor de la Tierra en $27.3$ días y su órbita es casi circular, de radio $3.84\times10^{8}\,[\mathrm{m}]$. Con la aproximación de movimiento circular uniforme, encuentre su rapidez y su aceleración centrípeta. Compare esta última con $g$.
+
+			\item Una partícula se mueve sobre el eje $x$ con $x(t)=t^3-6t^2+9t\,[\mathrm{m}]$. Encuentre $v(t)$ y $a(t)$, los instantes en que se detiene, y la distancia total recorrida y el desplazamiento entre $t=0$ y $t=4\,[\mathrm{s}]$. ¿Cuánto vale la velocidad cuando la aceleración es nula?
+
+			\item Una piedra sale horizontalmente del borde de un techo de $20\,[\mathrm{m}]$ de alto y cae a $15\,[\mathrm{m}]$ de la base de la pared. Encuentre la rapidez inicial, y la rapidez y el ángulo con la horizontal con los que llega al suelo.
+
+			\item Un carro viaja a $54\,[\mathrm{km/h}]$ por una curva de radio de curvatura $75\,[\mathrm{m}]$ mientras frena con una aceleración tangencial de magnitud $1.5\,[\mathrm{m/s^2}]$. Encuentre las componentes tangencial y normal de la aceleración, su magnitud y el ángulo que forma con la normal. ¿Hacia dónde apunta, respecto a la velocidad?
+
+			\item Un ventilador gira a $1200\,[\mathrm{rpm}]$ y se apaga, frenando con aceleración angular constante hasta detenerse en $40\,[\mathrm{s}]$. Encuentre la aceleración angular y el número de vueltas que da hasta detenerse. Para la punta de una aspa de $0.20\,[\mathrm{m}]$, encuentre la aceleración tangencial y la normal en $t=0$ y en $t=20\,[\mathrm{s}]$.
+
+			\item Una rueda de $0.30\,[\mathrm{m}]$ de radio parte del reposo con aceleración angular constante $\alpha=4\,[\mathrm{rad/s^2}]$. En $t=1\,[\mathrm{s}]$ encuentre, para un punto del borde, la rapidez, las aceleraciones tangencial y normal, la magnitud de la aceleración total y el ángulo $\beta$ que forma con el radio. ¿En qué instante $a_n=a_\tau$?
+
+			\item Una partícula se mueve en el plano con $r(t)=0.5\,t\,[\mathrm{m}]$ y $\theta(t)=2\,t\,[\mathrm{rad}]$ (una espiral de Arquímedes). En $t=1\,[\mathrm{s}]$ calcule las componentes radial y transversal de la velocidad y de la aceleración, y sus magnitudes.
+
+			\item Se lanza un proyectil con rapidez $30\,[\mathrm{m/s}]$ a $60^\circ$ sobre la horizontal. Calcule el radio de curvatura de la trayectoria en el instante del lanzamiento y en el punto más alto. \textit{Pista}: en cada punto la aceleración normal es la componente de $\vec{g}$ perpendicular a la velocidad.
+
+			\item Una partícula recorre la parábola $y=0.1\,x^2$ (en $[\mathrm{m}]$) con rapidez constante $4\,[\mathrm{m/s}]$. Encuentre el vector aceleración en $x=0$ y en $x=5\,[\mathrm{m}]$. Use $\rho=\left[1+(y')^2\right]^{3/2}/|y''|$.
+
+			\item Una partícula parte del reposo sobre una circunferencia de radio $R$ y se acelera con aceleración tangencial constante $a_\tau$. Muestre que después de dar una vuelta completa $a_n=4\pi\,a_\tau$, y calcule la magnitud de la aceleración total y el ángulo que forma con el radio. ¿Dependen del valor de $R$?
+
+			\item Un disco de $0.5\,[\mathrm{m}]$ de radio parte del reposo con aceleración angular no constante, $\alpha(t)=6\,t\,[\mathrm{rad/s^2}]$. Encuentre $\omega(t)$ y $\theta(t)$, y en el instante en que ha dado dos vueltas completas calcule la frecuencia angular y las aceleraciones tangencial y normal de un punto del borde. ¿Puede usar \cref{eq:MCUA}?
+
+			\item La posición de una partícula es $\vec{r}(t)=\left(3\cos2t\,\hat{\imath}+2\,\sen2t\,\hat{\jmath}\right)\,[\mathrm{m}]$. Muestre que $\vec{a}=-4\,\vec{r}$, de modo que la aceleración siempre apunta al origen. Encuentre los puntos donde la rapidez es máxima y mínima, y el radio de curvatura de la trayectoria en $(3,\,0)$ y en $(0,\,2)$.
+
+			\item Una partícula se mueve en el plano con $r(t)=r_0\,e^{k\omega t}$ y $\theta(t)=\omega t$, con $r_0$, $k$ y $\omega$ constantes (una espiral logarítmica). Muestre que el ángulo $\psi$ entre $\vec{v}$ y $\hat{r}$ es constante, y encuentre las componentes de la aceleración. Para $r_0=0.1\,[\mathrm{m}]$, $k=0.5$ y $\omega=2\,[\mathrm{rad/s}]$ calcule $\psi$ y los módulos de $\vec{v}$ y $\vec{a}$ en $t=0$. ¿Para qué valor de $k$ la aceleración no tiene componente radial?
+
+			\item Una cuenta se mueve por un aro de radio $a=0.5\,[\mathrm{m}]$ que gira alrededor de su diámetro vertical con frecuencia angular constante $\Omega=4\,[\mathrm{rad/s}]$ (ver \Cref{fig:EjAro}). Respecto al aro, la cuenta se mueve con $\dot{\theta}=3\,[\mathrm{rad/s}]$ constante. En el instante en que $\theta=60^\circ$, calcule en coordenadas esféricas con origen en el centro las componentes de la velocidad y de la aceleración, y sus magnitudes. Identifique qué término produce la componente de Coriolis.
+			\begin{center}
+				\includegraphics[width=0.42\textwidth]{Capitulo 3/Figuras/EjAro}
+				\captionof{figure}{Cuenta sobre un aro que gira alrededor del eje $z$.}\label{fig:EjAro}
+			\end{center}
+
+			\item El borde de un rotor de $1.0\,[\mathrm{m}]$ de radio, con el eje horizontal a $2.5\,[\mathrm{m}]$ del piso, gira con $\omega=6\,[\mathrm{rad/s}]$ constante en sentido antihorario (ver \Cref{fig:EjRotor}). Una pieza se suelta del borde cuando su radio forma $\theta=30^\circ$ sobre la horizontal. Encuentre la velocidad en el instante de soltarse, la altura máxima que alcanza sobre el piso y la distancia horizontal $x$ desde el eje hasta el punto donde cae. ¿Cuánto vale la aceleración normal de la pieza justo antes de soltarse, comparada con $g$?
+			\begin{center}
+				\includegraphics[width=0.8\textwidth]{Capitulo 3/Figuras/EjRotor}
+				\captionof{figure}{Pieza que se suelta del borde de un rotor.}\label{fig:EjRotor}
+			\end{center}
+
+			\item Una pelota debe pasar por encima de una pared de $h=10\,[\mathrm{m}]$ de alto situada a $d=20\,[\mathrm{m}]$ del punto de lanzamiento (ver \Cref{fig:EjPared}). (a) Encuentre la rapidez mínima de lanzamiento con la que lo logra y el ángulo correspondiente. (b) Si se lanza con $20\,[\mathrm{m/s}]$, encuentre el rango de ángulos con los que pasa sobre la pared. \textit{Pista}: escriba $y(x)$ con $T=\tan\theta$ y use el discriminante de la ecuación cuadrática en $T$ para $x=d$, $y=h$.
+			\begin{center}
+				\includegraphics[width=0.7\textwidth]{Capitulo 3/Figuras/EjPared}
+				\captionof{figure}{Pelota lanzada por encima de una pared.}\label{fig:EjPared}
+			\end{center}
+
+			\item Se lanza un proyectil con rapidez $v_0$ desde la base de un plano inclinado un ángulo $\phi$ sobre la horizontal, con un ángulo $\alpha$ respecto al plano (ver \Cref{fig:EjPlano}). Tomando ejes paralelo y perpendicular al plano, muestre que el alcance sobre el plano es
+			\begin{equation*}
+				R(\alpha)=\frac{2v_0^2\,\sen\alpha\,\cos(\alpha+\phi)}{g\cos^2\phi}.
+			\end{equation*}
+			Maximice respecto a $\alpha$ y muestre que $R_{\max}=v_0^2/\left[g(1+\sen\phi)\right]$ con $\alpha=45^\circ-\phi/2$. Para $v_0=20\,[\mathrm{m/s}]$ y $\phi=30^\circ$, encuentre el alcance máximo y el ángulo con la horizontal. ¿Qué cambia si el proyectil se lanza plano abajo?
+			\begin{center}
+				\includegraphics[width=0.6\textwidth]{Capitulo 3/Figuras/EjPlano}
+				\captionof{figure}{Lanzamiento sobre un plano inclinado.}\label{fig:EjPlano}
+			\end{center}
+		\end{enumerate}
+	\end{ejercicios}

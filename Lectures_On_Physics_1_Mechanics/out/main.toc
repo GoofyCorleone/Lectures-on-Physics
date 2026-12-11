@@ -73,4 +73,7 @@
 \contentsline {subsection}{\numberline {3.5.4}Movimiento circular uniforme}{124}{subsection.3.5.4}%
 \contentsline {subsubsection}{\numberline {3.5.4.1}¿Es vector la velocidad angular?}{126}{subsubsection.3.5.4.1}%
 \contentsline {subsection}{\numberline {3.5.5}Movimiento circular uniformemente acelerado}{128}{subsection.3.5.5}%
+\contentsline {subsubsection}{\numberline {3.5.5.1}Aceleración tangencial y aceleración total}{129}{subsubsection.3.5.5.1}%
+\contentsline {subsubsection}{\numberline {3.5.5.2}Ecuaciones de movimiento para $\theta $}{130}{subsubsection.3.5.5.2}%
+\contentsline {section}{\numberline {3.6}Ejercicios propuestos}{131}{section.3.6}%
 \contentsfinish 
