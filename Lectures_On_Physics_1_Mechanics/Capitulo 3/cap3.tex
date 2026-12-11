@@ -1024,6 +1024,133 @@
 
 
 	\subsection{Sistemas de coordenadas polares}
+		
+		Si en lugar de centrarnos en el vector tangente, partimos directamente del vector posición $\vec{r}(t)$ y caracterizamos cómo cambia este en el tiempo, pero analizando su magnitud y su ángulo $\theta$ relativo al eje horizontal, entonces tendremos el sistema de coordenadas polares.
+		
+		\begin{figure}[h!]
+			\centering
+			\includegraphics[width=0.72\textwidth]{Capitulo 3/Figuras/CoordPolares.pdf}
+			\caption{Sistema de coordenadas polares. El punto $P$ se localiza mediante la magnitud del vector posición $\vec{r}(t)$ y el ángulo $\theta(t)$ que este forma con el eje $x$. Sobre $P$ se define el vector unitario radial $\hat{r}(t)$, en la dirección de $\vec{r}(t)$, y el vector unitario polar $\hat{\theta}(t)$, ortogonal al anterior y orientado en el sentido en que crece $\theta$. Ambos acompañan a la partícula, de modo que su dirección cambia a lo largo de la trayectoria.}
+			\label{fig:CoordPolares}
+		\end{figure}
+
+		Partamos de la \cref{fig:CoordPolares}, en donde podemos escribir al vector posición como
+		\begin{equation}
+			\vec{r}(t) = r(t)\,\hat{r}(t)\;[\mathrm{m}],
+		\end{equation}
+		en donde $r(t)=\|\vec{r}(t)\|$ es la magnitud de la posición (la distancia desde el origen) y $\hat{r}(t)$ es el vector unitario que apunta en la dirección de la posición en cada instante de tiempo. En este sistema coordenado, las componentes $x,y$ se pueden escribir en términos de $r,\theta$ usando trigonometría, lo que se conoce como descomposición polar,
+		\begin{align}
+			& x = r\cos\theta\;[\mathrm{m}],\label{eq:xPolar}\\
+			& y = r\sen\theta\;[\mathrm{m}].\label{eq:yPolar}
+		\end{align}
+		Volveremos más adelante sobre estas ecuaciones. Por ahora, calculemos la velocidad en este sistema. Para ello, solo debemos tomar la derivada de la posición respecto al tiempo,
+		\begin{equation*}
+			\vec{v}(t) = \frac{d}{dt}\left[r(t)\,\hat{r}(t)\right] = \dot{r}(t)\,\hat{r}(t) + r(t)\,\frac{d}{dt}\hat{r}(t),
+		\end{equation*}
+		y volvemos al problema del sistema coordenado anterior, ¿qué significa la derivada respecto al tiempo del vector unitario? Aunque no es el mismo vector de antes, porque $\hat{r}$ no es tangente a la trayectoria y su ángulo no es el de la velocidad, también es un vector de magnitud uno que lo único que puede hacer es girar. Así que esperamos un resultado parecido, y vamos a obtenerlo directamente con la base cartesiana.
+
+		Observemos que $\hat{r}$ hace un ángulo $\theta$ respecto a la horizontal, por tanto, podemos descomponerlo en la base $\{\hat{\imath},\hat{\jmath}\}$ como
+		\begin{equation*}
+			\hat{r}(t) = \cos\theta\,\hat{\imath} + \sen\theta\,\hat{\jmath}.
+		\end{equation*}
+		El vector unitario angular $\hat{\theta}$ se obtiene al rotar $\hat{r}$ un ángulo de $\pi/2$ en sentido antihorario, que es el sentido en que crece $\theta$, así que lo podemos calcular de la siguiente manera,
+		\begin{equation*}
+			\hat{\theta}(t) = \cos\left(\theta+\frac{\pi}{2}\right) \hat{\imath} + \sen\left(\theta + \frac{\pi}{2}\right)\hat{\jmath} = -\sen\theta\,\hat{\imath} + \cos\theta\,\hat{\jmath}.
+		\end{equation*}
+
+		Ahora sí, con estos dos vectores escritos en la base cartesiana, vamos a calcular sus derivadas respecto al tiempo usando la regla de la cadena,
+		\begin{align}
+			& \frac{d}{dt}\hat{r}(t) = -\dot{\theta}\sen\theta\,\hat{\imath} + \dot{\theta}\cos\theta\,\hat{\jmath} = \left(-\sen\theta\,\hat{\imath} + \cos\theta\,\hat{\jmath}\right)\dot{\theta} = \dot{\theta}\,\hat{\theta},\label{eq:Dtr}\\
+			& \frac{d}{dt}\hat{\theta}(t) = -\dot{\theta}\cos\theta\,\hat{\imath} -\dot{\theta}\sen\theta\,\hat{\jmath} = - \left(\cos\theta\,\hat{\imath} + \sen\theta\,\hat{\jmath} \right)\dot{\theta} = -\dot{\theta}\,\hat{r}.\label{eq:Dtthe}
+		\end{align}
+
+		Con la ayuda de las ecuaciones \eqref{eq:Dtr} y \eqref{eq:Dtthe} podemos terminar de calcular la velocidad y pasar a la aceleración. Para la velocidad tenemos
+		\begin{equation}
+			\vec{v}(t) = \dot{r}\,\hat{r} + r\,\dot{\theta}\,\hat{\theta}\; [\mathrm{m/s}],
+		\end{equation}
+		y para la aceleración
+		\begin{equation*}
+			\vec{a}(t) = \frac{d}{dt}\vec{v}(t) = \frac{d}{dt}\left( \dot{r}\,\hat{r} + r\,\dot{\theta}\,\hat{\theta} \right) = \ddot{r}\,\hat{r} + \dot{r}\,\frac{d}{dt}\hat{r} + \dot{r}\,\dot{\theta}\,\hat{\theta} + r\,\ddot{\theta}\,\hat{\theta} + r\,\dot{\theta}\,\frac{d}{dt}\hat{\theta},
+		\end{equation*}
+		usando de nuevo \eqref{eq:Dtr} y \eqref{eq:Dtthe} queda
+		\begin{equation}
+			\vec{a}(t) = \ddot{r}\,\hat{r} + \dot{r}\,\dot{\theta}\,\hat{\theta} + \dot{r}\,\dot{\theta}\,\hat{\theta} + r\,\ddot{\theta}\,\hat{\theta} - r\,\dot{\theta}^2\,\hat{r} \; [\mathrm{m/s^2}].
+		\end{equation}
+		Juntando los resultados, tenemos que toda la cinemática en coordenadas polares se condensa en las siguientes tres ecuaciones
+		\begin{equation}\label{eq:RVAPolares}
+			\boxed{
+			\begin{aligned}
+				& \vec{r}(t)= r\,\hat{r} \; [\mathrm{m}],\\
+				& \vec{v}(t) = \mathcolor{red}{\dot{r}}\,\hat{r} + \mathcolor{ejemploAzul}{r\dot{\theta}}\,\hat{\theta}\; [\mathrm{m/s}],\\
+				& \vec{a}(t) = \left(\mathcolor{red}{\ddot{r}} - \mathcolor{ejemploAzul}{ r\dot{\theta}^2} \right)\hat{r} + \left(\mathcolor{leyVerde}{2\dot{r}\dot{\theta}} + \mathcolor{purple}{r\ddot{\theta}}  \right)\hat{\theta}\; [\mathrm{m/s^2}].
+			\end{aligned}
+			}
+		\end{equation}
+
+		Vale la pena leer estas expresiones término por término, porque cada uno cuenta algo distinto del movimiento.
+		\begin{itemize}
+			\item La posición $r\,\hat{r}$ tiene un solo término. Toda la distancia al origen está en $r$ y toda la información de hacia dónde está la partícula la lleva $\hat{r}$, es decir, el ángulo $\theta$ queda escondido dentro del vector unitario. Por eso no aparece un término en $\hat{\theta}$.
+			\item En la velocidad, $\mathcolor{red}{\dot{r}}$ es la \textbf{velocidad radial}. Dice qué tan rápido la partícula se aleja del origen ($\dot{r}>0$) o se acerca a él ($\dot{r}<0$). Es lo que mide un radar puesto en el origen cuando usa el efecto Doppler.
+			\item El término $\mathcolor{ejemploAzul}{r\dot{\theta}}$ es la \textbf{velocidad transversal} o angular. Dice qué tan rápido se desplaza la partícula de lado, alrededor del origen. Fíjese en que no basta con $\dot{\theta}$, la misma rapidez angular significa más metros por segundo mientras más lejos se esté, como en una rueda que gira, donde el borde se mueve más rápido que los puntos cercanos al eje. Como $\hat{r}$ y $\hat{\theta}$ son perpendiculares, la rapidez es $v=\sqrt{\dot{r}^2+r^2\dot{\theta}^2}$.
+			\item En la aceleración, $\mathcolor{red}{\ddot{r}}$ es el cambio de la velocidad radial, lo que sentiríamos si el movimiento fuera sobre una recta que pasa por el origen. Por sí solo no es la aceleración radial, que es todo lo que acompaña a $\hat{r}$.
+			\item El término $\mathcolor{ejemploAzul}{-r\dot{\theta}^2}$ es la \textbf{aceleración centrípeta}. Aparece porque la velocidad transversal va cambiando de dirección a medida que la partícula gira, y siempre apunta hacia el origen, sin importar hacia qué lado se gire, ya que $\dot{\theta}$ está al cuadrado. Si queremos que $r$ no cambie, alguien tiene que suministrar exactamente esta aceleración.
+			\item El término $\mathcolor{leyVerde}{2\dot{r}\dot{\theta}}$ es la \textbf{aceleración de Coriolis} \citep{coriolis1835memoire}. Existe solo cuando la partícula gira y a la vez cambia de distancia al origen. El factor dos no es un adorno, son dos efectos distintos que casualmente valen lo mismo, y se ven en la derivación. Una mitad sale de $\dot{r}\,d\hat{r}/dt$, porque la velocidad radial gira, y la otra sale de derivar $r\dot{\theta}$, porque al cambiar $r$ cambia la velocidad transversal.
+			\item El término $\mathcolor{purple}{r\ddot{\theta}}$ es la aceleración debida al cambio de la rapidez angular. Es la que tiene alguien en el borde de un carrusel mientras este arranca o frena, y desaparece cuando se gira a ritmo constante.
+		\end{itemize}
+
+		Además de ordenar los términos, estas expresiones importan porque muchos problemas de la física tienen un punto privilegiado, un centro desde donde actúa la causa del movimiento.
+
+		Ahora bien, ¿por qué casi cualquier aceleración se puede escribir de esta forma? En la deducción nunca supusimos nada sobre la trayectoria, solo que $r(t)$ y $\theta(t)$ se pueden derivar dos veces. En cada punto del plano distinto del origen, $\hat{r}$ y $\hat{\theta}$ son dos vectores unitarios y perpendiculares, es decir, forman una base, y cualquier vector del plano se puede escribir como
+		\begin{equation*}
+			\vec{a} = \left(\vec{a}\cdot\hat{r}\right)\hat{r} + \left(\vec{a}\cdot\hat{\theta}\right)\hat{\theta}.
+		\end{equation*}
+		Lo que hace la ecuación \eqref{eq:RVAPolares} es decirnos cuánto valen esas dos proyecciones en términos de $r$, $\theta$ y sus derivadas \citep{kleppner2013introduction}. El ``casi'' tiene dos razones. En el origen $\theta$ no está definido, y si el movimiento se sale del plano hace falta una tercera coordenada.
+
+		Nos queda una aparente contradicción. En coordenadas tangenciales-normales la aceleración centrípeta salió con signo positivo, $+(v^2/\rho)\,\hat{n}$, y en polares con signo negativo, $-r\dot{\theta}^2\,\hat{r}$. El signo no dice nada por sí solo, hay que mirar hacia dónde apunta el vector unitario que lo acompaña. El vector $\hat{n}$ apunta hacia el centro de curvatura $C$, así que el signo positivo quiere decir ``hacia $C$''. El vector $\hat{r}$ apunta alejándose del origen $O$, así que el signo negativo quiere decir ``hacia $O$''. En los dos casos es una aceleración que busca un centro, solo que no necesariamente el mismo.
+
+		En un movimiento circular alrededor del origen $C$ y $O$ coinciden, y se tiene $\rho=r$, $\hat{n}=-\hat{r}$ y $v=r|\dot{\theta}|$, con lo que
+		\begin{equation*}
+			\frac{v^2}{\rho}\,\hat{n} = \frac{r^2\dot{\theta}^2}{r}\left(-\hat{r}\right) = -r\,\dot{\theta}^2\,\hat{r},
+		\end{equation*}
+		y son exactamente el mismo vector. En una trayectoria cualquiera, en cambio, sí son distintas. La aceleración normal es la parte de $\vec{a}$ perpendicular a la velocidad y depende solo de la forma de la curva y de la rapidez, mientras que $-r\dot{\theta}^2\,\hat{r}$ depende de dónde hayamos puesto el origen. El caso más claro es una partícula que va en línea recta con velocidad constante $u$ sobre la recta $x=b$, que no pasa por el origen. Su aceleración es cero y $a_n=0$ porque $\rho\to\infty$. Sin embargo, el radio vector sí gira, y con $r=\sqrt{b^2+u^2t^2}$ y $\theta=\arctan(ut/b)$ se obtiene
+		\begin{equation*}
+			\ddot{r} = r\,\dot{\theta}^2 = \frac{b^2u^2}{r^3},\qquad 2\,\dot{r}\,\dot{\theta} = -r\,\ddot{\theta} = \frac{2\,b\,u^3\,t}{r^3},
+		\end{equation*}
+		de modo que ninguno de los cuatro términos es cero, pero se cancelan por parejas y dan $\vec{a}=0$. La aceleración es una sola, lo que cambia es la manera de repartirla entre los vectores de la base.
+
+		Por último, calculemos $\dot{\theta}$. De las ecuaciones \eqref{eq:xPolar} y \eqref{eq:yPolar} se tiene que $\tan\theta=y/x$, y derivando a ambos lados respecto al tiempo,
+		\begin{equation*}
+			\frac{\dot{\theta}}{\cos^2\theta} = \frac{x\,\dot{y}-y\,\dot{x}}{x^2}.
+		\end{equation*}
+		Como $\cos\theta=x/r$, al despejar queda
+		\begin{equation}\label{eq:thetaPunto}
+			\dot{\theta} = \frac{x\,\dot{y}-y\,\dot{x}}{x^2+y^2}\;[\mathrm{rad/s}].
+		\end{equation}
+		Para ver qué significa el numerador, escribamos $\hat{\theta}=-(y/r)\,\hat{\imath}+(x/r)\,\hat{\jmath}$ y proyectemos sobre él la velocidad,
+		\begin{equation*}
+			v_\theta = \vec{v}\cdot\hat{\theta} = \frac{x\,\dot{y}-y\,\dot{x}}{r} = r\,\dot{\theta},
+		\end{equation*}
+		en donde la última igualdad es la ecuación \eqref{eq:thetaPunto}. Por tanto,
+		\begin{equation}
+			\boxed{\dot{\theta} = \frac{v_\theta}{r} = \frac{v\,\sen\psi}{r}}\;[\mathrm{rad/s}],
+		\end{equation}
+		siendo $\psi$ el ángulo que va desde $\hat{r}$ hasta $\vec{v}$. Es el mismo resultado que leímos en la velocidad, obtenido ahora desde las cartesianas. Solo la parte de la velocidad perpendicular al radio hace girar al vector posición, la parte radial lo alarga o lo acorta.
+
+		Hay que tener cuidado con los nombres. A $v_\theta$ a veces se le llama velocidad tangencial, pero es tangente a la circunferencia de radio $r$ centrada en $O$ y no a la trayectoria. Las dos coinciden cuando $\dot{r}=0$, y ahí $\psi=\pi/2$ y $\dot{\theta}=v/r$. Se parece mucho a la relación $v/\rho$ de la sección anterior, pero allá el ángulo era el de la dirección de la velocidad, llamémoslo $\varphi$ para no confundirlos, y $\dot{\varphi}=v/\rho$ mide qué tan rápido gira $\hat{\tau}$. Aquí $\dot{\theta}=v_\theta/r$ mide qué tan rápido gira $\hat{r}$.
+
+		\begin{ejemplo}{Una hormiga sobre un disco que gira}
+			Un disco gira con rapidez angular constante $\omega=2\,[\mathrm{rad/s}]$ y una hormiga camina desde el centro hacia el borde, a lo largo de un radio pintado sobre el disco, con rapidez constante $u=0.5\,[\mathrm{m/s}]$. Vamos a encontrar su velocidad y aceleración vistas desde el suelo en $t=2\,[\mathrm{s}]$. Las coordenadas son $r=ut$ y $\theta=\omega t$, de modo que $\dot{r}=u$, $\ddot{r}=0$ y $\ddot{\theta}=0$. En $t=2\,[\mathrm{s}]$ se tiene $r=1\,[\mathrm{m}]$ y
+			\begin{align*}
+				& \vec{v} = 0.5\,\hat{r}+2\,\hat{\theta}\;[\mathrm{m/s}],\\
+				& \vec{a} = -r\,\omega^2\,\hat{r}+2\,u\,\omega\,\hat{\theta} = -4\,\hat{r}+2\,\hat{\theta}\;[\mathrm{m/s^2}].
+			\end{align*}
+			La hormiga camina a ritmo constante sobre un disco que también gira a ritmo constante, y aun así tiene dos componentes de aceleración. Comparemos ahora con las coordenadas tangenciales-normales. La rapidez es $v=\sqrt{4.25}\approx2.06\,[\mathrm{m/s}]$, y proyectando $\vec{a}$ sobre la velocidad y sobre su perpendicular,
+			\begin{align*}
+				& a_\tau = \frac{\vec{a}\cdot\vec{v}}{v} = \frac{(-4)(0.5)+(2)(2)}{2.06}\approx0.97\,[\mathrm{m/s^2}],\\
+				& a_n = \sqrt{\|\vec{a}\|^2-a_\tau^2} = \sqrt{20-0.94}\approx4.37\,[\mathrm{m/s^2}],
+			\end{align*}
+			con un radio de curvatura $\rho=v^2/a_n\approx0.97\,[\mathrm{m}]$. Aquí se ve que $a_n\approx4.37$ y $r\dot{\theta}^2=4$ no son lo mismo, como tampoco lo son $\rho$ y $r$, aunque $\sqrt{a_\tau^2+a_n^2}$ y $\sqrt{a_r^2+a_\theta^2}$ dan el mismo $\|\vec{a}\|\approx4.47\,[\mathrm{m/s^2}]$.
+		\end{ejemplo}
 
 	\subsection{Sistema de coordenadas esféricas}
 

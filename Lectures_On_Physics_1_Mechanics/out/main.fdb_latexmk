@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex out/main"] 1796753806.72986 "out/main.aux" "out/main.bbl" "out/main" 1796754139.3278 0
-  "./referencias.bib" 1796594819.48673 17479 9f9a74c34c33300b2a5f566bf7667d76 ""
+["bibtex out/main"] 1796957957.9232 "out/main.aux" "out/main.bbl" "out/main" 1796958020.99473 0
+  "./referencias.bib" 1796957768.15978 17780 e67544b7f04ef18de5a63c214931fa5d ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1796754139.04771 55231 8be16a8d0ef5b72ceecb0bd635c1bf96 "pdflatex"
+  "out/main.aux" 1796958020.71458 57667 a2816e5c6ba1ff6fcc38b13ca8df995f "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1796754136.23144 "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" "out/main.pdf" "main" 1796754139.32796 0
+["pdflatex"] 1796958017.49274 "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" "out/main.pdf" "main" 1796958020.99489 0
   "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" 1796617102.85526 7187 83232238b217cf29a3137b2b21150db6 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -336,19 +336,20 @@
   "Capitulo 2/Figuras/TransfBasicas.pdf" 1795959366.20528 48035 57498ec0de2586d80007258fce0d1446 ""
   "Capitulo 2/cap2.tex" 1796571055.0895 144172 2691b48d8ef4d566559da1a5d8062143 ""
   "Capitulo 3/Figuras/AmigosBola.pdf" 1796616977.39884 10107 f9b8aefc0e2222bbe7ffeeb59d9fb651 ""
+  "Capitulo 3/Figuras/CoordPolares.pdf" 1796925216.10468 10375 0b47511e7ad978c79fb37e1715382c25 ""
   "Capitulo 3/Figuras/CoordTangenciales.pdf" 1796754123.77636 22573 3a089ca9475ad235a9cd1361aa382d6f ""
   "Capitulo 3/Figuras/MRU.pdf" 1796583890.1188 9285 d41a718af7d05eb7c621717cbb63ec86 ""
   "Capitulo 3/Figuras/MUA.pdf" 1796583890.50986 14407 4a405df0d5bbc8bf8c59c6ecc936ab3a ""
   "Capitulo 3/Figuras/TiroParabolico.pdf" 1796594803.49898 7173 074e80294f78cb6b3bd9c3957a1a4b55 ""
-  "Capitulo 3/cap3.tex" 1796753803.69494 135992 0935e2584a2b9583140e8468a17ce789 ""
+  "Capitulo 3/cap3.tex" 1796958017.41648 150356 c203a21e9756970a65b933cdb3e17a23 ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
   "main.tex" 1796617102.85526 7187 83232238b217cf29a3137b2b21150db6 ""
-  "out/main.aux" 1796754139.04771 55231 8be16a8d0ef5b72ceecb0bd635c1bf96 "pdflatex"
-  "out/main.bbl" 1796753806.795 16479 b0b62c3cd2cc91e95a3e9dbf1545b477 "bibtex out/main"
-  "out/main.lof" 1796754139.06232 10545 89231dd5050aa1fc54289726f6ccab25 "pdflatex"
-  "out/main.out" 1796754139.062 14482 f7541763e3a843696e0a118003beabbf "pdflatex"
-  "out/main.toc" 1796754139.06228 7317 ac314e44b82c4d749884e61b8ffb9926 "pdflatex"
+  "out/main.aux" 1796958020.71458 57667 a2816e5c6ba1ff6fcc38b13ca8df995f "pdflatex"
+  "out/main.bbl" 1796957957.99988 16617 6c034d8f1b037f932ddd86cb277a0cbe "bibtex out/main"
+  "out/main.lof" 1796958020.72634 11110 41a9c0d91fe39e5b4d6b0f9cb1c4da2f "pdflatex"
+  "out/main.out" 1796958020.72612 14482 f7541763e3a843696e0a118003beabbf "pdflatex"
+  "out/main.toc" 1796958020.72631 7317 febf4900e4b7fd99815d8b1643cba0ce "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"
