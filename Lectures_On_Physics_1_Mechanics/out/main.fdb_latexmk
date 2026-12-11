@@ -1,14 +1,13 @@
 # Fdb version 4
-["bibtex out/main"] 1796958969.42538 "out/main.aux" "out/main.bbl" "out/main" 1796959043.98878 0
+["bibtex out/main"] 1797016156.56308 "out/main.aux" "out/main.bbl" "out/main" 1797016159.85297 0
   "./referencias.bib" 1796957768.15978 17780 e67544b7f04ef18de5a63c214931fa5d ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1796959043.7294 60202 d4f2834c8f4806516da831020fadfdd1 "pdflatex"
+  "out/main.aux" 1797016159.57811 62660 781e4e0b3a9c188b62a4f08898d00885 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1796959040.82578 "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" "out/main.pdf" "main" 1796959043.98893 0
-  "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" 1796617102.85526 7187 83232238b217cf29a3137b2b21150db6 ""
+["pdflatex"] 1797016156.62895 "main.tex" "out/main.pdf" "main" 1797016159.85313 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -334,23 +333,25 @@
   "Capitulo 2/Figuras/TeoremaFundamental.pdf" 1795959381.53958 9771 61b604586ced351fe96d7e4e4d88f7b0 ""
   "Capitulo 2/Figuras/TrabajoResorte.pdf" 1795959372.58887 8764 60e156472b1c21a00dd3902776562af6 ""
   "Capitulo 2/Figuras/TransfBasicas.pdf" 1795959366.20528 48035 57498ec0de2586d80007258fce0d1446 ""
-  "Capitulo 2/cap2.tex" 1796571055.0895 144172 2691b48d8ef4d566559da1a5d8062143 ""
+  "Capitulo 2/cap2.tex" 1797016153.07657 144272 88b34ba27610b5120c7260f5e971b382 ""
   "Capitulo 3/Figuras/AmigosBola.pdf" 1796616977.39884 10107 f9b8aefc0e2222bbe7ffeeb59d9fb651 ""
   "Capitulo 3/Figuras/CoordEsfericas.pdf" 1796958966.55272 37105 84d158d4f725d49067877736d6faafe6 ""
   "Capitulo 3/Figuras/CoordPolares.pdf" 1796925216.10468 10375 0b47511e7ad978c79fb37e1715382c25 ""
   "Capitulo 3/Figuras/CoordTangenciales.pdf" 1796754123.77636 22573 3a089ca9475ad235a9cd1361aa382d6f ""
+  "Capitulo 3/Figuras/MCU.pdf" 1797014668.7761 6295 67e008980d900db05af28432cfbc8e1f ""
+  "Capitulo 3/Figuras/MCU3D.pdf" 1797015949.37533 13955 a2502963e9912270ceba7c6e2592a114 ""
   "Capitulo 3/Figuras/MRU.pdf" 1796583890.1188 9285 d41a718af7d05eb7c621717cbb63ec86 ""
   "Capitulo 3/Figuras/MUA.pdf" 1796583890.50986 14407 4a405df0d5bbc8bf8c59c6ecc936ab3a ""
   "Capitulo 3/Figuras/TiroParabolico.pdf" 1796594803.49898 7173 074e80294f78cb6b3bd9c3957a1a4b55 ""
-  "Capitulo 3/cap3.tex" 1796958490.23527 163705 9c21b436b09860ad086a1c14d6e3bd8b ""
+  "Capitulo 3/cap3.tex" 1797016153.07753 173405 0b2b17c169d148c2701087aceeace0ac ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
-  "main.tex" 1796617102.85526 7187 83232238b217cf29a3137b2b21150db6 ""
-  "out/main.aux" 1796959043.7294 60202 d4f2834c8f4806516da831020fadfdd1 "pdflatex"
-  "out/main.bbl" 1796958969.4883 16715 b4ceb88a02d6bd47cf82f11b10fb85bb "bibtex out/main"
-  "out/main.lof" 1796959043.74029 11871 95c030828950bba60d034751b8868b17 "pdflatex"
-  "out/main.out" 1796959043.74008 14482 f7541763e3a843696e0a118003beabbf "pdflatex"
-  "out/main.toc" 1796959043.74026 7317 1d654f2a00a2c256489347bdc1f507fa "pdflatex"
+  "main.tex" 1797016153.07778 7357 2828fa7525870e931ed97ff78185bce9 ""
+  "out/main.aux" 1797016159.57811 62660 781e4e0b3a9c188b62a4f08898d00885 "pdflatex"
+  "out/main.bbl" 1797016156.62443 16715 b4ceb88a02d6bd47cf82f11b10fb85bb "bibtex out/main"
+  "out/main.lof" 1797016159.59009 12362 7459fbb22b69377700e958bed555ca0d "pdflatex"
+  "out/main.out" 1797016159.58982 14729 2abdcf78f555c69d6a5adf8ec93101c3 "pdflatex"
+  "out/main.toc" 1797016159.59005 7432 9e16c74fdfb21ad45ce5577490f9ebe5 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"

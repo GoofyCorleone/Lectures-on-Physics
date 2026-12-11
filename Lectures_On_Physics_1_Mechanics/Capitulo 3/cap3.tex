@@ -380,13 +380,13 @@
 	
 	Todo movimiento es relativo a algo. Decir que un pasajero está quieto no tiene sentido sin decir respecto a qué, porque lo está para el tren y se mueve a $30\,[\mathrm{m/s}]$ para alguien que mira desde el andén. Eso lleva a la primera definición.
 	
-	\begin{myDef}\label{def:Marco}
+	\begin{myDef}[marco de referencia]\label{def:Marco}
 		Un \textbf{marco de referencia} (o sistema de referencia) es un cuerpo, o conjunto de cuerpos, que se toma como referencia para describir el movimiento, junto con un reloj para medir el tiempo.
 	\end{myDef}
 	
 	Un marco es entonces un objeto físico, el andén, el laboratorio, la Tierra, y no hay que confundirlo con un \textbf{sistema de coordenadas}, que es una herramienta matemática, un origen y unos ejes, para asignarle números a las posiciones dentro del marco. El mismo marco admite muchos sistemas de coordenadas, cartesianas, polares, esféricas, y la física no depende de cuál usemos aunque las cuentas sí.
 	
-	\begin{myDef}\label{def:Posicion}
+	\begin{myDef}[posición]\label{def:Posicion}
 		La \textbf{posición} de una partícula en un instante $t$, respecto a un marco de referencia y un origen $O$, es el vector $\vec{r}(t)$ que va de $O$ a la partícula. En coordenadas cartesianas,
 		\begin{equation}
 			\vec{r}(t)=x(t)\,\hat{\imath}+y(t)\,\hat{\jmath}\quad(+\,z(t)\,\hat{k}),
@@ -396,7 +396,7 @@
 	
 	En una dimensión la partícula se mueve sobre una recta, que se toma como el eje $x$, y todo se reduce a $\vec{r}=x(t)\,\hat{\imath}$. El signo de $x$ dice de qué lado del origen está. En dos dimensiones la partícula se mueve en un plano y hacen falta $x(t)$ y $y(t)$. Como vimos en el capítulo anterior, la curva que recorre la punta de $\vec{r}(t)$ es la \textbf{trayectoria}, y $\vec{r}(t)$ es la función vectorial que la parametriza (figura \ref{fig:FuncionVectorial}).
 	
-	\begin{myDef}\label{def:Desplazamiento}
+	\begin{myDef}[desplazamiento]\label{def:Desplazamiento}
 		El \textbf{desplazamiento} entre los instantes $t_1$ y $t_2$ es el cambio de posición,
 		\begin{equation}
 			\Delta\vec{r}=\vec{r}(t_2)-\vec{r}(t_1).
@@ -419,7 +419,7 @@
 	\end{equation}
 	un vector con la dirección del desplazamiento. Pero la velocidad media borra lo que pasó dentro del intervalo, y para saber qué pasa en un instante hay que hacer $\Delta t\to0$.
 	
-	\begin{myDef}\label{def:Velocidad}
+	\begin{myDef}[velocidad]\label{def:Velocidad}
 		La \textbf{velocidad} (instantánea) es la derivada de la posición respecto al tiempo,
 		\begin{equation}
 			\vec{v}(t)=\lim_{\Delta t\to0}\frac{\Delta\vec{r}}{\Delta t}=\frac{d\vec{r}}{dt}=\big(\dot{x},\,\dot{y}\big),
@@ -439,7 +439,7 @@
 	
 	La velocidad también puede cambiar, en módulo, en dirección o en ambos, y la aceleración mide ese cambio. La \textbf{aceleración media} en $\Delta t$ es $\vec{a}_{\mathrm{med}}=\Delta\vec{v}/\Delta t$ y, otra vez, el paso al límite da la cantidad que usamos.
 	
-	\begin{myDef}\label{def:Aceleracion}
+	\begin{myDef}[aceleración]\label{def:Aceleracion}
 		La \textbf{aceleración} (instantánea) es la derivada de la velocidad respecto al tiempo, o la segunda derivada de la posición,
 		\begin{equation}
 			\vec{a}(t)=\frac{d\vec{v}}{dt}=\frac{d^2\vec{r}}{dt^2}=\big(\ddot{x},\,\ddot{y}\big).
@@ -458,7 +458,7 @@
 	
 	Hay marcos de referencia en los que la descripción del movimiento es particularmente sencilla, y marcos en los que no. La diferencia está en cómo se mueven los cuerpos libres, es decir, los que no interactúan con nada.
 	
-	\begin{myDef}\label{def:Inercial}
+	\begin{myDef}[marco inercial]\label{def:Inercial}
 		Un marco de referencia es \textbf{inercial} si en él toda partícula libre se mueve con velocidad constante, o sea con aceleración nula. Un marco que no cumple esto es \textbf{no inercial}.
 	\end{myDef}
 	
@@ -1272,5 +1272,109 @@
 		\end{ejemplo}
 
 	\subsection{Movimiento circular uniforme}
+		
+		Con base en lo visto en la sección de coordenadas tangenciales-normales vamos a analizar un caso particular de mucho interés, el movimiento circular uniforme. En estas condiciones la trayectoria es una circunferencia de radio $R$ y la rapidez $v$ es constante (ver \Cref{fig:MCU}).
+
+		\begin{figure}[h]
+			\centering
+			\includegraphics[width=0.5\textwidth]{Capitulo 3/Figuras/MCU}
+			\caption{Movimiento circular de radio $R$ a velocidad constante $\vec{v}$.}
+			\label{fig:MCU}
+		\end{figure}
+
+		Las ecuaciones de movimiento son entonces casos particulares de \cref{eq:VAtangNormal}, con $\rho=R$ y $\dot{v}=0$. Tomando el origen en el centro de la circunferencia,
+		\begin{align}
+			& \vec{r}(t) = R\cos\theta(t)\,\hat{\imath} + R\,\sen\theta(t)\,\hat{\jmath} = -R\,\hat{n}(t)\;[\mathrm{m}],\\
+			& \vec{v}(t) = v\,\hat{\tau}(t)\;[\mathrm{m/s}],\\
+			& \vec{a}(t) = \frac{v^2}{R}\,\hat{n}(t)\;[\mathrm{m/s^2}].
+		\end{align}
+
+		Vemos que el movimiento queda caracterizado solo por una velocidad tangencial y una aceleración centrípeta. Antes de avanzar necesitamos unas definiciones que nos vamos a encontrar de aquí en adelante en todos los cursos de física, e incluso en la vida cotidiana. Son los conceptos que describen una dirección que varía en el tiempo de forma repetitiva.
+
+		\begin{myDef}[periodo]\label{def:Periodo}
+			El \textbf{periodo} $T$ de un movimiento que se repite es el tiempo que tarda en completar un ciclo. En el movimiento circular es el tiempo de una vuelta completa, y se mide en segundos $[\mathrm{s}]$.
+		\end{myDef}
+
+		\begin{myDef}[frecuencia]\label{def:Frecuencia}
+			La \textbf{frecuencia} $f$ es el número de ciclos que se completan por unidad de tiempo,
+			\begin{equation}
+				f=\frac{1}{T}\;[\mathrm{Hz}],
+			\end{equation}
+			y se mide en hertz, $1\,[\mathrm{Hz}]=1\,[\mathrm{s^{-1}}]$, es decir, un ciclo por segundo.
+		\end{myDef}
+
+		Un motor que gira a $3000$ revoluciones por minuto tiene $f=50\,[\mathrm{Hz}]$ y $T=0.02\,[\mathrm{s}]$. Las dos cantidades dicen lo mismo, una cuenta cuántas vueltas caben en un segundo y la otra cuánto dura una. Para el movimiento circular hay una tercera forma de decirlo, midiendo el giro con el ángulo y no con las vueltas.
+
+		\begin{myDef}[frecuencia angular]\label{def:FrecAngular}
+			La \textbf{frecuencia angular} $\omega$ es el ángulo que barre el radio vector por unidad de tiempo,
+			\begin{equation}
+				\omega=\frac{d\theta}{dt}=\dot{\theta}\;[\mathrm{rad/s}].
+			\end{equation}
+			En el movimiento circular uniforme es constante, y entonces $\theta(t)=\theta_0+\omega\,t$.
+		\end{myDef}
+
+		Fíjate en que $\omega=\dot{\theta}$ es exactamente la cantidad que obtuvimos en la sección de coordenadas tangenciales-normales, $\dot{\theta}=v/\rho$, ahora con $\rho=R$. Una vuelta completa son $2\pi\,[\mathrm{rad}]$ y se recorre en un tiempo $T$, así que
+		\begin{equation}\label{eq:omegaT}
+			\omega=\frac{2\pi}{T}=2\pi f\;[\mathrm{rad/s}].
+		\end{equation}
+		Aunque el radián no tiene dimensiones, escribirlo en las unidades ayuda a no confundir $\omega$ con $f$, que difieren en un factor $2\pi$.
+
+		Con esto la velocidad y la aceleración se pueden escribir de varias formas equivalentes. Como $v=R\,\omega$, que sale de $\omega=v/R$, y usando \cref{eq:omegaT},
+		\begin{equation}\label{eq:vMCU}
+			\boxed{v=\omega R=\frac{2\pi R}{T}=2\pi R f\;[\mathrm{m/s}]}
+		\end{equation}
+		que tiene un sentido muy directo, en un periodo la partícula recorre una circunferencia completa, de longitud $2\pi R$, a rapidez constante. Reemplazando en la aceleración centrípeta,
+		\begin{equation}\label{eq:aMCU}
+			\boxed{a_n=\frac{v^2}{R}=\omega^2R=\frac{4\pi^2R}{T^2}=4\pi^2f^2R\;[\mathrm{m/s^2}]}
+		\end{equation}
+		La forma $\omega^2R$ es la más usada en la práctica, porque $\omega$ es común a todos los puntos de un cuerpo rígido que gira mientras que $v$ depende de qué tan lejos del eje esté cada uno. Dos puntos de un disco tienen la misma $\omega$ y el más alejado del centro tiene mayor $v$ y mayor aceleración.
+
+		\begin{ejemplo}{La rotación de la Tierra}
+			La Tierra da una vuelta sobre su eje en un día sidéreo, $T=86164\,[\mathrm{s}]$. Un punto sobre el ecuador está a $R=6378\,[\mathrm{km}]$ del eje. Con \cref{eq:omegaT,eq:vMCU,eq:aMCU},
+			\begin{align*}
+				& \omega=\frac{2\pi}{T}=7.29\times10^{-5}\,[\mathrm{rad/s}],\\
+				& v=\omega R=465\,[\mathrm{m/s}],\\
+				& a_n=\omega^2R=0.034\,[\mathrm{m/s^2}].
+			\end{align*}
+			Vamos a casi $1700\,[\mathrm{km/h}]$ sin sentirlo, y la aceleración centrípeta es apenas un $0.35\%$ de $g$. En Bucaramanga, a unos $7^\circ$ de latitud, la distancia al eje es $R\cos7^\circ$ y la velocidad baja a unos $462\,[\mathrm{m/s}]$, porque $\omega$ es la misma para todo el planeta y solo cambia la distancia al eje.
+		\end{ejemplo}
+
+		\subsubsection{¿Es vector la velocidad angular?}
+
+		Hasta aquí $\omega$ ha sido un número, la rapidez con la que cambia el ángulo. Pero la velocidad es un vector, y entonces es natural preguntarse si la velocidad angular también lo es. Un vector necesita una dirección y un sentido, y en el plano de la \cref{fig:MCU} no se ve cuál podría ser, todo lo que hay en ese plano ya está usado por $\vec{r}$, $\vec{v}$ y $\hat{n}$. Para responder hay que mirar el movimiento circular desde el espacio tridimensional.
+
+		Consideremos un disco que gira en un plano horizontal a una altura arbitraria sobre el origen $\mathcal{O}$, con su centro sobre el eje $z$ (ver \Cref{fig:MCU3D}). La partícula $P$ se encuentra en el borde y su posición respecto a $\mathcal{O}$ es el vector $\vec{r}$, que forma un ángulo $\varphi$ con el eje $z$. Es el ángulo polar de las coordenadas esféricas. Aquí lo llamamos $\varphi$ y dejamos $\theta(t)$ para el ángulo que gira la partícula alrededor del eje, igual que en la \cref{fig:MCU}.
+
+		\begin{figure}[h]
+			\centering
+			\includegraphics[width=0.85\textwidth]{Capitulo 3/Figuras/MCU3D}
+			\caption{Movimiento circular uniforme visto en el espacio. El disco está a una altura $r\cos\varphi$ sobre el origen, su radio es $R=r\,\mathrm{sen}\,\varphi$ y la velocidad angular $\vec{\omega}$ apunta a lo largo del eje $z$, perpendicular al plano del disco.}
+			\label{fig:MCU3D}
+		\end{figure}
+
+		Por geometría, el radio de la circunferencia es $R=r\,\sen\varphi$ y la altura del disco es $z_0=r\cos\varphi$, ambas constantes. En componentes,
+		\begin{equation}
+			\vec{r}(t)=R\cos\theta(t)\,\hat{\imath}+R\,\sen\theta(t)\,\hat{\jmath}+z_0\,\hat{k}.
+		\end{equation}
+		Derivando, con $R$ y $z_0$ constantes y $\dot{\theta}=\omega$,
+		\begin{equation}
+			\vec{v}=\dot{\vec{r}}=\omega R\left(-\sen\theta\,\hat{\imath}+\cos\theta\,\hat{\jmath}\right).
+		\end{equation}
+		Ahora hay que reconocer esta expresión como un producto cruz. Calculamos $\hat{k}\times\vec{r}$ usando $\hat{k}\times\hat{\imath}=\hat{\jmath}$, $\hat{k}\times\hat{\jmath}=-\hat{\imath}$ y $\hat{k}\times\hat{k}=\vec{0}$,
+		\begin{equation}
+			\hat{k}\times\vec{r}=R\cos\theta\,\hat{\jmath}-R\,\sen\theta\,\hat{\imath}=R\left(-\sen\theta\,\hat{\imath}+\cos\theta\,\hat{\jmath}\right),
+		\end{equation}
+		que es justo lo que está entre paréntesis en $\vec{v}$. Entonces
+		\begin{equation}\label{eq:vOmegaCrossR}
+			\boxed{\vec{v}=\vec{\omega}\times\vec{r},\qquad \vec{\omega}=\omega\,\hat{k}=\dot{\theta}\,\hat{k}\;[\mathrm{rad/s}].}
+		\end{equation}
+		Aquí está la respuesta. La velocidad angular puede escribirse como un vector, $\vec{\omega}=\omega\,\hat{k}$, perpendicular al plano en el que ocurre el giro y orientado según la regla de la mano derecha, con los dedos siguiendo el sentido del giro y el pulgar indicando $\vec{\omega}$. Si el giro fuera en el sentido contrario, $\omega<0$ y el vector apuntaría hacia $-\hat{k}$.
+		\begin{itemize}
+			\item La magnitud es consistente con lo que ya sabíamos, $\|\vec{v}\|=\omega\,r\,\sen\varphi=\omega R$, porque el ángulo entre $\vec{\omega}$ y $\vec{r}$ es justamente $\varphi$.
+			\item La dirección de $\vec{v}$ sale sola del producto cruz. Es perpendicular a $\vec{\omega}$ y a $\vec{r}$, o sea tangente a la circunferencia, que es lo que habíamos dibujado a mano.
+			\item Tomar el origen en cualquier otro punto del eje $z$ cambia $\vec{r}$ y $\varphi$, pero no $\vec{\omega}\times\vec{r}$, porque lo que se suma a $\vec{r}$ es paralelo a $\vec{\omega}$ y su producto cruz con $\vec{\omega}$ es cero. El vector $\vec{\omega}$ es una propiedad del giro, no del origen que elijamos, y por eso es una descripción mucho más cómoda que el ángulo $\theta$, que solo existe si fijamos un plano.
+			\item La aceleración se obtiene derivando una vez más. Como $\vec{\omega}$ es constante, $\vec{a}=\dot{\vec{v}}=\vec{\omega}\times\vec{v}=\vec{\omega}\times(\vec{\omega}\times\vec{r})$, y con las componentes de arriba esto da $\vec{a}=-\omega^2R\,\hat{\rho}$, con $\hat{\rho}=\cos\theta\,\hat{\imath}+\sen\theta\,\hat{\jmath}$ el unitario radial del plano del disco. Es la aceleración centrípeta de \cref{eq:aMCU}, apuntando hacia el eje.
+		\end{itemize}
+		Una advertencia sobre este vector. $\vec{\omega}$ no es un vector igual a $\vec{r}$ o $\vec{v}$. Si se refleja el sistema en un espejo, $\vec{r}$ y $\vec{v}$ se reflejan con él, pero el sentido del giro visto en el espejo se invierte y la regla de la mano derecha da un $\vec{\omega}$ que no es el reflejado. Los vectores con este comportamiento se llaman \textbf{pseudovectores} o vectores axiales, y el producto cruz siempre produce uno. Para lo que haremos en este curso se comporta como cualquier otro vector, se suma y se multiplica por escalares de la forma usual.
 
 	\subsection{Movimiento circular uniformemente acelerado}

@@ -71,5 +71,6 @@
 \contentsline {subsection}{\numberline {3.5.2}Sistemas de coordenadas polares}{114}{subsection.3.5.2}%
 \contentsline {subsection}{\numberline {3.5.3}Sistema de coordenadas esféricas}{119}{subsection.3.5.3}%
 \contentsline {subsection}{\numberline {3.5.4}Movimiento circular uniforme}{124}{subsection.3.5.4}%
-\contentsline {subsection}{\numberline {3.5.5}Movimiento circular uniformemente acelerado}{124}{subsection.3.5.5}%
+\contentsline {subsubsection}{\numberline {3.5.4.1}¿Es vector la velocidad angular?}{126}{subsubsection.3.5.4.1}%
+\contentsline {subsection}{\numberline {3.5.5}Movimiento circular uniformemente acelerado}{128}{subsection.3.5.5}%
 \contentsfinish 

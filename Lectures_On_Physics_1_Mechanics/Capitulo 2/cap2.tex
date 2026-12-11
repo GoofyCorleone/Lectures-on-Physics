@@ -508,7 +508,7 @@ Despejando $c_1=5-3c_2$ de la primera y reemplazando en la segunda, $10-6c_2+4c_
 		
 		La pregunta que nos interesa aquí es más modesta: ¿qué es, geométricamente, una matriz? Un arreglo de números sobre una hoja no significa nada hasta que decimos qué vamos a hacer con él, y lo que vamos a hacer es usarlo como una receta para transformar vectores. Para lo que sigue se pueden consultar \citet{strang2016introduction}, \citet{axler2015linear} y \citet{lay2012linear}.
 		
-		\begin{myDef}\label{def:Matriz}
+		\begin{myDef}[matriz]\label{def:Matriz}
 			Una \textit{matriz} de $m$ filas y $n$ columnas es un arreglo rectangular de números reales
 			\begin{equation}
 				A=
@@ -1212,7 +1212,7 @@ Despejando $c_1=5-3c_2$ de la primera y reemplazando en la segunda, $10-6c_2+4c_
 		
 		Hasta ahora una matriz ha sido una tabla de números, y la transformación que hace la hemos deducido a partir de ella. Vamos a invertir el punto de vista: primero decidimos qué significa que una transformación sea lineal, y después comprobamos que detrás de toda transformación lineal hay una matriz escondida.
 		
-		\begin{myDef}\label{def:TransLineal}
+		\begin{myDef}[transformación lineal]\label{def:TransLineal}
 			Sean $V$ y $W$ dos espacios vectoriales sobre $\mathbb{R}$. Una función $T:V\to W$ es una \textit{transformación lineal} si para todo $\vec{u},\vec{v}\in V$ y todo $\alpha\in\mathbb{R}$ se cumple que
 			\begin{equation}
 				T(\vec{u}+\vec{v})=T(\vec{u})+T(\vec{v}),\qquad T(\alpha\vec{u})=\alpha\,T(\vec{u}).
@@ -1443,7 +1443,7 @@ $T_2$ no es lineal, porque $T_2(0,0)=(1,0)\neq(0,0)$, es una traslación. $T_3$ 
 		
 		La palabra \textit{función} se la debemos a Leibniz, pero quien la puso en el centro de la matemática fue Leonhard Euler en su \textit{Introductio in analysin infinitorum} \citep{euler1748introductio}, donde la entendía como una expresión analítica construida con una variable y algunas constantes. Con el tiempo, y a medida que el análisis del siglo XIX encontró funciones que ninguna fórmula describía, la definición se volvió más general y es la que usamos hoy.
 		
-		\begin{myDef}\label{def:Funcion}
+		\begin{myDef}[función]\label{def:Funcion}
 			Una \textit{función} $f$ de un conjunto $A$ en un conjunto $B$ es una regla que asigna a cada elemento $x\in A$ exactamente un elemento $f(x)\in B$, y se escribe
 			\begin{equation}
 				\begin{split}
@@ -1483,7 +1483,7 @@ $T_2$ no es lineal, porque $T_2(0,0)=(1,0)\neq(0,0)$, es una traslación. $T_3$ 
 			
 			La derivada va a ser un límite, así que vale la pena dejar claro qué significa. Decimos que $f$ tiene límite $L$ cuando $x$ tiende a $a$, y lo escribimos $\lim_{x\to a}f(x)=L$, si podemos hacer que $f(x)$ quede tan cerca de $L$ como queramos con solo acercar suficientemente $x$ a $a$ (sin importar lo que pase exactamente en $x=a$). Dicho con la precisión que le dio Cauchy a comienzos del siglo XIX \citep{cauchy1821cours}:
 			
-			\begin{myDef}\label{def:Limite}
+			\begin{myDef}[límite]\label{def:Limite}
 				Se dice que $\lim_{x\to a}f(x)=L$ si para todo $\varepsilon>0$ existe un $\delta>0$ tal que
 				\begin{equation}
 					0<|x-a|<\delta\ \Longrightarrow\ |f(x)-L|<\varepsilon.
@@ -1541,7 +1541,7 @@ $T_2$ no es lineal, porque $T_2(0,0)=(1,0)\neq(0,0)$, es una traslación. $T_3$ 
 			\label{fig:SecanteTangente}
 		\end{figure}
 		
-		\begin{myDef}\label{def:Derivada}
+		\begin{myDef}[derivada]\label{def:Derivada}
 			La \textit{derivada} de $f$ en $x$ es el límite
 			\begin{equation}
 				f'(x)=\frac{df}{dx}=\lim_{h\to0}\frac{f(x+h)-f(x)}{h},
@@ -1823,7 +1823,7 @@ $T_2$ no es lineal, porque $T_2(0,0)=(1,0)\neq(0,0)$, es una traslación. $T_3$ 
 		\end{equation}
 		A medida que $n$ crece los rectángulos se hacen más finos y se pegan mejor a la curva.
 		
-		\begin{myDef}\label{def:Integral}
+		\begin{myDef}[integral definida]\label{def:Integral}
 			La \textit{integral definida} de $f$ entre $a$ y $b$ es el límite de las sumas de Riemann cuando $n\to\infty$,
 			\begin{equation}
 				\int_a^bf(x)\,dx=\lim_{n\to\infty}\sum_{k=0}^{n-1}f(x_k)\,\Delta x.
@@ -2040,7 +2040,7 @@ Ambos resultados se verifican derivando. En el segundo, $(x\sin x+\cos x)'=\canc
 				\label{fig:IntegralLinea}
 			\end{figure}
 			
-			\begin{myDef}\label{def:IntegralLinea}
+			\begin{myDef}[integral de línea]\label{def:IntegralLinea}
 				Sea $C$ una curva parametrizada por $\vec{r}(t)$ con $a\leq t\leq b$ y $\vec{F}$ un campo vectorial. La \textbf{integral de línea} de $\vec{F}$ a lo largo de $C$ es
 				\begin{equation}
 					\int_C\vec{F}\cdot d\vec{r}=\lim_{n\to\infty}\sum_{i=1}^{n}\vec{F}(\vec{r}_i)\cdot\Delta\vec{r}_i=\int_a^b\vec{F}\big(\vec{r}(t)\big)\cdot\vec{r}\,'(t)\,dt.

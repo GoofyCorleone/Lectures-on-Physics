@@ -74,7 +74,8 @@
 
 % Comandos personalizados
 \newtheorem{myteo}{Teorema}
-\newtheorem{myDef}{Definición}
+\newcounter{myDef}
+\newenvironment{myDef}[1][]{\par\medskip\refstepcounter{myDef}\noindent\textbf{Definición~\themyDef}\if\relax\detokenize{#1}\relax\else{} (\textit{#1})\fi\textbf{:}\ }{\par\medskip}
 \newtheorem{proof}{Demostración}
 \newtheorem{Assumption}{Supuesto}
 
