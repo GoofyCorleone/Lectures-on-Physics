@@ -1154,6 +1154,123 @@
 
 	\subsection{Sistema de coordenadas esféricas}
 
+		Las coordenadas polares describen muy bien un movimiento que ocurre en un plano, pero un avión, un satélite o la punta de un péndulo cónico se mueven en las tres dimensiones. Siguiendo la misma idea, partimos del vector posición $\vec{r}(t)$ y lo caracterizamos por su magnitud $r(t)$ y por su orientación, solo que ahora para fijar una dirección en el espacio necesitamos dos ángulos. Llamaremos $\theta(t)$ al ángulo que forma $\vec{r}$ con el eje $z$, el \textit{ángulo polar}, y $\varphi(t)$ al ángulo que forma su proyección sobre el plano $xy$ con el eje $x$, el \textit{ángulo azimutal}. Fíjese en que el papel que hacía $\theta$ en las coordenadas polares lo hace ahora $\varphi$.
+
+		\begin{figure}[htbp]
+			\centering
+			\includegraphics[width=\textwidth]{Capitulo 3/Figuras/CoordEsfericas.pdf}
+			\caption{A la izquierda, el punto $P$ sobre la esfera de radio $r$, con su meridiano (línea continua) y su paralelo (línea de trazos y puntos), y los vectores unitarios $\hat{r}$, $\hat{\theta}$ y $\hat{\varphi}$, ortogonales entre sí. Arriba a la derecha, el plano meridiano con $\varphi$ fijo, donde al crecer $\theta$ en $\Delta\theta$ la punta de $\hat{r}$ se desplaza en la dirección de $\hat{\theta}$. Abajo a la derecha, la vista desde arriba con $\theta$ fijo, donde la proyección de $\hat{r}$ mide $\sen\theta$ y al crecer $\varphi$ en $\Delta\varphi$ su punta se desplaza en la dirección de $\hat{\varphi}$.}
+			\label{fig:CoordEsfericas}
+		\end{figure}
+
+		De la \cref{fig:CoordEsfericas}, la proyección de $\vec{r}$ sobre el eje $z$ es $r\cos\theta$ y sobre el plano $xy$ es $r\sen\theta$. Descomponiendo esta última con el ángulo $\varphi$ como en las coordenadas polares, tenemos
+		\begin{align}
+			& x = r\sen\theta\cos\varphi\;[\mathrm{m}],\nonumber\\
+			& y = r\sen\theta\sen\varphi\;[\mathrm{m}],\\
+			& z = r\cos\theta\;[\mathrm{m}],\nonumber
+		\end{align}
+		con $r\geq0$, $0\leq\theta\leq\pi$ y $0\leq\varphi<2\pi$. El vector posición se escribe entonces igual que antes,
+		\begin{equation}
+			\vec{r}(t) = r(t)\,\hat{r}(t)\;[\mathrm{m}],
+		\end{equation}
+		y dividiendo las componentes cartesianas por $r$ obtenemos el vector unitario radial. Los otros dos vectores apuntan hacia donde se mueve $P$ cuando crece un solo ángulo: $\hat{\theta}$ es tangente al meridiano, y se obtiene de $\hat{r}$ cambiando $\theta$ por $\theta+\pi/2$, mientras que $\hat{\varphi}$ es tangente al paralelo y es el mismo vector angular de las coordenadas polares en el plano $xy$. Así,
+		\begin{align*}
+			& \hat{r} = \sen\theta\cos\varphi\,\hat{\imath} + \sen\theta\sen\varphi\,\hat{\jmath} + \cos\theta\,\hat{k},\\
+			& \hat{\theta} = \cos\theta\cos\varphi\,\hat{\imath} + \cos\theta\sen\varphi\,\hat{\jmath} - \sen\theta\,\hat{k},\\
+			& \hat{\varphi} = -\sen\varphi\,\hat{\imath} + \cos\varphi\,\hat{\jmath}.
+		\end{align*}
+		Se puede verificar que los tres miden uno, que son perpendiculares entre sí y que $\hat{r}\times\hat{\theta}=\hat{\varphi}$. Nos será útil además el vector unitario horizontal que se aleja del eje $z$,
+		\begin{equation}\label{eq:rhoEsf}
+			\hat{\rho} = \cos\varphi\,\hat{\imath} + \sen\varphi\,\hat{\jmath} = \sen\theta\,\hat{r} + \cos\theta\,\hat{\theta}.
+		\end{equation}
+
+		Antes de calcular la velocidad necesitamos las derivadas de estos vectores, y como los tres miden uno lo único que pueden hacer es girar. Vamos a los recuadros de la \cref{fig:CoordEsfericas}. Si dejamos $\varphi$ fijo y cambiamos $\theta$ en $\Delta\theta$, el vector $\hat{r}$ gira dentro del plano meridiano, y repitiendo el razonamiento del triángulo isósceles de las coordenadas tangenciales-normales, $\Delta\hat{r}\approx\Delta\theta\,\hat{\theta}$. Si ahora dejamos $\theta$ fijo y cambiamos $\varphi$ en $\Delta\varphi$, visto desde arriba la punta de $\hat{r}$ recorre una circunferencia que no tiene radio uno sino $\sen\theta$, por tanto $\Delta\hat{r}\approx\sen\theta\,\Delta\varphi\,\hat{\varphi}$. Cuando cambian los dos ángulos, a primer orden los desplazamientos se suman, así que al dividir por $\Delta t$ y tomar el límite,
+		\begin{equation}\label{eq:DtrEsf}
+			\frac{d\hat{r}}{dt} = \dot{\theta}\,\hat{\theta} + \dot{\varphi}\sen\theta\,\hat{\varphi}.
+		\end{equation}
+
+		Para $\hat{\theta}$ el argumento es el mismo. En el plano meridiano $\hat{\theta}$ va adelante de $\hat{r}$ en $90^\circ$, de modo que al girar se inclina hacia $-\hat{r}$. Visto desde arriba, su parte horizontal mide $\cos\theta$, así que
+		\begin{equation}\label{eq:DtthetaEsf}
+			\frac{d\hat{\theta}}{dt} = -\dot{\theta}\,\hat{r} + \dot{\varphi}\cos\theta\,\hat{\varphi}.
+		\end{equation}
+
+		Finalmente, $\hat{\varphi}$ es horizontal y no cambia cuando cambia $\theta$. Al cambiar $\varphi$ gira en una circunferencia de radio uno y se inclina hacia el eje $z$, es decir, hacia $-\hat{\rho}$. Usando la ecuación \eqref{eq:rhoEsf},
+		\begin{equation}\label{eq:DtphiEsf}
+			\frac{d\hat{\varphi}}{dt} = -\dot{\varphi}\,\hat{\rho} = -\dot{\varphi}\left(\sen\theta\,\hat{r} + \cos\theta\,\hat{\theta}\right).
+		\end{equation}
+
+		Estos resultados se comprueban derivando las expresiones cartesianas con la regla de la cadena. Por ejemplo, para el vector radial,
+		\begin{align*}
+			\frac{d\hat{r}}{dt} &= \dot{\theta}\left(\cos\theta\cos\varphi\,\hat{\imath} + \cos\theta\sen\varphi\,\hat{\jmath} - \sen\theta\,\hat{k}\right) + \dot{\varphi}\sen\theta\left(-\sen\varphi\,\hat{\imath} + \cos\varphi\,\hat{\jmath}\right)\\
+			&= \dot{\theta}\,\hat{\theta} + \dot{\varphi}\sen\theta\,\hat{\varphi}.
+		\end{align*}
+
+		Ahora sí, derivando la posición con la regla del producto y usando \eqref{eq:DtrEsf},
+		\begin{equation}
+			\vec{v}(t) = \frac{d}{dt}\left(r\,\hat{r}\right) = \dot{r}\,\hat{r} + r\,\dot{\theta}\,\hat{\theta} + r\,\dot{\varphi}\sen\theta\,\hat{\varphi}\;[\mathrm{m/s}].
+		\end{equation}
+		Para la aceleración derivamos cada uno de los tres términos de la velocidad por separado,
+		\begin{align*}
+			& \frac{d}{dt}\left(\dot{r}\,\hat{r}\right) = \ddot{r}\,\hat{r} + \dot{r}\,\dot{\theta}\,\hat{\theta} + \dot{r}\,\dot{\varphi}\sen\theta\,\hat{\varphi},\\
+			& \frac{d}{dt}\left(r\,\dot{\theta}\,\hat{\theta}\right) = \left(\dot{r}\,\dot{\theta}+r\,\ddot{\theta}\right)\hat{\theta} - r\,\dot{\theta}^2\,\hat{r} + r\,\dot{\theta}\,\dot{\varphi}\cos\theta\,\hat{\varphi},\\
+			& \frac{d}{dt}\left(r\,\dot{\varphi}\sen\theta\,\hat{\varphi}\right) = \left(\dot{r}\,\dot{\varphi}\sen\theta + r\,\ddot{\varphi}\sen\theta + r\,\dot{\theta}\,\dot{\varphi}\cos\theta\right)\hat{\varphi} - r\,\dot{\varphi}^2\sen\theta\left(\sen\theta\,\hat{r} + \cos\theta\,\hat{\theta}\right),
+		\end{align*}
+		y al sumar las tres y agrupar por vector unitario, toda la cinemática en coordenadas esféricas queda
+		\begin{equation}\label{eq:RVAEsfericas}
+			\boxed{
+			\begin{aligned}
+				\vec{r}(t) &= r\,\hat{r}\;[\mathrm{m}],\\
+				\vec{v}(t) &= \mathcolor{red}{\dot{r}}\,\hat{r} + \mathcolor{ejemploAzul}{r\,\dot{\theta}}\,\hat{\theta} + \mathcolor{orange!85!black}{r\,\dot{\varphi}\sen\theta}\,\hat{\varphi}\;[\mathrm{m/s}],\\
+				\vec{a}(t) &= \left(\mathcolor{red}{\ddot{r}} - \mathcolor{ejemploAzul}{r\,\dot{\theta}^2} - \mathcolor{orange!85!black}{r\,\dot{\varphi}^2\sen^2\theta}\right)\hat{r}\\
+				&\quad + \left(\mathcolor{purple}{r\,\ddot{\theta}} + \mathcolor{leyVerde}{2\,\dot{r}\,\dot{\theta}} - \mathcolor{magenta!85!black}{r\,\dot{\varphi}^2\sen\theta\cos\theta}\right)\hat{\theta}\\
+				&\quad + \left(\mathcolor{cyan!55!black}{r\,\ddot{\varphi}\sen\theta} + \mathcolor{olive!80!black}{2\,\dot{r}\,\dot{\varphi}\sen\theta} + \mathcolor{brown!75!black}{2\,r\,\dot{\theta}\,\dot{\varphi}\cos\theta}\right)\hat{\varphi}\;[\mathrm{m/s^2}].
+			\end{aligned}
+			}
+		\end{equation}
+
+		La velocidad tiene una componente por cada forma de moverse,
+		\begin{itemize}
+			\item $\mathcolor{red}{\dot{r}}$ es la velocidad radial, qué tan rápido la partícula se aleja del origen o se acerca a él.
+			\item $\mathcolor{ejemploAzul}{r\,\dot{\theta}}$ es la velocidad a lo largo del meridiano, el desplazamiento sobre una circunferencia de radio $r$ que pasa por el eje $z$. En la Tierra sería ir hacia el sur.
+			\item $\mathcolor{orange!85!black}{r\,\dot{\varphi}\sen\theta}$ es la velocidad a lo largo del paralelo. Aquí el radio no es $r$ sino $r\sen\theta$, la distancia al eje $z$. La misma $\dot{\varphi}$ se traduce en muchos metros por segundo cerca del ecuador y en casi nada cerca de los polos.
+		\end{itemize}
+
+		En la aceleración aparecen nueve términos, y cada uno responde a una causa distinta.
+		\begin{itemize}
+			\item $\mathcolor{red}{\ddot{r}}$ es el cambio de la velocidad radial, lo único que habría si la partícula se moviera sobre una recta que pasa por el origen.
+			\item $\mathcolor{ejemploAzul}{-r\,\dot{\theta}^2}$ es la aceleración centrípeta del movimiento a lo largo del meridiano, apunta hacia el origen.
+			\item $\mathcolor{orange!85!black}{-r\,\dot{\varphi}^2\sen^2\theta}$ es la parte radial de la aceleración centrípeta del giro alrededor del eje $z$.
+			\item $\mathcolor{purple}{r\,\ddot{\theta}}$ es el cambio en la rapidez con la que se recorre el meridiano, como en un péndulo que acelera al bajar.
+			\item $\mathcolor{leyVerde}{2\,\dot{r}\,\dot{\theta}}$ es un término de Coriolis, aparece cuando la partícula se aleja del origen mientras se mueve por el meridiano.
+			\item $\mathcolor{magenta!85!black}{-r\,\dot{\varphi}^2\sen\theta\cos\theta}$ es la otra parte de la centrípeta alrededor del eje $z$. No tiene análogo en el plano. El giro en $\varphi$ pide una aceleración hacia el eje y no hacia el origen, y esa flecha horizontal tiene una componente sobre $\hat{\theta}$. Se anula en el ecuador, donde las dos direcciones coinciden.
+			\item $\mathcolor{cyan!55!black}{r\,\ddot{\varphi}\sen\theta}$ es el cambio de la rapidez angular alrededor del eje $z$.
+			\item $\mathcolor{olive!80!black}{2\,\dot{r}\,\dot{\varphi}\sen\theta}$ es el término de Coriolis que surge porque al cambiar $r$ cambia la distancia al eje.
+			\item $\mathcolor{brown!75!black}{2\,r\,\dot{\theta}\,\dot{\varphi}\cos\theta}$ es el término de Coriolis que surge porque la distancia al eje también cambia al moverse por el meridiano.
+		\end{itemize}
+
+		Varios de estos términos se entienden mejor en pareja. Los dos con $\dot{\varphi}^2$ suman $-r\sen\theta\,\dot{\varphi}^2\,\hat{\rho}$, la centrípeta de siempre hacia el eje $z$, y los dos últimos suman $2\,\dot{\varphi}\,\frac{d}{dt}\left(r\sen\theta\right)\hat{\varphi}$, el Coriolis de las coordenadas polares con la distancia al eje en el papel de $r$. También podemos comprobar que si el movimiento ocurre en el plano ecuatorial, $\theta=\pi/2$ y $\dot{\theta}=0$, la componente en $\hat{\theta}$ desaparece y recuperamos la ecuación \eqref{eq:RVAPolares} con $\varphi$ en lugar de $\theta$. Hay que tener presente que sobre el eje $z$, donde $\sen\theta=0$, el ángulo $\varphi$ no está definido y esta base deja de servir \citep{kleppner2013introduction, goldstein2002classical}.
+
+		\begin{ejemplo}{Un avión que vuela hacia el norte}
+			Un avión vuela hacia el norte sobre un meridiano con rapidez constante $u=250\,[\mathrm{m/s}]$ respecto al suelo, a una altura que podemos despreciar frente al radio de la Tierra $R=6.371\times10^{6}\,[\mathrm{m}]$. La Tierra gira con $\Omega=7.29\times10^{-5}\,[\mathrm{rad/s}]$. Vamos a encontrar su velocidad y aceleración al pasar por los $45^\circ$ de latitud norte, vistas desde un marco centrado en la Tierra que no gira, y dejando de lado el movimiento orbital.
+
+			Con el eje $z$ sobre el eje de rotación se tiene $r=R$, $\theta=45^\circ$ y $\dot{\varphi}=\Omega$. Como ir al norte es disminuir $\theta$, $\dot{\theta}=-u/R$. Además $\dot{r}=\ddot{r}=\ddot{\theta}=\ddot{\varphi}=0$, así que la velocidad es
+			\begin{equation*}
+				\vec{v} = -u\,\hat{\theta} + R\,\Omega\sen\theta\,\hat{\varphi} \approx -250\,\hat{\theta} + 329\,\hat{\varphi}\;[\mathrm{m/s}],
+			\end{equation*}
+			con una rapidez cercana a $413\,[\mathrm{m/s}]$. De la aceleración sobreviven
+			\begin{align*}
+				& a_r = -\frac{u^2}{R} - R\,\Omega^2\sen^2\theta \approx -0.0267\,[\mathrm{m/s^2}],\\
+				& a_\theta = -R\,\Omega^2\sen\theta\cos\theta \approx -0.0169\,[\mathrm{m/s^2}],\\
+				& a_\varphi = -2\,u\,\Omega\cos\theta \approx -0.0258\,[\mathrm{m/s^2}].
+			\end{align*}
+			\begin{itemize}
+				\item El signo negativo de $a_r$ dice que se necesita una aceleración hacia el centro de la Tierra, tanto por seguir la curvatura del meridiano como por girar con el planeta.
+				\item La componente $a_\theta$ apunta hacia $-\hat{\theta}$, es decir, hacia el norte, y es la parte de la centrípeta alrededor del eje que queda sobre la superficie.
+				\item La componente $a_\varphi$ es la de Coriolis y apunta hacia el occidente. El suelo se mueve hacia el oriente cada vez más despacio a medida que se sube de latitud, así que para no salirse del meridiano el avión tiene que ir perdiendo esa velocidad. Si nadie suministra esa aceleración, en el hemisferio norte se desvía hacia la derecha, hacia el oriente.
+			\end{itemize}
+			La magnitud total es de apenas $0.041\,[\mathrm{m/s^2}]$, un $0.4\%$ de $g$. Por eso los pasajeros no la notan, pero acumulada durante una hora de vuelo desviaría el avión muchos kilómetros si no se corrigiera.
+		\end{ejemplo}
+
 	\subsection{Movimiento circular uniforme}
 
 	\subsection{Movimiento circular uniformemente acelerado}
