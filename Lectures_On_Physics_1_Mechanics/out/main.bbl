@@ -1,5 +1,10 @@
 \begin{thebibliography}{}
 
+\bibitem[Alexander, 1956]{alexander1956leibniz}
+Alexander, H.~G., editor (1956).
+\newblock {\em The Leibniz-Clarke Correspondence}.
+\newblock Manchester University Press, Manchester.
+
 \bibitem[Amp{\`e}re, 1834]{ampere1834essai}
 Amp{\`e}re, A.-M. (1834).
 \newblock {\em Essai sur la philosophie des sciences, ou exposition analytique
@@ -26,6 +31,17 @@ Axler, S. (2015).
 Babbage, C. (1864).
 \newblock {\em Passages from the Life of a Philosopher}.
 \newblock Longman, Green, Longman, Roberts, and Green.
+
+\bibitem[Barbour, 1989]{barbour1989absolute}
+Barbour, J.~B. (1989).
+\newblock {\em Absolute or Relative Motion? A Study from a Machian Point of
+  View of the Discovery and the Structure of Dynamical Theories}.
+\newblock Cambridge University Press, Cambridge.
+
+\bibitem[Berkeley, 1721]{berkeley1721demotu}
+Berkeley, G. (1721).
+\newblock {\em De Motu}.
+\newblock Jeremy Pepyat, London.
 
 \bibitem[Boltzmann, 1884]{boltzmann1884ableitung}
 Boltzmann, L. (1884).
@@ -87,6 +103,11 @@ Clagett, M., editor (1968).
   Motions}.
 \newblock University of Wisconsin Press.
 
+\bibitem[Copernicus, 1543]{copernicus1543revolutionibus}
+Copernicus, N. (1543).
+\newblock {\em De revolutionibus orbium coelestium}.
+\newblock Johannes Petreius, Nuremberg.
+
 \bibitem[Coriolis, 1835]{coriolis1835memoire}
 Coriolis, G.-G. (1835).
 \newblock M{\'e}moire sur les {\'e}quations du mouvement relatif des
@@ -109,6 +130,11 @@ Descartes, R. (1637).
 \newblock {\em La G{\'e}om{\'e}trie, en Discours de la m{\'e}thode}.
 \newblock Jan Maire.
 
+\bibitem[Descartes, 1644]{descartes1644principia}
+Descartes, R. (1644).
+\newblock {\em Principia philosophi{\ae}}.
+\newblock Louis Elzevir, Amsterdam.
+
 \bibitem[Duff et~al., 2002]{duff2002trialogue}
 Duff, M.~J., Okun, L.~B., and Veneziano, G. (2002).
 \newblock Trialogue on the number of fundamental constants.
@@ -123,6 +149,17 @@ Dugas, R. (1988).
 Einstein, A. (1905).
 \newblock Zur elektrodynamik bewegter k{\"o}rper.
 \newblock {\em Annalen der Physik}, 322(10):891--921.
+
+\bibitem[Einstein, 1908]{einstein1908relativitatsprinzip}
+Einstein, A. (1908).
+\newblock {\"U}ber das relativit{\"a}tsprinzip und die aus demselben gezogenen
+  folgerungen.
+\newblock {\em Jahrbuch der Radioaktivit{\"a}t und Elektronik}, 4:411--462.
+
+\bibitem[Einstein, 1916]{einstein1916grundlage}
+Einstein, A. (1916).
+\newblock Die grundlage der allgemeinen relativit{\"a}tstheorie.
+\newblock {\em Annalen der Physik}, 354(7):769--822.
 
 \bibitem[E{\"o}tv{\"o}s et~al., 1922]{eotvos1922beitrage}
 E{\"o}tv{\"o}s, R.~v., Pek{\'a}r, D., and Fekete, E. (1922).
@@ -145,6 +182,13 @@ Euler, L. (1752).
 \newblock D{\'e}couverte d'un nouveau principe de m{\'e}canique.
 \newblock {\em M{\'e}moires de l'Acad{\'e}mie des sciences de Berlin},
   6:185--217.
+
+\bibitem[Foucault, 1851]{foucault1851demonstration}
+Foucault, L. (1851).
+\newblock D{\'e}monstration physique du mouvement de rotation de la terre au
+  moyen du pendule.
+\newblock {\em Comptes Rendus Hebdomadaires des S{\'e}ances de l'Acad{\'e}mie
+  des Sciences}, 32:135--138.
 
 \bibitem[Fourier, 1822]{fourier1822theorie}
 Fourier, J. (1822).
@@ -191,6 +235,12 @@ Guicciardini, N. (1999).
 \newblock {\em Reading the Principia: The Debate on Newton's Mathematical
   Methods for Natural Philosophy from 1687 to 1736}.
 \newblock Cambridge University Press.
+
+\bibitem[Hadley, 1735]{hadley1735cause}
+Hadley, G. (1735).
+\newblock Concerning the cause of the general trade-winds.
+\newblock {\em Philosophical Transactions of the Royal Society of London},
+  39(437):58--62.
 
 \bibitem[Hamel, 1908]{hamel1908grundlagen}
 Hamel, G. (1908).
@@ -263,6 +313,11 @@ Huygens, C. (1673).
   aptato demonstrationes geometric{\ae}}.
 \newblock F. Muguet.
 
+\bibitem[Huygens, 1703]{huygens1703motu}
+Huygens, C. (1703).
+\newblock {\em De motu corporum ex percussione}.
+\newblock Janssonio-Waesbergios, Leiden.
+
 \bibitem[Kepler, 1609]{kepler1609astronomia}
 Kepler, J. (1609).
 \newblock {\em Astronomia nova}.
@@ -283,6 +338,12 @@ Landau, L.~D. and Lifshitz, E.~M. (1976).
 \newblock {\em Mechanics}.
 \newblock Butterworth-Heinemann, 3 edition.
 
+\bibitem[Lange, 1885]{lange1885beharrungsgesetz}
+Lange, L. (1885).
+\newblock Ueber das beharrungsgesetz.
+\newblock {\em Berichte der K{\"o}niglich S{\"a}chsischen Gesellschaft der
+  Wissenschaften zu Leipzig, Mathematisch-physische Classe}, 37.
+
 \bibitem[Lay, 2012]{lay2012linear}
 Lay, D.~C. (2012).
 \newblock {\em Linear Algebra and Its Applications}.
@@ -295,6 +356,19 @@ Leibniz, G.~W. (1684).
   calculi genus.
 \newblock {\em Acta Eruditorum}, pages 467--473.
 
+\bibitem[Lorentz, 1904]{lorentz1904electromagnetic}
+Lorentz, H.~A. (1904).
+\newblock Electromagnetic phenomena in a system moving with any velocity
+  smaller than that of light.
+\newblock {\em Proceedings of the Royal Netherlands Academy of Arts and
+  Sciences}, 6:809--831.
+
+\bibitem[Mach, 1883]{mach1883mechanik}
+Mach, E. (1883).
+\newblock {\em Die Mechanik in ihrer Entwickelung historisch-kritisch
+  dargestellt}.
+\newblock F. A. Brockhaus, Leipzig.
+
 \bibitem[Magnus, 1853]{magnus1853abweichung}
 Magnus, H.~G. (1853).
 \newblock Ueber die abweichung der geschosse, und: Ueber eine auffallende
@@ -306,10 +380,25 @@ Marsden, J.~E. and Tromba, A.~J. (2012).
 \newblock {\em Vector Calculus}.
 \newblock W. H. Freeman, New York, 6 edition.
 
+\bibitem[Michelson and Morley, 1887]{michelson1887relative}
+Michelson, A.~A. and Morley, E.~W. (1887).
+\newblock On the relative motion of the earth and the luminiferous ether.
+\newblock {\em American Journal of Science}, 34(203):333--345.
+
+\bibitem[Minkowski, 1909]{minkowski1909raum}
+Minkowski, H. (1909).
+\newblock Raum und zeit.
+\newblock {\em Physikalische Zeitschrift}, 10:104--111.
+
 \bibitem[{NASA}, 1999]{nasa1999mco}
 {NASA} (1999).
 \newblock Mars climate orbiter mishap investigation board phase i report.
 \newblock Technical report, National Aeronautics and Space Administration.
+
+\bibitem[Neumann, 1870]{neumann1870principien}
+Neumann, C. (1870).
+\newblock {\em Ueber die Principien der Galilei-Newton'schen Theorie}.
+\newblock B. G. Teubner, Leipzig.
 
 \bibitem[Newell et~al., 2018]{newell2018codata}
 Newell, D.~B. et~al. (2018).
@@ -328,6 +417,11 @@ Noether, E. (1918).
 \newblock {\em Nachrichten von der Gesellschaft der Wissenschaften zu
   G{\"o}ttingen, Mathematisch-Physikalische Klasse}, pages 235--257.
 
+\bibitem[Oresme, 1968]{oresme1968ciel}
+Oresme, N. (1968).
+\newblock {\em Nicole Oresme: Le Livre du ciel et du monde}.
+\newblock University of Wisconsin Press, Madison.
+
 \bibitem[Peano, 1888]{peano1888calcolo}
 Peano, G. (1888).
 \newblock {\em Calcolo geometrico secondo l'Ausdehnungslehre di H. Grassmann,
@@ -344,6 +438,12 @@ Planck, M. (1899).
 Planck, M. (1901).
 \newblock {\"U}ber das gesetz der energieverteilung im normalspectrum.
 \newblock {\em Annalen der Physik}, 309(3):553--563.
+
+\bibitem[Poincar{\'e}, 1905]{poincare1905dynamique}
+Poincar{\'e}, H. (1905).
+\newblock Sur la dynamique de l'{\'e}lectron.
+\newblock {\em Comptes Rendus Hebdomadaires des S{\'e}ances de l'Acad{\'e}mie
+  des Sciences}, 140:1504--1508.
 
 \bibitem[Poinsot, 1834]{poinsot1834theorie}
 Poinsot, L. (1834).

@@ -50,7 +50,7 @@
 		
 		Para que los exponentes grandes y pequeños no sean un estorbo, el sistema métrico les ha dado nombre. Un prefijo es simplemente una potencia de diez escrita antes de la unidad, de modo que un kilómetro son $10^{3}$ metros y un nanosegundo son $10^{-9}$ segundos. La tabla \ref{tab:Prefijos} recoge los que más se usan. En 2022 se añadieron cuatro más para poder hablar de cantidades como la masa de la Tierra, que son ronna ($10^{27}$) y quetta ($10^{30}$), y ronto ($10^{-27}$) y quecto ($10^{-30}$) \citep{bipm2019si}.
 		
-		\begin{table}[h]
+		\begin{table}[ht]
 			\centering
 			\renewcommand{\arraystretch}{1.3}
 			\begin{tabular}{c|ccccccccc}
@@ -123,7 +123,7 @@
 		
 			En estos apuntes vamos a usar el \textbf{Sistema Internacional de Unidades}, el SI, que es el sistema oficial de casi todos los países y el de la comunidad científica. Tiene siete unidades fundamentales, que se presentan en la tabla \ref{tab:UnidadesSI}, y todas las demás se derivan de ellas: el newton, $1\,[\mathrm{N}]=1\,[\mathrm{kg\,m/s^2}]$, para la fuerza, el joule, $1\,[\mathrm{J}]=1\,[\mathrm{N\,m}]$, para la energía y el trabajo, el watt, $1\,[\mathrm{W}]=1\,[\mathrm{J/s}]$, para la potencia, y el hertz, $1\,[\mathrm{Hz}]=1\,[\mathrm{s^{-1}}]$, para la frecuencia. En mecánica solo vamos a necesitar las tres primeras de la tabla, el metro, el kilogramo y el segundo.
 			
-			\begin{table}[h]
+			\begin{table}[ht]
 				\centering
 				\renewcommand{\arraystretch}{1.3}
 				\begin{tabular}{llcl}
@@ -468,7 +468,7 @@
 		
 		Para analizar el movimiento de aquí en adelante vamos a apoyarnos en gráficos $2D$ del tipo $x$-$t$, $v$-$t$, $a$-$t$, $v$-$x$ y $a$-$x$. En esta subsección y en la siguiente la partícula se mueve sobre una recta, que tomamos como el eje $x$, de modo que la posición, la velocidad y la aceleración son números con signo y cada vector se describe con su única componente.
 		
-		\begin{figure}[h]
+		\begin{figure}[ht]
 			\centering
 			\includegraphics[width=\linewidth]{Capitulo 3/Figuras/MRU}
 			\caption{Movimiento rectilíneo a velocidad constante. A la izquierda, el diagrama $v$-$t$ es una recta horizontal y el área bajo ella entre $t_1$ y $t_2$ es el desplazamiento $\Delta x=v_0\,\Delta t$. A la derecha, el diagrama $x$-$t$ es una recta cuya pendiente $\Delta x/\Delta t$ es la velocidad $v_0$, y que corta el eje vertical en la posición inicial $x_0$.}
@@ -507,7 +507,7 @@
 		
 		Ahora la aceleración es una constante $a_0\neq0$, y el diagrama $a$-$t$ es una recta horizontal (\cref{fig:MUA}, izquierda). Seguimos la misma lógica de antes, pero en dos pasos: de la aceleración a la velocidad, y de la velocidad a la posición. En cada uno miramos primero la geometría y después el cálculo.
 		
-		\begin{figure}[h]
+		\begin{figure}[ht]
 			\centering
 			\includegraphics[width=\linewidth]{Capitulo 3/Figuras/MUA}
 			\caption{Movimiento rectilíneo con aceleración constante. En el diagrama $a$-$t$ (izquierda) el área bajo la recta entre $t_1$ y $t_2$ es el cambio de velocidad $\Delta v$. En el diagrama $v$-$t$ (centro) la pendiente es la aceleración $a_0$ y el área es el desplazamiento $\Delta x$. En el diagrama $x$-$t$ (derecha) la curva es una parábola, y la pendiente de su tangente en cada instante es la velocidad $v(t)$.}
@@ -598,7 +598,7 @@
 
 		\subsection{Cinemática del tiro parabólico}
 		
-			\begin{figure}[h]
+			\begin{figure}[ht]
 				\centering
 				\includegraphics[width=0.8\linewidth]{Capitulo 3/Figuras/TiroParabolico}
 				\caption{Un cuerpo sale del punto $(x_0,y_0)$, en azul, con una velocidad inicial $\vec{v}_0$ que forma un ángulo $\theta$ con la horizontal, y describe una parábola hasta tocar el eje $x$.}
@@ -1027,7 +1027,7 @@
 		
 		Si en lugar de centrarnos en el vector tangente, partimos directamente del vector posición $\vec{r}(t)$ y caracterizamos cómo cambia este en el tiempo, pero analizando su magnitud y su ángulo $\theta$ relativo al eje horizontal, entonces tendremos el sistema de coordenadas polares.
 		
-		\begin{figure}[h!]
+		\begin{figure}[ht!]
 			\centering
 			\includegraphics[width=0.72\textwidth]{Capitulo 3/Figuras/CoordPolares.pdf}
 			\caption{Sistema de coordenadas polares. El punto $P$ se localiza mediante la magnitud del vector posición $\vec{r}(t)$ y el ángulo $\theta(t)$ que este forma con el eje $x$. Sobre $P$ se define el vector unitario radial $\hat{r}(t)$, en la dirección de $\vec{r}(t)$, y el vector unitario polar $\hat{\theta}(t)$, ortogonal al anterior y orientado en el sentido en que crece $\theta$. Ambos acompañan a la partícula, de modo que su dirección cambia a lo largo de la trayectoria.}
@@ -1275,7 +1275,7 @@
 		
 		Con base en lo visto en la sección de coordenadas tangenciales-normales vamos a analizar un caso particular de mucho interés, el movimiento circular uniforme. En estas condiciones la trayectoria es una circunferencia de radio $R$ y la rapidez $v$ es constante (ver \Cref{fig:MCU}).
 
-		\begin{figure}[h]
+		\begin{figure}[ht]
 			\centering
 			\includegraphics[width=0.5\textwidth]{Capitulo 3/Figuras/MCU}
 			\caption{Movimiento circular de radio $R$ a velocidad constante $\vec{v}$.}
@@ -1345,7 +1345,7 @@
 
 		Consideremos un disco que gira en un plano horizontal a una altura arbitraria sobre el origen $\mathcal{O}$, con su centro sobre el eje $z$ (ver \Cref{fig:MCU3D}). La partícula $P$ se encuentra en el borde y su posición respecto a $\mathcal{O}$ es el vector $\vec{r}$, que forma un ángulo $\varphi$ con el eje $z$. Es el ángulo polar de las coordenadas esféricas. Aquí lo llamamos $\varphi$ y dejamos $\theta(t)$ para el ángulo que gira la partícula alrededor del eje, igual que en la \cref{fig:MCU}.
 
-		\begin{figure}[h]
+		\begin{figure}[ht]
 			\centering
 			\includegraphics[width=0.85\textwidth]{Capitulo 3/Figuras/MCU3D}
 			\caption{Movimiento circular uniforme visto en el espacio. El disco está a una altura $r\cos\varphi$ sobre el origen, su radio es $R=r\,\mathrm{sen}\,\varphi$ y la velocidad angular $\vec{\omega}$ apunta a lo largo del eje $z$, perpendicular al plano del disco.}
@@ -1394,7 +1394,7 @@
 		\end{equation}
 		Es paralelo a $\vec{\omega}$ cuando el giro se acelera y antiparalelo cuando se frena. Un movimiento circular con $\alpha$ constante se llama \textbf{movimiento circular uniformemente acelerado} (MCUA).
 
-		\begin{figure}[h]
+		\begin{figure}[ht]
 			\centering
 			\includegraphics[width=0.55\textwidth]{Capitulo 3/Figuras/MCUA}
 			\caption{Movimiento circular uniformemente acelerado. La aceleración total $\vec{a}$ es la suma de la tangencial $\vec{a}_\tau$, paralela a $\vec{v}$, y la normal $\vec{a}_n$, que apunta al centro. Forma un ángulo $\beta$ con la normal y no es perpendicular a $\vec{v}$. Los vectores $\vec{\alpha}$ y $\vec{\omega}$ salen del plano de la figura.}
@@ -1426,7 +1426,7 @@
 			\item Aun así, $\vec{a}$ siempre queda del lado cóncavo de la trayectoria, el que contiene al centro, porque $a_n=\omega^2R\geq0$. La trayectoria se sigue doblando hacia adentro, pero la aceleración apunta hacia el interior de la curva y no hacia el centro de giro. En la \cref{fig:MCUA} se ve que $\vec{a}$ queda del mismo lado de la recta tangente que el centro, inclinado hacia donde va $\vec{v}$ si el giro se acelera y hacia atrás si se frena.
 		\end{itemize}
 
-		\subsubsection{Ecuaciones de movimiento para $\theta$}
+		\subsubsection{Ecuaciones de movimiento para \texorpdfstring{$\theta$}{theta}}
 
 		Con $\alpha$ constante la deducción es igual a la del movimiento rectilíneo con aceleración constante de \cref{eq:MRUAv,eq:MRUAx,eq:MRUAvx}, cambiando $x\to\theta$, $v\to\omega$ y $a\to\alpha$. Partimos de $\alpha=d\omega/dt$ e integramos entre $0$ y $t$,
 		\begin{equation}
@@ -1474,6 +1474,7 @@
 
 			\item Dos poleas de radios $R_1=10\,[\mathrm{cm}]$ y $R_2=25\,[\mathrm{cm}]$ están unidas por una correa que no desliza (ver \Cref{fig:EjPoleas}). La polea pequeña gira a $600\,[\mathrm{rpm}]$. Encuentre la rapidez de la correa, la frecuencia angular de la polea grande en $[\mathrm{rpm}]$ y la aceleración centrípeta de un punto del borde de cada polea.
 			\begin{center}
+				\captionsetup{hypcap=false}
 				\includegraphics[width=0.62\textwidth]{Capitulo 3/Figuras/EjPoleas}
 				\captionof{figure}{Dos poleas unidas por una correa.}\label{fig:EjPoleas}
 			\end{center}
@@ -1506,18 +1507,21 @@
 
 			\item Una cuenta se mueve por un aro de radio $a=0.5\,[\mathrm{m}]$ que gira alrededor de su diámetro vertical con frecuencia angular constante $\Omega=4\,[\mathrm{rad/s}]$ (ver \Cref{fig:EjAro}). Respecto al aro, la cuenta se mueve con $\dot{\theta}=3\,[\mathrm{rad/s}]$ constante. En el instante en que $\theta=60^\circ$, calcule en coordenadas esféricas con origen en el centro las componentes de la velocidad y de la aceleración, y sus magnitudes. Identifique qué término produce la componente de Coriolis.
 			\begin{center}
+				\captionsetup{hypcap=false}
 				\includegraphics[width=0.42\textwidth]{Capitulo 3/Figuras/EjAro}
 				\captionof{figure}{Cuenta sobre un aro que gira alrededor del eje $z$.}\label{fig:EjAro}
 			\end{center}
 
 			\item El borde de un rotor de $1.0\,[\mathrm{m}]$ de radio, con el eje horizontal a $2.5\,[\mathrm{m}]$ del piso, gira con $\omega=6\,[\mathrm{rad/s}]$ constante en sentido antihorario (ver \Cref{fig:EjRotor}). Una pieza se suelta del borde cuando su radio forma $\theta=30^\circ$ sobre la horizontal. Encuentre la velocidad en el instante de soltarse, la altura máxima que alcanza sobre el piso y la distancia horizontal $x$ desde el eje hasta el punto donde cae. ¿Cuánto vale la aceleración normal de la pieza justo antes de soltarse, comparada con $g$?
 			\begin{center}
+				\captionsetup{hypcap=false}
 				\includegraphics[width=0.8\textwidth]{Capitulo 3/Figuras/EjRotor}
 				\captionof{figure}{Pieza que se suelta del borde de un rotor.}\label{fig:EjRotor}
 			\end{center}
 
 			\item Una pelota debe pasar por encima de una pared de $h=10\,[\mathrm{m}]$ de alto situada a $d=20\,[\mathrm{m}]$ del punto de lanzamiento (ver \Cref{fig:EjPared}). (a) Encuentre la rapidez mínima de lanzamiento con la que lo logra y el ángulo correspondiente. (b) Si se lanza con $20\,[\mathrm{m/s}]$, encuentre el rango de ángulos con los que pasa sobre la pared. \textit{Pista}: escriba $y(x)$ con $T=\tan\theta$ y use el discriminante de la ecuación cuadrática en $T$ para $x=d$, $y=h$.
 			\begin{center}
+				\captionsetup{hypcap=false}
 				\includegraphics[width=0.7\textwidth]{Capitulo 3/Figuras/EjPared}
 				\captionof{figure}{Pelota lanzada por encima de una pared.}\label{fig:EjPared}
 			\end{center}
@@ -1528,6 +1532,7 @@
 			\end{equation*}
 			Maximice respecto a $\alpha$ y muestre que $R_{\max}=v_0^2/\left[g(1+\sen\phi)\right]$ con $\alpha=45^\circ-\phi/2$. Para $v_0=20\,[\mathrm{m/s}]$ y $\phi=30^\circ$, encuentre el alcance máximo y el ángulo con la horizontal. ¿Qué cambia si el proyectil se lanza plano abajo?
 			\begin{center}
+				\captionsetup{hypcap=false}
 				\includegraphics[width=0.6\textwidth]{Capitulo 3/Figuras/EjPlano}
 				\captionof{figure}{Lanzamiento sobre un plano inclinado.}\label{fig:EjPlano}
 			\end{center}
