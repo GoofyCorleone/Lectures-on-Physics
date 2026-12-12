@@ -213,6 +213,186 @@
 
 	\subsection{Transformaciones de Galileo rotacionales}
 
+		Hasta ahora los ejes de $\mathcal{O}_B$ se han mantenido paralelos a los de $\mathcal{O}_A$. Supongamos ahora que no lo son. Para concentrarnos en el giro, pondremos los dos orígenes en el mismo punto y haremos que los ejes de $\mathcal{O}_B$ estén girados un ángulo $\theta$ alrededor del eje $z$, que es común a los dos (\cref{fig:RotEjes}).
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=0.7\textwidth]{Capitulo 4/Figuras/RotEjes.pdf}
+			\caption{Dos observadores con el mismo origen. Los ejes de $\mathcal{O}_B$ están girados un ángulo $\theta$ respecto a los de $\mathcal{O}_A$ alrededor de $z$. La partícula $p$ y el vector $\vec{r}$ son los mismos para los dos, lo que cambia son sus componentes.}
+			\label{fig:RotEjes}
+		\end{figure}
+
+		El vector $\vec{r}$ que va del origen a la partícula es un solo objeto, pero cada observador lo descompone en sus propios ejes. Los unitarios de $\mathcal{O}_B$ son
+		\begin{equation}\label{eq:unitariosB}
+			\hat{\imath}_B=\cos\theta\,\hat{\imath}+\sen\theta\,\hat{\jmath},\qquad \hat{\jmath}_B=-\sen\theta\,\hat{\imath}+\cos\theta\,\hat{\jmath},\qquad \hat{k}_B=\hat{k},
+		\end{equation}
+		y proyectando $\vec{r}$ sobre ellos, como en \eqref{eq:RotPasiva}, se obtiene
+		\begin{equation}\label{eq:GalileoRot}
+			\boxed{\begin{bmatrix} x'\\ y'\\ z' \end{bmatrix}
+			=\begin{bmatrix} \cos\theta & \sen\theta & 0\\ -\sen\theta & \cos\theta & 0\\ 0 & 0 & 1 \end{bmatrix}
+			\begin{bmatrix} x\\ y\\ z \end{bmatrix}},\qquad t'=t,
+		\end{equation}
+		que escribiremos $\vec{r}\,'=R\,\vec{r}$, entendiendo que $\vec{r}$ y $\vec{r}\,'$ son las columnas de componentes. La matriz $R$ es ortogonal, $R^TR=I$, así que no cambia longitudes ni ángulos. Si el ángulo $\theta$ es \textbf{constante}, las derivadas pasan a través de $R$ y
+		\begin{equation}\label{eq:GalileoRotVA}
+			\vec{v}\,'=R\,\vec{v},\qquad \vec{a}\,'=R\,\vec{a}.
+		\end{equation}
+		Las componentes de la velocidad y de la aceleración se mezclan de la misma forma que las de la posición, pero sus magnitudes no cambian y una partícula libre sigue siendo libre. Un giro fijo es una transformación de Galileo con todas las de la ley. \textbf{La cosa cambia por completo cuando $\theta$ depende del tiempo}, porque entonces $R$ ya no sale de la derivada.
+
+	\subsubsection{Un observador en rotación uniforme}
+
+		Sea ahora $\theta=\omega t$, con $\omega$ constante, de manera que $\mathcal{O}_B$ gira respecto a $\mathcal{O}_A$ con velocidad angular $\vec{\omega}=\omega\hat{k}$, como alguien sentado en un carrusel. Lo primero es averiguar cómo cambian en el tiempo los unitarios de $\mathcal{O}_B$ vistos por $\mathcal{O}_A$. Derivando \eqref{eq:unitariosB},
+		\begin{equation*}
+			\frac{d\hat{\imath}_B}{dt}=\omega\left(-\sen\theta\,\hat{\imath}+\cos\theta\,\hat{\jmath}\right)=\omega\,\hat{\jmath}_B=\vec{\omega}\times\hat{\imath}_B,\qquad \frac{d\hat{\jmath}_B}{dt}=-\omega\,\hat{\imath}_B=\vec{\omega}\times\hat{\jmath}_B.
+		\end{equation*}
+		Un unitario que gira cambia solo de dirección, y por eso su derivada es $\vec{\omega}$ cruz él mismo, igual que en \eqref{eq:vOmegaCrossR}. Tomemos ahora un vector cualquiera escrito en los ejes de $\mathcal{O}_B$, $\vec{Q}=Q_x\hat{\imath}_B+Q_y\hat{\jmath}_B+Q_z\hat{k}_B$. Para $\mathcal{O}_B$ sus unitarios están quietos y solo cambian las componentes, mientras que para $\mathcal{O}_A$ cambian las dos cosas. Aplicando la regla del producto,
+		\begin{equation}\label{eq:Transporte}
+			\boxed{\left(\frac{d\vec{Q}}{dt}\right)_{\!A}=\left(\frac{d\vec{Q}}{dt}\right)_{\!B}+\vec{\omega}\times\vec{Q}},
+		\end{equation}
+		donde el subíndice indica quién está derivando. Esta relación es la llave de todo lo que sigue. Poniendo $\vec{Q}=\vec{r}$,
+		\begin{equation}\label{eq:vRot}
+			\vec{v}_{Ap}=\vec{v}_{Bp}+\vec{\omega}\times\vec{r}\quad[\mathrm{m/s}],
+		\end{equation}
+		que dice que la velocidad medida desde el suelo es la que se mide sobre el carrusel más la del punto del carrusel por el que la partícula está pasando. Derivamos otra vez, aplicando \eqref{eq:Transporte} a $\vec{v}_{Ap}$, y como $\vec{\omega}$ es constante,
+		\begin{align*}
+			\vec{a}_{Ap}&=\left(\frac{d}{dt}\right)_{\!B}\left(\vec{v}_{Bp}+\vec{\omega}\times\vec{r}\right)+\vec{\omega}\times\left(\vec{v}_{Bp}+\vec{\omega}\times\vec{r}\right)\\
+			&=\vec{a}_{Bp}+2\,\vec{\omega}\times\vec{v}_{Bp}+\vec{\omega}\times\left(\vec{\omega}\times\vec{r}\right).
+		\end{align*}
+		Despejando lo que mide el observador que gira,
+		\begin{equation}\label{eq:aRot}
+			\boxed{\vec{a}_{Bp}=\vec{a}_{Ap}\;-\;2\,\vec{\omega}\times\vec{v}_{Bp}\;-\;\vec{\omega}\times\left(\vec{\omega}\times\vec{r}\right)}\quad[\mathrm{m/s^2}].
+		\end{equation}
+		A diferencia de lo que pasaba con la traslación uniforme, aquí \textbf{las aceleraciones no coinciden}, a pesar de que la velocidad angular es constante.
+
+		\begin{myDef}[aceleración de Coriolis]\label{def:Coriolis}
+			Es el término $-2\,\vec{\omega}\times\vec{v}_{Bp}$ que aparece en la aceleración medida por un observador en rotación. Solo actúa sobre lo que se mueve respecto a él, es perpendicular a $\vec{v}_{Bp}$ y al eje de giro, y por ser perpendicular a la velocidad la desvía sin cambiar la rapidez.
+		\end{myDef}
+
+		\begin{myDef}[aceleración centrífuga]\label{def:Centrifuga}
+			Es el término $-\vec{\omega}\times\left(\vec{\omega}\times\vec{r}\right)$. Apunta perpendicularmente hacia afuera del eje de giro, tiene magnitud $\omega^2\rho$, con $\rho$ la distancia al eje, y depende solo de dónde está la partícula.
+		\end{myDef}
+
+		Esta aceleración centrífuga no es la centrípeta del movimiento circular. Para verlo, pensemos en un poste quieto en el suelo a una distancia $\rho$ del centro del carrusel. Para $\mathcal{O}_A$ tiene $\vec{a}_{Ap}=\vec{0}$, y para $\mathcal{O}_B$ da vueltas en sentido contrario, con $\vec{v}_{Bp}=-\vec{\omega}\times\vec{r}$. Al reemplazar en \eqref{eq:aRot},
+		\begin{equation*}
+			\vec{a}_{Bp}=2\,\vec{\omega}\times\left(\vec{\omega}\times\vec{r}\right)-\vec{\omega}\times\left(\vec{\omega}\times\vec{r}\right)=\vec{\omega}\times\left(\vec{\omega}\times\vec{r}\right),
+		\end{equation*}
+		que apunta hacia el centro y tiene magnitud $\omega^2\rho$. Es la aceleración centrípeta que corresponde al círculo que $\mathcal{O}_B$ ve describir al poste, y sale de la suma de una centrífuga hacia afuera con una de Coriolis del doble de tamaño hacia adentro.
+
+		\begin{ejemplo}{Una bola que cruza un disco giratorio}
+			Un disco de $3{,}0\,[\mathrm{m}]$ de radio gira en sentido antihorario a $\omega=0{,}50\,[\mathrm{rad/s}]$. En $t=0$, cuando los ejes de los dos observadores coinciden, se lanza desde el centro una bola que desliza sin rozamiento a $1{,}0\,[\mathrm{m/s}]$ a lo largo del eje $x_A$. Para $\mathcal{O}_A$, parado en el suelo, el movimiento es rectilíneo uniforme, $x=t$, $y=0$. Para $\mathcal{O}_B$, que gira con el disco, por \eqref{eq:GalileoRot} con $\theta=0{,}50\,t$,
+			\begin{equation*}
+				x'(t)=t\cos(0{,}50\,t),\qquad y'(t)=-t\,\sen(0{,}50\,t)\quad[\mathrm{m}],
+			\end{equation*}
+			que es una espiral que se curva hacia la derecha de la bola (\cref{fig:RotCarrusel}). La bola llega al borde en $t=3{,}0\,[\mathrm{s}]$ para los dos, pero para $\mathcal{O}_B$ lo hace en un punto girado $1{,}5\,[\mathrm{rad}]\approx 86^\circ$ respecto a la dirección en que fue lanzada. En $t=0$ está en el centro, donde no hay aceleración centrífuga, y toda su aceleración es de Coriolis, de magnitud $2\omega v_{Bp}=1{,}0\,[\mathrm{m/s^2}]$. Al llegar al borde, la centrífuga vale $\omega^2\rho=0{,}75\,[\mathrm{m/s^2}]$ y la de Coriolis $2\omega v_{Bp}=\sqrt{1+1{,}5^2}\approx 1{,}8\,[\mathrm{m/s^2}]$, porque la rapidez respecto al disco ha crecido.
+		\end{ejemplo}
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=\textwidth]{Capitulo 4/Figuras/RotCarrusel.pdf}
+			\caption{El mismo movimiento visto (a) desde el suelo, donde es una recta y el eje $x_B$ va girando, y (b) desde el disco, donde la trayectoria se curva.}
+			\label{fig:RotCarrusel}
+		\end{figure}
+
+		La Tierra es un carrusel enorme y lento, con $\omega\approx 7{,}29\times10^{-5}\,[\mathrm{rad/s}]$. En el ecuador la aceleración centrífuga vale $\omega^2R\approx 0{,}034\,[\mathrm{m/s^2}]$, un $0{,}35$\,\% de $g$, y un proyectil a $100\,[\mathrm{m/s}]$ tiene una aceleración de Coriolis de a lo sumo $0{,}015\,[\mathrm{m/s^2}]$. Son cantidades pequeñas, y por eso casi siempre tratamos el suelo como si fuera inercial, pero actuando durante horas sobre miles de kilómetros organizan los vientos y hacen girar el plano del péndulo de Foucault.
+
+	\subsubsection{Rotación acelerada}
+
+		Supongamos que el carrusel arranca o frena, de modo que $\vec{\omega}(t)$ cambia, con aceleración angular $\vec{\alpha}=d\vec{\omega}/dt$. Los dos observadores están de acuerdo en el valor de $\vec{\alpha}$, ya que al poner $\vec{Q}=\vec{\omega}$ en \eqref{eq:Transporte} el término $\vec{\omega}\times\vec{\omega}$ se anula. La relación \eqref{eq:vRot} no cambia, pero al derivarla aparece un término más,
+		\begin{equation}\label{eq:aRotAcel}
+			\boxed{\vec{a}_{Bp}=\vec{a}_{Ap}-2\,\vec{\omega}\times\vec{v}_{Bp}-\vec{\omega}\times\left(\vec{\omega}\times\vec{r}\right)-\vec{\alpha}\times\vec{r}}\quad[\mathrm{m/s^2}].
+		\end{equation}
+
+		\begin{myDef}[aceleración de Euler]\label{def:Euler}
+			Es el término $-\vec{\alpha}\times\vec{r}$, presente cuando la velocidad angular del observador cambia. Si el eje de giro no cambia de dirección, es tangente al círculo alrededor del eje y apunta en sentido contrario a la aceleración angular.
+		\end{myDef}
+
+		Es lo que se siente en un carrusel que arranca, un tirón hacia atrás que desaparece en cuanto la rotación se vuelve uniforme. La \cref{fig:RotAcel} reúne los tres términos.
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=0.7\textwidth]{Capitulo 4/Figuras/RotAcel.pdf}
+			\caption{Vista desde arriba de las aceleraciones que $\mathcal{O}_B$ tiene que añadir cuando gira: Coriolis (morada), centrífuga (roja) y de Euler (naranja, a trazos). Las longitudes de las flechas no están a escala.}
+			\label{fig:RotAcel}
+		\end{figure}
+
+		Si además el origen de $\mathcal{O}_B$ se traslada respecto al de $\mathcal{O}_A$, basta sumar la aceleración de arrastre \eqref{eq:aAcel}, y la relación más general entre los dos observadores es
+		\begin{equation}\label{eq:aGeneral}
+			\vec{a}_{Ap}=\vec{a}_{AB}+\vec{a}_{Bp}+2\,\vec{\omega}\times\vec{v}_{Bp}+\vec{\omega}\times\left(\vec{\omega}\times\vec{r}_{Bp}\right)+\vec{\alpha}\times\vec{r}_{Bp}\quad[\mathrm{m/s^2}].
+		\end{equation}
+		Vale la pena leer \eqref{eq:aGeneral} con calma.
+		\begin{itemize}
+			\item Ninguno de los términos que acompañan a $\vec{a}_{Bp}$ depende de qué es la partícula ni de qué cuerpos la rodean, solo de cómo se mueve el observador y de la posición y la velocidad que él mide. Por eso, igual que en la traslación acelerada, darán lugar a fuerzas ficticias cuando hagamos dinámica.
+			\item Un observador en rotación no es inercial, aunque gire a velocidad constante. Una partícula libre describe para él una trayectoria curva, así que la rotación, a diferencia de la traslación uniforme, sí se puede detectar desde adentro. Es lo que Newton quería mostrar con el cubo.
+			\item Por la misma razón, el paso de un marco inercial a uno que gira continuamente \textbf{no es una transformación de Galileo}. De las rotaciones, solo las de ángulo fijo lo son.
+		\end{itemize}
+
+	\subsection{El grupo de Galileo}
+
+		En matemáticas un grupo es la forma precisa de decir que un conjunto de operaciones se puede encadenar y deshacer sin salirse de él.
+
+		\begin{myDef}[grupo]\label{def:Grupo}
+			Un \textbf{grupo} es un conjunto $G$ con una operación $\circ$ que cumple cuatro condiciones: si $a$ y $b$ están en $G$, $a\circ b$ también (clausura); $(a\circ b)\circ c=a\circ(b\circ c)$ (asociatividad); existe un elemento $e$ tal que $e\circ a=a\circ e=a$ (identidad); y cada $a$ tiene un inverso $a^{-1}$ con $a\circ a^{-1}=a^{-1}\circ a=e$.
+		\end{myDef}
+
+		Los enteros con la suma son un grupo, con identidad $0$ e inverso $-n$, y los giros alrededor de un punto también lo son. En el primero el orden no importa y se dice que es \textit{conmutativo}, en los giros en tres dimensiones sí importa, como se comprueba girando un libro en dos ejes distintos en uno y otro orden. La idea nació con Galois al estudiar las soluciones de las ecuaciones algebraicas y hoy es el lenguaje de la simetría: las transformaciones que dejan algo sin cambios forman un grupo. En física esto tiene un alcance enorme, porque el teorema de Noether \citep{noether1918invariante} asocia a cada simetría continua de un sistema una cantidad que se conserva.
+
+		¿Cuáles son entonces todos los cambios de observador que dejan intacta la descripción inercial, es decir, que llevan partículas libres en partículas libres sin alterar distancias ni intervalos de tiempo? Son cuatro (\cref{fig:GrupoGalileo}): mover el origen, cambiar el instante en que se pone en cero el reloj, girar los ejes un ángulo fijo y cambiar de velocidad uniformemente, lo que se suele llamar un \textit{boost}. Todas caben en una sola expresión,
+		\begin{equation}\label{eq:GrupoGalileo}
+			\boxed{\vec{r}\,'=R\,\vec{r}+\vec{v}\,t+\vec{d},\qquad t'=t+\tau},\qquad R^TR=I,\quad \det R=1.
+		\end{equation}
+		La condición $\det R=1$ deja por fuera las reflexiones. Las transformaciones traslacionales de \eqref{eq:Galileo} son el caso $R=I$, $\tau=0$, con $\vec{v}=-\vec{v}_{AB}$ y $\vec{d}=-\vec{R}_0$, porque $\vec{v}$ y $\vec{d}$ son aquí lo que se suma a las coordenadas viejas para obtener las nuevas.
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=0.95\textwidth]{Capitulo 4/Figuras/GrupoGalileo.pdf}
+			\caption{Las transformaciones que forman el grupo de Galileo. Entre paréntesis, el número de parámetros de cada una.}
+			\label{fig:GrupoGalileo}
+		\end{figure}
+
+		\begin{center}
+			\begin{tabular}{lllc}
+				\hline
+				Transformación & Posición & Tiempo & Parámetros\\
+				\hline
+				Traslación espacial & $\vec{r}\,'=\vec{r}+\vec{d}$ & $t'=t$ & 3\\
+				Traslación temporal & $\vec{r}\,'=\vec{r}$ & $t'=t+\tau$ & 1\\
+				Rotación fija & $\vec{r}\,'=R\,\vec{r}$ & $t'=t$ & 3\\
+				Boost & $\vec{r}\,'=\vec{r}+\vec{v}\,t$ & $t'=t$ & 3\\
+				\hline
+			\end{tabular}
+		\end{center}
+
+		Para comprobar que forman un grupo, denotemos cada transformación por $g=(R,\vec{v},\vec{d},\tau)$. Aplicando primero $g_1$ y después $g_2$,
+		\begin{equation*}
+			\vec{r}\,''=R_2\left(R_1\vec{r}+\vec{v}_1t+\vec{d}_1\right)+\vec{v}_2\left(t+\tau_1\right)+\vec{d}_2,\qquad t''=t+\tau_1+\tau_2,
+		\end{equation*}
+		y agrupando se ve que el resultado tiene otra vez la forma \eqref{eq:GrupoGalileo},
+		\begin{equation}\label{eq:Composicion}
+			g_2\circ g_1=\left(R_2R_1,\;R_2\vec{v}_1+\vec{v}_2,\;R_2\vec{d}_1+\vec{v}_2\tau_1+\vec{d}_2,\;\tau_1+\tau_2\right).
+		\end{equation}
+		La identidad es $e=(I,\vec{0},\vec{0},0)$, y despejando $\vec{r}$ y $t$ de \eqref{eq:GrupoGalileo} se encuentra el inverso
+		\begin{equation*}
+			g^{-1}=\left(R^T,\;-R^T\vec{v},\;R^T(\vec{v}\,\tau-\vec{d}),\;-\tau\right).
+		\end{equation*}
+		La asociatividad sale gratis si se escribe cada elemento como una matriz de $5\times5$ que actúa sobre la columna formada por $\vec{r}$, $t$ y un uno,
+		\begin{equation}\label{eq:Matriz5}
+			\begin{bmatrix} \vec{r}\,'\\ t'\\ 1 \end{bmatrix}
+			=\begin{bmatrix} R & \vec{v} & \vec{d}\\ 0 & 1 & \tau\\ 0 & 0 & 1 \end{bmatrix}
+			\begin{bmatrix} \vec{r}\\ t\\ 1 \end{bmatrix},
+		\end{equation}
+		porque entonces componer transformaciones es multiplicar matrices, y el producto de matrices es asociativo.
+
+		\begin{myDef}[grupo de Galileo]\label{def:GrupoGalileo}
+			El \textbf{grupo de Galileo} es el conjunto de las transformaciones \eqref{eq:GrupoGalileo} del espacio y el tiempo, con la composición como operación. Tiene diez parámetros: tres de traslación espacial, uno de traslación temporal, tres de rotación y tres de boost.
+		\end{myDef}
+
+		El orden en que se componen importa. Hacer un boost y después una traslación en el tiempo no es lo mismo que hacerlo al revés, pues \eqref{eq:Composicion} muestra que en un caso aparece un desplazamiento adicional $\vec{v}\,\tau$ y en el otro no. Con $\vec{u}$ la velocidad de una partícula, cualquier elemento del grupo da
+		\begin{equation*}
+			\vec{u}\,'=R\,\vec{u}+\vec{v},\qquad \vec{a}\,'=R\,\vec{a},
+		\end{equation*}
+		de modo que la magnitud de la aceleración, los intervalos de tiempo y la distancia entre dos sucesos simultáneos son los \textbf{invariantes} de la física de Galileo. Se ve también por qué el carrusel quedó por fuera: si $R$ dependiera del tiempo, al derivar aparecerían $\dot{R}$ y $\ddot{R}$, y ya no se tendría $\vec{a}\,'=R\,\vec{a}$.
+
+		Las simetrías de este grupo reaparecerán en dinámica convertidas en leyes de conservación: la traslación en el tiempo con la energía, la traslación en el espacio con el momento lineal, la rotación con el momento angular y el boost con el movimiento uniforme del centro de masa. Y es este grupo el que la relatividad especial reemplaza por otro, el de Poincaré, que veremos a continuación.
+
 \section{Las transformaciones de Lorentz}
 
 	\subsection{Transformaciones de Lorentz traslacionales}

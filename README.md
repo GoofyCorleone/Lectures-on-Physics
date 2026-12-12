@@ -11,7 +11,7 @@ This repository contains a collection of physics lecture notes that I have writt
 | [Óptica Cuántica (Quantum Optics)](Lectures_On_Quantum_Optics/README.md) | Spanish | 96 % | 295 |
 | [Lectures on Plasma Physics](Lectures_On_Plasma_Physics/README.md) | English | 80 % | 38 |
 | [Lectures on Special Relativity](Lectures_On_Special_Relativity/README.md) | English | 38 % | 12 |
-| [Física 1: Mecánica (Physics 1: Mechanics)](Lectures_On_Physics_1_Mechanics/README.md) | Spanish | ≈ 35 % of the course | 166 |
+| [Física 1: Mecánica (Physics 1: Mechanics)](Lectures_On_Physics_1_Mechanics/README.md) | Spanish | ≈ 35 % of the course | 174 |
 
 Progress is the share of the planned sections that already have text. It does not measure quality or proofreading. For Mechanics, whose later chapters are not yet laid out, it is an estimate of the whole course. Each folder has its own README with the table of contents, pending work and technical details. Figures as of 12 December 2026.
 

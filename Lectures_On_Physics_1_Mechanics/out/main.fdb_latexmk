@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex out/main"] 1797113239.46676 "out/main.aux" "out/main.bbl" "out/main" 1797113243.06961 0
+["bibtex out/main"] 1797114526.49229 "out/main.aux" "out/main.bbl" "out/main" 1797114530.23765 0
   "./referencias.bib" 1797019099.83513 22294 609ddb4d3f27ca5bb881c65413def9c3 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1797113242.77072 74667 bd9630b0f0f35c7115fb53b5ab388860 "pdflatex"
+  "out/main.aux" 1797114529.93288 80232 873b7f724424fc5cf120ea7c2110fb87 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1797113239.53532 "main.tex" "out/main.pdf" "main" 1797113243.06979 0
+["pdflatex"] 1797114526.56962 "main.tex" "out/main.pdf" "main" 1797114530.23784 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -352,17 +352,21 @@
   "Capitulo 3/cap3.tex" 1797113235.5887 189728 2d1487a50de493daa470d5c129638ac3 ""
   "Capitulo 4/Figuras/EjBanda.pdf" 1797112693.45268 14113 81566d2052bb906e38631b2f291104ea ""
   "Capitulo 4/Figuras/EjVagon.pdf" 1797112693.79752 33382 f2a1429636fa8d27a7edad57ae783024 ""
+  "Capitulo 4/Figuras/GrupoGalileo.pdf" 1797114196.27979 38195 f1c85be8caaa55c2781cf22c0351655d ""
   "Capitulo 4/Figuras/MovRel1D.pdf" 1797112532.4354 13948 60945fcdc711821d84a53fecc4dd2e5b ""
   "Capitulo 4/Figuras/MovRel3D.pdf" 1797112532.80778 21985 dd23c8461abbc6357bc5c26b9a5ce7bd ""
-  "Capitulo 4/cap4.tex" 1797113166.16753 29745 35f309a8d7d11205e632aa0f07c9e674 ""
+  "Capitulo 4/Figuras/RotAcel.pdf" 1797114195.941 15570 ae8d900298557426b192b0906e743a14 ""
+  "Capitulo 4/Figuras/RotCarrusel.pdf" 1797114195.61115 25156 68492a9eb94f3f5555cfc0357ec3f048 ""
+  "Capitulo 4/Figuras/RotEjes.pdf" 1797114195.27476 11897 addd968bd72d19f2c38cbc28fceb2735 ""
+  "Capitulo 4/cap4.tex" 1797114277.68723 47005 78cf274ffce570c58ebc831b37a6598f ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
   "main.tex" 1797019099.86955 7852 1b1d0ef616066c1f533b352d866f2584 ""
-  "out/main.aux" 1797113242.77072 74667 bd9630b0f0f35c7115fb53b5ab388860 "pdflatex"
-  "out/main.bbl" 1797113239.53063 20360 971288073ee6b252a0d649464a5a46d4 "bibtex out/main"
-  "out/main.lof" 1797113242.78272 14323 39895a15425ea93d63ae9b85fef72412 "pdflatex"
-  "out/main.out" 1797113242.78249 18120 236e2a6cb62514b0f5e3fff0d23dc58d "pdflatex"
-  "out/main.toc" 1797113242.78269 8878 5537c94914d92ef929493ae5238e2c4c "pdflatex"
+  "out/main.aux" 1797114529.93288 80232 873b7f724424fc5cf120ea7c2110fb87 "pdflatex"
+  "out/main.bbl" 1797114526.56664 20360 971288073ee6b252a0d649464a5a46d4 "bibtex out/main"
+  "out/main.lof" 1797114529.94483 15380 4d6a78764181af6b9e66c47eb5ac1ea6 "pdflatex"
+  "out/main.out" 1797114529.94461 18711 56790dec8b788c462c4d602c7b4d10ef "pdflatex"
+  "out/main.toc" 1797114529.94481 9187 91fba21ed9286e55ecbdb31cd523146b "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"

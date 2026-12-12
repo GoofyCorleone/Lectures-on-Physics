@@ -84,7 +84,10 @@
 \contentsline {subsection}{\numberline {4.4.1}Transformaciones de Galileo traslacionales}{144}{subsection.4.4.1}%
 \contentsline {subsection}{\numberline {4.4.2}Observadores acelerados}{145}{subsection.4.4.2}%
 \contentsline {subsection}{\numberline {4.4.3}Transformaciones de Galileo rotacionales}{148}{subsection.4.4.3}%
-\contentsline {section}{\numberline {4.5}Las transformaciones de Lorentz}{148}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}Transformaciones de Lorentz traslacionales}{148}{subsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.5.2}Transformaciones de Lorentz rotacionales}{148}{subsection.4.5.2}%
+\contentsline {subsubsection}{\numberline {4.4.3.1}Un observador en rotación uniforme}{148}{subsubsection.4.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.4.3.2}Rotación acelerada}{151}{subsubsection.4.4.3.2}%
+\contentsline {subsection}{\numberline {4.4.4}El grupo de Galileo}{153}{subsection.4.4.4}%
+\contentsline {section}{\numberline {4.5}Las transformaciones de Lorentz}{155}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Transformaciones de Lorentz traslacionales}{155}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Transformaciones de Lorentz rotacionales}{155}{subsection.4.5.2}%
 \contentsfinish 

@@ -5,8 +5,8 @@ Apuntes de un primer curso de mecánica: historia, fundamentos de álgebra linea
 | | |
 |---|---|
 | **Idioma** | Español |
-| **Avance** | **≈ 35 % del curso** (95 % de lo ya estructurado) |
-| **Extensión** | 166 páginas |
+| **Avance** | **≈ 35 % del curso** (97 % de lo ya estructurado) |
+| **Extensión** | 174 páginas |
 | **PDF compilado** | [`Lectures_on_Physics_1_Mechanics.pdf`](Lectures_on_Physics_1_Mechanics.pdf) |
 
 ## Avance
@@ -16,7 +16,7 @@ Apuntes de un primer curso de mecánica: historia, fundamentos de álgebra linea
 | 1. Introducción | ✅ | 100 % |
 | 2. Fundamentos matemáticos | ✅ | 100 % |
 | 3. Cinemática | ✅ | 100 % |
-| 4. Movimiento relativo | 🟡 | 62 % |
+| 4. Movimiento relativo | 🟡 | 80 % |
 
 ✅ escrito · 🟡 parcial · ⬜ pendiente
 
@@ -87,10 +87,11 @@ El libro todavía no tiene creados los capítulos de dinámica y posteriores, as
 - Breve historia del movimiento relativo
 - Movimiento relativo en una dimensión
 - Movimiento relativo en dos y tres dimensiones
-- Las transformaciones de Galileo *(parcial)*
+- Las transformaciones de Galileo
   - Transformaciones de Galileo traslacionales
   - Observadores acelerados
-  - Transformaciones de Galileo rotacionales *(pendiente)*
+  - Transformaciones de Galileo rotacionales
+  - El grupo de Galileo
 - Las transformaciones de Lorentz *(pendiente)*
   - Transformaciones de Lorentz traslacionales *(pendiente)*
   - Transformaciones de Lorentz rotacionales *(pendiente)*
@@ -99,7 +100,7 @@ El libro todavía no tiene creados los capítulos de dinámica y posteriores, as
 
 ## Pendientes y detalles conocidos
 
-- Capítulo 4: faltan las transformaciones de Galileo rotacionales y las de Lorentz.
+- Capítulo 4: faltan las transformaciones de Lorentz.
 - Por escribir: dinámica y los capítulos siguientes.
 - El capítulo 4 todavía no tiene sección de ejercicios propuestos.
 
@@ -118,7 +119,7 @@ cp out/main.pdf Lectures_on_Physics_1_Mechanics.pdf
 - **Clase:** `book`, 11 pt, carta, a doble cara
 - **Paquetes principales:** `amsmath`, `amssymb`, `mathrsfs`, `graphicx`, `hyperref`, `natbib`, `braket`, `titlesec`, `epigraph`, `chapterbib`, `tcolorbox`, `cleveref`, `babel` (español)
 - **Bibliografía:** `referencias.bib`, 102 entradas, estilo `apalike`
-- **Figuras incluidas:** 51
+- **Figuras incluidas:** 55
 - **Entornos propios:** `myDef`, `myteo`, `ejemplo`, `ejercicios`, `principio`, `ley`
 
 ## Estructura de la carpeta
