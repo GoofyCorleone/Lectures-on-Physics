@@ -21,3 +21,200 @@
 	Quedaba el caso de los marcos que aceleran. En 1907 Einstein notó que quien cae libremente no siente su propio peso, lo que recordaría después como la idea más feliz de su vida, y de ahí salió el principio de equivalencia entre un campo gravitatorio y un marco acelerado \citep{einstein1908relativitatsprinzip}. En la relatividad general, publicada en 1916 \citep{einstein1916grundlage}, los marcos inerciales dejan de ser globales, y los que valen son los locales en caída libre. La igualdad entre masa inercial y masa gravitatoria, que sostiene todo esto, se ha comprobado con precisiones cada vez mayores, desde el experimento de Eötvös \citep{eotvos1922beitrage} hasta la misión MICROSCOPE, que en 2022 la verificó con unas pocas partes en $10^{15}$ \citep{touboul2022microscope}.
 
 	Con esta historia en la cabeza se entiende lo que sigue. Empezaremos con observadores que se mueven entre sí con velocidad constante, el caso de Galileo y del Corolario V, y deduciremos las transformaciones de posición, velocidad y aceleración. Después pasaremos a marcos que giran, el caso de Coriolis y de Foucault, donde aparecen los términos que Newton no tenía y que están en la raíz de las fuerzas ficticias. Y en el camino vamos a ver, con ecuaciones, por qué la traslación uniforme no se puede detectar desde adentro y la rotación sí.
+
+\section{Movimiento relativo en una dimensión}
+
+	Los conceptos con los que describimos el movimiento, la posición, la velocidad y la aceleración, son \textbf{relativos}, y lo primero que hay que preguntarse es respecto a qué. La respuesta es que respecto a un \textit{observador}, es decir, a alguien que tiene un origen, unos ejes y un reloj con los cuales medir, lo que en el capítulo anterior llamamos un marco de referencia. Un cohete que despega está en reposo para el astronauta que va dentro y se mueve a miles de metros por segundo para quien lo ve desde la plataforma, y ninguno de los dos se equivoca. Lo que queremos es traducir lo que mide uno a lo que mide el otro.
+
+	Empecemos en una sola dimensión, con dos observadores $\mathcal{O}_A$ y $\mathcal{O}_B$ cuyos ejes $x_A$ y $x_B$ están sobre la misma recta (ver \cref{fig:MovRel1D}). Para fijar ideas vamos a mirar la situación desde el marco del laboratorio, que somos nosotros\footnote{Cuando hablamos de dos o de $N$ observadores siempre hay uno más, el que lee la figura. En los libros se le suele llamar observador o marco laboratorio. No tiene ningún privilegio, es solo el que escogimos para hacer el dibujo.}, y supondremos que respecto a él $\mathcal{O}_A$ está quieto y $\mathcal{O}_B$ se mueve con velocidad constante. Lo que importa para las cuentas es la velocidad de $\mathcal{O}_B$ respecto a $\mathcal{O}_A$, que escribimos $\vec{v}_{AB}=v_{AB}\hat{\imath}$. En toda esta sección el primer subíndice indica quién mide y el segundo qué se mide: $\vec{r}_{Ap}$ es la posición de la partícula $p$ medida por $\mathcal{O}_A$, $\vec{r}_{Bp}$ la de la misma partícula medida por $\mathcal{O}_B$, y $\vec{r}_{AB}$ la posición del origen de $\mathcal{O}_B$ medida por $\mathcal{O}_A$,
+	\begin{equation*}
+		\vec{r}_{Ap} = x_{Ap}\hat{\imath},\qquad \vec{r}_{Bp} = x_{Bp}\hat{\imath},\qquad \vec{r}_{AB} = x_{AB}\hat{\imath}\quad [\mathrm{m}].
+	\end{equation*}
+
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.9\textwidth]{Capitulo 4/Figuras/MovRel1D.pdf}
+		\caption{Los observadores $\mathcal{O}_A$ y $\mathcal{O}_B$ miran la misma partícula $p$. El origen de $\mathcal{O}_B$ se mueve respecto a $\mathcal{O}_A$ con velocidad constante $\vec{v}_{AB}$.}
+		\label{fig:MovRel1D}
+	\end{figure}
+
+	De la \cref{fig:MovRel1D} se lee que para ir desde $\mathcal{O}_A$ hasta $p$ se puede ir primero hasta $\mathcal{O}_B$ y de ahí a la partícula,
+	\begin{equation}\label{eq:rel1Dr}
+		\vec{r}_{Ap} = \vec{r}_{AB} + \vec{r}_{Bp}\quad [\mathrm{m}].
+	\end{equation}
+	Esta suma parece obvia y sin embargo esconde una suposición. El vector $\vec{r}_{AB}$ lo mide $\mathcal{O}_A$ y el vector $\vec{r}_{Bp}$ lo mide $\mathcal{O}_B$, así que para sumarlos estamos aceptando que los dos obtienen la misma longitud cuando miden la misma distancia y que sus relojes marcan el mismo instante, $t_A=t_B=t$. Es el espacio y el tiempo absolutos de Newton, se cumple extraordinariamente bien a las velocidades de todos los días y deja de cumplirse cerca de la velocidad de la luz.
+
+	Como el tiempo es el mismo para los dos, podemos derivar \eqref{eq:rel1Dr} respecto a él y obtener
+	\begin{equation}\label{eq:rel1Dv}
+		\vec{v}_{Ap} = \vec{v}_{AB} + \vec{v}_{Bp}\quad [\mathrm{m/s}],
+	\end{equation}
+	y como $\vec{v}_{AB}$ es constante, una segunda derivada da
+	\begin{equation}\label{eq:rel1Da}
+		\vec{a}_{Ap} = \vec{a}_{Bp}\quad [\mathrm{m/s^2}].
+	\end{equation}
+	La regla para no equivocarse con los subíndices es que en una suma correcta los subíndices vecinos se encadenan, $AB$ con $Bp$ para dar $Ap$. Además, lo que $\mathcal{O}_B$ dice de $\mathcal{O}_A$ es lo contrario de lo que $\mathcal{O}_A$ dice de $\mathcal{O}_B$, $\vec{v}_{BA}=-\vec{v}_{AB}$, como se ve poniendo $p$ en el origen de $\mathcal{O}_A$ en \eqref{eq:rel1Dv}.
+
+	\begin{myDef}[velocidad relativa]\label{def:VelRel}
+		La \textbf{velocidad relativa} de un cuerpo $p$ respecto a un observador $\mathcal{O}$ es la derivada temporal del vector posición de $p$ medido desde el origen y con los ejes de $\mathcal{O}$.
+	\end{myDef}
+
+	\begin{ejemplo}{La banda transportadora}
+		En un aeropuerto hay una banda de $L=60\,[\mathrm{m}]$ que avanza a $v_{AB}=1{,}0\,[\mathrm{m/s}]$ respecto al piso (\cref{fig:EjBanda}). Una persona $p$ camina sobre ella con una rapidez de $1{,}5\,[\mathrm{m/s}]$ respecto a la banda. El observador $\mathcal{O}_A$ está parado en el piso y $\mathcal{O}_B$ está parado sobre la banda. ¿Cuánto tarda la persona en recorrerla a favor y en contra, y cuánto en ir y volver?
+
+		Caminando a favor, $v_{Bp}=+1{,}5\,[\mathrm{m/s}]$ y por \eqref{eq:rel1Dv}
+		\begin{equation*}
+			v_{Ap} = 1{,}0 + 1{,}5 = 2{,}5\,[\mathrm{m/s}],\qquad t_1=\frac{60}{2{,}5}=24\,[\mathrm{s}].
+		\end{equation*}
+		De regreso, sobre la misma banda, $v_{Bp}=-1{,}5\,[\mathrm{m/s}]$ y
+		\begin{equation*}
+			v_{Ap} = 1{,}0 - 1{,}5 = -0{,}5\,[\mathrm{m/s}],\qquad t_2=\frac{60}{0{,}5}=120\,[\mathrm{s}].
+		\end{equation*}
+		El viaje completo dura $144\,[\mathrm{s}]$, mientras que caminando por el piso habría tardado $2L/1{,}5=80\,[\mathrm{s}]$. Lo que la banda ayuda de ida no compensa lo que estorba de vuelta, porque la persona pasa mucho más tiempo en el tramo lento. En general, con $u$ la rapidez respecto a la banda y $V$ la de la banda,
+		\begin{equation*}
+			t=\frac{L}{u+V}+\frac{L}{u-V}=\frac{2Lu}{u^2-V^2},
+		\end{equation*}
+		que siempre es mayor que $2L/u$ y se hace infinito cuando $V\to u$. Para $\mathcal{O}_B$ las distancias también son otras: a la ida la persona avanzó $1{,}5\times 24=36\,[\mathrm{m}]$ sobre la banda y a la vuelta $1{,}5\times 120=180\,[\mathrm{m}]$, aunque para $\mathcal{O}_A$ fueron $60\,[\mathrm{m}]$ cada vez.
+	\end{ejemplo}
+
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.95\textwidth]{Capitulo 4/Figuras/EjBanda.pdf}
+		\caption{La banda transportadora. $\mathcal{O}_A$ está fijo en el piso y $\mathcal{O}_B$ viaja con la banda.}
+		\label{fig:EjBanda}
+	\end{figure}
+
+\section{Movimiento relativo en dos y tres dimensiones}
+
+	En el espacio nada esencial cambia, salvo que ahora cada observador tiene tres ejes. Supondremos que los ejes de $\mathcal{O}_B$ son paralelos a los de $\mathcal{O}_A$ y que no giran, y que el origen de $\mathcal{O}_B$ se mueve con velocidad constante $\vec{v}_{AB}$, que no tiene por qué estar a lo largo de ningún eje ni apuntar en la dirección de $\vec{r}_{AB}$. Si en $t=0$ ese origen estaba en $\vec{R}_0$, entonces
+	\begin{equation}\label{eq:rAB}
+		\vec{r}_{AB}(t) = \vec{R}_0 + \vec{v}_{AB}\,t\quad [\mathrm{m}],
+	\end{equation}
+	que es el movimiento rectilíneo uniforme del capítulo anterior (ver \cref{fig:MovRel3D}).
+
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.85\textwidth]{Capitulo 4/Figuras/MovRel3D.pdf}
+		\caption{La partícula $p$ vista por dos observadores con ejes paralelos. El origen de $\mathcal{O}_B$ estaba en $\vec{R}_0$ en $t=0$ y desde entonces se ha desplazado $\vec{v}_{AB}\,t$.}
+		\label{fig:MovRel3D}
+	\end{figure}
+
+	De nuevo, el triángulo que forman los dos orígenes y la partícula da
+	\begin{equation}\label{eq:rAp}
+		\boxed{\vec{r}_{Ap}(t) = \vec{r}_{AB}(t) + \vec{r}_{Bp}(t) = \vec{R}_0 + \vec{v}_{AB}\,t + \vec{r}_{Bp}(t)}\quad [\mathrm{m}].
+	\end{equation}
+	Para derivar hay que tener un poco de cuidado. $\mathcal{O}_B$ escribe su vector como $\vec{r}_{Bp}=x_B\hat{\imath}_B+y_B\hat{\jmath}_B+z_B\hat{k}_B$, y como sus ejes se mantienen paralelos a los de $\mathcal{O}_A$, los unitarios $\hat{\imath}_B$, $\hat{\jmath}_B$, $\hat{k}_B$ son constantes e iguales a $\hat{\imath}$, $\hat{\jmath}$, $\hat{k}$. La derivada de $\vec{r}_{Bp}$ que calcula $\mathcal{O}_A$ es entonces la misma que calcula $\mathcal{O}_B$,
+	\begin{equation*}
+		\frac{d\vec{r}_{Bp}}{dt}=\dot{x}_B\hat{\imath}+\dot{y}_B\hat{\jmath}+\dot{z}_B\hat{k}=\vec{v}_{Bp}.
+	\end{equation*}
+	Cuando los ejes giran esto deja de ser cierto, y de ahí saldrán los términos de Coriolis. Con ejes que no giran,
+	\begin{equation}\label{eq:vAp}
+		\boxed{\vec{v}_{Ap} = \vec{v}_{AB} + \vec{v}_{Bp}}\quad [\mathrm{m/s}],
+	\end{equation}
+	y derivando otra vez, con $\vec{v}_{AB}$ constante,
+	\begin{equation}\label{eq:aAp}
+		\boxed{\vec{a}_{Ap} = \vec{a}_{Bp}}\quad [\mathrm{m/s^2}].
+	\end{equation}
+
+\section{Las transformaciones de Galileo}
+
+	\subsection{Transformaciones de Galileo traslacionales}
+
+		Si despejamos de \eqref{eq:rAp}, \eqref{eq:vAp} y \eqref{eq:aAp} lo que mide $\mathcal{O}_B$ a partir de lo que mide $\mathcal{O}_A$, y añadimos la suposición sobre el tiempo, llegamos a
+		\begin{equation}\label{eq:Galileo}
+			\boxed{\begin{aligned}
+				t' &= t,\\
+				\vec{r}_{Bp} &= \vec{r}_{Ap} - \vec{R}_0 - \vec{v}_{AB}\,t,\\
+				\vec{v}_{Bp} &= \vec{v}_{Ap} - \vec{v}_{AB},\\
+				\vec{a}_{Bp} &= \vec{a}_{Ap},
+			\end{aligned}}
+		\end{equation}
+		donde $t'$ es el tiempo que marca el reloj de $\mathcal{O}_B$.
+
+		\begin{myDef}[transformaciones de Galileo]\label{def:Galileo}
+			Las \textbf{transformaciones de Galileo} son las relaciones \eqref{eq:Galileo} entre el tiempo, la posición, la velocidad y la aceleración que miden dos observadores cuyos ejes no giran entre sí y cuyos orígenes se separan con velocidad constante.
+		\end{myDef}
+
+		En la forma en que suelen aparecer en los libros, los dos orígenes coinciden en $t=0$ y la velocidad relativa está sobre uno de los ejes. En nuestra \cref{fig:MovRel3D} ese eje es el $y$, $\vec{v}_{AB}=V\hat{\jmath}$, y con $\vec{R}_0=\vec{0}$ queda
+		\begin{equation}\label{eq:GalileoY}
+			x'=x,\qquad y'=y-Vt,\qquad z'=z,\qquad t'=t,
+		\end{equation}
+		con $(x,y,z)$ las coordenadas de $p$ para $\mathcal{O}_A$ y $(x',y',z')$ las que asigna $\mathcal{O}_B$. La transformación inversa se obtiene cambiando $V$ por $-V$, como debe ser, porque desde $\mathcal{O}_B$ es $\mathcal{O}_A$ quien se aleja hacia atrás.
+
+		Vale la pena detenerse en la última línea de \eqref{eq:Galileo}. La posición de la partícula depende de quién la mira, y la velocidad también, pero \textbf{la aceleración es la misma para los dos observadores}, y esto tiene varias consecuencias.
+		\begin{itemize}
+			\item La velocidad no tiene un valor propio. No tiene sentido preguntar cuál es la velocidad de una partícula sin decir respecto a quién, y siempre existe un observador para el que en un instante dado es cero. La aceleración, en cambio, es una propiedad del movimiento en la que todos los observadores de esta familia están de acuerdo.
+			\item Las trayectorias pueden verse distintas. Una piedra que se suelta dentro de un tren cae en línea recta para el pasajero y describe una parábola para quien está en el andén, pero los dos le miden la misma aceleración $\vec{g}$. Lo que cambia entre una descripción y otra son las condiciones iniciales y no la manera en que la velocidad va cambiando.
+			\item Cualquier ley física escrita en términos de la aceleración, y de distancias y velocidades relativas entre los cuerpos, tiene la misma forma para $\mathcal{O}_A$ y para $\mathcal{O}_B$. Por eso ningún experimento mecánico hecho dentro del barco de Galileo permite saber si el barco navega, y es la razón de fondo del \textit{principio de relatividad}.
+			\item Si $\mathcal{O}_A$ es un marco inercial en el sentido de \cref{def:Inercial}, una partícula libre tiene para él $\vec{a}_{Ap}=\vec{0}$, y por \eqref{eq:aAp} también $\vec{a}_{Bp}=\vec{0}$. Entonces $\mathcal{O}_B$ es inercial, que era la demostración que habíamos dejado pendiente en el capítulo anterior. No hay un marco inercial preferido, hay infinitos, todos moviéndose con velocidad constante unos respecto a otros.
+		\end{itemize}
+
+	\subsection{Observadores acelerados}
+
+		Supongamos ahora que el origen de $\mathcal{O}_B$ tiene respecto a $\mathcal{O}_A$ una aceleración $\vec{a}_{AB}(t)$, con los ejes todavía sin girar. Su velocidad ya no es constante, $\vec{v}_{AB}=\vec{v}_{AB}(t)$, y $\vec{r}_{AB}(t)$ ya no es la recta \eqref{eq:rAB}. La relación entre posiciones $\vec{r}_{Ap}=\vec{r}_{AB}+\vec{r}_{Bp}$ no usó en ningún momento que la velocidad fuera constante, así que sigue valiendo, lo mismo que la de velocidades, y al derivar esta última aparece un término que antes se anulaba,
+		\begin{equation}\label{eq:aAcel}
+			\vec{a}_{Ap}=\vec{a}_{AB}+\vec{a}_{Bp}
+			\qquad\Longrightarrow\qquad
+			\boxed{\vec{a}_{Bp}=\vec{a}_{Ap}-\vec{a}_{AB}}\quad [\mathrm{m/s^2}].
+		\end{equation}
+		Para el caso de aceleración constante, con $\vec{V}_0$ la velocidad de $\mathcal{O}_B$ en $t=0$, la posición se transforma como $\vec{r}_{Bp}=\vec{r}_{Ap}-\vec{R}_0-\vec{V}_0t-\tfrac{1}{2}\vec{a}_{AB}t^2$, que ya no es una transformación de Galileo.
+
+		\begin{myDef}[aceleración de arrastre]\label{def:Arrastre}
+			La \textbf{aceleración de arrastre} es la aceleración $\vec{a}_{AB}$ del marco de $\mathcal{O}_B$ respecto a un marco inercial $\mathcal{O}_A$, y es la cantidad en la que difieren las aceleraciones que los dos observadores le miden a una misma partícula.
+		\end{myDef}
+
+		El término $-\vec{a}_{AB}$ que $\mathcal{O}_B$ encuentra en \eqref{eq:aAcel} tiene unas propiedades muy particulares, y podemos sacarlas todas sin saber nada de dinámica.
+		\begin{itemize}
+			\item Una partícula libre, con $\vec{a}_{Ap}=\vec{0}$, tiene para $\mathcal{O}_B$ una aceleración $\vec{a}_{Bp}=-\vec{a}_{AB}$. Se pone en movimiento acelerado sin que nada la toque, de modo que $\mathcal{O}_B$ es un marco no inercial.
+			\item Es la misma para todas las partículas. No depende de su tamaño, de su forma, de su material, de dónde estén ni de qué velocidad tengan, porque solo depende de cómo se mueve el observador.
+			\item No se puede señalar ningún cuerpo que la produzca. Aparece y desaparece al cambiar de observador, algo que nunca le pasa a la aceleración entre marcos inerciales.
+			\item Se puede medir desde adentro. Basta soltar un objeto y ver cómo se mueve, de manera que la aceleración de un marco, a diferencia de su velocidad, sí es detectable. El pasajero de un bus que frena lo sabe aunque tenga los ojos cerrados.
+			\item Lo que para $\mathcal{O}_A$ está quieto o en movimiento uniforme, para $\mathcal{O}_B$ no lo está, y al revés. Un cuerpo en reposo respecto a $\mathcal{O}_B$, $\vec{a}_{Bp}=\vec{0}$, necesariamente está acelerando respecto a $\mathcal{O}_A$ con $\vec{a}_{Ap}=\vec{a}_{AB}$, así que algo tiene que estar actuando sobre él para mantenerlo ahí.
+		\end{itemize}
+
+		Un caso que ilustra bien esto es la caída libre vista desde un vagón que acelera. Respecto al andén, todo cuerpo suelto cae con $\vec{g}$, y por \eqref{eq:aAcel} respecto al vagón cae con
+		\begin{equation}\label{eq:gef}
+			\vec{g}_{\text{ef}}=\vec{g}-\vec{a}_{AB}.
+		\end{equation}
+		Si el vagón acelera horizontalmente con $2{,}0\,[\mathrm{m/s^2}]$, para sus pasajeros las cosas no caen en la vertical sino inclinadas hacia atrás un ángulo $\theta=\arctan(2{,}0/9{,}8)\approx 11{,}5^\circ$, y esa es la dirección que marcaría una plomada colgada del techo. Para ellos es como si la vertical se hubiera inclinado. Y si el que acelera es un ascensor que cae libremente, $\vec{a}_{AB}=\vec{g}$, entonces $\vec{g}_{\text{ef}}=\vec{0}$ y dentro de él los objetos sueltos flotan. Que una aceleración del observador pueda imitar o cancelar a la gravedad es el punto de partida del principio de equivalencia del que hablamos en la historia.
+
+		Cuando estudiemos la dinámica veremos que las leyes de Newton valen tal como se escriben solo en los marcos inerciales. Un observador acelerado que quiera seguir usándolas tiene que añadir, a las fuerzas que sí provienen de otros cuerpos, unos términos que dan cuenta de $-\vec{a}_{AB}$, y a esos términos es a los que coloquialmente se les llama \textit{fuerzas ficticias}. El nombre viene de lo que acabamos de ver, que no hay ningún cuerpo que las ejerza, aunque sus efectos sean perfectamente reales para quien va dentro del vagón.
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=\textwidth]{Capitulo 4/Figuras/EjVagon.pdf}
+			\caption{La pelota lanzada desde el vagón a velocidad constante, vista por (a) $\mathcal{O}_B$ y (b) $\mathcal{O}_A$.}
+			\label{fig:EjVagon}
+		\end{figure}
+
+		\begin{ejemplo}{Una pelota lanzada desde un vagón}
+			Un vagón plataforma avanza por una vía recta con velocidad constante $\vec{v}_{AB}=20\,\hat{\jmath}\,[\mathrm{m/s}]$ respecto al andén. En $t=0$ los orígenes de $\mathcal{O}_A$ (andén) y $\mathcal{O}_B$ (vagón) coinciden, y desde ese punto una persona en el vagón lanza una pelota con velocidad $\vec{v}_{Bp}(0)=3{,}0\,\hat{\imath}+4{,}0\,\hat{\jmath}+4{,}9\,\hat{k}\,[\mathrm{m/s}]$ (\cref{fig:EjVagon}). Queremos el movimiento según cada observador.
+
+			Para $\mathcal{O}_B$ es un tiro parabólico con $\vec{a}_{Bp}=-9{,}8\,\hat{k}\,[\mathrm{m/s^2}]$,
+			\begin{equation*}
+				\vec{r}_{Bp}(t)=3t\,\hat{\imath}+4t\,\hat{\jmath}+(4{,}9t-4{,}9t^2)\,\hat{k}\quad[\mathrm{m}].
+			\end{equation*}
+			Vuelve al piso del vagón en $t=1{,}0\,[\mathrm{s}]$, en el punto $(3{,}0;\,4{,}0;\,0)\,[\mathrm{m}]$, a $5{,}0\,[\mathrm{m}]$ del lanzador, después de subir $1{,}23\,[\mathrm{m}]$. Para $\mathcal{O}_A$ usamos \eqref{eq:rAp} con $\vec{R}_0=\vec{0}$,
+			\begin{equation*}
+				\vec{r}_{Ap}(t)=\vec{r}_{Bp}(t)+20t\,\hat{\jmath}=3t\,\hat{\imath}+24t\,\hat{\jmath}+(4{,}9t-4{,}9t^2)\,\hat{k}\quad[\mathrm{m}],
+			\end{equation*}
+			y la pelota toca el piso en $(3{,}0;\,24{,}0;\,0)\,[\mathrm{m}]$, a $24{,}2\,[\mathrm{m}]$ de donde estaba $\mathcal{O}_A$. Las velocidades iniciales son
+			\begin{equation*}
+				|\vec{v}_{Bp}(0)|=\sqrt{3^2+4^2+4{,}9^2}=7{,}0\,[\mathrm{m/s}],\qquad |\vec{v}_{Ap}(0)|=\sqrt{3^2+24^2+4{,}9^2}=24{,}7\,[\mathrm{m/s}].
+			\end{equation*}
+			Los dos observadores coinciden en el tiempo de vuelo, en la altura máxima y en la aceleración, y difieren en la rapidez, en el alcance y en el plano en el que ocurre la parábola, que forma con el eje $x$ un ángulo de $\arctan(4/3)\approx 53^\circ$ para el vagón y de $\arctan(24/3)\approx 83^\circ$ para el andén.
+
+			Supongamos ahora que justo en $t=0$ el vagón empieza a acelerar con $\vec{a}_{AB}=2{,}0\,\hat{\jmath}\,[\mathrm{m/s^2}]$. Una vez en el aire, la aceleración de la pelota respecto al andén sigue siendo $\vec{g}$, y como sale con la misma velocidad inicial, $\vec{r}_{Ap}(t)$ no cambia. Lo que cambia es la posición del vagón, $\vec{r}_{AB}=(20t+t^2)\,\hat{\jmath}$, así que
+			\begin{equation*}
+				\vec{r}_{Bp}(t)=3t\,\hat{\imath}+(4t-t^2)\,\hat{\jmath}+(4{,}9t-4{,}9t^2)\,\hat{k}\quad[\mathrm{m}],\qquad \vec{a}_{Bp}=-2{,}0\,\hat{\jmath}-9{,}8\,\hat{k}\quad[\mathrm{m/s^2}].
+			\end{equation*}
+			La pelota cae ahora en $(3{,}0;\,3{,}0;\,0)\,[\mathrm{m}]$, un metro más atrás que antes. La persona del vagón la ve desviarse como si algo la empujara hacia la cola, y ese algo es el término $-\vec{a}_{AB}$ de \eqref{eq:aAcel}.
+		\end{ejemplo}
+
+
+	\subsection{Transformaciones de Galileo rotacionales}
+
+\section{Las transformaciones de Lorentz}
+
+	\subsection{Transformaciones de Lorentz traslacionales}
+
+	\subsection{Transformaciones de Lorentz rotacionales}

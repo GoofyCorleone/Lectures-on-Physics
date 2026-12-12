@@ -4,45 +4,46 @@ The top-level auxiliary file: main.aux
 The style file: apalike.bst
 Database file #1: referencias.bib
 Warning--there's a number but no volume in cayley1858ii
-You've used 83 entries,
+Warning--can't use both author and editor fields in oresme1968ciel
+You've used 101 entries,
             1935 wiz_defined-function locations,
-            913 strings with 14464 characters,
-and the built_in function-call counts, 26576 in all, are:
-= -- 2596
-> -- 689
-< -- 84
-+ -- 226
-- -- 204
-* -- 1896
-:= -- 4725
-add.period$ -- 249
-call.type$ -- 83
-change.case$ -- 478
-chr.to.int$ -- 83
-cite$ -- 84
-duplicate$ -- 1204
-empty$ -- 2116
-format.name$ -- 300
-if$ -- 5244
+            1012 strings with 16697 characters,
+and the built_in function-call counts, 32303 in all, are:
+= -- 3165
+> -- 822
+< -- 102
++ -- 266
+- -- 242
+* -- 2319
+:= -- 5749
+add.period$ -- 303
+call.type$ -- 101
+change.case$ -- 578
+chr.to.int$ -- 101
+cite$ -- 103
+duplicate$ -- 1457
+empty$ -- 2582
+format.name$ -- 358
+if$ -- 6366
 int.to.chr$ -- 1
 int.to.str$ -- 0
-missing$ -- 132
-newline$ -- 418
-num.names$ -- 250
-pop$ -- 518
+missing$ -- 158
+newline$ -- 508
+num.names$ -- 305
+pop$ -- 608
 preamble$ -- 1
-purify$ -- 515
+purify$ -- 624
 quote$ -- 0
-skip$ -- 914
+skip$ -- 1104
 stack$ -- 0
-substring$ -- 1757
-swap$ -- 126
+substring$ -- 2175
+swap$ -- 145
 text.length$ -- 6
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 396
-warning$ -- 1
-while$ -- 230
+type$ -- 486
+warning$ -- 2
+while$ -- 282
 width$ -- 0
-write$ -- 1050
-(There was 1 warning)
+write$ -- 1284
+(There were 2 warnings)
