@@ -4,38 +4,56 @@ This repository contains a collection of physics lecture notes that I have writt
 
 ## Included courses
 
-- ✅ **Lectures on Optics** (complete)
-- ✅ **Lectures on General Relativity** (complete)
-- ✅ **Lectures on Quantum Optics** (complete)
-- ⏳ **Lectures on Physics 1: Mechanics** (incomplete)
-- ⏳ **Lectures on Special Relativity** (incomplete)
-- ⏳ **Lectures on Statistical Physics** (incomplete)
-- ⏳ **Lectures on Plasma Physics** (incomplete)
-- ⏳ **Lectures on Electrodynamics** (incomplete)
-- ⏳ **Lectures on Quantum Mechanics** (incomplete)
+| Course | Language of the text | Progress | Pages |
+|---|---|---:|---:|
+| [Lectures on Optics](Lectures_On_Optics/README.md) | English | 100 % | 346 |
+| [Lectures on General Relativity](Lectures_On_General_Relativity/README.md) | English | 97 % | 194 |
+| [Óptica Cuántica (Quantum Optics)](Lectures_On_Quantum_Optics/README.md) | Spanish | 96 % | 295 |
+| [Lectures on Plasma Physics](Lectures_On_Plasma_Physics/README.md) | English | 80 % | 38 |
+| [Lectures on Special Relativity](Lectures_On_Special_Relativity/README.md) | English | 38 % | 12 |
+| [Física 1: Mecánica (Physics 1: Mechanics)](Lectures_On_Physics_1_Mechanics/README.md) | Spanish | ≈ 35 % of the course | 166 |
 
-*Note: Courses marked as "complete" are in what I consider a finished state, though improvements are always possible. Those marked as "incomplete" are still under development and may be missing sections or chapters.*
+Progress is the share of the planned sections that already have text. It does not measure quality or proofreading. For Mechanics, whose later chapters are not yet laid out, it is an estimate of the whole course. Each folder has its own README with the table of contents, pending work and technical details. Figures as of 12 December 2026.
+
+Courses on Statistical Physics, Electrodynamics and Quantum Mechanics are planned and do not have a folder yet.
 
 ## Repository structure
 
-Each course has its own folder, named similarly to the list above. Inside each folder you will find:
+Each course lives in its own folder, which contains:
 
-- A main LaTeX file (e.g., `main.tex` or the course name).
-- Additional `.tex` files for chapters or sections.
-- A `figures/` folder containing images in **PDF** and **SVG** formats.
-
-The SVG files are the editable source (created with Inkscape), while the PDFs are the ones directly included in the LaTeX documents.
+- A main LaTeX file, `main.tex`.
+- One `.tex` file per chapter in the book-length courses (`Chapter N/` or `Capitulo N/`). The two short courses keep all their text in `main.tex`.
+- Figures in **PDF**, which the documents include, and the editable **SVG** sources made with Inkscape where available.
+- A `.bib` bibliography file.
+- In the book-length courses, an `out/` folder with the build files and the latest PDF.
 
 ## Compiling the notes
 
-To generate the PDF files from the source code, you will need a LaTeX distribution (e.g., [TeX Live](https://tug.org/texlive/) or [MikTeX](https://miktex.org/)). The typical compilation process is:
+You need a LaTeX distribution such as [TeX Live](https://tug.org/texlive/) or [MiKTeX](https://miktex.org/).
 
-If the document includes a bibliography, you will need to run `bibtex` and then compile again with `pdflatex` (sometimes two or three passes are required to resolve all cross-references).
+For Optics, General Relativity, Quantum Optics and Mechanics:
+
+```bash
+cd Lectures_On_Optics
+latexmk -pdf -outdir=out main.tex
+```
+
+For Special Relativity and Plasma Physics:
+
+```bash
+cd Lectures_On_Plasma_Physics
+pdflatex main.tex
+bibtex main      # only if the document has citations
+pdflatex main.tex
+pdflatex main.tex
+```
+
+Folder names are case-sensitive in git, so type them exactly as shown.
 
 ## Additional dependencies
 
-- **Inkscape**: if you wish to modify or view the figures in SVG format.
-- **Common LaTeX packages**: most documents use standard packages like `amsmath`, `amssymb`, `graphicx`, `hyperref`, etc. These are usually included in full LaTeX distributions.
+- **Inkscape**, to view or edit the SVG figures.
+- Common LaTeX packages (`amsmath`, `amssymb`, `graphicx`, `hyperref`, `natbib`, etc.), included in full LaTeX distributions.
 
 ## Contributions
 
@@ -43,12 +61,7 @@ If you find errors, have suggestions, or wish to contribute additional material,
 
 ## License
 
-[License not yet defined. I recommend choosing one that aligns with how you want to share your work. For example:
-
-- [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) if you want to allow reuse with attribution.
-- [GNU General Public License (GPL)](https://www.gnu.org/licenses/gpl-3.0.html) if you prefer a free software license.
-
-Please select your preferred license and update this section accordingly.]
+No license has been defined yet.
 
 ## Contact
 
