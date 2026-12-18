@@ -1,13 +1,14 @@
 # Fdb version 4
-["bibtex out/main"] 1797114526.49229 "out/main.aux" "out/main.bbl" "out/main" 1797114530.23765 0
-  "./referencias.bib" 1797019099.83513 22294 609ddb4d3f27ca5bb881c65413def9c3 ""
+["bibtex out/main"] 1797568686.13102 "out/main.aux" "out/main.bbl" "out/main" 1797568723.10997 0
+  "./referencias.bib" 1797568660.93736 26322 c4d0d1b261a50770b5b92a6ae9efc851 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1797114529.93288 80232 873b7f724424fc5cf120ea7c2110fb87 "pdflatex"
+  "out/main.aux" 1797568722.84007 84379 e40087676fa3d424f60d4642cd2ae82f "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1797114526.56962 "main.tex" "out/main.pdf" "main" 1797114530.23784 0
+["pdflatex"] 1797568719.29369 "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" "out/main.pdf" "main" 1797568723.11018 0
+  "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" 1797019099.86955 7852 1b1d0ef616066c1f533b352d866f2584 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -353,20 +354,22 @@
   "Capitulo 4/Figuras/EjBanda.pdf" 1797112693.45268 14113 81566d2052bb906e38631b2f291104ea ""
   "Capitulo 4/Figuras/EjVagon.pdf" 1797112693.79752 33382 f2a1429636fa8d27a7edad57ae783024 ""
   "Capitulo 4/Figuras/GrupoGalileo.pdf" 1797114196.27979 38195 f1c85be8caaa55c2781cf22c0351655d ""
+  "Capitulo 4/Figuras/Lorentz1.pdf" 1797568622.47193 18127 7f8fbffc95dee6ed9d7f2e78af5f5e1c ""
+  "Capitulo 4/Figuras/Lorentz2.pdf" 1797568623.58675 48448 b8659f83c1ff24f2b3f578c2bf405359 ""
   "Capitulo 4/Figuras/MovRel1D.pdf" 1797112532.4354 13948 60945fcdc711821d84a53fecc4dd2e5b ""
   "Capitulo 4/Figuras/MovRel3D.pdf" 1797112532.80778 21985 dd23c8461abbc6357bc5c26b9a5ce7bd ""
   "Capitulo 4/Figuras/RotAcel.pdf" 1797114195.941 15570 ae8d900298557426b192b0906e743a14 ""
   "Capitulo 4/Figuras/RotCarrusel.pdf" 1797114195.61115 25156 68492a9eb94f3f5555cfc0357ec3f048 ""
   "Capitulo 4/Figuras/RotEjes.pdf" 1797114195.27476 11897 addd968bd72d19f2c38cbc28fceb2735 ""
-  "Capitulo 4/cap4.tex" 1797114277.68723 47005 78cf274ffce570c58ebc831b37a6598f ""
+  "Capitulo 4/cap4.tex" 1797568686.07043 62345 3aa459a4bf1deddfe1ce2c11ec6b53c1 ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
   "main.tex" 1797019099.86955 7852 1b1d0ef616066c1f533b352d866f2584 ""
-  "out/main.aux" 1797114529.93288 80232 873b7f724424fc5cf120ea7c2110fb87 "pdflatex"
-  "out/main.bbl" 1797114526.56664 20360 971288073ee6b252a0d649464a5a46d4 "bibtex out/main"
-  "out/main.lof" 1797114529.94483 15380 4d6a78764181af6b9e66c47eb5ac1ea6 "pdflatex"
-  "out/main.out" 1797114529.94461 18711 56790dec8b788c462c4d602c7b4d10ef "pdflatex"
-  "out/main.toc" 1797114529.94481 9187 91fba21ed9286e55ecbdb31cd523146b "pdflatex"
+  "out/main.aux" 1797568722.84007 84379 e40087676fa3d424f60d4642cd2ae82f "pdflatex"
+  "out/main.bbl" 1797568686.20737 23552 27f4235e520d42e9a4ccafd1267b3dde "bibtex out/main"
+  "out/main.lof" 1797568722.8531 16519 1112ba0cedb351979504ae93c890f53c "pdflatex"
+  "out/main.out" 1797568722.85279 18711 56790dec8b788c462c4d602c7b4d10ef "pdflatex"
+  "out/main.toc" 1797568722.85308 9187 18ff02298680c21be32294cbd0e11356 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"

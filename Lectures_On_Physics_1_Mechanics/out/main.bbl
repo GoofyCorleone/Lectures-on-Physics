@@ -135,6 +135,12 @@ Descartes, R. (1644).
 \newblock {\em Principia philosophi{\ae}}.
 \newblock Louis Elzevir, Amsterdam.
 
+\bibitem[Dirac, 1928]{dirac1928quantum}
+Dirac, P. A.~M. (1928).
+\newblock The quantum theory of the electron.
+\newblock {\em Proceedings of the Royal Society of London. Series A},
+  117(778):610--624.
+
 \bibitem[Duff et~al., 2002]{duff2002trialogue}
 Duff, M.~J., Okun, L.~B., and Veneziano, G. (2002).
 \newblock Trialogue on the number of fundamental constants.
@@ -145,8 +151,14 @@ Dugas, R. (1988).
 \newblock {\em A History of Mechanics}.
 \newblock Dover Publications.
 
-\bibitem[Einstein, 1905]{einstein1905elektrodynamik}
-Einstein, A. (1905).
+\bibitem[Einstein, 1905a]{einstein1905traegheit}
+Einstein, A. (1905a).
+\newblock Ist die {Tr{\"a}gheit} eines {K{\"o}rpers} von seinem {Energieinhalt}
+  abh{\"a}ngig?
+\newblock {\em Annalen der Physik}, 323(13):639--641.
+
+\bibitem[Einstein, 1905b]{einstein1905elektrodynamik}
+Einstein, A. (1905b).
 \newblock Zur elektrodynamik bewegter k{\"o}rper.
 \newblock {\em Annalen der Physik}, 322(10):891--921.
 
@@ -160,6 +172,12 @@ Einstein, A. (1908).
 Einstein, A. (1916).
 \newblock Die grundlage der allgemeinen relativit{\"a}tstheorie.
 \newblock {\em Annalen der Physik}, 354(7):769--822.
+
+\bibitem[Einstein, 1917]{einstein1916relativity}
+Einstein, A. (1917).
+\newblock {\em {\"U}ber die spezielle und die allgemeine
+  {Relativit{\"a}tstheorie}}.
+\newblock Friedr. Vieweg \& Sohn, Braunschweig.
 
 \bibitem[E{\"o}tv{\"o}s et~al., 1922]{eotvos1922beitrage}
 E{\"o}tv{\"o}s, R.~v., Pek{\'a}r, D., and Fekete, E. (1922).
@@ -182,6 +200,11 @@ Euler, L. (1752).
 \newblock D{\'e}couverte d'un nouveau principe de m{\'e}canique.
 \newblock {\em M{\'e}moires de l'Acad{\'e}mie des sciences de Berlin},
   6:185--217.
+
+\bibitem[FitzGerald, 1889]{fitzgerald1889ether}
+FitzGerald, G.~F. (1889).
+\newblock The ether and the earth's atmosphere.
+\newblock {\em Science}, 13(328):390.
 
 \bibitem[Foucault, 1851]{foucault1851demonstration}
 Foucault, L. (1851).
@@ -318,6 +341,11 @@ Huygens, C. (1703).
 \newblock {\em De motu corporum ex percussione}.
 \newblock Janssonio-Waesbergios, Leiden.
 
+\bibitem[Ives and Stilwell, 1938]{ives1938experimental}
+Ives, H.~E. and Stilwell, G.~R. (1938).
+\newblock An experimental study of the rate of a moving atomic clock.
+\newblock {\em Journal of the Optical Society of America}, 28(7):215--226.
+
 \bibitem[Kepler, 1609]{kepler1609astronomia}
 Kepler, J. (1609).
 \newblock {\em Astronomia nova}.
@@ -344,6 +372,17 @@ Lange, L. (1885).
 \newblock {\em Berichte der K{\"o}niglich S{\"a}chsischen Gesellschaft der
   Wissenschaften zu Leipzig, Mathematisch-physische Classe}, 37.
 
+\bibitem[Larmor, 1900]{larmor1900aether}
+Larmor, J. (1900).
+\newblock {\em Aether and Matter}.
+\newblock Cambridge University Press, Cambridge.
+
+\bibitem[Laue, 1907]{laue1907mitfuhrung}
+Laue, M.~v. (1907).
+\newblock Die {Mitf{\"u}hrung} des {Lichtes} durch bewegte {K{\"o}rper} nach
+  dem {Relativit{\"a}tsprinzip}.
+\newblock {\em Annalen der Physik}, 328(10):989--990.
+
 \bibitem[Lay, 2012]{lay2012linear}
 Lay, D.~C. (2012).
 \newblock {\em Linear Algebra and Its Applications}.
@@ -356,12 +395,31 @@ Leibniz, G.~W. (1684).
   calculi genus.
 \newblock {\em Acta Eruditorum}, pages 467--473.
 
+\bibitem[Lorentz, 1892]{lorentz1892theorie}
+Lorentz, H.~A. (1892).
+\newblock La th{\'e}orie {\'e}lectromagn{\'e}tique de {Maxwell} et son
+  application aux corps mouvants.
+\newblock {\em Archives N{\'e}erlandaises des Sciences Exactes et Naturelles},
+  25:363--552.
+
+\bibitem[Lorentz, 1895]{lorentz1895versuch}
+Lorentz, H.~A. (1895).
+\newblock {\em Versuch einer {Theorie} der electrischen und optischen
+  {Erscheinungen} in bewegten {K{\"o}rpern}}.
+\newblock E. J. Brill, Leiden.
+
 \bibitem[Lorentz, 1904]{lorentz1904electromagnetic}
 Lorentz, H.~A. (1904).
 \newblock Electromagnetic phenomena in a system moving with any velocity
   smaller than that of light.
 \newblock {\em Proceedings of the Royal Netherlands Academy of Arts and
   Sciences}, 6:809--831.
+
+\bibitem[Lorentz, 1916]{lorentz1916theory}
+Lorentz, H.~A. (1916).
+\newblock {\em The Theory of Electrons and Its Applications to the Phenomena of
+  Light and Radiant Heat}.
+\newblock B. G. Teubner, Leipzig, 2 edition.
 
 \bibitem[Mach, 1883]{mach1883mechanik}
 Mach, E. (1883).
@@ -379,6 +437,12 @@ Magnus, H.~G. (1853).
 Marsden, J.~E. and Tromba, A.~J. (2012).
 \newblock {\em Vector Calculus}.
 \newblock W. H. Freeman, New York, 6 edition.
+
+\bibitem[Maxwell, 1865]{maxwell1865dynamical}
+Maxwell, J.~C. (1865).
+\newblock A dynamical theory of the electromagnetic field.
+\newblock {\em Philosophical Transactions of the Royal Society of London},
+  155:459--512.
 
 \bibitem[Michelson and Morley, 1887]{michelson1887relative}
 Michelson, A.~A. and Morley, E.~W. (1887).
@@ -422,6 +486,12 @@ Oresme, N. (1968).
 \newblock {\em Nicole Oresme: Le Livre du ciel et du monde}.
 \newblock University of Wisconsin Press, Madison.
 
+\bibitem[Pais, 1982]{pais1982subtle}
+Pais, A. (1982).
+\newblock {\em `{Subtle} is the {Lord}\ldots': {The} {Science} and the {Life}
+  of {Albert} {Einstein}}.
+\newblock Oxford University Press, Oxford.
+
 \bibitem[Peano, 1888]{peano1888calcolo}
 Peano, G. (1888).
 \newblock {\em Calcolo geometrico secondo l'Ausdehnungslehre di H. Grassmann,
@@ -438,6 +508,13 @@ Planck, M. (1899).
 Planck, M. (1901).
 \newblock {\"U}ber das gesetz der energieverteilung im normalspectrum.
 \newblock {\em Annalen der Physik}, 309(3):553--563.
+
+\bibitem[Planck, 1906]{planck1906prinzip}
+Planck, M. (1906).
+\newblock Das {Prinzip} der {Relativit{\"a}t} und die {Grundgleichungen} der
+  {Mechanik}.
+\newblock {\em Verhandlungen der Deutschen Physikalischen Gesellschaft},
+  8:136--141.
 
 \bibitem[Poincar{\'e}, 1905]{poincare1905dynamique}
 Poincar{\'e}, H. (1905).
@@ -477,6 +554,11 @@ Riemann, B. (1867).
   trigonometrische reihe.
 \newblock {\em Abhandlungen der K{\"o}niglichen Gesellschaft der Wissenschaften
   zu G{\"o}ttingen}, 13:87--132.
+
+\bibitem[Rossi and Hall, 1941]{rossi1941variation}
+Rossi, B. and Hall, D.~B. (1941).
+\newblock Variation of the rate of decay of mesotrons with momentum.
+\newblock {\em Physical Review}, 59(3):223--228.
 
 \bibitem[Schutz, 1980]{schutz1980geometrical}
 Schutz, B.~F. (1980).
@@ -551,6 +633,12 @@ Touboul, P., M{\'e}tris, G., Rodrigues, M., et~al. (2022).
 Truesdell, C. (1968).
 \newblock {\em Essays in the History of Mechanics}.
 \newblock Springer.
+
+\bibitem[Voigt, 1887]{voigt1887doppler}
+Voigt, W. (1887).
+\newblock Ueber das {Doppler}sche {Princip}.
+\newblock {\em Nachrichten von der K{\"o}nigl. Gesellschaft der Wissenschaften
+  zu G{\"o}ttingen}, pages 41--51.
 
 \bibitem[von Neumann, 1932]{vonneumann1932mathematische}
 von Neumann, J. (1932).
