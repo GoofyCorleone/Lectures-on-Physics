@@ -1,14 +1,13 @@
 # Fdb version 4
-["bibtex out/main"] 1797614325.33579 "out/main.aux" "out/main.bbl" "out/main" 1797614504.38548 0
-  "./referencias.bib" 1797613648.11903 27775 824550c32be52959dc24487efe3ac7b9 ""
+["bibtex out/main"] 1797614895.59477 "out/main.aux" "out/main.bbl" "out/main" 1797614915.03624 0
+  "./referencias.bib" 1797614878.41854 29473 07498d9ec3fb8373ccdc898498769bab ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/apalike.bst" 1292289607 24635 604dafcc79f521a11ea73e506e1fbd98 ""
-  "out/main.aux" 1797614504.0939 101484 14deb4a631bba4f424db073d93970cee "pdflatex"
+  "out/main.aux" 1797614914.72708 103287 da0e2139ebb90fecc9c42e855b3b87e8 "pdflatex"
   (generated)
   "out/main.bbl"
   "out/main.blg"
   (rewritten before read)
-["pdflatex"] 1797614499.99534 "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" "out/main.pdf" "main" 1797614504.38572 0
-  "/Users/jafertserrano/Desktop/U/Lectures-on-Physics/Lectures_On_Physics_1_Mechanics/main.tex" 1797019099.86955 7852 1b1d0ef616066c1f533b352d866f2584 ""
+["pdflatex"] 1797614910.80344 "main.tex" "out/main.pdf" "main" 1797614915.03644 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbi1095.tfm" 1136768653 3072 19a65fbc725cfc66f5a5fc183b9d418b ""
@@ -370,14 +369,15 @@
   "Capitulo 4/Figuras/RotEjes.pdf" 1797612592.68733 11851 24973f921d2865e442cd16808bbdae43 ""
   "Capitulo 4/Figuras/Simultaneidad.pdf" 1797613738.69089 33273 6b4370078bd2a3b0afdbb0f895509cf8 ""
   "Capitulo 4/cap4.tex" 1797614390.05981 147453 e3af6932bf10fee1b7652c43762b3ea6 ""
+  "Capitulo 5/cap5.tex" 1797614910.73135 12143 56949b1c768609a6f17baa7202a0c2fc ""
   "Figures/LoGOTS.png" 1750275000 58761 d30b2db1e9efaf752cebe7551c894d9d ""
   "Figures/logouis.png" 1750275000 62450 f09c4e4b788c95739ca2931443f6d84e ""
-  "main.tex" 1797019099.86955 7852 1b1d0ef616066c1f533b352d866f2584 ""
-  "out/main.aux" 1797614504.0939 101484 14deb4a631bba4f424db073d93970cee "pdflatex"
-  "out/main.bbl" 1797614325.4087 24817 298297326a58912778fc09474323e577 "bibtex out/main"
-  "out/main.lof" 1797614504.108 20307 b7d9d4625383cb1d6dc9e25acf268bf5 "pdflatex"
-  "out/main.out" 1797614504.10773 20878 7086a4c83f83f163e3cf9b1f9d0280fb "pdflatex"
-  "out/main.toc" 1797614504.10796 10153 b8e4c67a0310111456fb1fc721c71e36 "pdflatex"
+  "main.tex" 1797614878.41842 8323 10e70b1ce27e29828801ce44a8af5944 ""
+  "out/main.aux" 1797614914.72708 103287 da0e2139ebb90fecc9c42e855b3b87e8 "pdflatex"
+  "out/main.bbl" 1797614895.65832 26251 991df13077252e3e93a6b17a1150fe6b "bibtex out/main"
+  "out/main.lof" 1797614914.74065 20327 f7a39f2a6715485d3657546ff2b9a252 "pdflatex"
+  "out/main.out" 1797614914.74042 21182 57ad650e1d62db5db8fc29d2d6cd802e "pdflatex"
+  "out/main.toc" 1797614914.74062 10312 fe9ea59685c4d8e98dbff11b59eb08c8 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.lof"

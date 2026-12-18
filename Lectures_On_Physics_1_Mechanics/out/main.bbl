@@ -46,6 +46,12 @@ Barbour, J.~B. (1989).
   View of the Discovery and the Structure of Dynamical Theories}.
 \newblock Cambridge University Press, Cambridge.
 
+\bibitem[Barnes, 1984]{aristotle1984physics}
+Barnes, J., editor (1984).
+\newblock {\em The Complete Works of Aristotle: The Revised Oxford
+  Translation}.
+\newblock Princeton University Press, Princeton.
+
 \bibitem[Berkeley, 1721]{berkeley1721demotu}
 Berkeley, G. (1721).
 \newblock {\em De Motu}.
@@ -137,6 +143,11 @@ Corry, L. (2004).
   From Grundlagen der Geometrie to Grundlagen der Physik}.
 \newblock Kluwer Academic Publishers, Dordrecht.
 
+\bibitem[d'Alembert, 1743]{dalembert1743traite}
+d'Alembert, J. L.~R. (1743).
+\newblock {\em Trait{\'e} de dynamique}.
+\newblock David l'a{\^\i}n{\'e}, Paris.
+
 \bibitem[Denavit and Hartenberg, 1955]{denavit1955kinematic}
 Denavit, J. and Hartenberg, R.~S. (1955).
 \newblock A kinematic notation for lower-pair mechanisms based on matrices.
@@ -190,6 +201,13 @@ Einstein, A. (1908).
 \newblock {\"U}ber das relativit{\"a}tsprinzip und die aus demselben gezogenen
   folgerungen.
 \newblock {\em Jahrbuch der Radioaktivit{\"a}t und Elektronik}, 4:411--462.
+
+\bibitem[Einstein, 1915]{einstein1915perihel}
+Einstein, A. (1915).
+\newblock Erkl{\"a}rung der {P}erihelbewegung des {M}erkur aus der allgemeinen
+  {R}elativit{\"a}tstheorie.
+\newblock {\em Sitzungsberichte der K{\"o}niglich Preu{\ss}ischen Akademie der
+  Wissenschaften}, pages 831--839.
 
 \bibitem[Einstein, 1916]{einstein1916grundlage}
 Einstein, A. (1916).
@@ -401,6 +419,11 @@ Lange, L. (1885).
 \newblock {\em Berichte der K{\"o}niglich S{\"a}chsischen Gesellschaft der
   Wissenschaften zu Leipzig, Mathematisch-physische Classe}, 37.
 
+\bibitem[Laplace, 1814]{laplace1814essai}
+Laplace, P.-S. (1814).
+\newblock {\em Essai philosophique sur les probabilit{\'e}s}.
+\newblock Courcier, Paris.
+
 \bibitem[Larmor, 1900]{larmor1900aether}
 Larmor, J. (1900).
 \newblock {\em Aether and Matter}.
@@ -423,6 +446,12 @@ Leibniz, G.~W. (1684).
   nec fractas nec irrationales quantitates moratur, et singulare pro illis
   calculi genus.
 \newblock {\em Acta Eruditorum}, pages 467--473.
+
+\bibitem[Leibniz, 1695]{leibniz1695specimen}
+Leibniz, G.~W. (1695).
+\newblock Specimen dynamicum pro admirandis naturae legibus circa corporum
+  vires et mutuas actiones detegendis et ad suas causas revocandis.
+\newblock {\em Acta Eruditorum}.
 
 \bibitem[Lorentz, 1892]{lorentz1892theorie}
 Lorentz, H.~A. (1892).
@@ -545,6 +574,12 @@ Planck, M. (1906).
 \newblock {\em Verhandlungen der Deutschen Physikalischen Gesellschaft},
   8:136--141.
 
+\bibitem[Poincar{\'e}, 1890]{poincare1890trois}
+Poincar{\'e}, H. (1890).
+\newblock Sur le probl{\`e}me des trois corps et les {\'e}quations de la
+  dynamique.
+\newblock {\em Acta Mathematica}, 13:1--270.
+
 \bibitem[Poincar{\'e}, 1905]{poincare1905dynamique}
 Poincar{\'e}, H. (1905).
 \newblock Sur la dynamique de l'{\'e}lectron.
@@ -593,6 +628,11 @@ Rossi, B. and Hall, D.~B. (1941).
 Schutz, B.~F. (1980).
 \newblock {\em Geometrical methods of mathematical physics}.
 \newblock Cambridge university press.
+
+\bibitem[Smith, 2006]{smith2006vis}
+Smith, G.~E. (2006).
+\newblock The vis viva dispute: A controversy at the dawn of dynamics.
+\newblock {\em Physics Today}, 59(10):31--36.
 
 \bibitem[Spivak, 2008]{spivak2008calculus}
 Spivak, M. (2008).
