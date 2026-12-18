@@ -5,45 +5,45 @@ The style file: apalike.bst
 Database file #1: referencias.bib
 Warning--there's a number but no volume in cayley1858ii
 Warning--can't use both author and editor fields in oresme1968ciel
-You've used 116 entries,
+You've used 120 entries,
             1935 wiz_defined-function locations,
-            1088 strings with 18545 characters,
-and the built_in function-call counts, 37427 in all, are:
-= -- 3684
-> -- 939
-< -- 118
-+ -- 311
-- -- 276
-* -- 2714
-:= -- 6640
-add.period$ -- 348
-call.type$ -- 116
-change.case$ -- 666
-chr.to.int$ -- 115
-cite$ -- 118
-duplicate$ -- 1674
-empty$ -- 2992
-format.name$ -- 411
-if$ -- 7375
+            1110 strings with 19449 characters,
+and the built_in function-call counts, 39205 in all, are:
+= -- 3855
+> -- 1029
+< -- 121
++ -- 345
+- -- 308
+* -- 2876
+:= -- 6955
+add.period$ -- 360
+call.type$ -- 120
+change.case$ -- 702
+chr.to.int$ -- 119
+cite$ -- 122
+duplicate$ -- 1730
+empty$ -- 3105
+format.name$ -- 449
+if$ -- 7710
 int.to.chr$ -- 2
 int.to.str$ -- 0
-missing$ -- 178
-newline$ -- 583
-num.names$ -- 350
-pop$ -- 676
+missing$ -- 182
+newline$ -- 603
+num.names$ -- 362
+pop$ -- 701
 preamble$ -- 1
-purify$ -- 716
+purify$ -- 752
 quote$ -- 0
-skip$ -- 1272
+skip$ -- 1315
 stack$ -- 0
-substring$ -- 2598
-swap$ -- 167
+substring$ -- 2732
+swap$ -- 171
 text.length$ -- 7
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 566
+type$ -- 590
 warning$ -- 2
-while$ -- 332
+while$ -- 347
 width$ -- 0
-write$ -- 1480
+write$ -- 1532
 (There were 2 warnings)

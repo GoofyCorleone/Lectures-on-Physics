@@ -199,7 +199,7 @@
 			\end{equation*}
 			y la pelota toca el piso en $(3{,}0;\,24{,}0;\,0)\,[\mathrm{m}]$, a $24{,}2\,[\mathrm{m}]$ de donde estaba $\mathcal{O}_A$. Las velocidades iniciales son
 			\begin{equation*}
-				|\vec{v}_{Bp}(0)|=\sqrt{3^2+4^2+4{,}9^2}=7{,}0\,[\mathrm{m/s}],\qquad |\vec{v}_{Ap}(0)|=\sqrt{3^2+24^2+4{,}9^2}=24{,}7\,[\mathrm{m/s}].
+				\|\vec{v}_{Bp}(0)\|=\sqrt{3^2+4^2+4{,}9^2}=7{,}0\,[\mathrm{m/s}],\qquad \|\vec{v}_{Ap}(0)\|=\sqrt{3^2+24^2+4{,}9^2}=24{,}7\,[\mathrm{m/s}].
 			\end{equation*}
 			Los dos observadores coinciden en el tiempo de vuelo, en la altura máxima y en la aceleración, y difieren en la rapidez, en el alcance y en el plano en el que ocurre la parábola, que forma con el eje $x$ un ángulo de $\arctan(4/3)\approx 53^\circ$ para el vagón y de $\arctan(24/3)\approx 83^\circ$ para el andén.
 
@@ -443,9 +443,9 @@
 
 		Fijémonos en lo que estamos pagando para que se cumpla el \cref{pri:VelocidadLuz}. Si una señal de luz sale del origen común en $t=0$, cada observador debe ver que avanza a $c$, es decir, $x_A = ct_A$ para $\mathcal{O}_A$ y $x_B = ct_B$ para $\mathcal{O}_B$. Como $x_A$ y $x_B$ ya no coinciden, los tiempos tampoco pueden hacerlo: si hay que modificar la distancia, \textbf{también hay que modificar el tiempo}. Con la misma lógica de antes, el tiempo que mide $\mathcal{O}_B$ en el suceso $p$ lo escribimos como
 		\begin{equation}
-			t_B = \omega\,(t_A - \beta\,x_A)\;[\mathrm{s}],
+			t_B = \omega\,(t_A - \kappa\,x_A)\;[\mathrm{s}],
 		\end{equation}
-		donde $\omega$ es adimensional y $\beta$ tiene unidades de $[\mathrm{s/m}]$, y ambos son constantes que tenemos que calcular. Lo importante es el signo menos y el término que depende de la posición, y la \cref{fig:Lorentz2} muestra de dónde sale.
+		donde $\omega$ es adimensional y $\kappa$ tiene unidades de $[\mathrm{s/m}]$, y ambos son constantes que tenemos que calcular. Lo importante es el signo menos y el término que depende de la posición, y la \cref{fig:Lorentz2} muestra de dónde sale.
 
 		\begin{figure}[h]
 			\centering
@@ -454,6 +454,715 @@
 			\label{fig:Lorentz2}
 		\end{figure}
 
-		En la \cref{fig:Lorentz2}(a) vemos el experimento del tren con un destello que sale del centro. Para $\mathcal{O}_B$, que está en el centro y ve las dos paredes a la misma distancia, la luz llega a las dos a la vez, es decir, $\Delta t_B = 0$ entre los dos impactos. Para $\mathcal{O}_A$ no, porque el extremo trasero va al encuentro de la luz y el delantero se aleja de ella, y entre los impactos pasa un tiempo $\Delta t_A \neq 0$ que es mayor mientras más lejos estén los dos sucesos y más rápido vaya el tren, o sea, proporcional a $v\,\Delta x_A$. Si $\Delta t_B = \omega\,(\Delta t_A - \beta\,\Delta x_A)$ tiene que ser cero cuando $\Delta t_A$ es proporcional a $\Delta x_A$, entonces el término que resta en el paréntesis debe ser proporcional a la posición, y eso es lo que escribimos arriba. En la \cref{fig:Lorentz2}(b) pasa lo mismo de otra manera: dos sucesos $E_1$ y $E_2$ con el mismo $t_A$, que están en la recta horizontal de simultaneidad de $\mathcal{O}_A$, caen en instantes distintos del eje $c\,t_B$, porque lo que $\mathcal{O}_B$ considera simultáneo no es una recta horizontal sino una recta inclinada, paralela a su eje $x_B$. El suceso más alejado, $E_2$, queda con un $t_B$ menor, que es justo lo que dice el signo menos de $-\beta\,x_A$. Para velocidades pequeñas, $\beta\,x_A$ es despreciable, $\omega\to 1$ y volvemos a $t_B=t_A$.
+		En la \cref{fig:Lorentz2}(a) vemos el experimento del tren con un destello que sale del centro. Para $\mathcal{O}_B$, que está en el centro y ve las dos paredes a la misma distancia, la luz llega a las dos a la vez, es decir, $\Delta t_B = 0$ entre los dos impactos. Para $\mathcal{O}_A$ no, porque el extremo trasero va al encuentro de la luz y el delantero se aleja de ella, y entre los impactos pasa un tiempo $\Delta t_A \neq 0$ que es mayor mientras más lejos estén los dos sucesos y más rápido vaya el tren, o sea, proporcional a $v\,\Delta x_A$. Si $\Delta t_B = \omega\,(\Delta t_A - \kappa\,\Delta x_A)$ tiene que ser cero cuando $\Delta t_A$ es proporcional a $\Delta x_A$, entonces el término que resta en el paréntesis debe ser proporcional a la posición, y eso es lo que escribimos arriba. En la \cref{fig:Lorentz2}(b) pasa lo mismo de otra manera: dos sucesos $E_1$ y $E_2$ con el mismo $t_A$, que están en la recta horizontal de simultaneidad de $\mathcal{O}_A$, caen en instantes distintos del eje $c\,t_B$, porque lo que $\mathcal{O}_B$ considera simultáneo no es una recta horizontal sino una recta inclinada, paralela a su eje $x_B$. El suceso más alejado, $E_2$, queda con un $t_B$ menor, que es justo lo que dice el signo menos de $-\kappa\,x_A$. Para velocidades pequeñas, $\kappa\,x_A$ es despreciable, $\omega\to 1$ y volvemos a $t_B=t_A$.
+
+		Empecemos con la señal de luz que sale del origen común en $t=0$. Para cada observador el frente de luz está a una distancia $c$ por el tiempo transcurrido, así que las amplitudes de los vectores $\vec{r}_{Ap},\vec{r}_{Bp}$, cuando $p$ es un punto de ese frente, cumplen
+		\begin{align}
+			& x_A^2 + y_A^2 + z_A^2 = c^2t_A^2, \label{eq:L1}\\
+			& x_B^2 + y_B^2 + z_B^2 = c^2t_B^2, \label{eq:L2}
+		\end{align}
+		y lo que queremos es encontrar alguna relación entre las coordenadas de cada observador tal que permita tener a la velocidad de la luz $c$ como una constante. 
+ 
+		Sin pérdida de generalidad y, por facilidad algebraica, vamos a tomar el movimiento sobre una dirección (tal como se ve en \Cref{fig:Lorentz1}), en donde $y_B=y_A$ y $z_B=z_A$. Ya que $\vec{r}_{AB} = vt_A\,\hat{\imath}$, debe cumplirse que $x_A = vt_A\;[\mathrm{m}]$ para $x_B = 0$. Sustituyendo todas las hipótesis en la ecuación \ref{eq:L2} tendremos
+		\begin{equation*}
+			\alpha^2\left(x_A^2 - 2vx_At_A + v^2t_A^2\right) + y_A^2 + z_A^2 = c^2\omega^2\left(t_A^2 - 2\kappa x_At_A + \kappa^2x_A^2\right),
+		\end{equation*}
+		la cual podemos reescribir un poco mejor como
+		\begin{equation*}
+			\left(\alpha^2 -\kappa^2\omega^2c^2\right)x_A^2 - 2\left(\alpha^2v - \kappa\omega^2c^2\right)x_At_A + y_A^2+z_A^2 = \left(\omega^2 - \alpha^2\frac{v^2}{c^2}\right)c^2t_A^2,
+		\end{equation*}
+		y este resultado debe ser igual a la ecuación \ref{eq:L1}, para cualquier $x_A$ y $t_A$, por lo que, si comparamos los coeficientes de $x_A^2$, $x_At_A$ y $t_A^2$, tendremos las siguientes tres ecuaciones
+		\begin{align}
+			& \alpha^2 - \kappa^2\omega^2c^2 = 1, \label{eq:L3}\\
+			& \alpha^2v - \kappa\omega^2c^2 = 0, \label{eq:L4}\\
+			& \omega^2 - \frac{\alpha^2v^2}{c^2} = 1. \label{eq:L5}
+		\end{align}
+
+		Multiplicaremos la ecuación \ref{eq:L5} por $\kappa^2c^2$ y la sumaremos con la ecuación \ref{eq:L3} con lo que tendremos
+		\begin{align}
+			& \left(\alpha^2 - \kappa^2\omega^2c^2\right) + \left(\kappa^2\omega^2c^2 - \alpha^2v^2\kappa^2\right) = 1 +\kappa^2c^2, \nonumber\\
+			& \alpha^2\left(1 - v^2\kappa^2\right) = 1 + \kappa^2c^2 \label{eq:L6}.
+		\end{align}
+
+		Multiplicando la ecuación \ref{eq:L5} por $\kappa c^2$ y sumándola con la ecuación \ref{eq:L4} tendremos
+		\begin{align}
+			& \left(\alpha^2v- \kappa\omega^2c^2\right) + \left(\kappa\omega^2c^2 - \kappa\alpha^2v^2\right) = \kappa c^2, \nonumber\\
+			& \alpha^2v - \kappa\alpha^2 v^2=\kappa c^2, \nonumber\\
+			& \alpha^2v\left(1 - \kappa v\right) = \kappa c^2 \label{eq:L7}.
+		\end{align}
+
+		Multiplicamos la ecuación \ref{eq:L4} por $\kappa$ y hacemos \ref{eq:L3}$-\kappa\cdot$\ref{eq:L4} lo que nos da
+		\begin{align}
+			& \left(\alpha^2 - \kappa^2\omega^2c^2\right) - \left(\alpha^2 v\kappa - \kappa^2\omega^2c^2\right) = 1,\nonumber\\
+			& \alpha^2 -\alpha^2 v\kappa = 1, \nonumber\\
+			& \alpha^2\left(1 - v\kappa\right) = 1. \label{eq:L8}
+		\end{align}
+
+		Dividimos la ecuación \ref{eq:L7} por \ref{eq:L8}, lo que nos da
+		\begin{align}
+			& v = \kappa c^2 \rightarrow \kappa = \frac{v}{c^2}. \label{eq:L9}
+		\end{align}
+		Tomando el resultado \ref{eq:L9} y lo sustituimos en la ecuación \ref{eq:L8} para despejar $\alpha$, lo que tendremos
+		\begin{align}
+			& \alpha^2\left(1 - \frac{v^2}{c^2}\right) = 1 \rightarrow \alpha = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}}. \label{eq:L10}
+		\end{align}
+		Tomamos la raíz positiva porque, como dijimos al plantear $x_B$, para $v$ pequeño tiene que cumplirse $\alpha\to1$.
+
+		De la ecuación \ref{eq:L4} despejamos a $\omega$,
+		\begin{align*}
+			& \alpha^2v = \kappa\omega^2c^2,\\
+			& \omega^2 = \alpha^2\left(\frac{v}{\kappa c^2}\right) = \alpha^2\left(\frac{v}{c^2}\frac{c^2}{v}\right) = \alpha^2,\\
+			& \omega = \pm \alpha.
+		\end{align*}
+
+		Tomaremos la solución $\omega = \alpha$\footnote{Hay que decir qué pasa con la otra raíz, porque el signo menos tiene consecuencias que no queremos. Con $\omega=-\alpha$ el tiempo de $\mathcal{O}_B$ correría hacia atrás respecto al de $\mathcal{O}_A$: cuando $v\to0$ no recuperaríamos $t_B=t_A$ sino $t_B=-t_A$, y eso contradice el \cref{pri:Tiempo}, que pide que el tiempo esté dirigido hacia el futuro para todos. Con $\alpha<0$ pasa algo parecido en el espacio, porque $x_B=\alpha\,(x_A-vt_A)$ daría un eje $x_B$ invertido, una reflexión que nada tiene que ver con que $\mathcal{O}_B$ se mueva. Ninguna de las dos soluciones se conecta de forma continua con la identidad, que es lo que debe salir cuando $v\to0$. Existen como inversión temporal y como paridad, dos simetrías discretas distintas del boost que estamos construyendo.}. En este orden de ideas, la nueva transformación, compatible con el \Cref{pri:VelocidadLuz}, la podemos escribir de una forma más compacta si medimos el tiempo con la distancia que recorre la luz, $ct\;[\mathrm{m}]$, de modo que las cuatro coordenadas tengan unidades de longitud, y definimos
+		\begin{equation}
+			\beta = \frac{v}{c}, \qquad \gamma = \alpha = \omega = \frac{1}{\sqrt{1 - \beta^2}},
+		\end{equation}
+		dos cantidades adimensionales con $0\le\beta<1$ y $\gamma\ge1$. La constante $\kappa$ de arriba ya cumplió su función, y se relaciona con $\beta$ por $\kappa=\beta/c$. Con esto
+		\begin{equation}\label{eq:Boost}
+			\begin{bmatrix}
+				ct_B\\
+				x_B\\
+				y_B\\
+				z_B
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				\gamma & -\gamma\beta & 0 & 0\\
+				-\gamma\beta & \gamma & 0 & 0\\
+				0 & 0 & 1 & 0\\
+				0 & 0 & 0 & 1
+			\end{bmatrix}
+			\begin{bmatrix}
+				ct_A\\
+				x_A\\
+				y_A\\
+				z_A
+			\end{bmatrix},
+		\end{equation}
+		en donde podemos rescatar las ecuaciones
+		\begin{align}
+			& y_B = y_A , \quad z_B = z_A, \nonumber\\
+			& t_B = \gamma\left(t_A - \frac{v}{c^2}\,x_A\right) = \frac{t_A - x_A \frac{v}{c^2}}{\sqrt{1 - \frac{v^2}{c^2}}}, \label{eq:L11}\\
+			& x_B = \gamma\left(x_A - vt_A\right) = \frac{x_A - vt_A}{\sqrt{1 - \frac{v^2}{c^2}}}. \label{eq:L12}
+		\end{align}
+
+		La columna $(ct,x,y,z)^T$ es un objeto de cuatro componentes que cada observador le asigna a un suceso, y lo vamos a usar todo el tiempo. Lo llamaremos \textit{cuadrivector posición}. Desde aquí, todo cuadrivector se escribe en negrilla y sin flecha, $\mathbf{X}=(ct,x,y,z)^T$, para no confundirlo con el vector de tres componentes $\vec r=(x,y,z)^T$, que conserva su flecha. Con esta notación, \eqref{eq:Boost} se escribe $\mathbf{X}_B=\Lambda(v)\,\mathbf{X}_A$, con $\Lambda(v)$ la matriz de $4\times4$.
+
+		A este conjunto de ecuaciones se le denomina \textit{transformaciones de Lorentz} y a la matriz de \eqref{eq:Boost} se le conoce como \textit{boost} de Lorentz en dirección $x$. Cuando $v\ll c$ se tiene $\gamma\approx1$ y $v\,x_A/c^2\approx0$, y las ecuaciones se reducen a $x_B=x_A-vt_A$ y $t_B=t_A$, que son las de Galileo \eqref{eq:Galileo}.
+
+	\subsection{Dilatación del tiempo y contracción de la longitud}
+
+		Con el boost en la mano podemos preguntar qué mide cada observador sobre cosas que le pasan al otro. Para eso hace falta también la transformación inversa, la que da las coordenadas de $\mathcal{O}_A$ a partir de las de $\mathcal{O}_B$. Para $\mathcal{O}_B$ el observador $\mathcal{O}_A$ se mueve con velocidad $-v$ a lo largo de $x$, y las leyes son las mismas para los dos, así que basta cambiar $v\to-v$, es decir, $\beta\to-\beta$ en \eqref{eq:Boost}. Como $y$ y $z$ no cambian, nos quedamos con las coordenadas $ct$ y $x$,
+		\begin{equation}\label{eq:BoostInv}
+			\begin{bmatrix}
+				ct_A\\
+				x_A
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				\gamma & \gamma\beta\\
+				\gamma\beta & \gamma
+			\end{bmatrix}
+			\begin{bmatrix}
+				ct_B\\
+				x_B
+			\end{bmatrix}.
+		\end{equation}
+		Es la inversa de la anterior, y se comprueba multiplicando las dos matrices,
+		\begin{equation*}
+			\begin{bmatrix}
+				\gamma & -\gamma\beta\\
+				-\gamma\beta & \gamma
+			\end{bmatrix}
+			\begin{bmatrix}
+				\gamma & \gamma\beta\\
+				\gamma\beta & \gamma
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				\gamma^2\left(1-\beta^2\right) & \gamma^2\beta-\gamma^2\beta\\
+				\gamma^2\beta-\gamma^2\beta & \gamma^2\left(1-\beta^2\right)
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				1 & 0\\
+				0 & 1
+			\end{bmatrix},
+		\end{equation*}
+		porque $\gamma^2\left(1-\beta^2\right)=1$ por la definición de $\gamma$. Como las transformaciones son lineales, valen igual para las diferencias entre dos sucesos, y eso es lo que vamos a usar.
+
+		Empecemos con el tiempo. Un reloj está en reposo en $\mathcal{O}_B$, por ejemplo la linterna del principio con un contador de ciclos de luz. Dos tics consecutivos son dos sucesos que para $\mathcal{O}_B$ ocurren en el mismo lugar, $\Delta x_B=0$, separados un intervalo $\Delta t_B=\tau\;[\mathrm{s}]$. Para $\mathcal{O}_A$, usando \eqref{eq:BoostInv},
+		\begin{equation}\label{eq:Dilat}
+			\Delta t_A = \gamma\left(\Delta t_B + \frac{v}{c^2}\,\Delta x_B\right) = \gamma\,\Delta t_B = \gamma\,\tau\;[\mathrm{s}].
+		\end{equation}
+		Como $\gamma\ge1$, $\mathcal{O}_A$ mide entre los dos tics un intervalo mayor que el que marca el reloj. Al intervalo que mide un reloj que está presente en los dos sucesos le damos nombre propio.
+
+		\begin{myDef}[tiempo propio]\label{def:TiempoPropio}
+			El \textit{tiempo propio} entre dos sucesos es el intervalo que mide un reloj que está presente en los dos, es decir, un reloj en reposo en el marco en el que ocurren en el mismo lugar.
+		\end{myDef}
+
+		Con esta definición, \eqref{eq:Dilat} dice que \textbf{el tiempo propio es el intervalo más corto posible entre dos sucesos, de todos los que miden observadores inerciales}, y que un reloj que se mueve respecto a un observador atrasa, para este, en el factor $1/\gamma$. A $v=0{,}1\,c$ el factor es $\gamma\approx1{,}005$, a $0{,}6\,c$ es $1{,}25$, a $0{,}9\,c$ es $2{,}29$ y a $0{,}99\,c$ es $7{,}09$. Es el efecto que se mide con los muones que produce la radiación cósmica en la alta atmósfera \citep{rossi1941variation}. Un muon en reposo vive en promedio $2{,}2\,[\mathrm{\mu s}]$, y a $0{,}99\,c$ recorrería sin dilatación unos $650\,[\mathrm{m}]$ antes de desintegrarse. Con la dilatación su vida, medida desde la Tierra, es de unos $15{,}6\,[\mathrm{\mu s}]$ y recorre cerca de $4{,}6\,[\mathrm{km}]$, que es lo que permite detectarlo al nivel del suelo.
+
+		Queda una duda. El movimiento es relativo, y $\mathcal{O}_B$ puede decir lo mismo de $\mathcal{O}_A$. En efecto, dos tics de un reloj en reposo en $\mathcal{O}_A$ cumplen $\Delta x_A=0$, y con \eqref{eq:Boost} se obtiene $\Delta t_B=\gamma\,\Delta t_A$. Cada uno ve atrasar el reloj del otro, y no hay contradicción porque no comparan lo mismo. Los dos tics del reloj de $\mathcal{O}_B$ ocurren en el mismo lugar para $\mathcal{O}_B$ pero en lugares distintos para $\mathcal{O}_A$, que por eso tiene que usar dos relojes suyos, uno en cada lugar. Esos dos relojes están sincronizados según $\mathcal{O}_A$, y para $\mathcal{O}_B$ no lo están, por el término $-v\,x_A/c^2$ de \eqref{eq:L11}, que es el mismo que ya vimos en el experimento del tren.
+
+		Pasemos a la longitud. Una regla está en reposo en $\mathcal{O}_B$ con sus extremos en $x_B=0$ y $x_B=L_0\;[\mathrm{m}]$. Medir la longitud de algo que se mueve quiere decir anotar \textit{al mismo tiempo} las posiciones de sus dos extremos, y ese ``al mismo tiempo'' es el de quien mide. Si $\mathcal{O}_A$ anota los extremos en el mismo instante, $\Delta t_A=0$, y de \eqref{eq:L12},
+		\begin{equation}\label{eq:Contr}
+			L_0 = \Delta x_B = \gamma\left(\Delta x_A - v\,\Delta t_A\right) = \gamma\,\Delta x_A \quad\Longrightarrow\quad L = \Delta x_A = \frac{L_0}{\gamma}\;[\mathrm{m}].
+		\end{equation}
+
+		\begin{myDef}[longitud propia]\label{def:LongitudPropia}
+			La \textit{longitud propia} de un objeto es la que mide un observador respecto al cual el objeto está en reposo.
+		\end{myDef}
+
+		Entonces la longitud propia es la mayor que se puede medir, y un objeto que se mueve a lo largo de su longitud mide, para quien lo ve pasar, $1/\gamma$ de su longitud propia: $0{,}8\,L_0$ a $0{,}6\,c$, $0{,}6\,L_0$ a $0{,}8\,c$ y $0{,}14\,L_0$ a $0{,}99\,c$. Esta es la contracción que FitzGerald y Lorentz habían propuesto para salvar el resultado de Michelson y Morley, pero ahora no la produce ninguna fuerza dentro de la materia que se mueve a través de un éter. Sale de que $\mathcal{O}_A$ y $\mathcal{O}_B$ no coinciden en qué sucesos son simultáneos. Para $\mathcal{O}_B$ las dos marcas que hizo $\mathcal{O}_A$ no fueron simultáneas, $\Delta(ct_B)=-\gamma\beta\,\Delta x_A\neq0$, y por eso no le dicen nada sobre la regla. Como en el tiempo, la situación es simétrica: una regla en reposo en $\mathcal{O}_A$ se ve contraída desde $\mathcal{O}_B$.
+
+		Las direcciones perpendiculares al movimiento no se contraen, que es lo que supusimos con $y_B=y_A$ y $z_B=z_A$. Si no fuera así, tomemos dos barras idénticas paralelas a $y$, una en reposo en $\mathcal{O}_A$ y otra en reposo en $\mathcal{O}_B$, que se cruzan con sus extremos inferiores a la misma altura. Si el movimiento acortara las barras, $\mathcal{O}_A$ vería la de $\mathcal{O}_B$ más corta que la suya y $\mathcal{O}_B$ vería la de $\mathcal{O}_A$ más corta que la suya, y las dos afirmaciones no pueden ser ciertas porque en el cruce los extremos superiores coinciden o no coinciden, pero eso no depende de quién lo mire.
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=0.8\textwidth]{Capitulo 4/Figuras/EjJabalina.pdf}
+			\caption{Ejemplo de la jabalina visto por $\mathcal{O}_A$, con $x_A$ y $c\,t_A$ en metros. $L$ es el lanzamiento, $D$ el cierre de la puerta y $T$ la llegada de la punta al plano de la puerta, y la puerta es discontinua mientras está abierta. Las rectas rojas son de simultaneidad de $\mathcal{O}_B$, paralelas a su eje $x_B$, y marcan sobre la línea del corredor los instantes $t_B$ que $\mathcal{O}_B$ asigna a $D$ y a $T$.}
+			\label{fig:EjJabalina}
+		\end{figure}
+
+		\begin{ejemplo}{La jabalina y la puerta}
+			Un corredor sostiene una jabalina y corre por una pista recta con velocidad constante $v=0{,}8\,c$ hacia una puerta. Pegado a la cara de atrás de la puerta hay un botón que debe golpear con la punta de la jabalina. La puerta se cierra de golpe y bloquea el camino. El juez, $\mathcal{O}_A$, está en reposo junto a la pista y fija el instante del cierre con una cadena de relojes sincronizados a lo largo de ella. El corredor es $\mathcal{O}_B$. Los relojes de los dos marcan cero en el lanzamiento $L$, que es cuando el corredor pasa frente al juez. Para el juez la puerta está en ese momento a $d=30\,[\mathrm{m}]$ y se cierra en $t_A=T_c=104\,[\mathrm{ns}]$ según el reloj de la puerta. El corredor lanza la jabalina hacia adelante con rapidez $u=0{,}5\,c$ respecto a él (un valor imposible para un atleta, pero así los números se ven). Tomamos $c=3\times10^{8}\,[\mathrm{m/s}]$, y entonces $d/c=100\,[\mathrm{ns}]$.
+
+			Al final, el juez asegura que la jabalina llegó tarde y chocó con la puerta ya cerrada. El corredor asegura que llegó a tiempo y dio en el botón, porque calcula que la punta tarda $46{,}2\,[\mathrm{ns}]$ en llegar y la puerta se cierra a los $104\,[\mathrm{ns}]$. ¿Quién tiene la razón?
+
+			Hay un solo hecho, la punta cruza el plano de la puerta o la puerta se cierra antes. Los sucesos $T$ (la punta llega a la puerta) y $D$ (la puerta se cierra) ocurren en el mismo lugar para $\mathcal{O}_A$, $\Delta x_A=0$, y entonces para cualquier otro observador $\Delta t_B=\gamma\,\Delta t_A$ tiene el mismo signo. Su orden no depende del observador, y los dos no pueden tener razón. Vamos a calcular en los dos marcos con $\gamma=5/3$.
+
+			En el marco del corredor, la puerta estaba en $x_A=d$ y por \eqref{eq:BoostInv} se cumple $x_B+vt_B=d/\gamma$, es decir, está a $d/\gamma=18\,[\mathrm{m}]$ (contracción) y se acerca con rapidez $v$. La punta sale con $x_B=ut_B$. Se encuentran cuando
+			\begin{equation*}
+				ut_B^{T} = \frac{d}{\gamma} - vt_B^{T} \quad\Longrightarrow\quad t_B^{T} = \frac{d}{\gamma\,(u+v)} = \frac{18\,[\mathrm{m}]}{1{,}3\cdot3\times10^{8}\,[\mathrm{m/s}]} = 46{,}2\,[\mathrm{ns}],
+			\end{equation*}
+			con $x_B^{T}=ut_B^{T}=6{,}92\,[\mathrm{m}]$. Ese número del corredor es correcto. El error está en compararlo con $104\,[\mathrm{ns}]$, que es una lectura del reloj de la puerta, un tiempo de $\mathcal{O}_A$. El cierre es un suceso $D$ con $t_A=T_c$ y $x_A=d$, y su tiempo en $\mathcal{O}_B$ sale de \eqref{eq:L11},
+			\begin{equation*}
+				t_B^{D} = \gamma\left(T_c - \frac{v\,d}{c^2}\right) = \frac{5}{3}\,\left(104 - 80\right)\,[\mathrm{ns}] = 40\,[\mathrm{ns}], \qquad x_B^{D} = \gamma\left(d - vT_c\right) = 8{,}4\,[\mathrm{m}].
+			\end{equation*}
+			Aquí actúan los dos efectos. El reloj de la puerta atrasa visto desde $\mathcal{O}_B$ en el factor $\gamma$, y además está adelantado: cuando el corredor lanza ($t_B=0$), el reloj de la puerta ya marca $v\,d/c^2=80\,[\mathrm{ns}]$ y no cero, porque lo que es simultáneo para el juez no lo es para el corredor. Le quedan $24\,[\mathrm{ns}]$ de reloj de la puerta, que son $\gamma\cdot24=40\,[\mathrm{ns}]$ de tiempo del corredor. Entonces $t_B^{D}=40<46{,}2=t_B^{T}$: la puerta se cierra antes de que llegue la punta (en ese instante la punta va por $x_B=6\,[\mathrm{m}]$ y la puerta está en $8{,}4\,[\mathrm{m}]$).
+
+			Con $\mathcal{O}_A$ llegamos a lo mismo. Los datos de $T$ en el marco del corredor, llevados con \eqref{eq:BoostInv},
+			\begin{equation*}
+				t_A^{T} = \gamma\left(t_B^{T} + \frac{v\,x_B^{T}}{c^2}\right) = \frac{5}{3}\,\left(46{,}2 + 18{,}5\right)\,[\mathrm{ns}] \approx 107{,}7\,[\mathrm{ns}], \qquad x_A^{T} = \gamma\left(x_B^{T} + vt_B^{T}\right) = 30\,[\mathrm{m}],
+			\end{equation*}
+			dan que la punta llega al plano de la puerta, $x_A=d$, a los $107{,}7\,[\mathrm{ns}]$, cuando la puerta ya se cerró en $104\,[\mathrm{ns}]$. Lo que depende del observador son los intervalos entre $D$ y $T$, $3{,}7\,[\mathrm{ns}]$ para el juez y $6{,}2\,[\mathrm{ns}]$ para el corredor, que cumplen $6{,}2=\gamma\cdot3{,}7$ como dice \eqref{eq:Dilat}, porque $3{,}7\,[\mathrm{ns}]$ es el tiempo propio que mide el reloj de la puerta, presente en los dos sucesos. Lo que no depende de nadie es que la puerta se cerró primero.
+
+			La razón la tiene el juez, la jabalina no dio en el botón. El corredor no se equivocó en su geometría, se equivocó al mezclar un tiempo del juez con uno suyo, y con la transformación completa llega a la misma conclusión. De paso, la rapidez de la jabalina para el juez es $d/t_A^{T}\approx2{,}79\times10^{8}\,[\mathrm{m/s}]\approx0{,}93\,c$, y no los $1{,}3\,c$ que daría sumar $u+v$ a la manera de Galileo. El orden de dos sucesos sí puede cambiar de un observador a otro cuando están separados por más espacio que $c\,\Delta t$, como los dos rayos del tren de Einstein, pero entonces ninguno de los dos puede ser causa del otro, y aquí no es el caso.
+		\end{ejemplo}
+
+	\subsection{Significado geométrico del boost}
+
+		La matriz de \eqref{eq:Boost} se parece mucho a otra que ya conocemos, la de una rotación de ejes en el plano. Si los ejes de $\mathcal{O}_B$ están girados un ángulo $\theta$ respecto a los de $\mathcal{O}_A$,
+		\begin{equation}\label{eq:RotPlano}
+			\begin{bmatrix}
+				x_B\\
+				y_B
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				\cos\theta & \sin\theta\\
+				-\sin\theta & \cos\theta
+			\end{bmatrix}
+			\begin{bmatrix}
+				x_A\\
+				y_A
+			\end{bmatrix},
+		\end{equation}
+		y esa transformación deja intacta la distancia al origen, $x_B^2+y_B^2=x_A^2+y_A^2=r^2$, porque $\cos^2\theta+\sin^2\theta=1$. En el plano $(x,y)$ los puntos que están a la misma distancia del origen forman una circunferencia, y girar es moverse sobre ella. Dos giros seguidos suman los ángulos, $R(\theta_1)R(\theta_2)=R(\theta_1+\theta_2)$, que se ve en la \cref{fig:BoostGeometria}(a).
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=\textwidth]{Capitulo 4/Figuras/BoostGeometria.pdf}
+			\caption{(a) Una rotación gira los ejes un ángulo $\theta$ y deja fija la distancia $r$ al origen, así que cada punto se mueve sobre una circunferencia. (b) Un boost inclina los dos ejes de $\mathcal{O}_B$ hacia la recta de la luz el mismo ángulo, $\arctan\beta$, y deja fija la cantidad $c^2t^2-x^2$, así que los puntos se mueven sobre hipérbolas. Los puntos azules son las marcas unidad de los ejes de $\mathcal{O}_A$ y de $\mathcal{O}_B$: la marca $c\,t_B=1$ cae en $c\,t_A=\gamma>1$.}
+			\label{fig:BoostGeometria}
+		\end{figure}
+
+		Para el boost, como $0\le\beta<1$ podemos escribir $\beta=\tanh\varphi$ con un número real $\varphi$ que llamamos \textit{rapidez} (no es la velocidad). Entonces $\gamma=\cosh\varphi$ y $\gamma\beta=\sinh\varphi$, porque $1/\sqrt{1-\tanh^2\varphi}=\cosh\varphi$, y la matriz del plano $(ct,x)$ queda
+		\begin{equation}\label{eq:BoostHiper}
+			\begin{bmatrix}
+				ct_B\\
+				x_B
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				\cosh\varphi & -\sinh\varphi\\
+				-\sinh\varphi & \cosh\varphi
+			\end{bmatrix}
+			\begin{bmatrix}
+				ct_A\\
+				x_A
+			\end{bmatrix}.
+		\end{equation}
+		Es la matriz de \eqref{eq:RotPlano} con el seno y el coseno circulares cambiados por los hiperbólicos, y por eso se dice que el boost es una \textit{rotación hiperbólica}. La identidad $\cos^2\theta+\sin^2\theta=1$ es ahora $\cosh^2\varphi-\sinh^2\varphi=1$, y lo que se conserva es
+		\begin{equation}\label{eq:Intervalo}
+			c^2t_B^2-x_B^2 = \left(\cosh\varphi\,ct_A-\sinh\varphi\,x_A\right)^2-\left(\cosh\varphi\,x_A-\sinh\varphi\,ct_A\right)^2 = c^2t_A^2-x_A^2,
+		\end{equation}
+		que es justamente la condición \eqref{eq:L1}, \eqref{eq:L2} con la que empezamos: lo que pedimos a la luz, $c^2t^2-x^2=0$ para los dos observadores, es el caso particular de una cantidad que todos los observadores inerciales miden igual. Es lo que vio Minkowski \citep{minkowski1909raum}. En el plano $(x,ct)$ los puntos a la misma ``distancia'' $c^2t^2-x^2=\pm1$ del origen forman hipérbolas, y un boost es moverse sobre ellas, como la \cref{fig:BoostGeometria}(b) muestra.
+
+		Hay tres cosas que se leen directamente de la figura y de \eqref{eq:BoostHiper}. La primera es que los dos ejes de $\mathcal{O}_B$ se inclinan hacia la recta $x=ct$ el mismo ángulo $\arctan\beta$, y no se mantienen perpendiculares en el dibujo como en una rotación, sino simétricos respecto a la luz. La segunda es que las rectas de la luz $x=\pm ct$ no se mueven: son los vectores propios de la matriz, con valores propios $e^{-\varphi}$ y $e^{\varphi}$, es decir, el boost estira una dirección de la luz y comprime la otra, y eso es lo que garantiza el \cref{pri:VelocidadLuz}. La tercera es la dilatación del tiempo vista como geometría: la marca $c\,t_B=1$ está sobre la hipérbola, en $\left(x_A,ct_A\right)=(\gamma\beta,\gamma)$, y el reloj que marca una unidad de $ct_B$ marca $\gamma$ unidades de $ct_A$.
+
+		Además, dos boosts seguidos en la misma dirección se suman como los giros, $\Lambda(\varphi_1)\Lambda(\varphi_2)=\Lambda(\varphi_1+\varphi_2)$, por las fórmulas de suma de $\cosh$ y $\sinh$. Las rapideces se suman, las velocidades no, $\tanh(\varphi_1+\varphi_2)\neq\tanh\varphi_1+\tanh\varphi_2$, y de ahí saldrá más adelante la composición relativista de velocidades. Y aquí está la diferencia con Galileo: su boost, $x_B=x_A-vt_A$ y $t_B=t_A$, en el plano $(t,x)$ es una cizalladura que mueve el eje $t$ y deja fijas las rectas de $t$ constante, o sea, el tiempo absoluto, mientras que el de Lorentz inclina los dos ejes.
+
+	\subsection{Transformaciones de Lorentz en tres dimensiones}
+
+		Hasta aquí el movimiento relativo ocurrió a lo largo de $x$ y los ejes $y$ y $z$ no se enteraron. En general la velocidad de $\mathcal{O}_B$ respecto a $\mathcal{O}_A$ apunta en una dirección cualquiera, $\vec v = v\,\hat n\;[\mathrm{m/s}]$ con $\hat n$ un vector unitario, y vamos a construir la transformación como lo hicimos en una dimensión: proponemos su forma con constantes por determinar y las fijamos exigiendo el \cref{pri:VelocidadLuz}. Igual que con Galileo, los ejes de $\mathcal{O}_B$ son paralelos a los de $\mathcal{O}_A$, sin rotación de uno respecto al otro, y los orígenes coinciden en $t_A=t_B=0$, de modo que $\vec r_{AB}=\vec v\,t_A$.
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=0.95\textwidth]{Capitulo 4/Figuras/Lorentz3D.pdf}
+			\caption{Los observadores $\mathcal{O}_A$ y $\mathcal{O}_B$ miran la partícula $p$, con ejes paralelos. El origen de $\mathcal{O}_B$ se mueve respecto a $\mathcal{O}_A$ con velocidad $\vec v$ a lo largo de la recta discontinua, en una dirección $\hat n$ cualquiera. El pie $F$ es la proyección de $p$ sobre esa recta. La parte perpendicular $\vec r_\perp$ (de $F$ a $p$) es la misma para los dos. A lo largo de la recta, $\mathcal{O}_A$ mide $s$ y $\mathcal{O}_B$ mide $\alpha(s-vt)$.}
+			\label{fig:Lorentz3D}
+		\end{figure}
+
+		La \cref{fig:Lorentz3D} muestra la situación. Respecto a $\hat n$, la posición de $p$ para $\mathcal{O}_A$ tiene dos partes,
+		\begin{equation*}
+			\vec r_{Ap} = s\,\hat n + \vec r_\perp, \qquad s = \hat n\cdot\vec r_{Ap}\;[\mathrm{m}], \qquad \vec r_\perp = \vec r_{Ap} - s\,\hat n,
+		\end{equation*}
+		la componente $s$ a lo largo del movimiento y el vector $\vec r_\perp$, perpendicular a él. Lo que aprendimos en una dimensión se traduce así: las direcciones perpendiculares al movimiento no cambian, que era $y_B=y_A$ y $z_B=z_A$, y la parte paralela es la que se mezcla con el tiempo. El espacio no tiene una dirección privilegiada, y el argumento de las barras idénticas no dependía de que el movimiento fuera sobre $x$, así que escribimos
+		\begin{align}
+			& \vec r_{\perp B} = \vec r_{\perp A}, \nonumber\\
+			& s_B = \alpha\,(s - vt_A)\;[\mathrm{m}], \nonumber\\
+			& t_B = \omega\,(t_A - \kappa\,s)\;[\mathrm{s}], \label{eq:Hip3D}
+		\end{align}
+		con las mismas constantes $\alpha$, $\omega$ y $\kappa$ de antes, que dependen de $v$ pero no de la posición ni del tiempo. Si juntamos las dos partes de la posición para $\mathcal{O}_B$,
+		\begin{equation}\label{eq:rB3D}
+			\vec r_B = \vec r_\perp + \alpha\,(s-vt_A)\,\hat n = \vec r_A + (\alpha-1)\,s\,\hat n - \alpha\,\vec v\,t_A,
+		\end{equation}
+		donde en el último paso usamos $\vec r_\perp = \vec r_A - s\,\hat n$. Para $\hat n=\hat\imath$ recuperamos $x_B=\alpha(x_A-vt_A)$, $y_B=y_A$ y $z_B=z_A$.
+
+		Ahora exigimos el principio de la velocidad de la luz. Una señal que sale del origen común en $t=0$ cumple $\|\vec r_A\|=ct_A$ para $\mathcal{O}_A$ y debe cumplir $\|\vec r_B\|=ct_B$ para $\mathcal{O}_B$. Como $\|\vec r_A\|^2 = r_\perp^2 + s^2$, la condición de $\mathcal{O}_A$ nos deja escribir $r_\perp^2 = c^2t_A^2 - s^2$. Sustituyendo esto en $\|\vec r_B\|^2 = r_\perp^2 + \alpha^2(s-vt_A)^2$ tendremos
+		\begin{align*}
+			\|\vec r_B\|^2 & = \left(c^2t_A^2 - s^2\right) + \alpha^2\left(s^2 - 2vst_A + v^2t_A^2\right)\\
+			& = \left(\alpha^2-1\right)s^2 - 2\alpha^2v\,st_A + \left(c^2+\alpha^2v^2\right)t_A^2,
+		\end{align*}
+		y esto debe ser igual a
+		\begin{equation*}
+			c^2t_B^2 = c^2\omega^2\left(t_A^2 - 2\kappa\,st_A + \kappa^2s^2\right).
+		\end{equation*}
+		Los coeficientes de $s^2$, $st_A$ y $t_A^2$ tienen que coincidir, porque $r_\perp$ se ajusta para que $\|\vec r_A\|=ct_A$ valga con cualquier $s$ y $t_A$ que lo permitan. Entonces
+		\begin{align*}
+			& \alpha^2 - c^2\omega^2\kappa^2 = 1,\\
+			& \alpha^2 v - c^2\omega^2\kappa = 0,\\
+			& \omega^2 - \frac{\alpha^2v^2}{c^2} = 1,
+		\end{align*}
+		que son exactamente las ecuaciones \eqref{eq:L3}, \eqref{eq:L4} y \eqref{eq:L5} con $x_A$ cambiado por $s$. El álgebra ya está hecha: $\kappa=v/c^2$ y $\alpha=\omega=\gamma$, con las mismas raíces de antes, las que dan Galileo cuando $v\to0$. Escribiendo $\vec\beta=\vec v/c$,
+		\begin{align}
+			& ct_B = \gamma\left(ct_A - \vec\beta\cdot\vec r_A\right), \label{eq:Boost3Dt}\\
+			& \vec r_B = \vec r_A + (\gamma-1)\left(\hat n\cdot\vec r_A\right)\hat n - \gamma\,\vec\beta\,ct_A, \label{eq:Boost3Dr}
+		\end{align}
+		que en las coordenadas $(ct,x,y,z)$, es decir, para el cuadrivector, $\mathbf{X}_B=\Lambda(\vec v)\,\mathbf{X}_A$, queda
+		\begin{equation}\label{eq:Boost3D}
+			\begin{bmatrix}
+				ct_B\\
+				\vec r_B
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				\gamma & -\gamma\,\vec\beta^{\,T}\\
+				-\gamma\,\vec\beta & I + (\gamma-1)\,\hat n\,\hat n^{T}
+			\end{bmatrix}
+			\begin{bmatrix}
+				ct_A\\
+				\vec r_A
+			\end{bmatrix},
+		\end{equation}
+		con $I$ la identidad de $3\times3$ y $\hat n\,\hat n^{T}$ la matriz de entradas $n_in_j$. Con $\beta=v/c$ y $\hat n=(n_x,n_y,n_z)$, la matriz completa es
+		\begin{equation*}
+			\Lambda(\vec v) =
+			\begin{bmatrix}
+				\gamma & -\gamma\beta n_x & -\gamma\beta n_y & -\gamma\beta n_z\\
+				-\gamma\beta n_x & 1+(\gamma-1)n_x^2 & (\gamma-1)n_xn_y & (\gamma-1)n_xn_z\\
+				-\gamma\beta n_y & (\gamma-1)n_xn_y & 1+(\gamma-1)n_y^2 & (\gamma-1)n_yn_z\\
+				-\gamma\beta n_z & (\gamma-1)n_xn_z & (\gamma-1)n_yn_z & 1+(\gamma-1)n_z^2
+			\end{bmatrix}.
+		\end{equation*}
+
+		Hay tres comprobaciones. Con $\hat n=\hat\imath$ la matriz es la de \eqref{eq:Boost}. Con $v\ll c$ se tiene $\gamma\to1$ y queda $\vec r_B=\vec r_A-\vec v\,t_A$ y $t_B=t_A$, el boost de Galileo. Y la matriz es simétrica y su inversa es la misma con $\vec v\to-\vec v$, como en una dimensión: al multiplicar por bloques, la esquina superior izquierda da $\gamma^2(1-\beta^2)=1$, la superior derecha da $\left(-\gamma^2+\gamma+\gamma(\gamma-1)\right)\vec\beta^{\,T}=0$ porque $\vec\beta^{\,T}\hat n\,\hat n^{T}=\vec\beta^{\,T}$, y la inferior derecha da $I+\left[\gamma^2(1-\beta^2)-1\right]\hat n\,\hat n^{T}=I$. Además se conserva la misma cantidad de antes. Con $s_B=\hat n\cdot\vec r_B=\gamma\,(s-\beta\,ct_A)$ y $\vec r_{\perp B}=\vec r_\perp$,
+		\begin{equation}\label{eq:Intervalo3D}
+			c^2t_B^2 - \|\vec r_B\|^2 = \gamma^2\left(ct_A-\beta s\right)^2 - \gamma^2\left(s-\beta\,ct_A\right)^2 - r_\perp^2 = \gamma^2\left(1-\beta^2\right)\left(c^2t_A^2-s^2\right) - r_\perp^2 = c^2t_A^2 - \|\vec r_A\|^2.
+		\end{equation}
+
+		Lo que dice \eqref{eq:Boost3D} es lo mismo que ya vimos en una dimensión, aplicado a lo largo de $\hat n$. El tiempo se mezcla con la componente de la posición paralela a la velocidad, la que se contrae en $1/\gamma$ cuando se mide de forma simultánea, y el plano perpendicular a $\hat n$ queda intacto. En el espacio de cuatro dimensiones $(ct,x,y,z)$ esto es una rotación hiperbólica de rapidez $\varphi$, con $\tanh\varphi=\beta$, en el plano que generan $ct$ y $\hat n$, y la identidad en el plano perpendicular a $\hat n$. Una rotación de un ángulo $\theta$ alrededor del eje $\hat n$ hace lo contrario: gira el plano perpendicular a $\hat n$ y deja fija la dirección $\hat n$. Un boost se describe con tres números, las componentes de $\vec\varphi=\varphi\,\hat n$, y las rotaciones con otros tres. Lo vemos de otra forma contando planos: en cuatro dimensiones hay seis planos coordenados, tres espaciales, $(x,y)$, $(y,z)$ y $(z,x)$, cuyos giros son las rotaciones, y tres que mezclan el tiempo con una coordenada, $(ct,x)$, $(ct,y)$ y $(ct,z)$, cuyos giros hiperbólicos son los boosts. Esos seis parámetros son los del grupo de Lorentz, y junto con las cuatro traslaciones del espacio-tiempo suman diez, los mismos diez del grupo de Galileo que contamos antes. El grupo que resulta es el de Poincaré.
+
+		Con esto podemos contestar por qué se le dice \textit{boost}. En inglés la palabra es un empujón, un impulso, y en física se le llama así a la transformación que pasa de un observador a otro que va con una velocidad distinta, sin girar los ejes y sin mover el origen. Es lo que le pasaría a un observador al que se le diera un empujón y quedara viajando con velocidad $\vec v$ respecto a donde estaba, y la velocidad es lo único que cambia, por lo que el parámetro del boost es $\vec v$, o equivalentemente $\vec\varphi$. Por eso también se le llama transformación de Lorentz pura, porque no incluye ninguna rotación, y por eso el grupo de Galileo ya tenía sus tres boosts, $\vec r_B=\vec r_A-\vec v\,t$. Hay una diferencia con las rotaciones espaciales que no vamos a desarrollar aquí. Dos boosts en la misma dirección se componen sumando rapideces, como vimos, pero dos boosts en direcciones distintas no conmutan, y su composición no es un boost sino un boost seguido de una rotación, la rotación de Wigner, que está detrás de la precesión de Thomas. Los boosts solos no forman un grupo, y para tenerlo hay que agregar las rotaciones espaciales de los ejes.
+
+		\begin{figure}[ht]
+			\centering
+			\includegraphics[width=\textwidth]{Capitulo 4/Figuras/EjFaro.pdf}
+			\caption{Ejemplo de la luz de la nave, en el plano que contiene a $\hat n$ y a $\hat s_B$, con $\beta=0{,}9$. (a) Para $\mathcal{O}_B$ la bombilla emite igual en todas direcciones. (b) Los mismos rayos vistos por $\mathcal{O}_A$ se inclinan hacia adelante. El rayo rojo, que sale de lado, forma con $\vec v$ un ángulo $\arccos\beta\approx25{,}8^\circ$. Los rayos que para $\mathcal{O}_B$ salen hacia adelante, la mitad de la luz, quedan dentro del cono sombreado.}
+			\label{fig:EjFaro}
+		\end{figure}
+
+		\begin{ejemplo}{La luz de una nave}
+			Una nave pasa junto a un observador en reposo, $\mathcal{O}_A$, con velocidad $\vec v=0{,}9\,c\,\hat n$, donde $\hat n=(2,1,2)/3$ en los ejes de $\mathcal{O}_A$. En el instante en que los orígenes coinciden, el piloto, $\mathcal{O}_B$, enciende una bombilla que emite luz por igual en todas las direcciones de su marco. Uno de los rayos sale exactamente de lado, en la dirección $\hat s_B=(1,2,-2)/3$ de los ejes de la nave, que es perpendicular a $\hat n$ porque $\hat n\cdot\hat s_B=0$. (a) ¿En qué dirección ve $\mathcal{O}_A$ ese rayo? (b) ¿Qué habría dicho Galileo? (c) ¿Dentro de qué cono, medido desde $\hat n$, queda la mitad de la luz para $\mathcal{O}_A$, y qué fracción de la luz va hacia adelante de $\mathcal{O}_A$?
+
+			Para $\mathcal{O}_B$ el rayo es la recta de sucesos $ct_B=\ell$, $\vec r_B=\ell\,\hat s_B$, con $\ell>0$. Como $\hat n$ no apunta a ningún eje usamos el boost completo, con $\vec v\to-\vec v$ porque pasamos de $\mathcal{O}_B$ a $\mathcal{O}_A$ (la inversa de \eqref{eq:Boost3D}). Con $\hat n\cdot\hat s_B=0$ se tiene $\vec\beta\cdot\vec r_B=0$ y $\hat n\cdot\vec r_B=0$, y las ecuaciones \eqref{eq:Boost3Dt} y \eqref{eq:Boost3Dr} dan
+			\begin{equation*}
+				ct_A = \gamma\,\ell, \qquad \vec r_A = \ell\left(\hat s_B + \gamma\beta\,\hat n\right).
+			\end{equation*}
+			Con $\beta=0{,}9$ se tiene $\gamma=2{,}29$ y $\gamma\beta=2{,}06$, y entonces $\vec r_A = \ell\,(1{,}71;\,1{,}35;\,0{,}71)$. Sigue siendo luz, porque $\|\vec r_A\|=\ell\sqrt{1+\gamma^2\beta^2}=\gamma\ell=ct_A$. La dirección que ve $\mathcal{O}_A$ es $\vec r_A/ct_A=(0{,}745;\,0{,}591;\,0{,}309)$, y su ángulo con $\hat n$ sale de
+			\begin{equation*}
+				\cos\theta_A = \frac{\hat n\cdot\vec r_A}{ct_A} = \frac{\gamma\beta}{\gamma} = \beta = 0{,}9 \quad\Longrightarrow\quad \theta_A = 25{,}8^\circ.
+			\end{equation*}
+			Un rayo que para el piloto sale perpendicular a la nave, para $\mathcal{O}_A$ sale a $25{,}8^\circ$ de la dirección del movimiento, bastante hacia adelante.
+
+			Galileo habría sumado velocidades. La luz sale con $c\,\hat s_B$ respecto a la nave, y $\mathcal{O}_A$ vería $c\,\hat s_B+\vec v=c\,(\hat s_B+0{,}9\,\hat n)$, de rapidez $c\sqrt{1+0{,}81}=1{,}35\,c$, que contradice el \cref{pri:VelocidadLuz}, y en un ángulo $\arccos(0{,}9/1{,}35)=48{,}0^\circ$ con $\hat n$. Con Lorentz la rapidez sigue siendo $c$ y el ángulo es $25{,}8^\circ$.
+
+			Para el resto tomemos un rayo cualquiera que sale a un ángulo $\theta_B$ de $\hat n$ en el marco de la nave: $ct_B=\ell$, $\hat n\cdot\vec r_B=\ell\cos\theta_B$ y $\|\vec r_{\perp B}\|=\ell\sin\theta_B$. Con el boost inverso,
+			\begin{equation*}
+				ct_A = \gamma\ell\left(1+\beta\cos\theta_B\right), \qquad \hat n\cdot\vec r_A = \gamma\ell\left(\cos\theta_B+\beta\right), \qquad \|\vec r_{\perp A}\| = \ell\sin\theta_B,
+			\end{equation*}
+			y como $\|\vec r_A\|=ct_A$, el coseno del ángulo de $\mathcal{O}_A$ es
+			\begin{equation}\label{eq:Aberracion}
+				\cos\theta_A = \frac{\hat n\cdot\vec r_A}{ct_A} = \frac{\cos\theta_B+\beta}{1+\beta\cos\theta_B}, \qquad \sin\theta_A = \frac{\sin\theta_B}{\gamma\left(1+\beta\cos\theta_B\right)}.
+			\end{equation}
+			Es una función creciente de $\cos\theta_B$, porque su derivada es $(1-\beta^2)/(1+\beta\cos\theta_B)^2>0$, así que mantiene el orden de los rayos. Como la luz es isotrópica en la nave, la mitad de los fotones sale con $\theta_B<90^\circ$, y esos quedan con $\cos\theta_A>\beta$, es decir, dentro del cono de semiángulo $\arccos\beta=25{,}8^\circ$, de modo que $\sin\theta_A=1/\gamma$ en el borde. La mitad de la luz va dentro de ese cono. Para ver qué va hacia adelante de $\mathcal{O}_A$ pedimos $\cos\theta_A>0$, es decir, $\cos\theta_B>-\beta$. La fracción de direcciones de una esfera con $\cos\theta_B>x$ es $(1-x)/2$, y entonces la fracción de luz que va hacia adelante es $(1+\beta)/2=0{,}95$. Con $\beta=0{,}9$, el $95$\,\% de los fotones de una bombilla que no apunta a ningún lado salen hacia adelante de $\mathcal{O}_A$, y la mitad del total dentro de $26^\circ$. Con $\beta=0{,}99$ el cono se cierra a $8{,}1^\circ$ y sale hacia adelante el $99{,}5$\,\%, y en general el semiángulo es $\approx1/\gamma$ para $\gamma$ grande.
+
+			Para $\beta\ll1$ la \eqref{eq:Aberracion} da $\cos\theta_A\approx\cos\theta_B+\beta\sin^2\theta_B$, es decir, $\theta_A\approx\theta_B-\beta\sin\theta_B$: las direcciones se corren hacia adelante un ángulo del orden de $\beta$. Es la aberración de la luz de las estrellas que midió Bradley \citep{bradley1728aberration}. La Tierra va a unos $30\,[\mathrm{km/s}]$ en su órbita, $\beta\approx10^{-4}$, y las estrellas se corren hasta unos $20''$ a lo largo del año, un ángulo pequeño pero medible en el siglo XVIII.
+		\end{ejemplo}
 
 	\subsection{Transformaciones de Lorentz rotacionales}
+
+		Hasta ahora los ejes de $\mathcal{O}_B$ eran paralelos a los de $\mathcal{O}_A$. Vamos a girarlos, primero un ángulo fijo y luego de forma continua, igual que hicimos con Galileo, y a ver qué cambia.
+
+		Pongamos los dos orígenes en el mismo punto y los ejes de $\mathcal{O}_B$ girados un ángulo constante $\theta$ alrededor de $z$. El vector posición se transforma como en \eqref{eq:GalileoRot}, y el tiempo no se entera de nada. En las coordenadas $(ct,x,y,z)$,
+		\begin{equation}\label{eq:LorentzRot}
+			\boxed{\begin{bmatrix} ct'\\ \vec r\,' \end{bmatrix}
+			=\begin{bmatrix} 1 & 0\\ 0 & R \end{bmatrix}
+			\begin{bmatrix} ct\\ \vec r \end{bmatrix}},\qquad R^TR=I,\quad \det R=1.
+		\end{equation}
+		Como $\|R\,\vec r\,\|^2=\vec r^{\,T}R^TR\,\vec r=\|\vec r\,\|^2$, el giro no cambia la longitud de $\vec r$, y como $ct$ no cambia tampoco, la combinación $-c^2t^2+\|\vec r\,\|^2$ queda igual para los dos observadores. Un giro fijo es entonces una transformación de Lorentz, y es exactamente la misma que en Galileo: los giros no distinguen entre las dos teorías.
+
+	\subsubsection{Un observador que gira}
+
+		Sea ahora $\theta=\omega t$, con $\omega$ constante, es decir, un carrusel visto desde el suelo. Para ver si el paso del suelo al carrusel es una transformación de Lorentz tenemos una prueba que ya conocemos: las transformaciones de Lorentz conservan el intervalo entre sucesos. Desde aquí lo escribiremos con el signo contrario al de \eqref{eq:Intervalo}, $\Delta s^2=-c^2\Delta t^2+\|\Delta\vec r\,\|^2$, que es el que usaremos en adelante y que introducimos con calma en la sección de línea del mundo. Para sucesos infinitamente cercanos, en las coordenadas cilíndricas $(\rho,\varphi,z)$ de $\mathcal{O}_A$,
+		\begin{equation*}
+			\mathrm{d}s^2=-c^2\,\mathrm{d}t^2+\mathrm{d}\rho^2+\rho^2\,\mathrm{d}\varphi^2+\mathrm{d}z^2.
+		\end{equation*}
+		El carrusel, como en \eqref{eq:GalileoRot}, usa $t'=t$, $\rho'=\rho$, $z'=z$ y $\varphi'=\varphi-\omega t$. Despejando, $\mathrm{d}\varphi=\mathrm{d}\varphi'+\omega\,\mathrm{d}t$, y al reemplazar,
+		\begin{align}
+			\mathrm{d}s^2&=-c^2\,\mathrm{d}t^2+\mathrm{d}\rho^2+\rho^2\left(\mathrm{d}\varphi'+\omega\,\mathrm{d}t\right)^2+\mathrm{d}z^2\nonumber\\
+			&=-\left(1-\frac{\omega^2\rho^2}{c^2}\right)c^2\,\mathrm{d}t^2+2\,\omega\rho^2\,\mathrm{d}\varphi'\,\mathrm{d}t+\mathrm{d}\rho^2+\rho^2\,\mathrm{d}\varphi'^2+\mathrm{d}z^2.\label{eq:IntervaloRot}
+		\end{align}
+		Esto no tiene la forma $-c^2\mathrm{d}t'^2+\mathrm{d}\rho'^2+\rho'^2\mathrm{d}\varphi'^2+\mathrm{d}z'^2$ que tendría con una transformación de Lorentz: el coeficiente de $\mathrm{d}t^2$ cambió y apareció un término cruzado entre $\mathrm{d}\varphi'$ y $\mathrm{d}t$. Hay tres consecuencias.
+		\begin{itemize}
+			\item Pasar a un observador que gira continuamente no es una transformación de Lorentz, igual que no era una de Galileo. Ese observador no es inercial.
+			\item El coeficiente de $\mathrm{d}t^2$ se anula cuando $\omega\rho=c$. Más allá de ese radio un punto fijo al carrusel tendría que moverse más rápido que la luz, así que el carrusel solo puede ser un marco de referencia para $\rho<c/\omega$.
+			\item Lo que sí podemos hacer es mirar cada punto por separado. En un instante dado, el punto que está a una distancia $\rho$ del eje se mueve con velocidad $\omega\rho$ tangente a su círculo, y un observador inercial que viaje con esa velocidad se relaciona con $\mathcal{O}_A$ por el boost \eqref{eq:Boost3D} con $\hat n=\hat\varphi$ y $\beta=\omega\rho/c$. La dirección de $\hat\varphi$ cambia de punto a punto y de instante a instante, y por eso no hay un solo boost para todo el carrusel.
+		\end{itemize}
+		Para un reloj pegado al carrusel $\mathrm{d}\rho=\mathrm{d}\varphi'=\mathrm{d}z=0$, y \eqref{eq:IntervaloRot} se reduce a $\mathrm{d}s^2=-(1-\omega^2\rho^2/c^2)\,c^2\,\mathrm{d}t^2$. Ese reloj marca un tiempo propio $\mathrm{d}\tau$ tal que $\mathrm{d}s^2=-c^2\,\mathrm{d}\tau^2$, de donde
+		\begin{equation}\label{eq:TiempoRot}
+			\mathrm{d}\tau=\sqrt{1-\frac{\omega^2\rho^2}{c^2}}\;\mathrm{d}t=\frac{\mathrm{d}t}{\gamma},\qquad \gamma=\frac{1}{\sqrt{1-\omega^2\rho^2/c^2}}.
+		\end{equation}
+		Es la dilatación del tiempo de \eqref{eq:Dilat}, a pesar de que el reloj no se mueve en línea recta sino que gira y está acelerado todo el tiempo. En un anillo de almacenamiento del CERN se midió la vida media de muones con $\gamma\approx29{,}3$ dando vueltas, y resultó unas $29$ veces mayor que la de un muón en reposo, $64{,}4\,[\mu\mathrm{s}]$ frente a $2{,}20\,[\mu\mathrm{s}]$ \citep{bailey1977muon}. La aceleración no cambia el ritmo del reloj, solo cuenta la rapidez.
+
+		\begin{ejemplo}{El valor de $\pi$ en un carrusel relativista}
+			Una cadena de reglas idénticas está colocada extremo con extremo a lo largo de un círculo de radio $R=1{,}00\,[\mathrm{m}]$ y gira con rapidez $v=0{,}6\,c$, de modo que cada regla va tangente al círculo. Es un experimento pensado, porque pide $\omega=v/R=1{,}8\times10^{8}\,[\mathrm{rad/s}]$ y ningún material resiste eso. Con $\gamma=1/\sqrt{1-0{,}6^2}=1{,}25$, ¿cuánto vale el cociente entre la circunferencia y el diámetro, $\pi$, para cada observador?
+
+			Para $\mathcal{O}_A$, en reposo en el centro, el círculo es un círculo cualquiera, y mide su circunferencia con reglas que están en reposo para él: $C_A=2\pi R=6{,}283\,[\mathrm{m}]$ y $D_A=2R=2{,}00\,[\mathrm{m}]$, así que $C_A/D_A=\pi$.
+
+			Para $\mathcal{O}_B$, que viaja con la cadena, cada regla tiene longitud propia $\ell_0$. Paso a paso:
+			\begin{itemize}
+				\item $\mathcal{O}_A$ ve las reglas moverse a lo largo de su longitud, y por \eqref{eq:Contr} cada una mide $\ell_0/\gamma$ en su marco, al medir los dos extremos al mismo tiempo.
+				\item Esas reglas cierran el círculo de $\mathcal{O}_A$, así que su número $N$ cumple $N\,\ell_0/\gamma=2\pi R$, es decir, $N=\gamma\,2\pi R/\ell_0$. Contar reglas da un entero que no depende de quién cuente, de modo que $N$ es el mismo para los dos observadores.
+				\item $\mathcal{O}_B$ mide su circunferencia sumando sus reglas, cada una de longitud $\ell_0$, y obtiene
+				\begin{equation*}
+					C_B=N\,\ell_0=\gamma\,2\pi R=7{,}854\,[\mathrm{m}].
+				\end{equation*}
+				Con reglas de $\ell_0=0{,}10\,[\mathrm{m}]$ son unas $79$ reglas, en lugar de las $63$ que cabrían si la cadena estuviera en reposo.
+				\item El diámetro es perpendicular a la velocidad de cada punto, y las longitudes perpendiculares al movimiento no se contraen. Una regla colocada a lo largo de un radio mide $\ell_0$ para los dos, así que $R_B=R=1{,}00\,[\mathrm{m}]$ y $D_B=2{,}00\,[\mathrm{m}]$.
+			\end{itemize}
+			El cociente que obtiene el observador que gira es
+			\begin{equation*}
+				\frac{C_B}{D_B}=\frac{\gamma\,2\pi R}{2R}=\gamma\,\pi=1{,}25\,\pi=3{,}927.
+			\end{equation*}
+			Para un círculo de radio $\rho$ el factor es $\gamma(\rho)=1/\sqrt{1-\omega^2\rho^2/c^2}$, y el cociente va desde $\pi$ en el centro, donde no hay movimiento, hasta valores arbitrariamente grandes cerca de $\rho=c/\omega$.
+
+			Entonces, ¿cambia el valor de $\pi$? No. $\pi$ es un número definido por la geometría euclidiana, y para $\mathcal{O}_A$, que es inercial, el espacio es euclidiano y el cociente da $\pi$. Lo que cambia es la geometría que ve quien gira: en su espacio, medido con sus reglas, la circunferencia es mayor que $\pi$ veces el diámetro, y eso quiere decir que ese espacio no es euclidiano. En una esfera el cociente es menor que $\pi$, y aquí es mayor. Einstein usó justo este disco para argumentar que, una vez que se salen los marcos inerciales, la geometría del espacio ya no tiene por qué ser la de Euclides \citep{einstein1916grundlage}. No hay contradicción con nada de lo que hemos hecho: las contracciones y las dilataciones que usamos son las de \eqref{eq:Contr} y \eqref{eq:Dilat}, aplicadas punto a punto.
+
+			Una advertencia: un disco rígido no se puede poner a girar. Si cada punto de la circunferencia tiene que contraerse en el factor $1/\gamma$ para $\mathcal{O}_A$ y el radio no se contrae, el material tendría que estirarse o romperse al acelerarlo, que es lo que mostró Ehrenfest \citep{ehrenfest1909gleichformige}. Por eso el ejemplo usa una cadena de reglas sueltas, que no tienen que ser un cuerpo rígido.
+		\end{ejemplo}
+
+	\subsection{El grupo de Lorentz}
+
+		En la sección del grupo de Galileo preguntamos cuáles son todos los cambios de observador que dejan intacta la descripción inercial. Hagamos la misma pregunta ahora, con lo que aprendimos: los observadores inerciales miden la misma velocidad de la luz, y por \eqref{eq:Intervalo} y \eqref{eq:Intervalo3D} lo que todos miden igual es el intervalo entre dos sucesos. Escribamos las coordenadas de un suceso como el cuadrivector $\mathbf{X}=(ct,x,y,z)^T$ y definamos la matriz diagonal
+		\begin{equation}\label{eq:Eta}
+			\eta=\mathrm{diag}(-1,\,1,\,1,\,1),\qquad \Delta s^2=\Delta \mathbf{X}^T\eta\,\Delta \mathbf{X}=-c^2\Delta t^2+\|\Delta\vec r\,\|^2.
+		\end{equation}
+		Esta matriz es la métrica, y de ella hablaremos en la próxima sección. Buscamos las transformaciones lineales $\mathbf{X}'=\Lambda\,\mathbf{X}+\mathbf{a}$, con $\Lambda$ una matriz de $4\times4$ y $\mathbf{a}$ un cuadrivector fijo, que dejan $\Delta s^2$ igual para cualquier par de sucesos. Como $\Delta \mathbf{X}'=\Lambda\,\Delta \mathbf{X}$, se pide
+		\begin{equation*}
+			\Delta \mathbf{X}'^T\eta\,\Delta \mathbf{X}'=\Delta \mathbf{X}^T\Lambda^T\eta\,\Lambda\,\Delta \mathbf{X}=\Delta \mathbf{X}^T\eta\,\Delta \mathbf{X}\quad\text{para todo }\Delta \mathbf{X},
+		\end{equation*}
+		y eso se cumple si y solo si
+		\begin{equation}\label{eq:CondLorentz}
+			\boxed{\Lambda^T\eta\,\Lambda=\eta}.
+		\end{equation}
+		Es la misma condición que cumplen los giros del espacio, $R^TR=I$, con $\eta$ en el lugar de la identidad. Los giros \eqref{eq:LorentzRot} la cumplen porque $\mathrm{diag}(1,R)^T\eta\,\mathrm{diag}(1,R)=\mathrm{diag}(-1,R^TR)=\eta$, y los boosts \eqref{eq:Boost3D} también, que es lo que comprobamos en \eqref{eq:Intervalo3D}. Se puede demostrar que toda $\Lambda$ que la cumple es el producto de un giro y un boost, multiplicado eventualmente por la paridad o por la inversión temporal, y no lo haremos aquí.
+
+		De \eqref{eq:CondLorentz} salen dos cosas.
+		\begin{itemize}
+			\item Tomando determinante, $\det(\Lambda^T)\det\eta\det\Lambda=\det\eta$, y como $\det\Lambda^T=\det\Lambda$ queda $(\det\Lambda)^2=1$. Entonces $\det\Lambda=\pm1$.
+			\item La entrada $(0,0)$ de \eqref{eq:CondLorentz} dice $-\left(\Lambda^0{}_0\right)^2+\sum_{i=1}^3\left(\Lambda^i{}_0\right)^2=-1$, que es $\left(\Lambda^0{}_0\right)^2=1+\sum_i\left(\Lambda^i{}_0\right)^2\ge1$. Entonces $\Lambda^0{}_0\ge1$ o $\Lambda^0{}_0\le-1$.
+		\end{itemize}
+		Los casos con $\det\Lambda=-1$ o con $\Lambda^0{}_0\le-1$ se generan con las dos simetrías discretas que dejamos por fuera en la nota de la derivación del boost, la paridad $P$ y la inversión temporal $T$: $\det\Lambda=-1$ indica que aparece una sola de las dos, y $\Lambda^0{}_0\le-1$ indica que aparece $T$. Exigimos, como en Galileo, que la transformación se conecte con la identidad, que es $\det\Lambda=1$ y $\Lambda^0{}_0\ge1$. Las que quedan son las rotaciones y los boosts, y todas sus composiciones.
+
+		Como $\eta^2=I$, multiplicando \eqref{eq:CondLorentz} por $\eta$ a la izquierda se tiene $\eta\Lambda^T\eta\,\Lambda=I$, y la inversa se escribe sin invertir nada,
+		\begin{equation*}
+			\Lambda^{-1}=\eta\,\Lambda^T\eta.
+		\end{equation*}
+		Con la composición de transformaciones $g=(\Lambda,\mathbf{a})$ pasa lo mismo que en \eqref{eq:Composicion}: aplicando primero $g_1$ y después $g_2$,
+		\begin{equation*}
+			\mathbf{X}''=\Lambda_2\left(\Lambda_1\mathbf{X}+\mathbf{a}_1\right)+\mathbf{a}_2,\qquad g_2\circ g_1=\left(\Lambda_2\Lambda_1,\;\Lambda_2\mathbf{a}_1+\mathbf{a}_2\right),
+		\end{equation*}
+		la identidad es $(I,0)$ y el inverso es $g^{-1}=\left(\Lambda^{-1},-\Lambda^{-1}\mathbf{a}\right)$. Al escribirlas como matrices de $5\times5$ que actúan sobre $(\mathbf{X},1)$, componer es multiplicar matrices,
+		\begin{equation}\label{eq:Matriz5Lorentz}
+			\begin{bmatrix} \mathbf{X}'\\ 1 \end{bmatrix}=\begin{bmatrix} \Lambda & \mathbf{a}\\ 0 & 1 \end{bmatrix}\begin{bmatrix} \mathbf{X}\\ 1 \end{bmatrix},
+		\end{equation}
+		y la asociatividad sale gratis, como en \eqref{eq:Matriz5}.
+
+		\begin{myDef}[grupo de Lorentz y grupo de Poincaré]\label{def:GrupoLorentz}
+			El \textbf{grupo de Lorentz} es el conjunto de las matrices $\Lambda$ que cumplen \eqref{eq:CondLorentz}, con $\det\Lambda=1$ y $\Lambda^0{}_0\ge1$, con el producto de matrices. Tiene seis parámetros: tres de rotación y tres de boost. Si además se permiten las traslaciones $\mathbf{a}$ de \eqref{eq:Matriz5Lorentz}, tres en el espacio y una en el tiempo, se obtiene el \textbf{grupo de Poincaré}, de diez parámetros, y fue Poincaré quien notó que las transformaciones de Lorentz forman un grupo \citep{poincare1905dynamique}.
+		\end{myDef}
+
+		La tabla compara los dos grupos, el de Galileo y el de Poincaré.
+		\begin{center}
+			\begin{tabular}{lccc}
+				\hline
+				Transformación & Galileo & Poincaré & Parámetros\\
+				\hline
+				Traslación espacial & $\vec r\,'=\vec r+\vec d$ & $\vec r\,'=\vec r+\vec d$ & 3\\
+				Traslación temporal & $t'=t+\tau$ & $t'=t+\tau$ & 1\\
+				Rotación fija & $\vec r\,'=R\,\vec r$ & $\vec r\,'=R\,\vec r$ & 3\\
+				Boost & $\vec r\,'=\vec r+\vec v\,t,\ t'=t$ & \eqref{eq:Boost3D} & 3\\
+				\hline
+			\end{tabular}
+		\end{center}
+		Tres de las cuatro filas son idénticas. Los dos grupos tienen la misma cantidad de parámetros y los mismos tipos de transformación, pero no la misma estructura. La diferencia está en el boost, que es la parte que cambió la relatividad, y más adelante veremos que los boosts de Lorentz ya no se comportan como los de Galileo.
+
+		¿Qué significa físicamente? El grupo de Lorentz es la lista de todas las formas en que dos observadores inerciales que comparten el origen pueden diferir: en cómo están orientados sus ejes y en qué velocidad llevan uno respecto al otro. Todo lo que pertenezca a la física tiene que ser igual de cierto para todos los elementos del grupo, y por eso las leyes que escribamos tendrán que quedar escritas en objetos que se transformen bien con $\Lambda$. A diferencia de lo que ocurría con Galileo, donde el tiempo y la distancia entre sucesos simultáneos eran invariantes por separado, ahora la única cantidad que todos miden igual es la combinación
+		\begin{equation*}
+			\Delta s^2=-c^2\Delta t^2+\|\Delta\vec r\,\|^2,
+		\end{equation*}
+		y cada una de sus dos partes se mezcla con la otra al cambiar de observador. Como en Galileo, cada simetría continua traerá una cantidad conservada por el teorema de Noether \citep{noether1918invariante}: la traslación temporal la energía, la espacial el momento lineal, la rotación el momento angular y el boost el movimiento uniforme del centro de energía. Pero ahora la energía y el momento se transformarán el uno en el otro, igual que $ct$ y $x$.
+
+		Hay una diferencia que Galileo no tenía. Dos boosts de Galileo se componen sumando velocidades, $\vec v_1+\vec v_2$, no importa el orden, y los boosts forman por sí solos un grupo. Con Lorentz, dos boosts en la misma dirección se componen sumando rapideces, y tampoco importa el orden, pero dos boosts en direcciones distintas sí dependen del orden. Tomemos $\beta=0{,}6$ y $\gamma=1{,}25$, un boost a lo largo de $x$ y después otro a lo largo de $y$. Con las matrices de \eqref{eq:Boost3D}, el producto es
+		\begin{equation*}
+			\Lambda_y\Lambda_x=
+			\begin{bmatrix}
+				1{,}25 & 0 & -0{,}75 & 0\\
+				0 & 1 & 0 & 0\\
+				-0{,}75 & 0 & 1{,}25 & 0\\
+				0 & 0 & 0 & 1
+			\end{bmatrix}
+			\begin{bmatrix}
+				1{,}25 & -0{,}75 & 0 & 0\\
+				-0{,}75 & 1{,}25 & 0 & 0\\
+				0 & 0 & 1 & 0\\
+				0 & 0 & 0 & 1
+			\end{bmatrix}
+			=
+			\begin{bmatrix}
+				1{,}5625 & -0{,}9375 & -0{,}75 & 0\\
+				-0{,}75 & 1{,}25 & 0 & 0\\
+				-0{,}9375 & 0{,}5625 & 1{,}25 & 0\\
+				0 & 0 & 0 & 1
+			\end{bmatrix},
+		\end{equation*}
+		y esa matriz \textbf{no es simétrica}, por ejemplo $\left(\Lambda_y\Lambda_x\right)_{01}=-0{,}9375$ mientras que $\left(\Lambda_y\Lambda_x\right)_{10}=-0{,}75$. Un boost puro sí lo es, por \eqref{eq:Boost3D}, así que el producto de los dos no es un boost: es un boost seguido de una rotación. Un cálculo numérico da un giro de $12{,}7^\circ$ en el plano $(x,y)$ para $\beta=0{,}6$, y para $\beta\ll1$ el ángulo es del orden de $\beta^2/2$ en radianes. Es la rotación de Wigner, y es lo que, vista en el movimiento de un electrón en un átomo, se conoce como precesión de Thomas. Por esta razón los boosts, a diferencia de lo que pasaba con Galileo, no forman un grupo por sí solos: para cerrar el grupo hay que agregar las rotaciones.
+
+		¿Cómo se relacionan entonces los dos grupos? Para $\beta\ll1$, $\gamma\to1$ y el boost \eqref{eq:Boost3D} se convierte en
+		\begin{equation*}
+			ct_B=ct_A-\vec\beta\cdot\vec r_A\;\Longrightarrow\; t_B=t_A-\frac{\vec v\cdot\vec r_A}{c^2}\to t_A,\qquad \vec r_B=\vec r_A-\vec v\,t_A,
+		\end{equation*}
+		el boost de Galileo, porque $\vec v\cdot\vec r_A/c^2$ es despreciable cuando $c\to\infty$. Al mismo tiempo el ángulo de Wigner, de orden $\beta^2$, se anula y los boosts vuelven a conmutar. Lo que acabamos de hacer es un ejemplo de lo que se llama una \textit{contracción de grupo}: Inönü y Wigner demostraron que el grupo de Galileo se obtiene del de Poincaré en el límite $c\to\infty$ \citep{inonu1953contraction}. En otras palabras, la mecánica de Galileo es la relatividad especial vista a velocidades pequeñas frente a $c$, y las dos teorías tienen las mismas traslaciones y las mismas rotaciones. Esta relación es la razón por la que las leyes de Newton funcionan tan bien en la vida diaria.
+
+	\subsection{Línea del mundo: trayectorias en el espacio-tiempo}
+
+	\subsubsection{La métrica de Lorentz}
+
+		Un suceso es algo que pasa en un lugar y en un instante, y queda descrito por un cuadrivector de cuatro números, $\mathbf{X}=(ct,x,y,z)^T$, cuyas componentes se escriben a veces $X^\mu$, con $\mu=0,1,2,3$ y $X^0=ct$. Al conjunto de todos los sucesos se le llama \textit{espacio-tiempo}. Para medir la separación entre dos sucesos usamos la matriz $\eta$ de \eqref{eq:Eta}, que escrita completa es
+		\begin{equation}\label{eq:Metrica}
+			\eta=\begin{bmatrix} -1 & 0 & 0 & 0\\ 0 & 1 & 0 & 0\\ 0 & 0 & 1 & 0\\ 0 & 0 & 0 & 1 \end{bmatrix},\qquad \langle\mathbf{A},\mathbf{B}\rangle=\mathbf{A}^T\eta\,\mathbf{B}=-A^0B^0+\vec A\cdot\vec B,
+		\end{equation}
+		y que se llama la \textit{métrica de Lorentz}, o de Minkowski \citep{minkowski1909raum}. La llamamos así porque juega el papel del producto punto: el cuadrado de la separación entre dos sucesos es $\Delta s^2=\langle\Delta \mathbf{X},\Delta \mathbf{X}\rangle=-c^2\Delta t^2+\Delta x^2+\Delta y^2+\Delta z^2$. Se dice que la métrica tiene \textit{signatura} $(-,+,+,+)$, mayormente positiva, porque tiene un signo menos y tres más. Es el signo contrario al de \eqref{eq:Intervalo} y da la misma información, solo cambia cuál de los dos casos es positivo. Así como los giros conservan el producto punto euclidiano, las transformaciones de Lorentz conservan $\langle\cdot,\cdot\rangle$, que es lo que dice \eqref{eq:CondLorentz}.
+
+		Surge una pregunta: ¿por qué ahora el tiempo es una coordenada y antes era un parámetro? En la mecánica de Newton el tiempo es igual para todos y no se transforma, $t'=t$, así que sirve para ordenar la trayectoria $\vec r(t)$, y por eso es un parámetro: la etiqueta que dice en qué momento la partícula pasa por cada punto. Con Lorentz,
+		\begin{equation*}
+			t_B=\gamma\left(t_A-\frac{v}{c^2}\,x_A\right)
+		\end{equation*}
+		depende de dónde esté el suceso, de la misma forma en que $x_B$ depende de $t_A$. Cada observador tiene su propio $t$, que se mezcla con $x$ al cambiar de marco, así que el tiempo se transforma como una coordenada más. Ya no hay un reloj universal que sirva de etiqueta común, y un suceso necesita cuatro números, no tres más un parámetro. Lo que sí es común a todos es el intervalo, y por eso el parámetro natural a lo largo de una trayectoria será el tiempo propio, como veremos. Esto no quiere decir que $ct$ sea igual a $x$: la diferencia entre espacio y tiempo está en el signo de la métrica.
+
+		Y aquí viene lo que no teníamos antes. La norma de un vector de tres componentes es $\|\vec r\,\|=\sqrt{\vec r\cdot\vec r}$, y la de un cuadrivector se escribe igual, con la métrica en lugar del producto punto, $\|\mathbf{A}\|^2=\langle\mathbf{A},\mathbf{A}\rangle$. En el espacio euclidiano $\|\Delta\vec r\,\|^2\ge0$ siempre, y vale cero solo cuando los dos puntos coinciden. En el espacio-tiempo, el cuadrado de la norma del cuadrivector que separa dos sucesos es $\|\Delta\mathbf{X}\|^2=\Delta s^2$, y puede ser positivo, negativo o cero con dos sucesos distintos. Un cuadrivector de norma cero no es el cuadrivector nulo, y uno de norma cuadrada negativa no tiene norma real, por lo que seguiremos hablando del cuadrado $\Delta s^2$ y no de una longitud.
+
+		\begin{myDef}[tipos de separación]\label{def:TipoSeparacion}
+			Dos sucesos están separados de manera
+			\begin{itemize}
+				\item \textit{tipo tiempo} si $\Delta s^2<0$, es decir, $c|\Delta t|>\|\Delta\vec r\,\|$;
+				\item \textit{tipo luz} si $\Delta s^2=0$, es decir, $c|\Delta t|=\|\Delta\vec r\,\|$;
+				\item \textit{tipo espacio} si $\Delta s^2>0$, es decir, $c|\Delta t|<\|\Delta\vec r\,\|$.
+			\end{itemize}
+		\end{myDef}
+
+		Como $\Delta s^2$ es el mismo para todos los observadores, el tipo de separación es absoluto: dos sucesos separados como el tiempo lo estarán así para cualquier observador. Y cada tipo tiene un significado físico, que se ve en una dimensión con el boost \eqref{eq:Boost}.
+		\begin{itemize}
+			\item Si $\Delta s^2<0$, o sea $|\Delta x|<c|\Delta t|$, existe un observador para el que ocurren en el mismo lugar. Tomamos $\beta=\Delta x/(c\Delta t)$, que cumple $|\beta|<1$, y entonces $\Delta x'=\gamma\left(\Delta x-\beta\,c\Delta t\right)=0$. Para ese observador $\Delta s^2=-c^2\Delta t'^2$, así que $\Delta t'=\sqrt{-\Delta s^2}/c$ es el tiempo propio entre los sucesos, el que mide un reloj que está presente en los dos. Un cuerpo más lento que la luz puede ir de uno al otro.
+			\item Si $\Delta s^2>0$, o sea $c|\Delta t|<|\Delta x|$, existe un observador para el que son simultáneos. Tomamos $\beta=c\Delta t/\Delta x$, con $|\beta|<1$, y $c\Delta t'=\gamma\left(c\Delta t-\beta\Delta x\right)=0$. Para ese observador $\Delta s^2=\Delta x'^2$ y la distancia que los separa es $\sqrt{\Delta s^2}$, la longitud propia. Ninguna señal puede ir de uno al otro sin superar $c$.
+			\item Si $\Delta s^2=0$ solo una señal de luz los puede conectar, y lo seguirá haciendo para cualquier observador.
+		\end{itemize}
+
+		Fijemos un suceso $O$ como origen. Las rectas $x=\pm ct$ que pasan por él forman el \textit{cono de luz} de $O$ (\cref{fig:LineaMundo}). Los sucesos dentro del cono con $t>0$ están en el \textit{futuro} de $O$ y pueden ser influidos por él, y los de $t<0$ en su \textit{pasado}. Por fuera del cono la separación es tipo espacio, y esos sucesos no pueden influir en $O$ ni ser influidos por él. Los tres conjuntos son los mismos para todos los observadores.
+
+		\begin{figure}[!htb]
+			\centering
+			\includegraphics[width=0.85\textwidth]{Capitulo 4/Figuras/LineaMundo.pdf}
+			\caption{Diagrama del espacio-tiempo, con $x$ y $c\,t$ en las mismas unidades. Las rectas punteadas son la luz y delimitan el cono de $O$: el futuro y el pasado quedan dentro, y los sucesos con separación espacial, fuera. Tres líneas del mundo posibles: una partícula en reposo, una con velocidad constante y una acelerada, todas con inclinación menor que la de la luz. $P$ está separado de $O$ como el tiempo y $Q$ como el espacio.}
+			\label{fig:LineaMundo}
+		\end{figure}
+
+		Dentro del cono el orden de los sucesos es el mismo para todos. En efecto, si $c|\Delta t|>|\Delta x|$ y $|\beta|<1$, entonces $|\beta\,\Delta x/c|<|\Delta t|$, y en $\Delta t'=\gamma\left(\Delta t-\beta\,\Delta x/c\right)$ el segundo término no alcanza a cambiar el signo del primero. $\Delta t'$ tiene el mismo signo que $\Delta t$ y la causa precede al efecto para todos. Para sucesos con separación espacial no hay tal garantía, y lo veremos en el último ejemplo.
+
+		\begin{myDef}[línea del mundo]\label{def:LineaMundo}
+			La \textit{línea del mundo} de una partícula es la trayectoria que describe en el espacio-tiempo, el conjunto de todos los sucesos por los que pasa. Se escribe $\mathbf{X}(\tau)=(ct(\tau),\vec r(\tau))$, parametrizada por su tiempo propio $\tau$.
+		\end{myDef}
+
+		La trayectoria $\vec r(t)$ de Newton es la proyección de la línea del mundo sobre el espacio, y se pierde en ella el cuándo, que ahora forma parte de la trayectoria. La \cref{fig:LineaMundo} muestra los casos más simples.
+		\begin{itemize}
+			\item Una partícula en reposo tiene una recta vertical, $x=$ cte: avanza en $ct$ y no en $x$.
+			\item Una con velocidad constante $u$ tiene una recta inclinada, $x=u\,t$. Su pendiente respecto a la vertical es $\mathrm{d}x/\mathrm{d}(ct)=u/c<1$, menor que la de la luz, que vale $1$ a $45^\circ$.
+			\item Una partícula acelerada tiene una curva, pero en cada punto la tangente sigue más cerca de la vertical que la luz, porque $|u|<c$ siempre. Por eso la línea del mundo de un cuerpo con masa no sale nunca del cono de ninguno de sus sucesos, y dos sucesos de ella siempre están separados como el tiempo.
+			\item Una señal de luz tiene una recta a $45^\circ$.
+		\end{itemize}
+		La primera ley de Newton se lee entonces: una partícula libre tiene una línea del mundo recta. Para una curva cualquiera, el tiempo propio es lo que marca un reloj que viaja con la partícula. Entre dos sucesos cercanos de la línea del mundo, $\mathrm{d}s^2=-c^2\mathrm{d}t^2+\mathrm{d}\vec r^{\,2}=-c^2\mathrm{d}t^2\left(1-u^2/c^2\right)=-c^2\mathrm{d}\tau^2$, y entonces
+		\begin{equation}\label{eq:TiempoPropioCurva}
+			\tau=\int\sqrt{1-\frac{u(t)^2}{c^2}}\;\mathrm{d}t=\int\frac{\mathrm{d}t}{\gamma(u)}\quad[\mathrm{s}],
+		\end{equation}
+		que generaliza \eqref{eq:Dilat} a una trayectoria cualquiera y es lo que usamos en \eqref{eq:TiempoRot} para el carrusel.
+
+		\begin{ejemplo}{Clasificar sucesos}
+			En un sistema de unidades donde $ct$ y $x$ se miden en metros, un suceso $O$ en el origen y otros dos, $P$ en $(ct,x)=(5,3)\,[\mathrm{m}]$ y $Q$ en $(3,5)\,[\mathrm{m}]$, con $y=z=0$. Respecto a $O$:
+			\begin{align*}
+				\Delta s^2_{OP}&=-5^2+3^2=-16\,[\mathrm{m^2}]<0,\\
+				\Delta s^2_{OQ}&=-3^2+5^2=+16\,[\mathrm{m^2}]>0.
+			\end{align*}
+			$P$ está separado de $O$ como el tiempo y $Q$ como el espacio (\cref{fig:LineaMundo}). Para $P$ se cumple $|\beta|=\Delta x/(c\Delta t)=3/5=0{,}6$, así que con $\beta=0{,}6$ y $\gamma=1{,}25$, el boost \eqref{eq:Boost} da
+			\begin{align*}
+				ct'_P&=\gamma\left(ct-\beta x\right)=1{,}25\,(5-0{,}6\cdot3)=1{,}25\cdot3{,}2=4{,}0\,[\mathrm{m}],\\
+				x'_P&=\gamma\left(x-\beta\,ct\right)=1{,}25\,(3-0{,}6\cdot5)=0.
+			\end{align*}
+			Para ese observador $O$ y $P$ están en el mismo lugar, y los separa $4{,}0\,[\mathrm{m}]/c\approx13{,}3\,[\mathrm{ns}]$: ese es el tiempo propio, $\sqrt{16}/c$. Para $Q$ se usa $\beta=c\Delta t/\Delta x=3/5=0{,}6$ y el mismo boost da
+			\begin{equation*}
+				ct'_Q=1{,}25\,(3-0{,}6\cdot5)=0,\qquad x'_Q=1{,}25\,(5-0{,}6\cdot3)=1{,}25\cdot3{,}2=4{,}0\,[\mathrm{m}],
+			\end{equation*}
+			es decir, simultáneos y a $4{,}0\,[\mathrm{m}]$, la longitud propia $\sqrt{16}$. En los dos casos $\left|\Delta s^2\right|=16\,[\mathrm{m^2}]$ se mantiene. Un tercer suceso $R$ en $(5,5)\,[\mathrm{m}]$ tiene $\Delta s^2=0$ y, para $\beta=0{,}6$, queda en $(ct',x')=(2{,}5,\,2{,}5)\,[\mathrm{m}]$, otra vez sobre la luz, aunque con distintas coordenadas.
+		\end{ejemplo}
+
+	\subsubsection{La simultaneidad no es absoluta}
+
+		Ya vimos en el ejemplo de la jabalina que dos observadores pueden estar en desacuerdo sobre qué ocurrió primero. Ahora vamos a demostrar que no es un accidente de ese ejemplo, sino algo general: \textbf{si dos sucesos con separación espacial son simultáneos para un observador, no lo son para ningún otro que se mueva respecto a él con una componente de velocidad a lo largo de la línea que los une}. La excepción, un observador que se mueve perpendicularmente a esa línea, también sale de la demostración.
+
+		\begin{ejemplo}{Dos relámpagos sobre una vía}
+			Para $\mathcal{O}_A$, en reposo junto a la vía, dos relámpagos caen sobre dos postes separados $3{,}0\,[\mathrm{km}]$, en el mismo instante. Un tren pasa con $\vec v=0{,}6\,c\,\hat\imath$ en la dirección que va de un poste al otro, y $\mathcal{O}_B$ va en él. ¿Son simultáneos para $\mathcal{O}_B$? Llamamos $E_1$ al relámpago en $x_A=0$ y $E_2$ al de $x_A=3\,000\,[\mathrm{m}]$ (\cref{fig:Simultaneidad}).
+
+			Para $\mathcal{O}_A$, $\Delta t_A=0$ y $\Delta\vec r_A=\Delta x_A\,\hat\imath=3\,000\,[\mathrm{m}]\,\hat\imath$. Empezamos por el caso general. Con el boost \eqref{eq:Boost3Dt} aplicado a la diferencia de los dos sucesos, y con $\Delta t_A=0$,
+			\begin{equation*}
+				c\,\Delta t_B=\gamma\left(c\,\Delta t_A-\vec\beta\cdot\Delta\vec r_A\right)=-\gamma\,\vec\beta\cdot\Delta\vec r_A.
+			\end{equation*}
+			Como $\gamma\ne0$, $\Delta t_B=0$ si y solo si $\vec\beta\cdot\Delta\vec r_A=0$. El producto punto se anula con $\vec v=\vec 0$, y con $\vec v$ perpendicular a la línea que une los sucesos, y en ningún otro caso. Para el tren, $\vec\beta\cdot\Delta\vec r_A=\beta\,\Delta x_A\ne0$, así que no son simultáneos. Con números, $\gamma=1/\sqrt{1-0{,}6^2}=1{,}25$:
+			\begin{equation*}
+				\Delta t_B=-\frac{\gamma\,\beta\,\Delta x_A}{c}=-\frac{1{,}25\cdot0{,}6\cdot3\,000\,[\mathrm{m}]}{3{,}0\times10^{8}\,[\mathrm{m/s}]}=-7{,}5\times10^{-6}\,[\mathrm{s}]=-7{,}5\,[\mu\mathrm{s}].
+			\end{equation*}
+			Como $\Delta t_B=t_B(E_2)-t_B(E_1)<0$, para el tren el relámpago $E_2$, el de adelante, cae $7{,}5\,[\mu\mathrm{s}]$ antes que $E_1$. Si el tren fuera en sentido contrario, con $\beta=-0{,}6$, el signo se invierte y el que cae antes es $E_1$. Dos observadores en desacuerdo y ninguno con error.
+
+			Comprobamos con el intervalo. En $\mathcal{O}_B$, con $\Delta t_A=0$, $\Delta x_B=\gamma\left(\Delta x_A-\beta\,c\Delta t_A\right)=\gamma\,\Delta x_A=3\,750\,[\mathrm{m}]$ y $c\Delta t_B=-2\,250\,[\mathrm{m}]$. Entonces
+			\begin{equation*}
+				\Delta s^2=-(2\,250)^2+(3\,750)^2=-5{,}0625\times10^{6}+14{,}0625\times10^{6}=9{,}0\times10^{6}\,[\mathrm{m^2}]=(3\,000\,[\mathrm{m}])^2,
+			\end{equation*}
+			el valor que tenía en $\mathcal{O}_A$, $\Delta s^2=\Delta x_A^2$. Y a velocidades de la vida diaria el efecto existe pero es diminuto. Con $v=30\,[\mathrm{km/s}]$, la de la Tierra en su órbita, $\beta\approx10^{-4}$ y $\Delta t_B\approx-10^{-4}\cdot3\,000/(3\times10^8)=-1{,}0\,[\mathrm{ns}]$, un nanosegundo para $3\,[\mathrm{km}]$ de separación.
+		\end{ejemplo}
+
+		\begin{figure}[!htb]
+			\centering
+			\includegraphics[width=\textwidth]{Capitulo 4/Figuras/Simultaneidad.pdf}
+			\caption{Los dos relámpagos $E_1$ y $E_2$ están sobre la misma recta horizontal $t_A=$ cte, con $x_A$ y $c\,t_A$ en kilómetros. Los instantes de $\mathcal{O}_B$ son las rectas rojas, paralelas a su eje $x_B$, con pendiente $\beta$, y ninguna de ellas pasa por los dos sucesos. Los círculos blancos son los sucesos de cada poste que $\mathcal{O}_B$ considera simultáneos con el relámpago del otro. En (a) $E_2$ queda en una recta más baja y para $\mathcal{O}_B$ ocurre antes, con $c\,\Delta t_B=-2{,}25\,[\mathrm{km}]$. En (b), con la velocidad invertida, el orden se invierte.}
+			\label{fig:Simultaneidad}
+		\end{figure}
+
+		La figura lo muestra con claridad. Los sucesos simultáneos para $\mathcal{O}_A$ están en una recta horizontal, y los simultáneos para $\mathcal{O}_B$, en rectas inclinadas un ángulo $\arctan\beta$, que son paralelas a su eje $x_B$. Una recta inclinada y una horizontal solo coinciden en un punto, así que dos sucesos distintos sobre la horizontal no pueden estar sobre una misma recta inclinada.
+
+		Lo que esto implica para la física es bastante.
+		\begin{itemize}
+			\item No existe un ``ahora'' universal. ``Al mismo tiempo'' significa al mismo tiempo para un observador, y no es una propiedad de los dos sucesos. Es lo que pasó en el ejemplo de la jabalina, donde el corredor y el juez discrepaban sobre si la jabalina llegó antes que la puerta, y ninguno estaba equivocado.
+			\item No es un efecto de que la luz tarde en llegar. En el cálculo $t_B$ es el tiempo que $\mathcal{O}_B$ asigna a cada suceso con relojes sincronizados en su marco, ya corregido el tiempo de viaje de la señal.
+			\item Está detrás de la contracción de la longitud: medir una longitud es anotar los dos extremos al mismo tiempo, y si el ``al mismo tiempo'' cambia de observador, la longitud también.
+			\item La causalidad no está en peligro, porque solo se puede invertir el orden de sucesos con separación espacial, y vimos que el de los sucesos dentro del cono no cambia. Para ver que esto no es una casualidad, supongamos que una señal con velocidad $u$ conectara $E_1$ con $E_2$, con $\Delta x=u\,\Delta t$. En $\mathcal{O}_B$,
+			\begin{equation*}
+				c\,\Delta t_B=\gamma\left(c\,\Delta t-\beta\,u\,\Delta t\right)=\gamma\,c\,\Delta t\left(1-\frac{\beta u}{c}\right).
+			\end{equation*}
+			Con $u=2c$ y $\beta=0{,}6$ el paréntesis vale $1-0{,}6\cdot2=-0{,}2<0$, y $\mathcal{O}_B$ vería que la señal llega antes de ser emitida. Si $u<c$ el paréntesis es siempre positivo, porque $\beta<1$. Es la razón más profunda por la que nada puede ir más rápido que la luz: con señales así, algún observador vería el efecto antes que la causa.
+			\item El conjunto de sucesos simultáneos con $O$ para algún observador es exactamente el exterior del cono de luz, sin contar su superficie. El presente, que en Galileo era un plano común a todos, ahora depende del observador, y lo único que todos comparten es el cono.
+		\end{itemize}
+
+\section{Ejercicios propuestos}
+
+	Los veinte ejercicios que siguen recorren todo el capítulo, desde la suma de velocidades hasta las líneas del mundo, y están ordenados por dificultad. Los primeros once usan solo las transformaciones de Galileo, incluidos los observadores acelerados y en rotación. Los nueve últimos usan las transformaciones de Lorentz. En los de Galileo se toma $g=9{,}8\,[\mathrm{m/s^2}]$ y en los de Lorentz $c=3{,}0\times10^{8}\,[\mathrm{m/s}]$. Las figuras \ref{fig:EjTrenes} y \ref{fig:EjDisco} acompañan a los ejercicios 3 y 10.
+
+	\begin{ejercicios}
+		\begin{enumerate}
+			\item Un avión vuela con una rapidez de $250\,[\mathrm{km/h}]$ respecto al aire, y hay un viento de $100\,[\mathrm{km/h}]$ que sopla de oeste a este. (a) Si el piloto apunta el avión hacia el norte, ¿cuál es la velocidad del avión respecto a la Tierra? (b) ¿Hacia dónde debe apuntar para viajar exactamente hacia el norte respecto a la Tierra, y cuál es entonces su rapidez respecto a la Tierra?
+
+			\item Un río de $800\,[\mathrm{m}]$ de ancho fluye hacia el sur a $2{,}0\,[\mathrm{m/s}]$, y una lancha de motor tiene una rapidez de $4{,}2\,[\mathrm{m/s}]$ respecto al agua. (a) Si el piloto apunta la lancha hacia el este, perpendicular a las orillas, ¿cuál es su velocidad respecto a la Tierra, cuánto tarda en cruzar y a qué distancia río abajo del punto de partida llega a la otra orilla? (b) ¿Con qué ángulo respecto al este debe apuntar para llegar al punto de la otra orilla que está justo enfrente del de partida, y cuánto tarda entonces en cruzar?
+
+			\item Un tren $A$ de $150\,[\mathrm{m}]$ de largo viaja hacia el este a $72\,[\mathrm{km/h}]$ por una vía, y un tren $B$ de $100\,[\mathrm{m}]$ de largo viaja a $54\,[\mathrm{km/h}]$ por una vía paralela (\cref{fig:EjTrenes}). (a) Si $B$ viaja hacia el oeste, ¿cuánto tiempo pasa desde que los frentes de los dos trenes se cruzan hasta que se cruzan sus colas? (b) Si $B$ viaja hacia el este, $A$ lo alcanza y lo adelanta. ¿Cuánto tiempo pasa desde que el frente de $A$ llega a la cola de $B$ hasta que la cola de $A$ pasa el frente de $B$? Resuelva los dos casos desde el marco de referencia de $B$.
+
+			\item La lluvia cae verticalmente con una rapidez de $6{,}0\,[\mathrm{m/s}]$ respecto al suelo, y un carro viaja horizontalmente a $18\,[\mathrm{m/s}]$. (a) Encuentre la velocidad de las gotas respecto al carro, su rapidez y el ángulo que forma con la vertical. (b) ¿A qué rapidez debe ir el carro para que, vistas desde él, las gotas caigan con un ángulo de $60^\circ$ respecto a la vertical?
+
+			\item Un vagón se mueve sobre rieles rectos y horizontales con una velocidad constante de $12\,[\mathrm{m/s}]$ respecto al andén. Desde un punto a $1{,}0\,[\mathrm{m}]$ sobre el piso del vagón, una niña lanza una pelota con velocidad $(4{,}0;\;0;\;6{,}0)\,[\mathrm{m/s}]$ respecto al vagón, donde $x$ apunta en el sentido del movimiento y $z$ hacia arriba. (a) ¿Cuánto tarda la pelota en llegar al piso del vagón? (b) ¿Qué distancia horizontal recorre la pelota en el marco del vagón y qué distancia en el marco del andén? (c) En el instante del lanzamiento, ¿cuál es la rapidez de la pelota y qué ángulo forma con la horizontal para un observador en el andén?
+
+			\item Un ascensor sube con una aceleración constante de $1{,}2\,[\mathrm{m/s^2}]$ respecto al suelo. Cuando su rapidez es $3{,}0\,[\mathrm{m/s}]$, una moneda se desprende del techo, que está a $2{,}5\,[\mathrm{m}]$ del piso del ascensor. (a) ¿Cuál es la aceleración de la moneda respecto al suelo y cuál respecto al ascensor? (b) ¿Cuánto tarda la moneda en llegar al piso del ascensor? (c) ¿Cuánto se desplaza la moneda, y en qué sentido, medido desde el suelo?
+
+			\item Considere la transformación general de Galileo \eqref{eq:GrupoGalileo}, $\vec{r}\,'=R\,\vec{r}+\vec{v}\,t+\vec{d}$ y $t'=t+\tau$, con $R^TR=I$ y $\vec{v}$, $\vec{d}$ y $\tau$ constantes. Demuestre que (a) el intervalo de tiempo entre dos sucesos es el mismo para los dos observadores, (b) la distancia entre dos sucesos simultáneos es la misma para los dos observadores, y (c) si una partícula tiene velocidad $\vec{u}$ y aceleración $\vec{a}$ en el marco sin prima, en el marco con prima tiene $\vec{u}\,'=R\,\vec{u}+\vec{v}$ y $\vec{a}\,'=R\,\vec{a}$, y la magnitud de la aceleración es la misma.
+
+			\item Sean $g_1=(R_1,\vec{v}_1,\vec{d}_1,\tau_1)$ con $R_1$ el giro de $90^\circ$ en sentido antihorario alrededor de $z$, $\vec{v}_1=(1,\,0,\,0)\,[\mathrm{m/s}]$, $\vec{d}_1=(0,\,2,\,0)\,[\mathrm{m}]$ y $\tau_1=3\,[\mathrm{s}]$, y $g_2=(I,\vec{v}_2,\vec{d}_2,\tau_2)$ con $\vec{v}_2=(0,\,2,\,0)\,[\mathrm{m/s}]$, $\vec{d}_2=(1,\,0,\,0)\,[\mathrm{m}]$ y $\tau_2=-1\,[\mathrm{s}]$, dos elementos del grupo de Galileo. (a) Calcule $g_2\circ g_1$ con \eqref{eq:Composicion}. (b) Calcule $g_1\circ g_2$ y compárela con la anterior. (c) Encuentre $g_1^{-1}$ y compruebe que $g_1^{-1}\circ g_1$ es la identidad.
+
+			\item Un carrusel gira en sentido antihorario con $\omega=0{,}50\,[\mathrm{rad/s}]$. Una persona está a $2{,}0\,[\mathrm{m}]$ del eje y camina radialmente hacia afuera con una rapidez constante de $1{,}0\,[\mathrm{m/s}]$ respecto al carrusel. En ese instante, (a) ¿cuál es la velocidad de la persona respecto al suelo, con sus componentes radial y tangencial, y su rapidez? (b) ¿Cuál es su aceleración respecto al suelo, con sus componentes radial y tangencial? Identifique qué parte viene del término de Coriolis y qué parte del centrífugo.
+
+			\item Un disco de $6{,}0\,[\mathrm{m}]$ de radio gira en sentido antihorario con $\omega=0{,}40\,[\mathrm{rad/s}]$ (\cref{fig:EjDisco}). En $t=0$, cuando los ejes de los dos observadores coinciden, una bola que desliza sin rozamiento sobre el suelo pasa por el centro con una velocidad de $2{,}0\,[\mathrm{m/s}]$ a lo largo de $x_A$. (a) ¿Cuáles son las coordenadas $(x',y')$ de la bola en los ejes que giran con el disco en $t=2{,}5\,[\mathrm{s}]$? (b) ¿En qué instante sale la bola del disco, y a qué ángulo de $x_B$ está el punto por donde sale? (c) En $t=2{,}5\,[\mathrm{s}]$, encuentre las magnitudes de la aceleración de Coriolis, de la centrífuga y la aceleración total de la bola medida por $\mathcal{O}_B$.
+
+			\item Un proyectil se mueve horizontalmente hacia el norte, sin rozamiento, a $90\,[\mathrm{m/s}]$ en un lugar de latitud $45^\circ$ norte. Tome la velocidad angular de la Tierra $\omega=7{,}29\times10^{-5}\,[\mathrm{rad/s}]$ paralela al eje de rotación, que en latitud $\lambda$ forma un ángulo $\lambda$ con la horizontal local y apunta hacia el norte. (a) Encuentre la magnitud y la dirección de la aceleración de Coriolis que mide un observador sobre la Tierra. (b) Compárela con $g$. (c) ¿Cuánto se desvía lateralmente el proyectil en $10\,[\mathrm{s}]$ si se supone constante esa aceleración?
+
+			\item Una nave de longitud propia $100\,[\mathrm{m}]$ pasa junto a una baliza con una velocidad de $0{,}8\,c$ respecto a ella. (a) ¿Qué longitud tiene la nave para un observador junto a la baliza? (b) ¿Cuánto tiempo mide este observador entre el paso del frente y el paso de la cola por la baliza? (c) ¿Cuánto tiempo mide el piloto entre esos dos mismos sucesos? Compruebe que los resultados de (b) y (c) son consistentes con la dilatación del tiempo, e identifique cuál de los dos observadores mide el tiempo propio.
+
+			\item Los muones se producen a unos $10\,[\mathrm{km}]$ de altura cuando los rayos cósmicos chocan con la atmósfera, y bajan hacia el suelo con una rapidez de $0{,}995\,c$. Su vida media en reposo es de $2{,}2\,[\mu\mathrm{s}]$. (a) Calcule $\gamma$ y la distancia media que recorre un muón antes de decaer, con y sin dilatación del tiempo. (b) Si $N_0$ muones empiezan a $10\,[\mathrm{km}]$ de altura, la cantidad que sobrevive después de un tiempo propio $\tau$ es $N=N_0\,e^{-\tau/2{,}2\,[\mu\mathrm{s}]}$. Calcule qué fracción llega al suelo según un observador en tierra, con y sin dilatación del tiempo. (c) Resuelva el inciso anterior desde el marco del muón, usando la contracción de la longitud, y compruebe que da lo mismo.
+
+			\item Para un observador $\mathcal{O}_A$, el suceso $E_1$ ocurre en el origen y el suceso $E_2$ en $ct_A=10\,[\mathrm{m}]$, $x_A=6\,[\mathrm{m}]$, con $y_A=z_A=0$. (a) Calcule $\Delta s^2$ y diga de qué tipo es la separación. (b) Encuentre la velocidad de un observador $\mathcal{O}_B$ para el que los dos sucesos ocurren en el mismo lugar, y el tiempo propio entre ellos. (c) Compruebe sus resultados aplicando el boost \eqref{eq:Boost} a $E_2$.
+
+			\item Un tren de longitud propia $120\,[\mathrm{m}]$ pasa por una estación con una velocidad de $0{,}8\,c$. En el instante en que, para el observador de la estación, la cabeza y la cola del tren están alineadas con dos postes, caen dos relámpagos sobre los postes y dejan marcas en los dos extremos del tren. (a) ¿Qué distancia separa los dos relámpagos para el observador de la estación? (b) Para un pasajero, ¿cuál de los dos extremos se marca primero, y cuánto tiempo después se marca el otro? (c) Compruebe con $\Delta s^2$ que los dos observadores obtienen el mismo intervalo entre los dos relámpagos.
+
+			\item Un observador $\mathcal{O}_B$ se mueve respecto a $\mathcal{O}_A$ con velocidad $\vec{v}=0{,}6\,c\,\hat{n}$, con $\hat{n}=(1,\,2,\,2)/3$ en los ejes de $\mathcal{O}_A$. Un suceso tiene, para $\mathcal{O}_A$, $ct_A=5\,[\mathrm{m}]$ y $\vec{r}_A=(3,\,3,\,0)\,[\mathrm{m}]$. (a) Encuentre $ct_B$ y $\vec{r}_B$ con \eqref{eq:Boost3Dt} y \eqref{eq:Boost3Dr}. (b) Compruebe que $\Delta s^2$ del suceso respecto al origen es el mismo para los dos observadores. (c) Aplique el boost inverso a su resultado y compruebe que recupera las coordenadas de $\mathcal{O}_A$.
+
+			\item Una nave se mueve a $0{,}6\,c$ respecto a la Tierra y dispara hacia adelante un proyectil con una rapidez de $0{,}6\,c$ respecto a la nave. (a) ¿Qué rapidez daría la suma de Galileo? (b) Escriba, para el observador de la nave, los sucesos del disparo y de un instante posterior $t_B$ del proyectil, y transfórmelos a la Tierra con el boost inverso para encontrar la rapidez del proyectil respecto a la Tierra. (c) Repita (b) si en lugar de un proyectil la nave dispara un pulso de luz, y verifique que la rapidez es $c$ para los dos observadores.
+
+			\item Una cadena de reglas idénticas está extendida a lo largo de un círculo de radio $1{,}00\,[\mathrm{m}]$ y gira con una rapidez $v$ respecto a un observador en el centro. Los observadores sobre la cadena miden el cociente entre su circunferencia y su diámetro y obtienen $2\pi$. (a) ¿Cuál es $v$, y cuál es la velocidad angular? (b) ¿Cuánto tarda una vuelta para el observador en el centro y cuánto marca un reloj sobre la cadena en una vuelta? (c) Si se repite la medida con un círculo concéntrico de radio $0{,}50\,[\mathrm{m}]$ girando con la misma velocidad angular, ¿qué cociente obtienen los observadores sobre él?
+
+			\item Sean $\Lambda_x$ y $\Lambda_y$ los boosts \eqref{eq:Boost3D} con $\beta=0{,}8$ a lo largo de $x$ y de $y$, respectivamente. (a) Escriba las dos matrices de $4\times4$. (b) Calcule $\Lambda_y\Lambda_x$ y $\Lambda_x\Lambda_y$, y muestre que son distintas. (c) Muestre que ninguno de los dos productos es simétrico y concluya que no son boosts puros. (d) Para $\Lambda=\Lambda_y\Lambda_x$, la primera columna es $(\gamma',\,-\gamma'\vec{\beta}\,')$. Encuentre la velocidad $\vec{\beta}\,'$ del observador final respecto al inicial, y compare su magnitud con la suma de los dos $\beta$.
+
+			\item Una nave sale de la Tierra hacia una estrella que, en el marco de la Tierra, está a $4{,}0$ años luz, y viaja a $0{,}8\,c$. Al llegar da la vuelta de inmediato y regresa a la Tierra con la misma rapidez. (a) ¿Cuánto dura el viaje de ida y vuelta para la Tierra? (b) Escriba las coordenadas $(ct,x)$ de los tres sucesos, salida, llegada a la estrella y regreso, y calcule el tiempo propio de cada tramo con $\Delta s^2$. ¿Cuánto envejece la tripulación? (c) Resuelva la ida desde el marco de la nave, usando la contracción de la longitud, y compruebe que obtiene el mismo tiempo propio. (d) Dibuje las líneas del mundo de la Tierra y de la nave en un diagrama $(x,\,ct)$. La nave podría decir que es la Tierra la que se mueve, así que, ¿por qué los dos observadores no son equivalentes en este problema?
+		\end{enumerate}
+	\end{ejercicios}
+
+	\begin{figure}[!htb]
+		\centering
+		\includegraphics[width=0.9\textwidth]{Capitulo 4/Figuras/EjTrenes.pdf}
+		\caption{Trenes del ejercicio 3, con sus longitudes y sus rapideces respecto al suelo.}
+		\label{fig:EjTrenes}
+	\end{figure}
+
+	\begin{figure}[!htb]
+		\centering
+		\includegraphics[width=0.55\textwidth]{Capitulo 4/Figuras/EjDisco.pdf}
+		\caption{Disco del ejercicio 10 visto desde arriba. La bola pasa por el centro en $t=0$ con velocidad $\vec{v}_0$ a lo largo de $x_A$.}
+		\label{fig:EjDisco}
+	\end{figure}

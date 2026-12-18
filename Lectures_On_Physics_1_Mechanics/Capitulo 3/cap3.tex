@@ -403,14 +403,14 @@
 		\end{equation}
 	\end{myDef}
 	
-	Hay dos diferencias que son fáciles de olvidar. El desplazamiento es un vector, mientras que la \textbf{distancia recorrida} $s$ es un escalar que mide la longitud de la trayectoria, $s=\int|\vec{r}\,'|\,dt$, y siempre cumple $|\Delta\vec{r}|\leq s$, con igualdad solo si la partícula va en línea recta sin devolverse. Y el desplazamiento no depende del origen elegido, porque al cambiar el origen se suma el mismo vector a $\vec{r}(t_1)$ y a $\vec{r}(t_2)$ y se cancela en la resta, mientras que la posición sí depende de él.
+	Hay dos diferencias que son fáciles de olvidar. El desplazamiento es un vector, mientras que la \textbf{distancia recorrida} $s$ es un escalar que mide la longitud de la trayectoria, $s=\int\|\vec{r}\,'\|\,dt$, y siempre cumple $\|\Delta\vec{r}\|\leq s$, con igualdad solo si la partícula va en línea recta sin devolverse. Y el desplazamiento no depende del origen elegido, porque al cambiar el origen se suma el mismo vector a $\vec{r}(t_1)$ y a $\vec{r}(t_2)$ y se cancela en la resta, mientras que la posición sí depende de él.
 	
 	\begin{ejemplo}{Media vuelta en una pista circular}
 		Un corredor recorre media vuelta de una pista circular de radio $R=50\,[\mathrm{m}]$ con centro en el origen, partiendo de $(R,0)$. Termina en $(-R,0)$, así que
 		\begin{equation}
-			\Delta\vec{r}=(-R,0)-(R,0)=(-2R,\,0)=(-100,\,0)\,[\mathrm{m}],\qquad|\Delta\vec{r}|=100\,[\mathrm{m}].
+			\Delta\vec{r}=(-R,0)-(R,0)=(-2R,\,0)=(-100,\,0)\,[\mathrm{m}],\qquad\|\Delta\vec{r}\|=100\,[\mathrm{m}].
 		\end{equation}
-		La distancia recorrida es la mitad de la circunferencia, $s=\pi R\approx157\,[\mathrm{m}]$. Como la trayectoria es curva, $|\Delta\vec{r}|<s$. Si completa la vuelta, $\Delta\vec{r}=\vec{0}$ pero $s=2\pi R\approx314\,[\mathrm{m}]$.
+		La distancia recorrida es la mitad de la circunferencia, $s=\pi R\approx157\,[\mathrm{m}]$. Como la trayectoria es curva, $\|\Delta\vec{r}\|<s$. Si completa la vuelta, $\Delta\vec{r}=\vec{0}$ pero $s=2\pi R\approx314\,[\mathrm{m}]$.
 	\end{ejemplo}
 	
 	La velocidad responde a qué tan rápido y hacia dónde cambia la posición. Si en un intervalo $\Delta t=t_2-t_1$ la partícula tiene un desplazamiento $\Delta\vec{r}$, su \textbf{velocidad media} en ese intervalo es el cociente
@@ -424,7 +424,7 @@
 		\begin{equation}
 			\vec{v}(t)=\lim_{\Delta t\to0}\frac{\Delta\vec{r}}{\Delta t}=\frac{d\vec{r}}{dt}=\big(\dot{x},\,\dot{y}\big),
 		\end{equation}
-		y la \textbf{rapidez} es su norma, $v=|\vec{v}|$.
+		y la \textbf{rapidez} es su norma, $v=\|\vec{v}\|$.
 	\end{myDef}
 	
 	Esto es lo que vimos al derivar funciones vectoriales: $\vec{v}$ es tangente a la trayectoria y apunta en el sentido en que se recorre. En una dimensión, $v_x=dx/dt$ es un número con signo, positivo si la partícula va hacia $+x$ y negativo si va hacia $-x$. La rapidez es siempre no negativa, y es justamente la rapidez con la que crece la distancia recorrida, $ds/dt=v$. Por eso no hay que mezclar la \textit{velocidad media}, que usa el desplazamiento, con la \textit{rapidez media}, que usa la distancia recorrida $s/\Delta t$, y que en general no coinciden.
@@ -589,7 +589,7 @@
 		Respecto a la forma de la trayectoria, si $\vec{v}_0$ y $\vec{a}$ son paralelos el movimiento es rectilíneo, y es el caso que vimos antes. Si no lo son, la trayectoria se curva. Eliminando $t$ entre las dos componentes aparece una parábola, cuyo eje es paralelo a $\vec{a}$, y sobre este caso volveremos más adelante cuando $\vec{a}$ sea la aceleración de la gravedad. Por ahora basta con quedarnos con las ecuaciones \eqref{eq:MUA2D}.
 
 		\begin{ejemplo}{Una partícula con aceleración en ambos ejes}
-			Una partícula sale del origen con velocidad $\vec{v}_0=(1,\,3)\,[\mathrm{m/s}]$ y tiene una aceleración constante $\vec{a}=(2,\,-1)\,[\mathrm{m/s^2}]$, que es de magnitud $|\vec{a}|=\sqrt{5}\approx2.24\,[\mathrm{m/s^2}]$ y no es paralela a $\vec{v}_0$. De \eqref{eq:MUA2D},
+			Una partícula sale del origen con velocidad $\vec{v}_0=(1,\,3)\,[\mathrm{m/s}]$ y tiene una aceleración constante $\vec{a}=(2,\,-1)\,[\mathrm{m/s^2}]$, que es de magnitud $\|\vec{a}\|=\sqrt{5}\approx2.24\,[\mathrm{m/s^2}]$ y no es paralela a $\vec{v}_0$. De \eqref{eq:MUA2D},
 			\begin{equation}
 				\vec{v}(t)=(1+2t,\;3-t)\,[\mathrm{m/s}],\qquad \vec{r}(t)=\left(t+t^2,\;3t-\tfrac{1}{2}t^2\right)[\mathrm{m}].
 			\end{equation}

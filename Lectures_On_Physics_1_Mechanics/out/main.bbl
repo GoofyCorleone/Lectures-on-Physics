@@ -32,6 +32,14 @@ Babbage, C. (1864).
 \newblock {\em Passages from the Life of a Philosopher}.
 \newblock Longman, Green, Longman, Roberts, and Green.
 
+\bibitem[Bailey et~al., 1977]{bailey1977muon}
+Bailey, J., Borer, K., Combley, F., Drumm, H., Krienen, F., Lange, F., Picasso,
+  E., von R{\"u}den, W., Farley, F. J.~M., Field, J.~H., Flegel, W., and
+  Hattersley, P.~M. (1977).
+\newblock Measurements of relativistic time dilatation for positive and
+  negative muons in a circular orbit.
+\newblock {\em Nature}, 268:301--305.
+
 \bibitem[Barbour, 1989]{barbour1989absolute}
 Barbour, J.~B. (1989).
 \newblock {\em Absolute or Relative Motion? A Study from a Machian Point of
@@ -59,6 +67,15 @@ Born, M. and Jordan, P. (1925).
 Boyer, C.~B. (1959).
 \newblock {\em The History of the Calculus and Its Conceptual Development}.
 \newblock Dover Publications.
+
+\bibitem[Bradley, 1728]{bradley1728aberration}
+Bradley, J. (1728).
+\newblock A letter from the {R}everend {M}r. {J}ames {B}radley {S}avilian
+  {P}rofessor of {A}stronomy at {O}xford, and {F}.{R}.{S}. to {D}r. {E}dmond
+  {H}alley {A}stronom. {R}eg. \&c. giving an account of a new discovered motion
+  of the fix'd stars.
+\newblock {\em Philosophical Transactions of the Royal Society of London},
+  35:637--661.
 
 \bibitem[Bridgman, 1922]{bridgman1922dimensional}
 Bridgman, P.~W. (1922).
@@ -150,6 +167,12 @@ Duff, M.~J., Okun, L.~B., and Veneziano, G. (2002).
 Dugas, R. (1988).
 \newblock {\em A History of Mechanics}.
 \newblock Dover Publications.
+
+\bibitem[Ehrenfest, 1909]{ehrenfest1909gleichformige}
+Ehrenfest, P. (1909).
+\newblock Gleichf{\"o}rmige {R}otation starrer {K}{\"o}rper und
+  {R}elativit{\"a}tstheorie.
+\newblock {\em Physikalische Zeitschrift}, 10:918.
 
 \bibitem[Einstein, 1905a]{einstein1905traegheit}
 Einstein, A. (1905a).
@@ -340,6 +363,12 @@ Huygens, C. (1673).
 Huygens, C. (1703).
 \newblock {\em De motu corporum ex percussione}.
 \newblock Janssonio-Waesbergios, Leiden.
+
+\bibitem[In{\"o}n{\"u} and Wigner, 1953]{inonu1953contraction}
+In{\"o}n{\"u}, E. and Wigner, E.~P. (1953).
+\newblock On the contraction of groups and their representations.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  39(6):510--524.
 
 \bibitem[Ives and Stilwell, 1938]{ives1938experimental}
 Ives, H.~E. and Stilwell, G.~R. (1938).

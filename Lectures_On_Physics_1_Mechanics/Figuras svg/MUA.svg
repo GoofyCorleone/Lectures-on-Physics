@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1090px" height="330px" viewBox="0 0 1090 330" version="1.1">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1090px" height="330px" viewBox="0 0 1090 330" version="1.1">
+<defs><marker style="overflow:visible" id="DartArrow" refX="0" refY="0" orient="auto-start-reverse" inkscape:stockid="Dart arrow" markerWidth="1" markerHeight="1" viewBox="0 0 1 1"><path style="fill:context-stroke;fill-rule:evenodd;stroke:none" d="M 0,0 5,-5 -12.5,0 5,5 Z" transform="scale(-0.5)"/></marker></defs>
 <rect width="1090" height="330" fill="#ffffff" fill-opacity="0"/>
-<path d="M 36.6,285 L 350.9,285" fill="none" stroke="#005364" stroke-width="2.2" stroke-linecap="butt"/>
-<path d="M 360,285 L 347,289.2 L 350.64,285 L 347,280.8 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 27.5,285 L 40.5,280.8 L 36.86,285 L 40.5,289.2 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 45,293.4 L 45,35.1" fill="none" stroke="#005364" stroke-width="2.2" stroke-linecap="butt"/>
-<path d="M 45,26 L 49.2,39 L 45,35.36 L 40.8,39 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 45,302.5 L 40.8,289.5 L 45,293.14 L 49.2,289.5 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
+<path d="M 41.25,285 L 346.25,285" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="butt" style="marker-end:url(#DartArrow);marker-start:url(#DartArrow)"/>
+<path d="M 45,288.75 L 45,39.75" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="butt" style="marker-end:url(#DartArrow);marker-start:url(#DartArrow)"/>
 <g transform="translate(279.959,214.806) scale(1.342)" fill="#000000"><defs>
 <path id='e358efa489n0-g0-116' d='M2.402989-4.805978H3.502864C3.730012-4.805978 3.849564-4.805978 3.849564-5.021171C3.849564-5.152677 3.777833-5.152677 3.53873-5.152677H2.486675L2.929016-6.898132C2.976837-7.065504 2.976837-7.089415 2.976837-7.173101C2.976837-7.364384 2.82142-7.47198 2.666002-7.47198C2.570361-7.47198 2.295392-7.436115 2.199751-7.053549L1.733499-5.152677H.609714C.37061-5.152677 .263014-5.152677 .263014-4.925529C.263014-4.805978 .3467-4.805978 .573848-4.805978H1.637858L.848817-1.649813C.753176-1.231382 .71731-1.111831 .71731-.956413C.71731-.394521 1.111831 .119552 1.78132 .119552C2.988792 .119552 3.634371-1.625903 3.634371-1.709589C3.634371-1.78132 3.58655-1.817186 3.514819-1.817186C3.490909-1.817186 3.443088-1.817186 3.419178-1.769365C3.407223-1.75741 3.395268-1.745455 3.311582-1.554172C3.060523-.956413 2.510585-.119552 1.817186-.119552C1.458531-.119552 1.43462-.418431 1.43462-.681445C1.43462-.6934 1.43462-.920548 1.470486-1.06401L2.402989-4.805978Z'/>
 </defs>
@@ -71,12 +68,8 @@
 <use x='110.62752' y='65.753425' xlink:href='#ef2a6a36d0n5-g0-116'/>
 </g>
 </g>
-<path d="M 383.6,285 L 697.9,285" fill="none" stroke="#005364" stroke-width="2.2" stroke-linecap="butt"/>
-<path d="M 707,285 L 694,289.2 L 697.64,285 L 694,280.8 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 374.5,285 L 387.5,280.8 L 383.86,285 L 387.5,289.2 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 392,293.4 L 392,35.1" fill="none" stroke="#005364" stroke-width="2.2" stroke-linecap="butt"/>
-<path d="M 392,26 L 396.2,39 L 392,35.36 L 387.8,39 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 392,302.5 L 387.8,289.5 L 392,293.14 L 396.2,289.5 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
+<path d="M 388.25,285 L 693.25,285" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="butt" style="marker-end:url(#DartArrow);marker-start:url(#DartArrow)"/>
+<path d="M 392,288.75 L 392,39.75" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="butt" style="marker-end:url(#DartArrow);marker-start:url(#DartArrow)"/>
 <g transform="translate(626.959,214.806) scale(1.342)" fill="#000000"><defs>
 <path id='e358efa489n6-g0-116' d='M2.402989-4.805978H3.502864C3.730012-4.805978 3.849564-4.805978 3.849564-5.021171C3.849564-5.152677 3.777833-5.152677 3.53873-5.152677H2.486675L2.929016-6.898132C2.976837-7.065504 2.976837-7.089415 2.976837-7.173101C2.976837-7.364384 2.82142-7.47198 2.666002-7.47198C2.570361-7.47198 2.295392-7.436115 2.199751-7.053549L1.733499-5.152677H.609714C.37061-5.152677 .263014-5.152677 .263014-4.925529C.263014-4.805978 .3467-4.805978 .573848-4.805978H1.637858L.848817-1.649813C.753176-1.231382 .71731-1.111831 .71731-.956413C.71731-.394521 1.111831 .119552 1.78132 .119552C2.988792 .119552 3.634371-1.625903 3.634371-1.709589C3.634371-1.78132 3.58655-1.817186 3.514819-1.817186C3.490909-1.817186 3.443088-1.817186 3.419178-1.769365C3.407223-1.75741 3.395268-1.745455 3.311582-1.554172C3.060523-.956413 2.510585-.119552 1.817186-.119552C1.458531-.119552 1.43462-.418431 1.43462-.681445C1.43462-.6934 1.43462-.920548 1.470486-1.06401L2.402989-4.805978Z'/>
 </defs>
@@ -152,12 +145,8 @@
 <use x='66.168251' y='65.753425' xlink:href='#5aef16cbecn13-g0-118'/>
 </g>
 </g>
-<path d="M 730.6,285 L 1044.9,285" fill="none" stroke="#005364" stroke-width="2.2" stroke-linecap="butt"/>
-<path d="M 1054,285 L 1041,289.2 L 1044.64,285 L 1041,280.8 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 721.5,285 L 734.5,280.8 L 730.86,285 L 734.5,289.2 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 739,293.4 L 739,35.1" fill="none" stroke="#005364" stroke-width="2.2" stroke-linecap="butt"/>
-<path d="M 739,26 L 743.2,39 L 739,35.36 L 734.8,39 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M 739,302.5 L 734.8,289.5 L 739,293.14 L 743.2,289.5 Z" fill="#005364" stroke="#005364" stroke-width="0.4" stroke-linejoin="round"/>
+<path d="M 735.25,285 L 1040.25,285" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="butt" style="marker-end:url(#DartArrow);marker-start:url(#DartArrow)"/>
+<path d="M 739,288.75 L 739,39.75" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="butt" style="marker-end:url(#DartArrow);marker-start:url(#DartArrow)"/>
 <g transform="translate(973.959,214.806) scale(1.342)" fill="#000000"><defs>
 <path id='e358efa489n14-g0-116' d='M2.402989-4.805978H3.502864C3.730012-4.805978 3.849564-4.805978 3.849564-5.021171C3.849564-5.152677 3.777833-5.152677 3.53873-5.152677H2.486675L2.929016-6.898132C2.976837-7.065504 2.976837-7.089415 2.976837-7.173101C2.976837-7.364384 2.82142-7.47198 2.666002-7.47198C2.570361-7.47198 2.295392-7.436115 2.199751-7.053549L1.733499-5.152677H.609714C.37061-5.152677 .263014-5.152677 .263014-4.925529C.263014-4.805978 .3467-4.805978 .573848-4.805978H1.637858L.848817-1.649813C.753176-1.231382 .71731-1.111831 .71731-.956413C.71731-.394521 1.111831 .119552 1.78132 .119552C2.988792 .119552 3.634371-1.625903 3.634371-1.709589C3.634371-1.78132 3.58655-1.817186 3.514819-1.817186C3.490909-1.817186 3.443088-1.817186 3.419178-1.769365C3.407223-1.75741 3.395268-1.745455 3.311582-1.554172C3.060523-.956413 2.510585-.119552 1.817186-.119552C1.458531-.119552 1.43462-.418431 1.43462-.681445C1.43462-.6934 1.43462-.920548 1.470486-1.06401L2.402989-4.805978Z'/>
 </defs>
